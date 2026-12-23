@@ -150,6 +150,7 @@
     modelNote: 'The game, its months and its speeds are made up. A place where three pieces of a city have to be in memory at once is the case that the first Saints Row ran into, and 12 frames a second lies in the range its team saw. How a slice and a draft share out the questions is simplified: a real slice can also leave its own questions open.',
     play: { controls: 'turn the cake', tap: 'Tap' },
     hint: 'Drag the cake to choose where the knife goes. You have four months before the game ships. A slice takes two of them. It bakes one piece through every layer, and a small car tests how it plays and runs there. A rough draft takes one month and covers the whole cake in gray, which shows whether the game holds together and where the pieces of the city lie. Then ship the game, and the car drives all the way round. Try to ship it without a surprise for the players. Keys: left and right to turn, 1, 2 and 3 for the buttons.',
+    watch: 'The knife cuts one piece of the game through every layer, and a small car tests it. The piece plays as meant, and it runs. Then the whole game ships, and the players find two problems in places nobody had tested. A slice only answers for the place where it was cut.',
     params: [],
     init() { const S = { t: 0, turn: 60, speed: 0, mine: false, visit: 0, think: 0, tick: 0, tone: C.ink, near: 0, show: { t: 0, turn: 60, near: 0, car: null, taste: 0.5 }, drag: null }; begin(S); return S; },
     update(S, dt, P, I) {

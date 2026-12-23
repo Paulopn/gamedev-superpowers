@@ -47,6 +47,8 @@
     tuned[slug] = P;
     const fidelity = fidelityOf(def), [fidelityLabel, fidelityTitle] = FIDELITY[fidelity];
     const playable = Boolean(def.play);
+    // A page can show a demo as something to watch. Playing it is then an offer, not the point.
+    const takeOver = 'watch' in host.dataset ? 'Play it yourself' : 'Take control';
     host.classList.toggle('is-playable', playable);
     host.innerHTML = `<div class="demo-stage">
         <canvas width="${U.W}" height="${H}" tabindex="0"></canvas>
@@ -57,7 +59,7 @@
       <div class="demo-bar">
         <button type="button" class="demo-pause" data-a="pause"></button>
         <button type="button" class="icon-button" data-a="reset" aria-label="Restart">${icon('restart')}</button>
-        ${playable ? `<button type="button" class="demo-mode" data-a="mode" aria-pressed="false">${icon('pad')}<span data-mode-label>Take control</span></button>` : def.tip ? `<p class="demo-tip">${def.tip}</p>` : ''}
+        ${playable ? `<button type="button" class="demo-mode" data-a="mode" aria-pressed="false">${icon('pad')}<span data-mode-label>${takeOver}</span></button>` : def.tip ? `<p class="demo-tip">${def.tip}</p>` : ''}
         <span class="demo-spacer"></span>
         <span class="demo-fidelity" data-fidelity="${fidelity}" title="${esc(fidelityTitle)}">${fidelityLabel}</span>
         <details class="demo-more"><summary>Options</summary><div>
@@ -287,7 +289,7 @@
       if (!demo.visible || !ready) return;
       if (!I.auto && !I.pinned && !I.keys.size && !I.mouse.down && performance.now() - (I.lastInput || 0) > 3000) I.auto = true; // back to the self-playing demo after 3 s idle
       if (modeBtn) {
-        const label = I.auto ? 'Take control' : 'Back to autoplay';
+        const label = I.auto ? takeOver : 'Back to autoplay';
         if (modeLabel.textContent !== label) modeLabel.textContent = label;
         if (modeBtn.getAttribute('aria-pressed') !== String(!I.auto)) { modeBtn.setAttribute('aria-pressed', String(!I.auto)); host.classList.toggle('is-your-turn', !I.auto); }
       }
@@ -314,7 +316,7 @@
     // A demo may have measured a picture that was not complete yet, so it starts over.
     const begin = () => { restart(); try { def.update(st.S, 1 / 60, P, I); } catch (err) { console.error(slug, err); } };
     try { def.update(st.S, 1 / 60, P, I); } catch (err) { console.error(slug, err); }
-    window.Demo.art.first(first).then((incomplete) => { if (incomplete) { begin(); first(); } ready = true; });
+    window.Demo.art.first(first).then((incomplete) => { if (incomplete) { begin(); first(); } ready = true; host.dataset.ready = ''; });
     syncCaptions();
     host.querySelector('.demo-help').open = !captionItems.length;
     requestAnimationFrame(frame);

@@ -1,0 +1,157 @@
+---
+// What a step of a lesson says. The lesson shows one step at a time; the handbook sets them out as one article.
+import ShadowGeometry from './ShadowGeometry.astro';
+import { caseSlug, consolesFor, type Lesson } from '../lib/handbook';
+import { GEOMETRY_MARKER, lessonContent, type LessonStep } from '../lib/lesson-steps';
+import { renderInline } from '../lib/markdown';
+import { casePageUrl, consolePageUrl } from '../lib/site';
+import '../styles/lesson-text.css';
+
+interface Props {
+  lesson: Lesson;
+  step: LessonStep;
+}
+
+const { lesson, step } = Astro.props;
+const { brain, family } = lesson;
+const { mistakes, myth, whenToUse, whyToday, timeline, studies } = lessonContent(lesson);
+const hardware = consolesFor(lesson.slug);
+const withGeometry = (html: string) => html.split(GEOMETRY_MARKER);
+---
+
+{step.kind === 'idea' && (
+  <>
+    <div class="prose">
+      {lesson.text.split(/\n+/).map((paragraph) => <p set:html={renderInline(paragraph)} />)}
+    </div>
+    {hardware.length > 0 && (
+      <div class="lesson-hardware">
+        <h2>Hardware behind it</h2>
+        <ul>
+          {hardware.map((item) => <li><a href={consolePageUrl(item.slug)}>{item.name}</a></li>)}
+        </ul>
+      </div>
+    )}
+  </>
+)}
+
+{step.kind === 'why' && brain && (
+  <div class="prose">
+    <h2>Why it works on a player</h2>
+    <p class="statement">{brain.fact}</p>
+    {brain.caveat && <p>{brain.caveat}</p>}
+    <p class="source-line">
+      <a href={brain.source.url} target="_blank" rel="noopener noreferrer">{brain.source.title}</a>, {[brain.source.by, brain.source.year].filter(Boolean).join(', ')}
+    </p>
+  </div>
+)}
+
+{step.kind === 'html' && (
+  <div class="prose">
+    {withGeometry(step.html!).map((part, index) => (
+      <>
+        {index > 0 && <ShadowGeometry />}
+        <Fragment set:html={part} />
+      </>
+    ))}
+  </div>
+)}
+
+{step.kind === 'use' && (
+  <div class="prose">
+    {(whenToUse || whyToday) && (
+      <>
+        <h2>{whenToUse ? 'When to use it' : 'Why it matters today'}</h2>
+        <p class="statement" set:html={renderInline(whenToUse || whyToday)} />
+      </>
+    )}
+    {whenToUse && whyToday && (
+      <>
+        <h2>Why it matters today</h2>
+        <p set:html={renderInline(whyToday)} />
+      </>
+    )}
+    {mistakes.length > 0 && (
+      <>
+        <h2>Where it goes wrong</h2>
+        <ul class="mistakes">
+          {mistakes.map((item) => <li set:html={renderInline(item)} />)}
+        </ul>
+      </>
+    )}
+    {myth && (
+      <dl class="myth">
+        <div>
+          <dt>People say</dt>
+          <dd>“<Fragment set:html={renderInline(myth.claim)} />”</dd>
+        </div>
+        <div>
+          <dt>In fact</dt>
+          <dd set:html={renderInline(myth.answer)} />
+        </div>
+      </dl>
+    )}
+  </div>
+)}
+
+{step.kind === 'variants' && family && (
+  <div class="variants" data-variants>
+    <header class="prose">
+      <h2>Compare the variants</h2>
+      <p set:html={renderInline(family.intro)} />
+    </header>
+    <div class="variant-names" role="group" aria-label="Variants">
+      {family.rows.map((row, index) => (
+        <button type="button" data-variant={index} aria-pressed={index === 0}>{row.name}</button>
+      ))}
+    </div>
+    {family.rows.map((row, index) => (
+      <section class="variant" data-variant-panel={index} aria-label={row.name}>
+        <h3>{row.name}</h3>
+        <p class="variant-idea" set:html={renderInline(row.idea)} />
+        <dl>
+          {([['When', row.when], ['It costs', row.cost], ['Strength', row.good], ['Watch out', row.bad]] as const)
+            .filter(([, value]) => value)
+            .map(([label, value]) => (
+              <div>
+                <dt>{label}</dt>
+                <dd set:html={renderInline(value)} />
+              </div>
+            ))}
+        </dl>
+      </section>
+    ))}
+  </div>
+)}
+
+{step.kind === 'shipped' && (
+  <div class="prose">
+    {studies.length > 0 && (
+      <>
+        <h2>In shipped games</h2>
+        <ul class="studies">
+          {studies.map((study) => (
+            <li>
+              <span class="kicker">{study.game}</span>
+              <a href={casePageUrl(caseSlug(study))}>{study.title}</a>
+              <p set:html={renderInline(study.takeaway)} />
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
+    {timeline.length > 0 && (
+      <>
+        <h2 id={studies.length ? 'timeline' : undefined}>Timeline</h2>
+        <ol class="timeline">
+          {timeline.map(({ year, text }) => (
+            <li>
+              <b>{year}</b>
+              <span set:html={renderInline(text)} />
+            </li>
+          ))}
+        </ol>
+      </>
+    )}
+  </div>
+)}

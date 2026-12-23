@@ -30,6 +30,7 @@
   // ================================================================ weight
   define('car-weight-transfer', {
     h: 400, fidelity: 'model', play: { controls: '↑ gas, ↓ brake, ← → steer', tap: 'steer' },
+    hint: 'Each ring shows how much of the car one wheel carries. Red carries more than at rest, teal less. Watch it move back under gas, forward under the brake and across in a turn. Then lower the weight and see how much less of it moves.',
     params: [
       { k: 'height', label: 'Height of the weight', min: 0.2, max: 0.9, step: 0.05, v: 0.55, unit: ' m' },
       { k: 'hertz', label: 'Spring stiffness', min: 0.9, max: 4, step: 0.1, v: 1.3, unit: ' Hz' },
@@ -94,6 +95,7 @@
   const bump = (x) => { const at = ((x % ROUND_OF) + ROUND_OF) % ROUND_OF, i = Math.floor(at / BUMPS); if (i > 2) return 0; const d = at - (i + 0.5) * BUMPS; return Math.abs(d) < LONG / 2 ? TALL * Math.cos((d / LONG) * Math.PI) ** 1.2 : 0; };
   define('car-suspension', {
     h: 420, fidelity: 'model',
+    hint: 'Three bumps, twice. The green line is a body that moves once and is calm again. The pink one has worn dampers and keeps bouncing. Turn the damping down until the car floats, then make the springs stiffer and see how much of the road comes through.',
     params: [
       { k: 'hertz', label: 'Spring stiffness', min: 0.8, max: 6, step: 0.1, v: 1.3, unit: ' Hz' },
       { k: 'damp', label: 'Damping', min: 0.02, max: 1.2, step: 0.02, v: 0.35 },
@@ -169,6 +171,7 @@
     }`;
   define('tire-grip', {
     h: 440, fidelity: 'model', play: { controls: '↑ gas, ↓ brake, ← → steer, Space handbrake', tap: 'steer' },
+    hint: 'The dots show how close the front and back tires are to the most they can hold. Past the top of the curve a tire slips more and grips less, and the back comes round. Take grip away from the back, then try a tire that never lets go and feel what is missing.',
     params: [
       { k: 'tire', label: 'Tire', type: 'select', options: ['Peaks, then slides', 'Never lets go'], v: 'Peaks, then slides' },
       { k: 'rear', label: 'Grip at the back', min: 0.6, max: 1.3, step: 0.05, v: 0.95 },
@@ -255,6 +258,7 @@
   const against = (v, hill) => 0.42 * v * v + 95 + 860 * 9.81 * Math.sin(Math.atan(hill / 100));
   define('car-drivetrain', {
     h: 420, fidelity: 'model', play: { controls: '↑ ↓ change gear, Space clutch', tap: 'Space' },
+    hint: 'Each curve is one gear: the low ones pull hard and run out early, the high ones pull less and go on. The dashed line is what air and hill take away. Where the two meet, the car goes no faster. Add a hill, or leave the car in one gear.',
     params: [
       { k: 'box', label: 'Gearbox', type: 'select', options: ['Automatic', 'By hand', 'One gear only'], v: 'Automatic' },
       { k: 'final', label: 'Final drive', min: 3, max: 6, step: 0.1, v: 4.2 },
@@ -326,6 +330,7 @@
     }`;
   define('traffic-following', {
     h: 440, fidelity: 'model', play: { controls: 'Space or tap: one driver brakes', tap: 'Space' },
+    hint: 'Every driver follows the same simple rule. One of them brakes for a moment, and a jam forms that nobody caused on purpose. In the strip, time runs to the right and red marks the cars that stand still. Take cars away, or let them keep a longer gap, and look for the point where the jam dies out.',
     params: [
       { k: 'cars', label: 'Cars on the ring', min: 8, max: 28, step: 1, v: 22 },
       { k: 'gap', label: 'Time gap they keep', min: 0.6, max: 2.2, step: 0.1, v: 0.8, unit: ' s' },

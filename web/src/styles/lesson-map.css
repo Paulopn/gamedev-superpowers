@@ -1,6 +1,7 @@
 /* The page of all lessons: its bar, and the map where each chapter is a level. */
 .lessons-page[data-view='map'] > .list-layout,
 .lessons-page[data-view='list'] > .lesson-map,
+.lessons-page[data-view='list'] .map-read,
 .lessons-page[data-view='map'] :is(.list-filter, .list-search) {
   display: none;
 }
@@ -42,28 +43,6 @@
 
 .list-search {
   flex: 0 1 var(--size-filter-max);
-}
-
-.view-switch {
-  display: flex;
-  padding: var(--space-half);
-  border: var(--size-hairline) solid var(--color-line-strong);
-  border-radius: var(--radius-full);
-}
-
-.view-switch button {
-  min-height: var(--size-control-small);
-  padding: 0 var(--space-4);
-  border: 0;
-  border-radius: var(--radius-full);
-  background: none;
-  color: var(--color-text-muted);
-  font-size: var(--text-small);
-}
-
-.view-switch [aria-pressed='true'] {
-  background: var(--color-text);
-  color: var(--color-bg);
 }
 
 /* Map: one level at a time */
@@ -352,6 +331,17 @@
 @media (width < 44rem) {
   .lessons-bar .learn-meta {
     display: none;
+  }
+
+  /* The map keeps its chapter picker on the first line and gives reading a line of its own. */
+  .lessons-page[data-view='map'] .lessons-bar > .container {
+    flex-wrap: wrap;
+    padding-block: var(--space-2);
+  }
+
+  .map-read {
+    order: 1;
+    flex-basis: 100%;
   }
 
   .map-title {

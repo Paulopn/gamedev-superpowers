@@ -1,0 +1,51 @@
+---
+// One source on one row. Without a row it is the blank that scripts/sources.ts fills in.
+import { formatOf, sourceLine, type SourceRow } from '../lib/resources';
+import { renderInline } from '../lib/markdown';
+import { lessonPageUrl } from '../lib/site';
+
+interface Props {
+  row?: SourceRow;
+  why?: string;
+  where?: string;
+  /** The one to open before the others of its lesson. */
+  first?: boolean;
+  /** Names the lessons that cite it. */
+  used?: boolean;
+}
+
+const { row, why, where, first = false, used = false } = Astro.props;
+const format = row && formatOf(row);
+const NAMED = 2;
+---
+
+<li class="source" data-source={row?.key ?? ''} data-format={format} data-first={first ? '' : undefined}>
+  <svg class="source-icon" viewBox="0 0 9 8" shape-rendering="crispEdges" aria-hidden="true"><use href={`#format-${format ?? 'article'}`} /></svg>
+  <div>
+    {first && <p class="source-first">Read this first</p>}
+    <a class="source-title" href={row?.url ?? '#'} target="_blank" rel="noopener noreferrer" data-title>{row?.title}</a>
+    <p class="source-line" data-line>{row && sourceLine(row)}</p>
+    {(why || !row) && (
+      <p class="source-why" data-why>
+        {why && <Fragment set:html={renderInline(why)} />}
+        {where && <span>{where}</span>}
+      </p>
+    )}
+    {(used || !row) && (
+      <p class="source-used" data-used>
+        {row && (
+          <>
+            Used in{' '}
+            {row.lessons.slice(0, NAMED).map((lesson, index) => (
+              <>{index > 0 && ', '}<a href={lessonPageUrl(lesson.slug)}>{lesson.name}</a></>
+            ))}
+            {row.lessons.length > NAMED && ` and ${row.lessons.length - NAMED} more`}
+          </>
+        )}
+      </p>
+    )}
+  </div>
+  <button type="button" class="source-save" data-save aria-pressed="false" aria-label={`Save ${row?.title ?? ''}`} title="Save for later">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2h9v12L8 10.8 3.5 14z"/></svg>
+  </button>
+</li>

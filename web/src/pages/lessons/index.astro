@@ -5,7 +5,7 @@ import Base from '../../layouts/Base.astro';
 import { releaseYear } from '../../lib/consoles';
 import { consoles, courseChapters, courseOrder, totals } from '../../lib/handbook';
 import { areas } from '../../lib/learn';
-import { buildPageUrl, consolePageUrl, lessonPageUrl } from '../../lib/site';
+import { buildPageUrl, consolePageUrl, lessonPageUrl, url } from '../../lib/site';
 import '../../styles/learn.css';
 import '../../styles/lesson-map.css';
 
@@ -65,6 +65,7 @@ const numberOf = new Map(courseOrder.map((lesson, index) => [lesson, index + 1])
             </select>
           </label>
         </div>
+        <a class="cta-secondary map-read" href={url('handbook/')}>Read the handbook</a>
         <div class="view-switch" role="group" aria-label="View">
           <button type="button" data-view-choice="map">Map</button>
           <button type="button" data-view-choice="list">List</button>
@@ -91,6 +92,7 @@ const numberOf = new Map(courseOrder.map((lesson, index) => [lesson, index + 1])
       <div class="list-main">
         <p class="learn-actions">
           <a class="cta-primary" href={lessonPageUrl(courseOrder[0].slug)} data-course-start><span>Go through them in order</span> <span aria-hidden="true">→</span></a>
+          <a class="cta-secondary" href={url('handbook/')}>Read the handbook</a>
           <span class="learn-meta" role="status" data-list-count></span>
         </p>
 

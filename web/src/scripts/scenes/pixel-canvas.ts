@@ -1,6 +1,6 @@
 import { type PixelKit, loadEngine } from '../pixel-kit';
 
-const PIXEL = 2;
+export const PIXEL = 2;
 const MAX_FRAME = 0.05;
 const TIMER_SLACK = 2;
 

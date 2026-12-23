@@ -1,6 +1,6 @@
+import { mountCopyButtons } from './copy-code';
 import { mountMissions } from './demo-missions';
 import { mountDemo } from './demo-player';
-import { mountLessonDemo } from './lesson-demo';
 import {
   isDone,
   isMastered,
@@ -15,8 +15,6 @@ import {
 } from './progress';
 import { mountFinishRun } from './scenes/finish-run';
 
-const FLOW_KEY = 'gds.lessonFlow';
-const COPY_FEEDBACK_MS = 1800;
 /** Longest dock label, in characters, that fits a phone beside the other buttons. */
 const SHORT_LABEL = 14;
 
@@ -33,24 +31,18 @@ export function mountLesson(root: HTMLElement) {
   const stepLinks = [...root.querySelectorAll<HTMLAnchorElement>('[data-step-link]')];
   const actGroups = [...root.querySelectorAll<HTMLElement>('[data-act-group]')];
   const dock = find('[data-dock]');
+  const modeLink = find<HTMLAnchorElement>('[data-mode-link]');
   const back = find<HTMLAnchorElement>('[data-back]');
   const next = find<HTMLAnchorElement>('[data-next]');
   const nextLabel = find('[data-dock-label]');
   const place = find('[data-place]');
   const contents = find<HTMLDialogElement>('[data-contents]');
   const contentsOpen = find<HTMLButtonElement>('[data-contents-open]');
-  const flowToggle = find<HTMLButtonElement>('[data-flow-toggle]');
   const demoToggle = root.querySelector<HTMLButtonElement>('[data-demo-toggle]');
   const last = steps.length - 1;
   const seen = new Set<HTMLElement>();
   const settled = new Set<string>();
 
-  let onePage = false;
-  try {
-    onePage = localStorage.getItem(FLOW_KEY) === 'all';
-  } catch {
-    // Storage blocked: start step by step.
-  }
   let current = 0;
   let transition: ViewTransition | undefined;
 
@@ -60,7 +52,7 @@ export function mountLesson(root: HTMLElement) {
 
   followStudyPath();
   mountDemos();
-  mountCopyButtons();
+  mountCopyButtons(root);
   mountVariants();
   const scene = find<HTMLCanvasElement>('[data-finish-scene]');
   mountFinishRun(scene);
@@ -122,22 +114,6 @@ export function mountLesson(root: HTMLElement) {
         .then(() => mountMissions(host, find('[data-missions]')))
         .catch(console.error);
     }
-    root.querySelectorAll<HTMLCanvasElement>('canvas[data-demo]').forEach(mountLessonDemo);
-  }
-
-  function mountCopyButtons() {
-    root.querySelectorAll<HTMLButtonElement>('[data-copy-code]').forEach((button) => {
-      button.addEventListener('click', async () => {
-        const code = button.closest('.code-block')?.querySelector('pre')?.textContent ?? '';
-        try {
-          await navigator.clipboard.writeText(code);
-          button.textContent = 'Copied';
-        } catch {
-          button.textContent = 'Copy failed';
-        }
-        window.setTimeout(() => (button.textContent = 'Copy'), COPY_FEEDBACK_MS);
-      });
-    });
   }
 
   function mountVariants() {
@@ -198,11 +174,14 @@ export function mountLesson(root: HTMLElement) {
     stepLinks.forEach((link) => {
       const index = steps.findIndex(({ id }) => id === link.dataset.stepLink);
       link.toggleAttribute('data-seen', seen.has(steps[index]));
-      if (!onePage && index === current) link.setAttribute('aria-current', 'step');
+      if (index === current) link.setAttribute('aria-current', 'step');
       else link.removeAttribute('aria-current');
     });
+    // The reading page has the same sections, apart from the exercises.
+    const { step: act } = steps[current].dataset;
+    modeLink.hash = current > 0 && act !== 'check' && act !== 'done' ? steps[current].id : '';
     actGroups.forEach((group) =>
-      group.toggleAttribute('data-current', !onePage && group.dataset.actGroup === steps[current].dataset.step),
+      group.toggleAttribute('data-current', group.dataset.actGroup === act),
     );
   }
 
@@ -214,12 +193,9 @@ export function mountLesson(root: HTMLElement) {
   }
 
   function render() {
-    steps.forEach((step, index) => (step.hidden = !onePage && index !== current));
-    dock.hidden = onePage;
+    steps.forEach((step, index) => (step.hidden = index !== current));
     const layout = LAYOUTS[steps[current].dataset.step!];
-    root.dataset.layout = onePage ? 'stack' : layout === 'read' && root.hasAttribute('data-demo-open') ? 'dock' : layout;
-    flowToggle.setAttribute('aria-pressed', String(onePage));
-    flowToggle.textContent = onePage ? 'Read step by step' : 'Read on one page';
+    root.dataset.layout = layout === 'read' && root.hasAttribute('data-demo-open') ? 'dock' : layout;
     paintBar();
     paintDock();
   }
@@ -254,7 +230,6 @@ export function mountLesson(root: HTMLElement) {
   }
 
   function followHash() {
-    if (onePage) return;
     const { index, target } = stepFor(location.hash);
     const wanted = Math.max(index, 0);
     if (wanted !== current) go(wanted, target);
@@ -266,7 +241,6 @@ export function mountLesson(root: HTMLElement) {
     const link = (event.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
     if (!link) return;
     if (contents.open) contents.close();
-    if (onePage) return;
     const hash = link.getAttribute('href')!;
     const { index, target } = stepFor(hash);
     if (index < 0) return;
@@ -278,9 +252,9 @@ export function mountLesson(root: HTMLElement) {
   addEventListener('popstate', followHash);
 
   document.addEventListener('keydown', (event) => {
-    if (onePage || contents.open || event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    if (contents.open || event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
     const focused = document.activeElement;
-    if (focused?.matches('input, select, textarea, canvas')) return;
+    if (focused?.matches('input, select, textarea, canvas, pre, .table-wrap')) return;
     const onward = event.key === 'Enter' && focused?.matches('[data-step], [data-check-feedback]');
     if (event.key === 'ArrowRight' || onward) next.click();
     else if (event.key === 'ArrowLeft' && !back.hidden) back.click();
@@ -307,29 +281,16 @@ export function mountLesson(root: HTMLElement) {
   contents.addEventListener('click', ({ target }) => {
     if (target === contents) contents.close();
   });
-  flowToggle.addEventListener('click', () => {
-    onePage = !onePage;
-    try {
-      localStorage.setItem(FLOW_KEY, onePage ? 'all' : 'steps');
-    } catch {
-      // Keep the choice for this page view only.
-    }
-    contents.close();
-    render();
-    steps[current].scrollIntoView({ block: 'start', behavior: 'instant' });
-  });
-
   root.dataset.ready = '';
-  contentsOpen.hidden = false;
+  contentsOpen.hidden = dock.hidden = false;
   const { index, target } = stepFor(location.hash);
-  if (!onePage && (index > 0 || (index === 0 && target !== steps[0]))) {
+  if (index > 0 || (index === 0 && target !== steps[0])) {
     show(index, target);
     return;
   }
   seen.add(steps[0]);
   render();
-  if (onePage && target) target.scrollIntoView({ block: 'start', behavior: 'instant' });
-  if (!onePage && stoppedAt && document.getElementById(stoppedAt.id)) {
+  if (stoppedAt && document.getElementById(stoppedAt.id)) {
     const resume = find<HTMLAnchorElement>('[data-resume]');
     resume.href = '#' + stoppedAt.id;
     resume.textContent = `Pick up at “${stoppedAt.title}” →`;

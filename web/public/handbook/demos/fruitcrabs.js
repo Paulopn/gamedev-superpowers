@@ -511,6 +511,7 @@
   define('combat-lethality', {
     h: H, params: [],
     hint: 'Hermit crabs that wear fruit want your sandcastle. Swipe across a crab to cut it, best while its big claw is up, because that stops the blow. The bar is the crab\'s health, chopped into one block for each hit of your blade. Drag its white handle, pick another blade or a harder setting, and count the blocks.',
+    watch: 'The crab has 60 health, cut into one block for each hit. A sharper knife does 26 damage instead of 20 and still needs three hits, so the fight stays the same. The sword needs two. Count hits, not damage.',
     modelNote: 'All damage numbers are made up for this beach. The seconds and lost towers come from a bot that plays 200 crabs with the same rules, an average reaction time and some missed claws. Real games also change speed, armor and the number of enemies at once.',
     play: { controls: 'swipe across the crab', tap: 'Swipe' },
     init() {

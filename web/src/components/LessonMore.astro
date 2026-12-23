@@ -1,0 +1,188 @@
+---
+// The sources of a lesson, its related lessons and projects, and the brief for coding agents, folded away.
+import AgentPanel from './AgentPanel.astro';
+import { chapterOf, relatedLessons, type Lesson, type Reference } from '../lib/handbook';
+import { getBuild } from '../lib/builds';
+import { CHAPTER_CAPSTONES } from '../lib/learn';
+import { renderInline } from '../lib/markdown';
+import { peopleForSlugs } from '../lib/people';
+import { buildPageUrl, lessonPageUrl, personPageUrl } from '../lib/site';
+
+interface Props {
+  lesson: Lesson;
+  /** Where related lessons open. */
+  pageUrl?: (slug: string) => string;
+}
+
+const { lesson, pageUrl = lessonPageUrl } = Astro.props;
+const related = relatedLessons(lesson);
+const people = peopleForSlugs(lesson.personSlugs);
+const capstone = getBuild(CHAPTER_CAPSTONES[chapterOf(lesson)!.id]);
+const primary = lesson.refs.find((ref) => ref.first) ?? lesson.refs[0];
+const sources = [primary, ...lesson.refs.filter((ref) => ref !== primary)].filter(Boolean);
+
+function sourceKind(ref: Reference): string {
+  const hay = `${ref.title} ${ref.where ?? ''} ${ref.url}`.toLowerCase();
+  if (/gdc|youtube|talk|conference/.test(hay)) return 'Talk';
+  // Match file extensions only at the end of the URL, so .com addresses don't count as C source.
+  if (/github\.com|gitlab\.com|source code/.test(hay) || /\.(c|cc|cpp|h|hpp|asm)([?#]|$)/i.test(ref.url)) return 'Source code';
+  if (/siggraph|arxiv|ieee|acm|paper|\.pdf/.test(hay)) return 'Paper';
+  if (/book|press|edition|gems/.test(hay)) return 'Book';
+  if (/docs\.|manual|reference|unreal|unity|godot/.test(hay)) return 'Docs';
+  return ref.first ? 'Primary' : 'Guide';
+}
+---
+
+<section class="finish-more" aria-label="More from this lesson">
+  {sources.length > 0 && (
+    <details id="sources">
+      <summary>Sources <small>{sources.length}</small></summary>
+      <ol class="finish-sources">
+        {sources.map((ref) => (
+          <li>
+            <a href={ref.url} target="_blank" rel="noopener noreferrer">
+              <span class="source-kind">{sourceKind(ref)}</span>
+              <span class="source-copy">
+                <strong>{ref.title}</strong>
+                <small>{[ref.by, ref.year, ref.where].filter(Boolean).join(' · ')}</small>
+                {ref.why && <span set:html={renderInline(ref.why)} />}
+              </span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+      {people.length > 0 && (
+        <p class="muted">
+          People cited here:{' '}
+          {people.map((person, index) => (
+            <>{index > 0 && ', '}<a href={personPageUrl(person.slug)}>{person.name}</a></>
+          ))}
+        </p>
+      )}
+    </details>
+  )}
+
+  {(related.length > 0 || capstone) && (
+    <details id="related">
+      <summary>Related lessons and projects</summary>
+      <ul class="finish-related">
+        {related.map((item) => (
+          <li><a href={pageUrl(item.slug)}><strong>{item.name}</strong> <span set:html={renderInline(item.tagline)} /></a></li>
+        ))}
+        {capstone && (
+          <li><a href={buildPageUrl(capstone.slug)}><strong>{capstone.name}</strong> <span>Project · {capstone.level} · {capstone.time}</span></a></li>
+        )}
+      </ul>
+      {lesson.terms?.length ? <p class="muted">Also called: {lesson.terms.join(', ')}</p> : null}
+    </details>
+  )}
+
+  <details>
+    <summary>Use it with a coding agent</summary>
+    <AgentPanel lesson={lesson} />
+  </details>
+</section>
+
+<style>
+  .finish-more details {
+    border-top: var(--size-hairline) solid var(--color-line);
+  }
+
+  .finish-more details:last-child {
+    border-bottom: var(--size-hairline) solid var(--color-line);
+  }
+
+  .finish-more details[open] {
+    padding-bottom: var(--space-5);
+  }
+
+  .finish-more summary {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding-block: var(--space-4);
+    color: var(--color-text-muted);
+    font-weight: var(--weight-medium);
+    cursor: pointer;
+    transition: color var(--duration-fast);
+  }
+
+  .finish-more summary::after {
+    content: '+';
+    margin-left: auto;
+    font-family: var(--font-mono);
+  }
+
+  .finish-more [open] > summary::after {
+    content: '−';
+  }
+
+  .finish-more summary:hover,
+  .finish-more [open] > summary {
+    color: var(--color-text);
+  }
+
+  .finish-more details > p {
+    margin-top: var(--space-4);
+    font-size: var(--text-small);
+  }
+
+  .finish-sources li a {
+    display: grid;
+    grid-template-columns: var(--size-gap) minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: var(--space-3);
+    padding-block: var(--space-4);
+    border-top: var(--size-hairline) solid var(--color-line);
+    text-decoration: none;
+  }
+
+  .finish-sources li a:hover strong {
+    text-decoration: underline;
+  }
+
+  .source-kind {
+    color: var(--color-text-muted);
+    font-family: var(--font-mono);
+    font-size: var(--text-tiny);
+  }
+
+  .source-copy {
+    display: grid;
+    gap: var(--space-1);
+    max-width: var(--size-measure);
+    color: var(--color-text-muted);
+    font-size: var(--text-small);
+  }
+
+  .source-copy strong {
+    color: var(--color-text);
+    font-size: var(--text-body);
+  }
+
+  .finish-related a {
+    display: block;
+    padding-block: var(--space-2);
+    color: var(--color-text-muted);
+    text-decoration: none;
+  }
+
+  .finish-related strong {
+    color: var(--color-text);
+  }
+
+  .finish-related a:hover strong {
+    text-decoration: underline;
+  }
+
+  @media (width < 44rem) {
+    .finish-sources li a {
+      grid-template-columns: minmax(0, 1fr) auto;
+    }
+
+    .source-kind {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

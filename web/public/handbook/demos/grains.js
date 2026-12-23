@@ -292,6 +292,7 @@
     modelNote: `Both worlds are computed as you watch, and the times are measured on your device, so your numbers will differ. The left one is a small rigid-body solver written for this demo. Its grains do not spin. It stands in for the physics that comes with an engine, and a finished one would fit in more. The ${BUDGET} ms, the ${num(NEED)} grains and the five crates are made up. You can also write a grid of grains inside a ready-made engine: then you write that part, and keep the rest.`,
     play: { controls: 'drag to pour into both worlds', tap: 'Space' },
     hint: 'Drag over either picture to pour the same thing into both. Tap a card to run a test: can this engine do the hardest part of your game inside 4 ms a frame? Find something each world cannot do.',
+    watch: 'The same sand falls into a ready-made engine and into one made for sand. Both get 4 ms a frame. The ready-made one is full at about 5,000 grains, and the other takes all 12,000. Then comes a tower of crates, and the result turns around.',
     params: [],
     init() { const S = { t: 0, tool: 'sand', marks: [null, null, null], gx: 156, gy: 60, way: 1, busy: false, mine: false, wait: 0, due: 0 }; clear(S); test(S, 0); return S; },
     update(S, dt, P, I) {

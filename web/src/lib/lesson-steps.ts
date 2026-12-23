@@ -61,7 +61,16 @@ function parseMyth(text: string) {
   return claim ? { claim, answer } : undefined;
 }
 
+const contents = new WeakMap<Lesson, ReturnType<typeof readContent>>();
+
+/** The steps of a lesson and what they say. A lesson is asked for once per step and on two pages, so the answer is kept. */
 export function lessonContent(lesson: Lesson) {
+  const content = contents.get(lesson) ?? readContent(lesson);
+  contents.set(lesson, content);
+  return content;
+}
+
+function readContent(lesson: Lesson) {
   const deepDive = loadDeepDive(lesson.slug, (code, lang) =>
     lesson.slug === 'shadow-maps' && lang === 'text' && code.includes('C0') ? GEOMETRY_MARKER : renderCodeBlock(code, lang),
   );

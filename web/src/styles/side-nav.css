@@ -1,0 +1,363 @@
+/* A list of chapters beside a page: the handbook and the sources.
+   Where there is no room beside the page, the list opens as a panel. */
+.side-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  width: min(100% - 2 * var(--page-gutter), var(--studio-width));
+  margin-inline: auto;
+}
+
+/* Sidebar */
+.nav-title {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  font-size: var(--text-small);
+}
+
+.nav-title a {
+  color: var(--color-text);
+  font-weight: var(--weight-strong);
+  text-decoration: none;
+}
+
+.nav-title a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.nav-title > :nth-child(2) {
+  margin-left: auto;
+}
+
+:is([data-read-count], .nav-count) {
+  color: var(--color-text-muted);
+  font-size: var(--text-tiny);
+  font-variant-numeric: tabular-nums;
+}
+
+.nav-top {
+  display: grid;
+  gap: var(--space-3);
+  padding-bottom: var(--space-4);
+}
+
+.nav-progress {
+  width: 100%;
+  height: var(--size-track);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-raised);
+  appearance: none;
+}
+
+.nav-progress::-webkit-progress-bar {
+  background: var(--color-surface-raised);
+}
+
+.nav-progress::-webkit-progress-value {
+  border-radius: var(--radius-full);
+  background: var(--color-text);
+}
+
+.nav-progress::-moz-progress-bar {
+  background: var(--color-text);
+}
+
+.nav-search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--size-control);
+  padding-inline: var(--space-3);
+  border: var(--size-hairline) solid var(--color-line-strong);
+  border-radius: var(--radius-control);
+  background: var(--panel);
+  color: var(--color-text-muted);
+  transition: border-color var(--duration-fast);
+}
+
+.nav-search:is(:hover, :focus-within) {
+  border-color: var(--color-control-line);
+}
+
+.nav-search svg {
+  flex: none;
+  width: var(--size-icon);
+  height: var(--size-icon);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.nav-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--color-text);
+  font-size: var(--text-small);
+}
+
+.nav-search kbd {
+  padding: 0 var(--space-1);
+  border: var(--size-hairline) solid var(--color-line-strong);
+  border-radius: var(--radius-mark);
+  font: var(--text-tiny) var(--font-code);
+}
+
+.nav-search:focus-within kbd {
+  display: none;
+}
+
+.nav-list h2 {
+  padding: var(--space-5) var(--space-2) var(--space-2);
+  color: var(--color-text-muted);
+  font-family: var(--font-sans);
+  font-size: var(--text-tiny);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-normal);
+}
+
+.nav-list section:first-child h2 {
+  padding-top: 0;
+}
+
+.nav-list :is(summary, .nav-row) {
+  display: grid;
+  grid-template-columns: var(--space-4) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2);
+  border-radius: var(--radius-control);
+  font-size: var(--text-small);
+  line-height: var(--leading-tight);
+  list-style: none;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--duration-fast);
+}
+
+.nav-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.nav-list :is(summary, .nav-row) svg {
+  width: var(--space-4);
+  height: var(--space-4);
+  color: var(--color-text-muted);
+  transition: color var(--duration-fast);
+}
+
+.nav-list :is(summary, .nav-row):hover {
+  background: var(--color-surface-raised);
+}
+
+.nav-list :is(summary, .nav-row):hover svg,
+.nav-list [open] > summary svg,
+.nav-row[aria-current] svg {
+  color: var(--signal);
+}
+
+.nav-row[aria-current] {
+  background: var(--color-surface-raised);
+}
+
+.nav-list [open] > summary,
+.nav-row[aria-current] {
+  font-weight: var(--weight-strong);
+}
+
+.nav-list small {
+  color: var(--color-text-muted);
+  font-size: var(--text-tiny);
+  font-weight: var(--weight-regular);
+  font-variant-numeric: tabular-nums;
+}
+
+.nav-list details ol {
+  padding-block: var(--space-1) var(--space-3);
+}
+
+/* Lessons line up with the name of their chapter. */
+.nav-list li a {
+  position: relative;
+  display: block;
+  padding: var(--space-2) var(--space-6) var(--space-2) calc(var(--space-2) + var(--space-4) + var(--space-3));
+  border-radius: var(--radius-control);
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  line-height: var(--leading-tight);
+  text-decoration: none;
+  transition: background-color var(--duration-fast), color var(--duration-fast);
+}
+
+.nav-list li a:is(:hover, [aria-current]) {
+  background: var(--color-surface-raised);
+  color: var(--color-text);
+}
+
+.nav-list li a[aria-current] {
+  font-weight: var(--weight-strong);
+}
+
+.nav-list li[data-done] a::after {
+  content: '✓';
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  color: var(--color-positive);
+  font-weight: var(--weight-regular);
+}
+
+.nav-results li a {
+  padding-left: var(--space-2);
+  color: var(--color-text);
+}
+
+.nav-results small {
+  display: block;
+}
+
+.nav-results p {
+  padding: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+}
+
+/* As panels */
+.side-bar {
+  position: sticky;
+  top: 0;
+  z-index: var(--layer-header);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: var(--size-lesson-bar);
+  background: var(--paper);
+}
+
+.side-bar span {
+  overflow: hidden;
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.side-bar button,
+.panel-close {
+  flex: none;
+  min-height: var(--size-control-small);
+  padding: 0 var(--space-3);
+  border: var(--size-hairline) solid var(--color-line-strong);
+  border-radius: var(--radius-full);
+  background: none;
+  color: var(--color-text);
+  font-size: var(--text-small);
+  transition: background-color var(--duration-fast), border-color var(--duration-fast);
+}
+
+.side-bar button:hover,
+.panel-close:hover {
+  border-color: var(--color-control-line);
+  background: var(--color-surface-raised);
+}
+
+@media (width < 64rem) {
+  .side-layout [popover] {
+    inset: 0 auto 0 0;
+    width: min(88%, var(--size-lesson-panel));
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    padding: var(--space-5) var(--space-4);
+    border: 0;
+    background: var(--panel);
+    color: var(--color-text);
+    overscroll-behavior: contain;
+  }
+
+  .side-layout [popover]::backdrop {
+    background: var(--color-scrim);
+  }
+
+  .side-nav:popover-open {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .nav-search kbd {
+    display: none;
+  }
+}
+
+.nav-list {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: transparent transparent;
+  scrollbar-width: thin;
+  padding-bottom: var(--space-6);
+}
+
+/* The scrollbar shows while the list is in use. */
+.nav-list:is(:hover, :focus-within) {
+  scrollbar-color: var(--color-line-strong) transparent;
+}
+
+@media (width >= 64rem) {
+  /* The masthead stays, so the sidebar has a fixed top edge. */
+  body:has(.side-layout) > header.retro {
+    position: sticky;
+    top: 0;
+  }
+
+  .side-layout {
+    grid-template-columns: var(--size-side-nav) minmax(0, 1fr);
+    column-gap: var(--space-7);
+    width: min(94%, var(--studio-width));
+  }
+
+  .side-bar,
+  .panel-close {
+    display: none;
+  }
+
+  .side-layout .side-nav {
+    position: sticky;
+    inset: var(--mast) auto auto;
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    height: calc(100svh - var(--mast));
+    margin: 0;
+    padding: var(--space-5) var(--space-4) 0 0;
+    overflow: hidden;
+    border: 0;
+    border-right: var(--size-hairline) solid var(--color-line);
+    background: none;
+    color: var(--color-text);
+    view-transition-name: side-nav;
+  }
+
+  .nav-top {
+    padding-inline: var(--space-2) 0;
+  }
+
+  .nav-list {
+    flex: 1;
+    padding-right: var(--space-2);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}

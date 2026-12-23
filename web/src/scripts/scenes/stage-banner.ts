@@ -1,4 +1,4 @@
-import { mountPixelCanvas } from './pixel-canvas';
+import { mountPixelCanvas, PIXEL } from './pixel-canvas';
 
 const GROUND_LINE = 0.8;
 const DRIFT = 10;
@@ -22,8 +22,9 @@ export function mountStageBanner(canvas: HTMLCanvasElement) {
       },
       draw(context, width, height) {
         if (!width || !height) return;
-        const line = Math.round((height * GROUND_LINE) / 2) * 2;
-        const camera = time * DRIFT;
+        const line = Math.round((height * GROUND_LINE) / PIXEL) * PIXEL;
+        // Whole pixels only: half a pixel lets the sky through where two strips of ground meet.
+        const camera = Math.round((time * DRIFT) / PIXEL) * PIXEL;
         kit.world(context, 0, 0, width, height, { theme, line, camera, seed, ground: true });
         if (!showHero) return;
 

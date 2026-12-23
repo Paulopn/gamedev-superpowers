@@ -1,0 +1,26 @@
+---
+// A demo in a card: a skeleton, then a still picture of it, then the demo itself. tools/posters.py makes the pictures.
+import { findDemoScripts, posterUrl } from '../lib/handbook';
+
+interface Props {
+  slug: string;
+  /** Frames per second. */
+  rate?: number;
+  /** In a list of many, play only the one under the pointer, or in the middle of a phone's screen. */
+  onPoint?: boolean;
+}
+
+const { slug, rate = 24, onPoint } = Astro.props;
+const poster = posterUrl(slug);
+---
+
+<span class="demo-preview" aria-hidden="true">
+  {poster && <img src={poster} alt="" loading="lazy" decoding="async" onload="this.dataset.loaded = ''" />}
+  <canvas data-demo={slug} data-scripts={findDemoScripts(slug)} data-rate={rate} data-on-point={onPoint && ''}></canvas>
+</span>
+
+<script>
+  import { mountLessonDemo } from '../scripts/lesson-demo';
+
+  document.querySelectorAll<HTMLCanvasElement>('.demo-preview > canvas').forEach(mountLessonDemo);
+</script>

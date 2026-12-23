@@ -71,7 +71,8 @@ export function mountLessonList(root: HTMLElement) {
     const done = doneSet();
     const from = rows.findIndex((row) => row.dataset.lessonSlug === last()) + 1;
     const next = [...rows.slice(from), ...rows].find((row) => !done.has(row.dataset.lessonSlug!));
-    start.href = (next ?? rows[0]).querySelector('a')!.href;
+    const { href } = (next ?? rows[0]).querySelector('a')!;
+    start.href = href;
     start.firstElementChild!.textContent = done.size ? 'Continue in order' : 'Go through them in order';
   }
 

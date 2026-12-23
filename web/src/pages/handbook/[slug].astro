@@ -1,0 +1,139 @@
+---
+// One lesson as an article: its chapter on the left, the sections of this lesson on the right.
+import HandbookNav from '../../components/HandbookNav.astro';
+import LessonModes from '../../components/LessonModes.astro';
+import LessonMore from '../../components/LessonMore.astro';
+import LessonText from '../../components/LessonText.astro';
+import LevelBadge from '../../components/LevelBadge.astro';
+import Base from '../../layouts/Base.astro';
+import {
+  chapterOf,
+  courseNeighbours,
+  demoText,
+  findDemoScripts,
+  firstSentences,
+  lessonLevel,
+  lessonMinutes,
+  lessons,
+  posterUrl,
+} from '../../lib/handbook';
+import { areas } from '../../lib/learn';
+import { lessonContent } from '../../lib/lesson-steps';
+import { renderInline, stripMarks } from '../../lib/markdown';
+import { handbookPageUrl, lessonPageUrl } from '../../lib/site';
+import '../../styles/demo.css';
+import '../../styles/handbook.css';
+
+export function getStaticPaths() {
+  return lessons.map((lesson) => ({ params: { slug: lesson.slug } }));
+}
+
+const lesson = lessons.find(({ slug }) => slug === Astro.params.slug)!;
+const chapter = chapterOf(lesson)!;
+const { previous, next } = courseNeighbours(lesson);
+const demo = findDemoScripts(lesson.slug);
+const { steps, guide } = lessonContent(lesson);
+const { hint, watch } = demoText(lesson.slug);
+const poster = posterUrl(lesson.slug);
+const sections = steps
+  .filter(({ act }) => act !== 'check' && act !== 'done')
+  .map((step) => (step.kind === 'try' && watch ? { ...step, title: 'Watch it' } : step));
+const nextChapter = next && chapterOf(next)!;
+const { place } = areas.flatMap((area) => area.chapters).find(({ id }) => id === chapter.id)!;
+---
+
+<Base
+  title={`${lesson.name} | The handbook | GameDev Superpowers`}
+  description={stripMarks(firstSentences(lesson.text, 2))}
+  type="article"
+  canonicalPath={lessonPageUrl(lesson.slug)}
+  reading
+>
+  <div class="side-layout" data-handbook data-slug={lesson.slug}>
+    <HandbookNav lesson={lesson} />
+    <div class="side-bar">
+      <button type="button" popovertarget="handbook-nav">Chapters</button>
+      <span>{chapter.title}</span>
+      <button type="button" popovertarget="handbook-toc">On this page</button>
+    </div>
+
+    <article class="handbook-page" aria-labelledby="page-title">
+      <header class="page-opening">
+        <canvas class="scene" data-world-theme={place} data-world-seed={chapter.lessons.indexOf(lesson) + 2} data-world-hero="right" aria-hidden="true"></canvas>
+        <div class="page-top">
+          <p>{chapter.title} · {chapter.lessons.indexOf(lesson) + 1} of {chapter.lessons.length}</p>
+          <LessonModes slug={lesson.slug} mode="read" />
+        </div>
+        <h1 id="page-title">{lesson.name}</h1>
+        <p class="page-tagline" set:html={renderInline(lesson.tagline.charAt(0).toUpperCase() + lesson.tagline.slice(1))} />
+        <p class="page-meta">
+          <LevelBadge level={lessonLevel(lesson)} />
+          <span>{lessonMinutes(lesson)} min</span>
+        </p>
+      </header>
+
+      {sections.map((step) => (
+        <section id={step.id} data-section>
+          {step.kind === 'try' ? (
+            <>
+              <h2 class="section-title">{step.title}</h2>
+              {(watch ?? hint) && <p class="demo-lead" set:html={watch ?? hint} />}
+              <div class="demo" style={poster && `--poster: url(${poster})`} data-slug={lesson.slug} data-scripts={demo} data-watch={watch && ''} data-told={(watch ?? hint) && ''} />
+              {guide && <div class="prose" set:html={guide} />}
+            </>
+          ) : (
+            <LessonText lesson={lesson} step={step} />
+          )}
+        </section>
+      ))}
+
+      <footer data-page-end>
+        <LessonMore lesson={lesson} pageUrl={handbookPageUrl} />
+        <p class="page-practise">
+          <span>Want to see if it stuck?</span>
+          <a class="btn btn-secondary" href={`${lessonPageUrl(lesson.slug)}#recall`}>Test yourself in the lesson</a>
+        </p>
+        <nav class="page-turn" aria-label="Previous and next lesson">
+          {previous && (
+            <a href={handbookPageUrl(previous.slug)} rel="prev" data-previous>
+              <small>← Previous</small>
+              <strong>{previous.name}</strong>
+            </a>
+          )}
+          {next && (
+            <a href={handbookPageUrl(next.slug)} rel="next" data-next>
+              <small>{nextChapter === chapter ? 'Next' : `Next chapter: ${nextChapter!.title}`} →</small>
+              <strong>{next.name}</strong>
+              <span set:html={renderInline(next.tagline)} />
+            </a>
+          )}
+        </nav>
+      </footer>
+    </article>
+
+    <aside class="handbook-toc" id="handbook-toc" popover data-toc>
+      <nav aria-label="On this page">
+        <p class="nav-title">
+          <span>On this page</span>
+          <button type="button" class="panel-close" popovertarget="handbook-toc" popovertargetaction="hide">Close</button>
+        </p>
+        <progress class="nav-progress" data-read-meter value="0" max="1" aria-label="How far you have read" />
+        <ol>
+          {sections.map((step) => <li><a href={'#' + step.id}>{step.title}</a></li>)}
+        </ol>
+      </nav>
+      {next && (
+        <a class="toc-next" href={handbookPageUrl(next.slug)}>
+          <small>Up next</small>
+          <strong>{next.name}</strong>
+        </a>
+      )}
+    </aside>
+  </div>
+</Base>
+
+<script>
+  import { mountHandbook } from '../../scripts/handbook';
+
+  mountHandbook(document.querySelector<HTMLElement>('[data-handbook]')!);
+</script>

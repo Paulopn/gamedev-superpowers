@@ -2,6 +2,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { parse, resolve } from 'node:path';
 import { stripMarks } from './markdown';
 import { chapterIcons } from './chapter-icons';
+import { url } from './site';
 
 export interface Reference {
   kind?: string;
@@ -369,7 +370,34 @@ const demoScripts = new Map(
   }),
 );
 
+const posters = new Set(readdirSync(resolve('public/posters')));
+
+/** The still picture of a demo, or undefined when tools/posters.py has not made one yet. */
+export const posterUrl = (slug: string) => (posters.has(`${slug}.webp`) ? url(`posters/${slug}.webp`) : undefined);
+
+/** The same picture as a file, for the build. */
+export const posterFile = (slug: string) => (posters.has(`${slug}.webp`) ? resolve(`public/posters/${slug}.webp`) : undefined);
+
 export const findDemoScripts = (slug: string) => demoScripts.get(slug);
+
+// What a demo says about itself: `hint` is for somebody who uses it, `watch` for somebody who only looks.
+const demoTexts = new Map(
+  [...demoSources.values()].flatMap((source) =>
+    source.split(/(?=\b(?:define|timeline|sceneView)\('[a-z0-9-]+')/).flatMap((definition) => {
+      const slug = definition.match(/^\w+\('([a-z0-9-]+)'/)?.[1];
+      const quoted = "'((?:[^'\\\\]|\\\\.)+)'";
+      const find = (pattern: string) => definition.match(new RegExp(pattern, 'm'))?.[1].replace(/\\(.)/g, '$1');
+      const text = (field: string) => find(`\\b${field}: ?${quoted}`);
+      // A demo made by a helper gives its hint as an argument, on a line of its own.
+      const argument = find(`^ +${quoted},(?: \\(|$)`);
+      // Some demos change their hint with the settings, so it stays with the settings.
+      const changes = /\bhelp(?:\(p\) {|: \(p\))/i.test(definition);
+      return slug ? [[slug, { hint: changes ? undefined : text('hint') ?? argument, watch: text('watch') }] as const] : [];
+    }),
+  ),
+);
+
+export const demoText = (slug: string): { hint?: string; watch?: string } => demoTexts.get(slug) ?? {};
 
 export function getDemoScripts(slug: string): string {
   const scripts = demoScripts.get(slug);

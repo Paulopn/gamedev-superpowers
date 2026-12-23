@@ -3,7 +3,7 @@ import StudioCover from '../../components/StudioCover.astro';
 import Base from '../../layouts/Base.astro';
 import { DISCIPLINE_META, peopleProfiles } from '../../lib/people';
 import type { PersonDiscipline } from '../../lib/handbook';
-import { personPageUrl, url } from '../../lib/site';
+import { personPageUrl } from '../../lib/site';
 
 const disciplines = (Object.keys(DISCIPLINE_META) as PersonDiscipline[])
   .map((id) => ({
@@ -14,8 +14,6 @@ const disciplines = (Object.keys(DISCIPLINE_META) as PersonDiscipline[])
   }))
   .filter((d) => d.count > 0);
 
-const totalWorks = peopleProfiles.reduce((sum, p) => sum + p.totalWorks, 0);
-const totalLessons = new Set(peopleProfiles.flatMap((p) => p.lessons.map((l) => l.slug))).size;
 ---
 
 <Base
@@ -23,23 +21,10 @@ const totalLessons = new Set(peopleProfiles.flatMap((p) => p.lessons.map((l) => 
   description={`Explore ${peopleProfiles.length} game designers, writers, artists, composers, producers, programmers and researchers—with their talks, books, papers, shipped case studies and linked lessons.`}
 >
   <section class="container page" data-people-page>
-    <StudioCover art="people" label="People">
+    <StudioCover art="people">
       <h1>Meet the <em>makers.</em></h1>
       <p class="lead">Follow a designer, engineer or artist from their first-hand accounts to the techniques they used.</p>
-      <ul class="hero-stats" aria-label="People overview">
-        <li><strong>{peopleProfiles.length}</strong><span>practitioners</span></li>
-        <li><strong>{totalWorks}</strong><span>cited works &amp; case studies</span></li>
-        <li><strong>{totalLessons}</strong><span>lessons connected</span></li>
-      </ul>
     </StudioCover>
-
-    <nav class="segments" aria-label="Research sections">
-      <a href={url('sources/')}>Papers and talks</a>
-      <a href={url('books/')}>Books</a>
-      <a href={url('case-studies/')}>Case studies</a>
-      <a href={url('people/')} aria-current="page">People</a>
-      <a href={url('consoles/')}>Consoles</a>
-    </nav>
 
     <div class="controls">
       <input
@@ -160,30 +145,6 @@ const totalLessons = new Set(peopleProfiles.flatMap((p) => p.lessons.map((l) => 
   .lead {
     color: var(--color-text-muted);
     font-size: var(--text-lead);
-  }
-
-  .hero-stats {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2) var(--space-5);
-    padding-top: var(--space-2);
-  }
-
-  .hero-stats li {
-    display: inline-flex;
-    align-items: baseline;
-    gap: var(--space-2);
-  }
-
-  .hero-stats strong {
-    font-family: var(--font-mono);
-    font-size: var(--text-title);
-    font-weight: var(--weight-strong);
-  }
-
-  .hero-stats span {
-    color: var(--color-text-muted);
-    font-size: var(--text-small);
   }
 
   .controls {

@@ -61,16 +61,10 @@ const suggestions = [
     data-lesson-base={url('lessons/')}
   >
     <header class="sym-hero">
-      <p class="kicker">Diagnostic guide</p>
-      <h1 class="page-title">What is wrong with your game?</h1>
+      <h1 class="page-title">What is wrong with <em>your game?</em></h1>
       <p class="lead">
-        Describe what you see in plain words to jump straight to the cause, or pick a problem family below to walk through its checklist.
+        Say what you see, in plain words. You get the lessons that explain it.
       </p>
-      <ul class="hero-stats" aria-label="Symptoms overview">
-        <li><strong>{families.length}</strong><span>problem families</span></li>
-        <li><strong>{every.length}</strong><span>specific symptoms</span></li>
-        <li><strong>{lessons.length}</strong><span>lessons indexed</span></li>
-      </ul>
     </header>
 
     <section class="search-panel" aria-label="Search symptoms">
@@ -108,7 +102,7 @@ const suggestions = [
       <div class="section-bar">
         <div>
           <p class="kicker">Start with a checklist</p>
-          <h2 id="families-title">Common problem families</h2>
+          <h2 id="families-title">Common problems</h2>
         </div>
         <p class="count" data-families-count>{families.length} families</p>
       </div>
@@ -429,32 +423,6 @@ const suggestions = [
     display: grid;
     gap: var(--space-4);
     max-width: var(--size-measure);
-  }
-
-  .hero-stats {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2) var(--space-5);
-    padding-top: var(--space-2);
-  }
-
-  .hero-stats li {
-    display: inline-flex;
-    align-items: baseline;
-    gap: var(--space-2);
-  }
-
-  .hero-stats strong {
-    color: var(--color-text);
-    font-family: var(--font-mono);
-    font-size: var(--text-title);
-    font-weight: var(--weight-strong);
-    font-variant-numeric: tabular-nums;
-  }
-
-  .hero-stats span {
-    color: var(--color-text-muted);
-    font-size: var(--text-small);
   }
 
   /* Prominent diagnostic search panel */

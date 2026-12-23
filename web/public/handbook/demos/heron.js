@@ -219,7 +219,7 @@
   const restart = (S) => { S.f = 0; S.pushed = 0; S.count = 0; S.wait = 0; S.said = null; S.glow = 1; S.heard = 0; };
 
   define('frame-data-balance', {
-    h: H, params: [], hint: 'Drag the white handles in the meter to give the peck more or fewer frames.',
+    h: H, params: [], hint: 'Drag the white handles in the meter to give the peck more or fewer frames.', watch: 'The heron pecks and the cat blocks. With 20 frames of recovery the heron is 8 frames behind, and the cat\'s 5-frame swipe lands. Watch the recovery get shorter. At 4 frames behind, the swipe comes too late and the peck is safe.',
     modelNote: 'The peck, the swipe and the stuns are made up. Only the counting is the real rule: 60 frames a second, frame 1 is the first frame of a move, and the first frame that can hit comes right after the startup. After a hit the heron always pecks again at once. After a block the cat always swipes at once. Real games add walking, cancels, and stun that shrinks as a combo grows.',
     play: { controls: 'drag a white handle in the meter', tap: 'Handle' },
     init() { const S = { t: 0, lag: 0, random: U.rng(8), move: { ...BASE }, hits: false, flash: T && V(), shake: 0, stop: 0, wide: 2.4, real: false, cover: 1, dizzy: 0, bits: [], rings: [], step: 0, left: TOUR[0].long, mine: false, drag: null, hover: null, key: 'recovery' }; restart(S); return S; },

@@ -153,6 +153,7 @@
     modelNote: 'That Frostbite could only animate two-legged creatures before Dragon Age: Inquisition, and that skills and stats had to be built, comes from the people who made it. How that looked is a joke of this demo. The eight people, the months of work and the 30 quests are made up. A designer at Guerrilla could wait 20 to 30 minutes for a change in a bad case, so the wait starts at 20 minutes here.',
     play: { controls: 'give people to the jobs', tap: 'Space' },
     hint: 'You run the engine team. Tap + and - to share eight people among four jobs. The game ships when the first three jobs are done and 30 quests are made. More than four people on one job get in each other\'s way. Can you ship in under 24 months? Tap the picture to make the rider jump.',
+    watch: 'A shooter engine has to make a role-playing game, and eight people build what is missing. All of them work on what the player will see. Nobody works on faster tools, so designers wait 20 minutes for each change and the quests come slowly. Watch the month at the top.',
     params: [],
     init() { const S = { t: 0, at: 0, walk: 0, legs: 0, skill: 0, hit: 0, hop: 0, air: 0, next: 3, foes: [], shots: [], bits: [], pop: [0, 0, 0, 0], log: [], game: 1, plan: 0, think: 0, mine: false }; start(S); return S; },
     update(S, dt, P, I) {

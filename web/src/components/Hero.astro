@@ -148,7 +148,7 @@ const [first] = cartridges;
     box-shadow: var(--lens-shadow);
     border-radius: var(--radius-full);
     text-shadow: none;
-    transition: transform var(--duration-fast);
+    transition: transform var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast);
   }
   .agent-shortcut {
     display: block;
@@ -162,7 +162,7 @@ const [first] = cartridges;
   .agent-shortcut:hover { color: var(--signal); }
   @media (width <= 48rem) { .agent-shortcut { margin-inline: auto; } }
   .start span { font-size: var(--text-feature); }
-  .start:hover { transform: translateY(-5%); }
+  .start:hover { background: var(--color-action-hover); box-shadow: var(--lens-shadow-hover); transform: var(--hover-lift); }
   .play:hover, button:hover { color: var(--signal); }
   button { border: 0; padding: 0; background: none; text-shadow: inherit; }
   .machine {

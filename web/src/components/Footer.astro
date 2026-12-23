@@ -8,13 +8,14 @@ interface Props {
   contribute?: boolean;
 }
 
-const { contribute = true } = Astro.props;
+const { contribute } = Astro.props;
 const groups = [
   {
     title: 'Learn',
     links: [
       { label: 'Lessons', href: url('learn/') },
       { label: 'All lessons', href: url('lessons/') },
+      { label: 'Handbook', href: url('handbook/') },
       { label: 'Build guides', href: url('build/') },
       { label: 'Daily', href: url('daily/') },
       { label: 'Demos', href: url('demos/') },
@@ -23,10 +24,11 @@ const groups = [
   {
     title: 'Library',
     links: [
+      { label: 'Library', href: url('library/') },
       { label: 'Case studies', href: url('case-studies/') },
-      { label: 'Symptoms', href: url('symptoms/') },
+      { label: 'Fix a bug', href: url('symptoms/') },
       { label: 'Sources', href: url('sources/') },
-      { label: 'Books', href: url('books/') },
+      { label: 'Books', href: url('sources/?kind=book') },
       { label: 'People', href: url('people/') },
       { label: 'Consoles', href: url('consoles/') },
     ],

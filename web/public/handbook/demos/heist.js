@@ -312,6 +312,7 @@
   define('level-design-principles', {
     h: H, fidelity: 'playable', play: { controls: 'tap where to go, hide behind things', tap: 'Tap' }, params: [],
     hint: 'A raccoon wants the cake in the attic, and has to carry it home. Tap a place to go there, or use the arrow keys. Stand still behind a plant, a barrel or an armchair to hide from the light. The dog in the middle opens its eyes every few seconds. Below are four questions from the checklist. Each one switches one thing in the house. After a switch 30 raccoons play it, and what they did is written under the question. Switch on the smell and the two other ways in together, and see which one wins.',
+    watch: 'A raccoon fetches the cake from the attic and has to carry it home past the dog. Below are four questions about the level. When one is switched on, 30 raccoons play the house again. Watch what that does to the number under each question.',
     modelNote: 'The 30 raccoons are simple made-up players: some bold, some careful, and they know only the rooms they have been in. A fixed share of them follows the smell, so the numbers show how you would read a playtest, not how people behave. The four questions are a pick from Dan Taylor’s ten principles, in our words.',
     init, update, draw,
   });

@@ -277,7 +277,7 @@
   }
 
   define('using-ggpo', {
-    h: H, params: [], hint: 'Jump, then kick in the air. Raise the round trip and watch how many sheets are thrown away.',
+    h: H, params: [], hint: 'Jump, then kick in the air. Raise the round trip and watch how many sheets are thrown away.', watch: 'The yellow frames are guesses, drawn before the ostrich\'s buttons arrived. When a guess was wrong, the game goes back and plays those frames again before it shows the next picture. Watch how far the ostrich jumps then. With four frames of wind-up before each move, it jumps much less.',
     modelNote: 'Both machines run in this tab, each with its own copy of the game, and only button presses travel between them, always in order and never lost. The limit of 8 guessed frames and the names of the calls are those of GGPO, but this is not its code. The round trip is counted in whole frames, and the "px off" figure is the average correction so far.',
     play: { controls: 'jump, then kick in the air', tap: 'Pad' },
     init() { const S = { wall: 0, chance: U.rng(5), rules: { ...BASE }, slow: true, pad: 0, hover: null, drag: null, step: 0, left: TOUR[0].long, mine: false, gather: 0, sums: { 0: { n: 0, px: 0 }, 4: { n: 0, px: 0 } } }; begin(S); for (let k = 0; k < 9; k++) tick(S, { auto: true }); return S; },

@@ -19,6 +19,8 @@ const publicDirectoryIndex = {
 
 export default defineConfig({
   site: 'https://gamedevsuperpowers.com',
+  // A page starts to load when somebody points at a link to it.
+  prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
   devToolbar: { enabled: false },
   vite: { plugins: [publicDirectoryIndex] },
 });

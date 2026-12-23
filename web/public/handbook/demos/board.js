@@ -372,6 +372,7 @@
     params: [],
     play: { controls: 'change a card, then play 1,000 runs' },
     hint: 'Each wooden figure is one run of a small card game. It takes one card at the bottom and lies down on the step where it loses. Tap a card to light up everybody who holds it. Two of the six cards need a change. The one with the best win rate is not one of them.',
+    watch: 'A thousand players climb, each with one card, and lie down where they lose. The crown wins 71% of its runs, more than any other card. But only players who passed three monsters were offered one, so the number says as much about those players as about the crown.',
     modelNote: 'The game and its players are made up, and 1,000 of their runs are played in this tab each time you ask. Players choose from three cards by how good a card looks and how strong it is, and strength moves the chance to win each fight. The count of fair cards is worked out from the rules of the game itself. A real team never has such a count and has to argue from the bars. The thin line in a bar is the 95% Wilson interval.',
     init: () => fresh(),
     update,

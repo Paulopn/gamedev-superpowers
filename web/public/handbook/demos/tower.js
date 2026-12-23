@@ -205,6 +205,7 @@
     modelNote: 'A small platformer with thirteen tests, all of them really running. The time without pictures is measured on your device each time a rule changes. The slow machine behind the lift is acted: each run picks a frame rate between 34 and 62, and the lift needs 80 frames to arrive. In a big game a test takes far longer, because the engine around it is far bigger: at Rare a small one took about a tenth of a second and an integration test about 20 seconds.',
     play: { controls: 'change a rule, or tap a window', tap: 'Tap' },
     hint: 'Change a rule of the game with plus and minus. Every window that notices turns red. Tap a window to go in and read its test. The game itself runs on the roof. Try one more point of jump, and watch the roof while the windows stay green.',
+    watch: 'Every window plays one small piece of the game over and over. Nobody has changed anything, and one test still fails: it gives a lift two seconds, which is too short on a slow machine. Then the jump gets weaker, and two windows notice.',
     params: [],
     init() { const S = { t: 0, tick: 0, count: 73, owed: 0, rules: Object.fromEntries(RULES.map((r) => [r.k, r.base])), poll: false, added: false, hole: false, rooms: TESTS.map((t) => ({ t, shown: null, flash: 0, age: 9 })), runs: [], bits: [], random: U.rng(3), focus: null, zoom: 0, closing: false, hover: null, press: null, pressed: 0, hand: null, mine: false, tour: 0, wait: 0, suite: null }; again(S); return S; },
     update(S, dt, P, I) {

@@ -104,6 +104,43 @@
   --size-lesson-dock: 4rem;
   --size-lesson-solo: 46rem;
   --size-lesson-finish: 64rem;
+  --size-side-nav: 19rem;
+  --size-handbook-toc: clamp(13rem, 16vw, 17rem);
+  --size-handbook-page: 58rem;
+  --size-page-text: 45rem;
+  --size-page-opening: 21rem;
+  --page-scrim-narrow: linear-gradient(rgb(2 3 4 / 46%), rgb(2 3 4 / 24%) 35%, rgb(2 3 4 / 80%) 75%);
+  --page-scrim: linear-gradient(90deg, rgb(2 3 4 / 82%), rgb(2 3 4 / 56%) 45%, transparent 85%), linear-gradient(rgb(2 3 4 / 46%), transparent 30%);
+
+  /* The monitor on the contents page of the handbook: as wide as fits in the window with its caption */
+  --size-monitor-fit: calc((100vh - 14rem) * 1.21);
+  --radius-tube: 7% / 11%;
+  --tube-text: #8fe3a8;
+  --tube-glare: linear-gradient(155deg, rgb(255 255 255 / 9%), transparent 32%);
+  --tube-shade: inset 0 0 2.5rem rgb(0 0 0 / 55%), inset 0 0 0.375rem rgb(0 0 0 / 70%);
+
+  /* The four ways in on the home page */
+  --size-door-art: 11rem;
+  --size-door-art-small: 6rem;
+  --size-door-object: 14rem;
+
+  /* Search over the page */
+  --size-search: 42rem;
+  --size-search-results: 32rem;
+  --search-veil: rgb(4 5 6 / 62%);
+
+  /* Sources: the shelf of books */
+  --size-spine: 17rem;
+  --size-spine-thin: 2.375rem;
+  --size-spine-thick: 3.25rem;
+  --size-book: 15rem;
+  --size-source-lesson: 14rem;
+  --spine-dark: #2a2522;
+  --spine-red: #b3261d;
+  --spine-grey: #3d4246;
+  --spine-cream: #e6dcc3;
+  --spine-foil: #e3cf9f;
+  --spine-round: linear-gradient(to right, rgb(0 0 0 / 38%), rgb(255 255 255 / 14%) 22%, transparent 55%, rgb(0 0 0 / 34%));
   --size-act-segment: 1.25rem;
   --size-gap: 6rem;
   --size-finish-scene: 11rem;

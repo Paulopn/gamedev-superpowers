@@ -1,0 +1,65 @@
+---
+// The sidebar of the handbook: the chapter being read on top, then every part of the handbook.
+import NavScroll from './NavScroll.astro';
+import PixelIcon from './PixelIcon.astro';
+import { chapterIconRows, chapterOf, type Lesson } from '../lib/handbook';
+import { areas } from '../lib/learn';
+import { handbookPageUrl, url } from '../lib/site';
+
+interface Props {
+  lesson: Lesson;
+}
+
+const { lesson } = Astro.props;
+const current = chapterOf(lesson)!;
+---
+
+<aside class="side-nav handbook-nav" id="handbook-nav" popover data-handbook-nav data-catalog={url('handbook.json')} data-base={url('handbook/')}>
+  <div class="nav-top">
+    <label class="nav-search">
+      <span class="visually-hidden">Find a lesson</span>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12L17 17"/></svg>
+      <input type="search" placeholder="Find a lesson" autocomplete="off" data-find />
+      <kbd aria-hidden="true">/</kbd>
+    </label>
+    <button type="button" class="panel-close" popovertarget="handbook-nav" popovertargetaction="hide">Close</button>
+  </div>
+
+  <div class="nav-list" data-nav-list>
+    <div class="nav-results" data-results hidden>
+      <ol></ol>
+      <p data-no-results hidden>No lesson has that in its name.</p>
+    </div>
+    <div data-chapters>
+      <nav class="nav-chapter" aria-labelledby="nav-chapter-title">
+        <h2 id="nav-chapter-title">
+          <PixelIcon rows={chapterIconRows(current.id)} />
+          <span>{current.title}</span>
+        </h2>
+        <ol>
+          {current.lessons.map((item) => (
+            <li data-lesson-slug={item.slug}>
+              <a href={handbookPageUrl(item.slug)} aria-current={item === lesson ? 'page' : undefined}>{item.name}</a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+      <nav class="nav-parts" aria-labelledby="nav-parts-title">
+        <h2 id="nav-parts-title"><a href={url('handbook/')}>All chapters</a></h2>
+        {areas.map((area) => (
+          <details open={area.number === current.stage}>
+            <summary>{area.name}</summary>
+            {area.chapters.map((chapter) => (
+              <a class="nav-row" href={handbookPageUrl(chapter.lessons[0].slug)} data-chapter={chapter.id} data-here={chapter.id === current.id || undefined}>
+                <PixelIcon rows={chapterIconRows(chapter.id)} />
+                <span>{chapter.title}</span>
+                <small data-chapter-count>{chapter.lessons.length}</small>
+              </a>
+            ))}
+          </details>
+        ))}
+      </nav>
+    </div>
+  </div>
+</aside>
+<NavScroll name="handbook" />

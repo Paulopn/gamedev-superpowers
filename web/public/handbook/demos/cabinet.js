@@ -185,6 +185,7 @@
     modelNote: 'The months are made up: two for a test, half a month for a level. Real tests ask more than one question, and a real team changes a level by hand before it throws it away. The runners are real: a level counts as broken when its runner cannot finish it with the jump you chose.',
     play: { controls: 'drag the jump', tap: 'Tap' },
     hint: 'Drag the yellow point until the runner in the gray room gets through. Then decide: build a second test room, or start full production now. Production makes every level fit the jump of that day. Later the game reaches its caves, and they need something else from the jump. Drag it then and watch the lamps in the cabinet: a level that goes dark was built for the old jump and has to be made again. Finish the game twice, once each way, and compare the two calendars. Blue is testing, green is building, pink is building again.',
+    watch: 'One gray test room decides how the jump works, and 15 levels are built for it. Then the caves need a different jump, and seven finished levels have to be made again. Blue months are testing, green ones building, pink ones building again. Count the pink.',
     params: [],
     init() { const S = { t: 0, runs: [], rubble: [], kinds: {}, visit: 0, mine: false, pan: 0, owed: 0, drag: false }; begin(S); S.kinds = {}; return S; },
     update(S, dt, P, I) {

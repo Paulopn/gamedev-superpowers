@@ -1,0 +1,59 @@
+---
+// The sources of one chapter, lesson by lesson, with the one to read first on top.
+import LibraryTabs from '../../components/LibraryTabs.astro';
+import SourceRow from '../../components/SourceRow.astro';
+import SourcesNav from '../../components/SourcesNav.astro';
+import SourceTools from '../../components/SourceTools.astro';
+import Base from '../../layouts/Base.astro';
+import { courseChapters } from '../../lib/handbook';
+import { countFormats, sourcesOf } from '../../lib/resources';
+import { lessonPageUrl, url } from '../../lib/site';
+import '../../styles/sources.css';
+
+export function getStaticPaths() {
+  return courseChapters.map(({ id }) => ({ params: { chapter: id } }));
+}
+
+const chapter = courseChapters.find(({ id }) => id === Astro.params.chapter)!;
+const groups = chapter.lessons.map((lesson) => ({ lesson, sources: sourcesOf(lesson) }));
+const rows = [...new Set(groups.flatMap(({ sources }) => sources.map(({ row }) => row)))];
+---
+
+<Base
+  title={`${chapter.title}: what to read | GameDev Superpowers`}
+  description={`The papers, talks, books and code behind each lesson on ${chapter.title.toLowerCase()}, with the one to read first.`}
+>
+  <div class="side-layout" data-sources data-chapter={chapter.id} data-json={url('sources.json')} data-lessons={url('lessons/')}>
+    <SourcesNav chapterId={chapter.id} />
+    <div class="side-bar">
+      <button type="button" popovertarget="sources-nav">Chapters</button>
+      <span>{chapter.title}</span>
+    </div>
+
+    <div class="sources-page">
+      <LibraryTabs />
+      <header>
+        <h1 class="page-title">{chapter.title}</h1>
+        <p class="lead">What to read for each lesson. Short on time? Open only the first one.</p>
+      </header>
+      <SourceTools counts={countFormats(rows)} />
+
+      <div class="source-lessons" data-base>
+        {groups.map(({ lesson, sources }) => (
+          <section data-lesson-sources aria-labelledby={`for-${lesson.slug}`}>
+            <h2 id={`for-${lesson.slug}`}><a href={lessonPageUrl(lesson.slug)}>{lesson.name}</a></h2>
+            <ul class="source-list">
+              {sources.map((source) => <SourceRow {...source} />)}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { mountSources } from '../../scripts/sources';
+
+  mountSources(document.querySelector<HTMLElement>('[data-sources]')!);
+</script>

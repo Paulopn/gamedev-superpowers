@@ -1,28 +1,29 @@
 ---
 // A lesson is a short sequence: read the idea while the demo plays, try the demo, go deeper,
-// check it from memory. Without JavaScript, or in one-page mode, the steps stack in the same order.
+// check it from memory. Without JavaScript the steps stack in the same order. The handbook has the same text as one article.
 import LessonCheck from '../../components/LessonCheck.astro';
 import LessonFinish from '../../components/LessonFinish.astro';
 import LessonRecall from '../../components/LessonRecall.astro';
+import LessonModes from '../../components/LessonModes.astro';
+import LessonText from '../../components/LessonText.astro';
 import LevelBadge from '../../components/LevelBadge.astro';
-import ShadowGeometry from '../../components/ShadowGeometry.astro';
 import Base from '../../layouts/Base.astro';
 import {
-  caseSlug,
   chapterOf,
-  consolesFor,
   courseNeighbours,
+  demoText,
   findDemoScripts,
   firstSentences,
   lessonLevel,
   lessonMinutes,
   lessons,
+  posterUrl,
   questions,
   stageTone,
 } from '../../lib/handbook';
-import { ACT_LABELS, GEOMETRY_MARKER, lessonContent, lessonRecall, type Act } from '../../lib/lesson-steps';
+import { ACT_LABELS, lessonContent, lessonRecall, type Act } from '../../lib/lesson-steps';
 import { renderInline, stripMarks } from '../../lib/markdown';
-import { casePageUrl, chapterUrl, consolePageUrl, lessonPageUrl } from '../../lib/site';
+import { chapterUrl, lessonPageUrl } from '../../lib/site';
 import '../../styles/demo.css';
 import '../../styles/lesson.css';
 
@@ -37,13 +38,12 @@ const demo = findDemoScripts(lesson.slug);
 const question = questions[lesson.slug];
 const level = lessonLevel(lesson);
 const minutes = lessonMinutes(lesson);
-const { brain, family } = lesson;
-const hardware = consolesFor(lesson.slug);
-const { steps, isDeep, guide, mistakes, myth, whenToUse, whyToday, timeline, studies } = lessonContent(lesson);
+const { steps, isDeep, guide } = lessonContent(lesson);
+const { hint } = demoText(lesson.slug);
+const poster = posterUrl(lesson.slug);
 const acts = (Object.keys(ACT_LABELS) as Act[])
   .map((act) => ({ act, steps: steps.filter((step) => step.act === act) }))
   .filter((group) => group.steps.length > 0);
-const withGeometry = (html: string) => html.split(GEOMETRY_MARKER);
 
 const plainTagline = stripMarks(lesson.tagline);
 const tagline = lesson.tagline.charAt(0).toUpperCase() + lesson.tagline.slice(1) + (lesson.tagline.endsWith('.') ? '' : '.');
@@ -66,7 +66,7 @@ const schema = {
 };
 ---
 
-<Base title={`${lesson.name}: ${plainTagline} | GameDev Superpowers`} description={description} type="article" schema={schema} reading focus>
+<Base title={`${lesson.name}: ${plainTagline} | GameDev Superpowers`} description={description} type="article" schema={schema} reading>
   <article
     class="lesson"
     data-lesson={lesson.slug}
@@ -96,7 +96,10 @@ const schema = {
           ))}
         </ol>
       </nav>
-      <button type="button" class="bar-contents" data-contents-open aria-haspopup="dialog" hidden>Contents</button>
+      <div class="bar-tools">
+        <LessonModes slug={lesson.slug} mode="steps" />
+        <button type="button" class="bar-contents" data-contents-open aria-haspopup="dialog" hidden>Contents</button>
+      </div>
     </div>
 
     <div class="lesson-stage">
@@ -115,17 +118,7 @@ const schema = {
                     <span data-lesson-status hidden></span>
                   </p>
                 </header>
-                <div class="prose">
-                  {lesson.text.split(/\n+/).map((paragraph) => <p set:html={renderInline(paragraph)} />)}
-                </div>
-                {hardware.length > 0 && (
-                  <div class="lesson-hardware">
-                    <h2>Hardware behind it</h2>
-                    <ul>
-                      {hardware.map((item) => <li><a href={consolePageUrl(item.slug)}>{item.name}</a></li>)}
-                    </ul>
-                  </div>
-                )}
+                <LessonText lesson={lesson} step={step} />
                 <a class="lesson-resume" href="#idea" data-resume hidden></a>
               </>
             )}
@@ -134,6 +127,7 @@ const schema = {
               <>
                 <header class="step-head">
                   <h2>Try it</h2>
+                  {hint && <p class="try-hint" set:html={hint} />}
                 </header>
                 {guide && <div class="prose" set:html={guide} />}
                 <div class="missions" data-missions hidden>
@@ -144,126 +138,7 @@ const schema = {
               </>
             )}
 
-            {step.kind === 'why' && brain && (
-              <div class="prose">
-                <h2>Why it works on a player</h2>
-                <p class="statement">{brain.fact}</p>
-                {brain.caveat && <p>{brain.caveat}</p>}
-                <p class="source-line">
-                  <a href={brain.source.url} target="_blank" rel="noopener noreferrer">{brain.source.title}</a>, {[brain.source.by, brain.source.year].filter(Boolean).join(', ')}
-                </p>
-              </div>
-            )}
-
-            {step.kind === 'html' && (
-              <div class="prose">
-                {withGeometry(step.html!).map((part, index) => (
-                  <>
-                    {index > 0 && <ShadowGeometry />}
-                    <Fragment set:html={part} />
-                  </>
-                ))}
-              </div>
-            )}
-
-            {step.kind === 'use' && (
-              <div class="prose">
-                {(whenToUse || whyToday) && (
-                  <>
-                    <h2>{whenToUse ? 'When to use it' : 'Why it matters today'}</h2>
-                    <p class="statement" set:html={renderInline(whenToUse || whyToday)} />
-                  </>
-                )}
-                {whenToUse && whyToday && (
-                  <>
-                    <h2>Why it matters today</h2>
-                    <p set:html={renderInline(whyToday)} />
-                  </>
-                )}
-                {mistakes.length > 0 && (
-                  <>
-                    <h2>Where it goes wrong</h2>
-                    <ul class="mistakes">
-                      {mistakes.map((item) => <li set:html={renderInline(item)} />)}
-                    </ul>
-                  </>
-                )}
-                {myth && (
-                  <dl class="myth">
-                    <div>
-                      <dt>People say</dt>
-                      <dd>“<Fragment set:html={renderInline(myth.claim)} />”</dd>
-                    </div>
-                    <div>
-                      <dt>In fact</dt>
-                      <dd set:html={renderInline(myth.answer)} />
-                    </div>
-                  </dl>
-                )}
-              </div>
-            )}
-
-            {step.kind === 'variants' && family && (
-              <div class="variants" data-variants>
-                <header class="prose">
-                  <h2>Compare the variants</h2>
-                  <p set:html={renderInline(family.intro)} />
-                </header>
-                <div class="variant-names" role="group" aria-label="Variants">
-                  {family.rows.map((row, index) => (
-                    <button type="button" data-variant={index} aria-pressed={index === 0}>{row.name}</button>
-                  ))}
-                </div>
-                {family.rows.map((row, index) => (
-                  <section class="variant" data-variant-panel={index} aria-label={row.name}>
-                    <h3>{row.name}</h3>
-                    <p class="variant-idea" set:html={renderInline(row.idea)} />
-                    <dl>
-                      {([['When', row.when], ['It costs', row.cost], ['Strength', row.good], ['Watch out', row.bad]] as const)
-                        .filter(([, value]) => value)
-                        .map(([label, value]) => (
-                          <div>
-                            <dt>{label}</dt>
-                            <dd set:html={renderInline(value)} />
-                          </div>
-                        ))}
-                    </dl>
-                  </section>
-                ))}
-              </div>
-            )}
-
-            {step.kind === 'shipped' && (
-              <div class="prose">
-                {studies.length > 0 && (
-                  <>
-                    <h2>In shipped games</h2>
-                    <ul class="studies">
-                      {studies.map((study) => (
-                        <li>
-                          <span class="kicker">{study.game}</span>
-                          <a href={casePageUrl(caseSlug(study))}>{study.title}</a>
-                          <p set:html={renderInline(study.takeaway)} />
-                        </li>
-                      ))}
-                    </ul>
-                  </>
-                )}
-                {timeline.length > 0 && (
-                  <>
-                    <h2 id={studies.length ? 'timeline' : undefined}>Timeline</h2>
-                    <ol class="timeline">
-                      {timeline.map(({ year, text }) => (
-                        <li>
-                          <b>{year}</b>
-                          <span set:html={renderInline(text)} />
-                        </li>
-                      ))}
-                    </ol>
-                  </>
-                )}
-              </div>
-            )}
+            {['why', 'html', 'use', 'variants', 'shipped'].includes(step.kind) && <LessonText lesson={lesson} step={step} />}
 
             {step.kind === 'recall' && <LessonRecall recall={lessonRecall(lesson)} />}
 
@@ -286,7 +161,7 @@ const schema = {
 
       {demo && (
         <aside class="lesson-demo sim-stage" aria-label="Interactive demo">
-          <div class="demo" data-slug={lesson.slug} data-scripts={demo} />
+          <div class="demo" style={poster && `--poster: url(${poster})`} data-slug={lesson.slug} data-scripts={demo} data-told={hint && ''} />
         </aside>
       )}
     </div>
@@ -313,7 +188,6 @@ const schema = {
           </li>
         ))}
       </ol>
-      <button type="button" class="contents-mode" data-flow-toggle aria-pressed="false">Read on one page</button>
       <h3><a href={chapterUrl(chapter.id)} data-contents-group>{chapter.title}</a></h3>
       <ol class="contents-lessons" data-contents-lessons>
         {chapter.lessons.map((item) => (

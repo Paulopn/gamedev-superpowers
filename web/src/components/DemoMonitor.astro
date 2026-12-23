@@ -1,0 +1,66 @@
+---
+// The monitor of the site's PC seen from the front, with a demo on its glass. Anything in the slot goes on the glass too.
+import { Image } from 'astro:assets';
+import monitor from '../assets/monitor.png';
+
+interface Props {
+  href?: string;
+  width?: number;
+  eager?: boolean;
+}
+
+const { href, width = 1200, eager } = Astro.props;
+const Tube = href ? 'a' : 'span';
+---
+
+<div class="monitor">
+  <Image src={monitor} width={width} quality={88} loading={eager ? 'eager' : 'lazy'} alt="" />
+  <Tube class="tube" href={href} tabindex={href && -1} aria-hidden="true" data-tube><slot /></Tube>
+  <slot name="controls" />
+</div>
+
+<style>
+  .monitor {
+    position: relative;
+  }
+
+  .monitor img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  /* Where the glass is in the picture. media/retro/monitor.py prints these numbers. */
+  .tube {
+    position: absolute;
+    inset: 11.16% 9.79% 27.91%;
+    display: grid;
+    overflow: hidden;
+    border-radius: var(--radius-tube);
+    color: var(--tube-text);
+    text-decoration: none;
+  }
+
+  .tube::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: var(--tube-glare);
+    box-shadow: var(--tube-shade);
+  }
+
+  .tube :global(canvas) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: center / contain no-repeat var(--color-stage);
+    transition: none;
+  }
+
+  .tube :global(canvas[data-still]) {
+    opacity: 1;
+  }
+</style>

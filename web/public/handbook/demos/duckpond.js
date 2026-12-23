@@ -204,7 +204,7 @@
   const ask = (S, k) => { if (S.over) boot(S, S.run + 1); S.vm.order = k + 1; S.asked = k; S.push = k; S.pushed = 0.18; };
   const TOUR = [{ beside: true, ask: 0 }, { beside: false, ask: 1 }, { beside: true, ask: 1 }, { beside: true, rub: true }, { beside: false, ask: 2 }, { beside: true, ask: 2 }, { beside: true, ask: 3 }];
   define('crash-reporting', {
-    h: H, params: [], hint: 'Press a crash, or rub the keys of the memory to flip bits. Then find the symbols that fit the report.',
+    h: H, params: [], hint: 'Press a crash, or rub the keys of the memory to flip bits. Then find the symbols that fit the report.', watch: 'A small game crashes, and the report holds only addresses. The symbols of the right build turn them into names: where it broke, and who called it. Then a call without end fills the stack, and a handler inside the game crashes too, before it saves a word. One in its own process still writes the report.',
     modelNote: 'The computer is simulated: 1,024 words, a small instruction set, and a game compiled in this page. The lights play one frame of the game again, slowly. Crashes, stacks, names and line numbers all come from running it. An operating system protects code from the game, so here only you can change it, as failing memory would. Noticing a hang takes a watcher that waits for a sign of life, which not every reporter has. A real reporter asks the player before it sends anything.',
     play: { controls: 'rub the keys, press a crash', tap: 'Rub' },
     init() { const S = { wall: 0, dt: 0, chance: U.rng(11), beside: true, seen: KINDS.map(() => [null, null]), hover: null, push: null, pushed: 0, step: 0, tour: 0, mine: false, tick: 0 }; boot(S, 0); return S; },

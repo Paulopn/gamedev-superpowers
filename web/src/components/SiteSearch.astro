@@ -1,0 +1,174 @@
+---
+// One search over the whole site: pages, lessons, symptoms, builds, games, people and consoles.
+import { url } from '../lib/site';
+---
+
+<dialog class="site-search" aria-label="Search the site" data-site-search data-entries={url('search.json')} data-symptoms={url('symptoms.json')} data-lessons={url('lessons/')}>
+  <div class="sheet">
+    <div class="field">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="6" /><path d="M12.5 12.5L18 18" /></svg>
+      <input
+        type="text"
+        role="combobox"
+        inputmode="search"
+        enterkeyhint="go"
+        placeholder="A technique, a game, a bug…"
+        aria-label="Search the site"
+        aria-expanded="true"
+        aria-controls="search-results"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button type="button" data-close>Close</button>
+    </div>
+    <div class="results" id="search-results" role="listbox" aria-label="Results" data-results></div>
+    <p class="none" data-none hidden>Nothing has those words. Try fewer, or <a href={url('symptoms/')}>describe the bug</a>.</p>
+    <p class="visually-hidden" role="status"></p>
+  </div>
+</dialog>
+
+<script>
+  import { mountSiteSearch } from '../scripts/site-search';
+
+  document.querySelectorAll<HTMLDialogElement>('[data-site-search]').forEach(mountSiteSearch);
+</script>
+
+<style>
+  .site-search {
+    width: min(100% - 2 * var(--space-4), var(--size-search));
+    max-width: none;
+    max-height: none;
+    margin: 12vh auto auto;
+    padding: 0;
+    overflow: visible;
+    border: 0;
+    background: none;
+    color: var(--color-text);
+  }
+
+  .site-search::backdrop {
+    background: var(--search-veil);
+  }
+
+  .sheet {
+    display: grid;
+    overflow: hidden;
+    border: var(--size-hairline) solid var(--color-line-strong);
+    border-radius: var(--radius-panel);
+    background: var(--panel);
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .field {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-2) var(--space-4);
+    border-bottom: var(--size-hairline) solid var(--color-line);
+  }
+
+  .field svg {
+    flex: none;
+    width: var(--space-5);
+    height: var(--space-5);
+    fill: none;
+    stroke: var(--color-text-muted);
+    stroke-width: 2;
+  }
+
+  input {
+    flex: 1;
+    min-width: 0;
+    min-height: var(--size-control-large);
+    border: 0;
+    outline: none;
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-size: var(--text-lead);
+  }
+
+  .field button {
+    min-height: var(--size-control-small);
+    padding-inline: var(--space-3);
+    border: var(--size-hairline) solid var(--color-line-strong);
+    border-radius: var(--radius-control);
+    background: none;
+    color: var(--color-text-muted);
+    font-size: var(--text-small);
+  }
+
+  .field button:hover {
+    color: var(--color-text);
+  }
+
+  .results {
+    max-height: min(60vh, var(--size-search-results));
+    padding: var(--space-2);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .results:empty {
+    display: none;
+  }
+
+  .results :global(p) {
+    padding: var(--space-3) var(--space-3) var(--space-1);
+    color: var(--color-text-muted);
+    font-size: var(--text-small);
+  }
+
+  .results :global(a) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    min-height: var(--size-control);
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-control);
+    text-decoration: none;
+  }
+
+  .results :global(a[aria-selected='true']) {
+    background: var(--color-surface-raised);
+  }
+
+  .results :global(b) {
+    font-weight: var(--weight-medium);
+  }
+
+  .results :global(span) {
+    flex: 0 1 auto;
+    max-width: 50%;
+    overflow: hidden;
+    color: var(--color-text-muted);
+    font-size: var(--text-small);
+    text-align: right;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .none {
+    padding: var(--space-5) var(--space-5) var(--space-6);
+    color: var(--color-text-muted);
+  }
+
+  @media (width < 40rem) {
+    .site-search {
+      margin-top: var(--space-4);
+    }
+
+    .results :global(a) {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0;
+      padding-block: var(--space-2);
+    }
+
+    .results :global(span) {
+      max-width: none;
+      text-align: left;
+    }
+  }
+</style>

@@ -1,0 +1,319 @@
+/* The sources: chapters on the left, and rows that say what a source is and what it is good for. */
+@import './side-nav.css';
+
+.sources-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  padding-block: var(--space-5) var(--space-8);
+}
+
+.sources-page > header {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.sources-page [hidden] {
+  display: none;
+}
+
+.sources-page h2 a {
+  text-decoration: none;
+}
+
+.sources-page h2 a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--signal);
+  text-underline-offset: 0.18em;
+}
+
+.source-symbols {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+[data-saved-link] path,
+.source-save path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+/* Search and formats */
+.source-tools {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.source-tools .nav-search {
+  min-height: var(--size-control-large);
+  padding-inline: var(--space-4);
+}
+
+.source-tools .nav-search input {
+  font-size: var(--text-body);
+}
+
+.source-formats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.source-formats button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--size-control-small);
+  padding: 0 var(--space-3);
+  border: var(--size-hairline) solid var(--color-line-strong);
+  border-radius: var(--radius-full);
+  background: none;
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  white-space: nowrap;
+  transition: background-color var(--duration-fast), border-color var(--duration-fast), color var(--duration-fast);
+}
+
+.source-formats button:not(:disabled, [aria-pressed='true']):hover {
+  border-color: var(--color-control-line);
+  background: var(--color-surface-raised);
+  color: var(--color-text);
+}
+
+.source-formats [aria-pressed='true'] {
+  border-color: var(--color-text);
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+
+.source-formats :disabled {
+  opacity: 0.45;
+}
+
+.source-formats svg {
+  width: var(--size-thumb);
+  height: var(--size-thumb);
+  fill: currentColor;
+}
+
+.source-formats small {
+  font-size: var(--text-tiny);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Rows */
+.source-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin-inline: calc(-1 * var(--space-3));
+}
+
+.source {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-control);
+  overflow-wrap: anywhere;
+  transition: background-color var(--duration-fast);
+}
+
+.source:hover {
+  background: var(--color-surface-raised);
+}
+
+.source-icon {
+  width: var(--space-4);
+  height: var(--space-4);
+  margin-top: var(--space-1);
+  fill: var(--color-text-muted);
+  transition: fill var(--duration-fast);
+}
+
+.source:hover .source-icon,
+.source[data-first] .source-icon {
+  fill: var(--signal);
+}
+
+.source > div {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.source-first {
+  color: var(--signal);
+  font-size: var(--text-small);
+  font-weight: var(--weight-medium);
+}
+
+.source-title {
+  font-weight: var(--weight-strong);
+  line-height: var(--leading-snug);
+  text-decoration: none;
+}
+
+.source[data-first] .source-title {
+  font-family: var(--font-serif);
+  font-size: var(--text-feature);
+  line-height: var(--leading-tight);
+}
+
+/* The whole row opens the source. */
+.source-title::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-control);
+}
+
+.source-line,
+.source-used {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+}
+
+.source-why {
+  max-width: var(--size-measure);
+  font-size: var(--text-small);
+}
+
+.source-why:empty {
+  display: none;
+}
+
+.source-why span {
+  color: var(--color-text-muted);
+}
+
+.source-why span::before {
+  content: '→ ';
+}
+
+.source-used a {
+  position: relative;
+  text-decoration-color: var(--color-control-line);
+}
+
+.source-used a:hover {
+  color: var(--color-text);
+}
+
+.source-save {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--size-control-small);
+  height: var(--size-control-small);
+  border: 0;
+  border-radius: var(--radius-control);
+  background: none;
+  color: var(--color-text-muted);
+  transition: background-color var(--duration-fast), color var(--duration-fast);
+}
+
+.source-save:hover {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.source-save svg {
+  width: var(--size-icon);
+  height: var(--size-icon);
+}
+
+.source-save[aria-pressed='true'] {
+  color: var(--signal);
+}
+
+.source-save[aria-pressed='true'] path {
+  fill: currentColor;
+}
+
+/* Overview */
+.source-overview {
+  display: grid;
+  gap: var(--space-8);
+}
+
+.source-overview section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: var(--space-3);
+}
+
+.source-overview h2,
+.source-results h2 {
+  font-size: var(--text-h2);
+}
+
+.source-overview section > p {
+  font-size: var(--text-small);
+}
+
+.source-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-lesson-panel)), 1fr));
+  gap: var(--space-7);
+}
+
+/* A chapter: the lesson on the left, its sources on the right */
+.source-lessons > section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3) var(--space-6);
+  padding-block: var(--space-6);
+  border-top: var(--size-hairline) solid var(--color-line);
+}
+
+.source-lessons h2 {
+  font-size: var(--text-feature);
+  line-height: var(--leading-tight);
+}
+
+@media (width >= 80rem) {
+  .source-lessons > section {
+    grid-template-columns: var(--size-source-lesson) minmax(0, 1fr);
+  }
+
+  .source-lessons h2 {
+    position: sticky;
+    top: calc(var(--mast) + var(--space-5));
+    align-self: start;
+    padding-top: var(--space-3);
+  }
+}
+
+/* Results */
+[data-searching] .sources-page > header {
+  display: none;
+}
+
+.source-results {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: var(--space-4);
+}
+
+.source-results > header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.source-results .source-list {
+  width: calc(100% + 2 * var(--space-3));
+}
+
+.source-empty {
+  color: var(--color-text-muted);
+}

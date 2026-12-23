@@ -9,6 +9,7 @@
   // ---------------------------------------------------------------- the shell
   define('car-body-modeling', {
     h: 400, fidelity: 'model',
+    hint: 'Stripes show what paint hides. Where they run straight across the gap of a door, the surface was finished before the door was cut. Where they pinch, the doors came first. Switch to the evening street and see how much of the mistake still shows.',
     params: [
       { k: 'light', label: 'Look at it in', type: 'select', options: ['Striped tunnel', 'Evening street'], v: 'Striped tunnel' },
       { k: 'early', label: 'Cut the doors too early', type: 'bool', v: false },
@@ -48,6 +49,7 @@
   // ---------------------------------------------------------------- thirty years
   define('rust-growth', {
     h: 400, fidelity: 'model',
+    hint: 'Rust starts where water stays: in the wheel arches, then at the bottom of the doors, then in the seams. Drag the age and watch each place join in. Try another paint too.',
     params: [
       { k: 'age', label: 'Age of the car', min: 0, max: 32, step: 0.5, v: 0, unit: ' years' },
       { k: 'paint', label: 'Paint', type: 'select', options: Object.keys(PAINTS), v: 'red' },

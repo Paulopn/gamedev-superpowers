@@ -9,7 +9,6 @@ import {
   stageTone,
   stages,
 } from '../../lib/handbook';
-import { url } from '../../lib/site';
 
 const sorted = [...cases].sort((a, b) => a.game.localeCompare(b.game));
 
@@ -39,8 +38,6 @@ const items = sorted.map((study) => {
   };
 });
 
-const uniqueGames = new Set(cases.map((c) => c.game)).size;
-const uniqueTechniques = new Set(cases.flatMap((c) => c.concepts)).size;
 
 const stageFilters = stages
   .map((stage, index) => {
@@ -59,23 +56,10 @@ const stageFilters = stages
     .join(', ')}, each summarized and linked to the techniques it teaches.`}
 >
   <section class="container page" data-cases-page>
-    <StudioCover art="cases" label="Case studies">
+    <StudioCover art="cases">
       <h1>How they <em>shipped it.</em></h1>
       <p class="lead">Look inside a shipped game. See the problem its team faced, the solution they chose and what it cost.</p>
-      <ul class="hero-stats" aria-label="Case studies overview">
-        <li><strong>{cases.length}</strong><span>talks &amp; postmortems</span></li>
-        <li><strong>{uniqueGames}</strong><span>shipped games</span></li>
-        <li><strong>{uniqueTechniques}</strong><span>techniques linked</span></li>
-      </ul>
     </StudioCover>
-
-    <nav class="segments" aria-label="Research sections">
-      <a href={url('sources/')}>Papers and talks</a>
-      <a href={url('books/')}>Books</a>
-      <a href={url('case-studies/')} aria-current="page">Case studies</a>
-      <a href={url('people/')}>People</a>
-      <a href={url('consoles/')}>Consoles</a>
-    </nav>
 
     <div class="cases-controls" role="region" aria-label="Filter case studies">
       <div class="controls-top">
@@ -184,32 +168,6 @@ const stageFilters = stages
     padding-bottom: var(--space-8);
   }
 
-
-  .hero-stats {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2) var(--space-5);
-    padding-top: var(--space-2);
-  }
-
-  .hero-stats li {
-    display: inline-flex;
-    align-items: baseline;
-    gap: var(--space-2);
-  }
-
-  .hero-stats strong {
-    color: var(--color-text);
-    font-family: var(--font-mono);
-    font-size: var(--text-title);
-    font-weight: var(--weight-strong);
-    font-variant-numeric: tabular-nums;
-  }
-
-  .hero-stats span {
-    color: var(--color-text-muted);
-    font-size: var(--text-small);
-  }
 
   /* Filter panel */
   .cases-controls {

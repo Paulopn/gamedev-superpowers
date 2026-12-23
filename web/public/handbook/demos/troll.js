@@ -266,6 +266,7 @@
     modelNote: 'A made-up scene with three made-up flaws. It counts which pieces have to be made again and says nothing about hours or money, because those depend on the team. In a real game some flaws only show once a feature runs, so testing at the end is still needed.',
     play: { controls: 'be the frog, and break it', tap: 'Tap' },
     hint: 'You are the tester, the frog with the hard hat. Three buttons try things a player might do. The yellow button builds the next stage: words, voice, then the finished scene. Break the scene at the very end first and count what has to be made again. Then start over and ask the same three questions while it is still a sketch.',
+    watch: 'A tester, the frog in the hard hat, waits while a scene grows from words to voice to the finished picture. Only then does it jump on the troll\'s head, which nobody had planned for. Watch how many finished pieces have to be made again.',
     params: [],
     init() { return { t: 0, ...fresh(), frog: { x: ME, y: 0, face: 1, squash: 1 }, troll: { copy: 0, stiff: 0, shake: 0 }, jaw: 0, mad: 0, nod: 0, gazeAt: 0, gazeUp: 0, turn: 0, poof: 9, noteAge: [0, 0, 0], last: null, mine: false, step: 0, wait: 0, hover: null, press: null, hand: null, grid: T && new T.Vector2(W * 1.5, VIEW * 1.5) }; },
     update(S, dt, P, I) {

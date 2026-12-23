@@ -1,12 +1,13 @@
 import { builds } from '../lib/builds';
 import { READY_PATHS } from '../lib/paths';
-import { caseSlug, cases, consoles, lessons, peopleRecords, symptomFamilies } from '../lib/handbook';
+import { caseSlug, cases, chapterIds, consoles, lessons, peopleRecords, symptomFamilies } from '../lib/handbook';
 
 const pages = [
   '',
   'lessons/',
   'build/',
   'symptoms/',
+  'library/',
   'case-studies/',
   'daily/',
   'newsletter/',
@@ -16,11 +17,11 @@ const pages = [
   ...READY_PATHS.map(({ id }) => `learn/${id}/`),
   'demos/',
   'sources/',
-  'books/',
   'people/',
   'consoles/',
   'consoles/compare/',
   'consoles/one-scene/',
+  ...chapterIds.map((id) => `sources/${id}/`),
   ...lessons.map(({ slug }) => `lessons/${slug}/`),
   ...builds.map(({ slug }) => `build/${slug}/`),
   ...symptomFamilies.map(({ slug }) => `symptoms/${slug}/`),

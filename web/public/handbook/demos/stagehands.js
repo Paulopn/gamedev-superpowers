@@ -321,7 +321,7 @@
   const skip = (S) => { const at = ((S.hero.body.x % LONG) + LONG) % LONG; S.next = script(S).findIndex((q) => q[0] > at); if (S.next < 0) S.next = script(S).length; S.lap = Math.floor(S.hero.body.x / LONG); S.rel = 0; };
 
   define('forgiveness-mechanics', {
-    h: H, params: [], hint: 'Tap or press Space to jump. Hold for a higher jump. Switch the rules off to run without help.',
+    h: H, params: [], hint: 'Tap or press Space to jump. Hold for a higher jump. Switch the rules off to run without help.', watch: 'The dancer and a paper twin make the same clumsy jumps. Six small rules save the dancer: a jump pressed a little late still counts, and a corner that is barely touched does not stop it. Then the rules go off, and the same jumps fail.',
     modelNote: 'Late jump, corner and soft top use Celeste’s numbers at ×1: 0.1 s, 4 px, and half gravity below 40 px a second while the button is held. The run, the jump and the fall do too. Early press, small flames and long reach are sizes chosen for this stage. The paper twin gets every press you make and none of the rules. At each safe spot it starts again beside you.',
     play: { controls: 'tap to jump, hold for more', tap: 'Jump' },
     init() { const S = { t: 0, lag: 0, acc: 0, random: U.rng(4), on: all(true), much: 1, look: true, seen: 1, knob: 1, plank: 9, soft: 0, hero: actor(40, 40), twin: actor(40, 40, true), cam: { x: 70, y: 66 }, zoom: 1, speed: 1, ghost: 0, helped: true, slow: 0, next: 0, lap: 0, rel: 0, fire: {}, note: null, bits: [], rings: [], falls: 0, saves: 0, carry: null, moth: null, tour: 0, mine: false, drag: false, hover: null, wasAuto: true, press: false }; S.twin.show = 0.6; return S; },

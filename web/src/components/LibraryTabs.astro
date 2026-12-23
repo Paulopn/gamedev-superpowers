@@ -1,0 +1,24 @@
+---
+// The sections of the library, on top of each of them.
+import { url } from '../lib/site';
+
+const tabs = [
+  ['library/', 'Library'],
+  ['case-studies/', 'Case studies'],
+  ['people/', 'People'],
+  ['consoles/', 'Consoles'],
+  ['sources/', 'Sources'],
+];
+---
+
+<nav class="segments" aria-label="Library">
+  {tabs.map(([path, label]) => <a href={url(path)} aria-current={Astro.url.pathname.startsWith(url(path)) ? 'page' : undefined}>{label}</a>)}
+</nav>
+
+<script>
+  // On a phone the row scrolls sideways: start with the open section in view.
+  document.querySelectorAll<HTMLElement>('.segments').forEach((row) => {
+    const here = row.querySelector<HTMLElement>('[aria-current]');
+    if (here) row.scrollLeft = here.offsetLeft - row.offsetLeft - (row.clientWidth - here.offsetWidth) / 2;
+  });
+</script>
