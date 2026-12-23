@@ -1,6 +1,6 @@
 ---
 // One lesson in a list: number, name, what it teaches, level, minutes and this visitor's progress.
-import { findDemoScripts, isDeepDive, lessonLevel, lessonMinutes, type Lesson } from '../lib/handbook';
+import { findDemoScripts, posterUrl, isDeepDive, lessonLevel, lessonMinutes, type Lesson } from '../lib/handbook';
 import { lessonSearchText } from '../lib/learn';
 import { renderInline } from '../lib/markdown';
 import { lessonPageUrl } from '../lib/site';
@@ -24,6 +24,7 @@ const deep = isDeepDive(lesson.slug);
   data-level-id={searchable ? level : undefined}
   data-deep={deep ? '' : undefined}
   data-scripts={findDemoScripts(lesson.slug)}
+  data-poster={posterUrl(lesson.slug)}
 >
   <a href={lessonPageUrl(lesson.slug)}>
     <span class="row-mark" aria-hidden="true"><span>{number}</span></span>

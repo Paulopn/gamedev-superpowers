@@ -8,6 +8,7 @@ export const casePageUrl = (slug: string) => url(`case-studies/${slug}/`);
 export const symptomPageUrl = (slug: string) => url(`symptoms/${slug}/`);
 export const lessonPageUrl = (slug: string) => url(`lessons/${slug}/`);
 export const lessonUrl = lessonPageUrl;
+export const handbookPageUrl = (slug: string) => url(`handbook/${slug}/`);
 export const chapterUrl = (id: string) => url(`lessons/#${id}`);
 export const buildPageUrl = (slug: string) => url(`build/${slug}/`);
 export const personPageUrl = (slug: string) => url(`people/${slug}/`);

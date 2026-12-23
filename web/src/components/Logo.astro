@@ -1,7 +1,6 @@
 ---
-// The bracket logo: `<GameDev ⚡ Superpowers>`. With `animated`, the first page of a visit opens it
-// from the compact `<⚡>` mark (the bolt writes "GameDev", the right bracket uncovers "Superpowers"),
-// and hovering the link turns the lettering back into the mark and out again.
+// The bracket logo: `<GameDev ⚡ Superpowers>`. With `animated`, pointing at its link folds the name into
+// the mark, `<⚡>`, and leaving it writes the name again.
 // Letter delays (--in, --out) are precomputed for --ease-logo, --logo-open and --logo-close.
 // Every pixel part sits on one grid of 3 viewBox units, so at 2rem tall one logo pixel is 2 screen pixels.
 interface Props {
@@ -56,67 +55,21 @@ const { animated = false, class: className } = Astro.props;
   </g>
 </svg>
 
-{
-  animated && (
-    <script is:inline>
-      (() => {
-        const logo = document.currentScript.previousElementSibling;
-        try {
-          if (sessionStorage.getItem('gds.logo') || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        } catch {
-          return;
-        }
-        logo.classList.add('logo-instant');
-        logo.setAttribute('data-state', 'mark');
-      })();
-    </script>
-  )
-}
-
 <script>
-  const ms = (el: Element, name: string) => parseFloat(getComputedStyle(el).getPropertyValue(name)) || 0;
-
   document.querySelectorAll<SVGSVGElement>('svg[data-logo-anim]').forEach((logo) => {
-    const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-    const openTime = ms(logo, '--logo-open');
-    const closeTime = ms(logo, '--logo-close');
-    let busy = false;
+    const link = logo.closest('a');
+    let settle = 0;
 
-    const zap = () => {
-      logo.removeAttribute('data-zap');
-      void logo.getBoundingClientRect();
-      logo.setAttribute('data-zap', '');
+    // A moment of patience, so that a pointer passing over does not set it off.
+    const turn = (state: 'mark' | 'full') => {
+      clearTimeout(settle);
+      settle = window.setTimeout(() => (logo.dataset.state = state), 60);
     };
-
-    const open = () => {
-      logo.classList.remove('logo-instant');
-      void logo.getBoundingClientRect();
-      logo.dataset.state = 'full';
-      window.setTimeout(zap, openTime * 0.8);
-    };
-
-    if (logo.dataset.state === 'mark') {
-      busy = true;
-      try {
-        sessionStorage.setItem('gds.logo', '1');
-      } catch {
-        // Storage blocked: the intro plays again on the next page.
-      }
-      window.setTimeout(() => {
-        open();
-        window.setTimeout(() => (busy = false), openTime);
-      }, 300);
-    }
-
-    logo.closest('a')?.addEventListener('pointerenter', (event) => {
-      if (busy || reduce.matches || event.pointerType !== 'mouse') return;
-      busy = true;
-      logo.dataset.state = 'mark';
-      window.setTimeout(() => {
-        open();
-        window.setTimeout(() => (busy = false), openTime + 200);
-      }, closeTime + 120);
+    link?.addEventListener('pointerenter', ({ pointerType }) => {
+      if (pointerType === 'mouse' && !matchMedia('(prefers-reduced-motion: reduce)').matches) turn('mark');
     });
+    link?.addEventListener('pointerleave', () => turn('full'));
+    logo.querySelector('.rb')?.addEventListener('transitionend', () => logo.toggleAttribute('data-zap', logo.dataset.state === 'mark'));
   });
 </script>
 
@@ -171,11 +124,6 @@ const { animated = false, class: className } = Astro.props;
     transform: scaleX(0);
     transition-delay: var(--out);
     transition-timing-function: var(--ease-logo), linear;
-  }
-
-  .logo-instant,
-  .logo-instant * {
-    transition: none !important;
   }
 
   .bolt-pop {

@@ -191,6 +191,7 @@
     modelNote: 'All three screens show one running game, drawn again for each machine with its own settings. The 88 MB are what Unity had to fit in on the Wii. The other limits, the packs and their sizes are made up, and a real console keeps much more than textures in memory. That a texture with half as many pixels on each side needs a quarter of the space is real.',
     play: { controls: 'drag to roll the ball', tap: 'Space' },
     hint: 'Drag anywhere on the desk to roll the jelly ball on all three machines. Tap a pack to put it in the game. When a machine crashes or stutters, tap Textures or Detail on its card. Can you get all four packs running on all three?',
+    watch: 'One small game runs on a computer, a console and a phone. Then packs from the store go in, and the smaller machines run out of memory, or of time to draw. Watch which limit breaks first, and which setting brings the machine back.',
     params: [],
     init() {
       const S = { t: 0, dusk: 0, got: 0, bits: [], mine: false, stick: null, steer: [0, -0.6], step: 0, left: TOUR[0][0], pop: { forest: 0, castle: 0, night: 0, ducks: 0 }, meter: MACHINES.map(() => ({ mb: 0, tris: 0 })) }; fresh(S); if (!T) return S;

@@ -1,20 +1,21 @@
 import {
   canonicalBooks,
   canonicalSources,
-  lessons,
+  courseChapters,
   type BookLessonLink,
   type BookRow,
+  type Lesson,
   type SourceLessonLink,
   type SourceRow,
 } from './handbook';
 
 export type { BookLessonLink, BookRow, SourceLessonLink, SourceRow };
 
-export const INITIAL_PAGE_SIZE = 24;
-
 export const KIND_LABEL: Record<string, string> = {
   'book-chapter': 'Chapter',
   'course-notes': 'Course notes',
+  docs: 'Manual',
+  doc: 'Manual',
 };
 
 export function formatKind(kind?: string): string {
@@ -42,83 +43,78 @@ export function bookMetaParts(row: Pick<BookRow, 'by' | 'year' | 'publisher' | '
   ].filter((part): part is string => Boolean(part));
 }
 
-// Pre-compiled and sorted in tools/build.py — zero duplicate deduplication in TS.
+/** The formats a reader chooses between, and the kinds of source each one holds. */
+export const FORMATS = [
+  { id: 'talk', label: 'Talks', kinds: ['talk', 'video', 'slides', 'course', 'course-notes'] },
+  { id: 'paper', label: 'Papers', kinds: ['paper', 'whitepaper', 'report', 'thesis', 'patent'] },
+  { id: 'book', label: 'Books', kinds: ['book', 'book-chapter', 'chapter'] },
+  { id: 'article', label: 'Articles', kinds: ['article', 'interview', 'interactive'] },
+  { id: 'docs', label: 'Manuals', kinds: ['docs', 'doc', 'manual'] },
+  { id: 'code', label: 'Code', kinds: ['code', 'tool'] },
+] as const;
+
+export type FormatId = (typeof FORMATS)[number]['id'];
+
+const formatOfKind = new Map<string, FormatId>(FORMATS.flatMap(({ id, kinds }) => kinds.map((kind) => [kind, id] as const)));
+export const formatOf = (row: Pick<SourceRow, 'kind'>): FormatId => formatOfKind.get(row.kind ?? '') ?? 'article';
+
+const freeBooks = new Set(canonicalBooks.filter(({ free }) => free).map(({ key }) => key));
+
+/** One line under a title: what it is, who made it and when. */
+export const sourceLine = (row: SourceRow) =>
+  [formatKind(row.kind), row.by, row.year, freeBooks.has(row.key) && 'Free online'].filter(Boolean).join(' · ');
+
+// Sorted by how many lessons cite them in tools/build.py.
 export const sourceRows = canonicalSources;
-export const bookRows = canonicalBooks;
-export const sourceFormats = [...new Set(sourceRows.map((row) => row.kind).filter((k): k is string => Boolean(k)))].sort();
 
-export interface LessonLookupEntry {
-  name: string;
-  chapterId: string;
-  terms?: string[];
-}
+/** The books that several lessons come back to. */
+const FEWEST_LESSONS = 4;
+export const shelfBooks = canonicalBooks.filter(({ lessons }) => lessons.length >= FEWEST_LESSONS);
 
-export interface CompactSourceLesson {
-  slug: string;
-  first?: boolean;
-  where?: string;
+export interface CitedSource {
+  row: SourceRow;
+  first: boolean;
   why?: string;
-}
-
-export interface CompactSourceRow extends Omit<SourceRow, 'lessons'> {
-  lessons: CompactSourceLesson[];
-}
-
-export interface CompactBookLesson {
-  slug: string;
   where?: string;
 }
 
-export interface CompactBookRow extends Omit<BookRow, 'lessons'> {
-  lessons: CompactBookLesson[];
-}
-
-export interface ResourcesPayload<TRow> {
-  lessons: Record<string, LessonLookupEntry>;
-  rows: TRow[];
-}
-
-function buildLessonLookup(slugs: Iterable<string>): Record<string, LessonLookupEntry> {
-  const bySlug = new Map(lessons.map((lesson) => [lesson.slug, lesson]));
-  const out: Record<string, LessonLookupEntry> = {};
-  for (const slug of slugs) {
-    if (out[slug]) continue;
-    const lesson = bySlug.get(slug);
-    if (!lesson) continue;
-    out[slug] = {
-      name: lesson.name,
-      chapterId: lesson.category_id,
-      ...(lesson.terms?.length ? { terms: lesson.terms } : {}),
-    };
+const cited = new Map<string, CitedSource[]>();
+for (const row of sourceRows) {
+  for (const { slug, first = false, why = row.why, where = row.where } of row.lessons) {
+    cited.set(slug, [...(cited.get(slug) ?? []), { row, first, why, where }]);
   }
-  return out;
 }
 
-export function buildSourcesPayload(): ResourcesPayload<CompactSourceRow> {
-  const slugs = new Set<string>();
-  const rows: CompactSourceRow[] = sourceRows.map(({ lessons: linked, ...rest }) => ({
-    ...rest,
-    lessons: linked.map(({ slug, first, where, why }) => {
-      slugs.add(slug);
-      return {
-        slug,
-        ...(first ? { first: true } : {}),
-        ...(where ? { where } : {}),
-        ...(why ? { why } : {}),
-      };
-    }),
-  }));
-  return { lessons: buildLessonLookup(slugs), rows };
+/** The sources of a lesson, the one to open first on top. */
+export const sourcesOf = (lesson: Lesson) => (cited.get(lesson.slug) ?? []).sort((a, b) => Number(b.first) - Number(a.first));
+
+/** How many different sources a chapter has. */
+export const chapterSourceCount = (lessons: Lesson[]) => new Set(lessons.flatMap(sourcesOf).map(({ row }) => row.id)).size;
+
+export const countFormats = (rows: SourceRow[]) =>
+  Object.fromEntries(FORMATS.map(({ id }) => [id, rows.filter((row) => formatOf(row) === id).length])) as Record<FormatId, number>;
+
+/** Every source on one line each, for searching in the browser. */
+export function buildSourcesPayload() {
+  const chapterOfLesson = new Map(courseChapters.flatMap((chapter) => chapter.lessons.map(({ slug }) => [slug, chapter.title])));
+  const lessons = courseChapters.flatMap((chapter) => chapter.lessons);
+  return {
+    lessons: Object.fromEntries(
+      lessons.map(({ slug, name, terms = [] }) => [slug, { name, search: [chapterOfLesson.get(slug), ...terms].join(' ').toLowerCase() }]),
+    ),
+    rows: sourceRows.map((row) => ({
+      key: row.key,
+      url: row.url,
+      title: row.title,
+      line: sourceLine(row),
+      format: formatOf(row),
+      year: Number.parseInt(String(row.year ?? ''), 10) || 0,
+      why: row.why,
+      doi: row.doi,
+      lessons: row.lessons.map(({ slug }) => slug),
+    })),
+  };
 }
 
-export function buildBooksPayload(): ResourcesPayload<CompactBookRow> {
-  const slugs = new Set<string>();
-  const rows: CompactBookRow[] = bookRows.map(({ lessons: linked, ...rest }) => ({
-    ...rest,
-    lessons: linked.map(({ slug, where }) => {
-      slugs.add(slug);
-      return { slug, ...(where ? { where } : {}) };
-    }),
-  }));
-  return { lessons: buildLessonLookup(slugs), rows };
-}
+export type SourcesPayload = ReturnType<typeof buildSourcesPayload>;
+export type SourceEntry = SourcesPayload['rows'][number];

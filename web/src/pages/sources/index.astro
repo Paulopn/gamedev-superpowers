@@ -1,152 +1,66 @@
 ---
-import { renderInline } from '../../lib/markdown';
-import StudioCover from '../../components/StudioCover.astro';
+// The way into the sources: the shelf of books, and what the lessons cite most in each format.
+import BookShelf from '../../components/BookShelf.astro';
+import LibraryTabs from '../../components/LibraryTabs.astro';
+import SourceRow from '../../components/SourceRow.astro';
+import SourcesNav from '../../components/SourcesNav.astro';
+import SourceTools from '../../components/SourceTools.astro';
 import Base from '../../layouts/Base.astro';
-import { chapterIds, chapterTitle, totals } from '../../lib/handbook';
-import { INITIAL_PAGE_SIZE, formatKind, sourceFormats, sourceMetaParts, sourceRows } from '../../lib/resources';
-import { peopleForSlugs } from '../../lib/people';
-import { lessonPageUrl, personPageUrl, url } from '../../lib/site';
-import '../../styles/resources.css';
+import { totals } from '../../lib/handbook';
+import { countFormats, formatOf, FORMATS, sourceRows } from '../../lib/resources';
+import { url } from '../../lib/site';
+import '../../styles/sources.css';
 
-const initialRows = sourceRows.slice(0, INITIAL_PAGE_SIZE);
-const hasMore = sourceRows.length > initialRows.length;
-const chapters = chapterIds.map((id) => ({ id, title: chapterTitle(id) }));
+const SHOWN = 5;
+const counts = countFormats(sourceRows);
+// Books have the shelf, and a manual is looked up, not browsed.
+const lists = FORMATS.filter(({ id }) => id !== 'book' && id !== 'docs').map((format) => ({
+  ...format,
+  rows: sourceRows.filter((row) => formatOf(row) === format.id).slice(0, SHOWN),
+}));
 ---
 
 <Base
-  title="Sources: the papers, talks and guides behind every lesson | GameDev Superpowers"
-  description={`${totals.sources} citations behind ${totals.lessons} game development lessons: GDC talks, SIGGRAPH papers, engine docs and books, each with why it matters and which lessons use it.`}
+  title="Sources: the papers, talks and books behind every lesson | GameDev Superpowers"
+  description={`The talks, papers, books, manuals and code behind ${totals.lessons} game development lessons, sorted by topic, with the one to read first in each.`}
 >
-  <div class="container resources-page">
-    <section
-      class="resources"
-      data-resources-view="sources"
-      data-json-url={url('sources.json')}
-      data-lesson-base={url('lessons/')}
-    >
-      <StudioCover art="sources" label="Sources">
-        <h1>The <em>reference</em> shelf.</h1>
-        <p class="lead">Find the original paper, talk or manual behind a technique. Save a source to read later.</p>
-      </StudioCover>
+  <div class="side-layout" data-sources data-json={url('sources.json')} data-lessons={url('lessons/')}>
+    <SourcesNav />
+    <div class="side-bar"><button type="button" popovertarget="sources-nav">Chapters</button></div>
 
-      <nav class="segments" aria-label="Source types">
-        <a href={url('sources/')} aria-current="page">Papers and talks</a>
-        <a href={url('books/')}>Books</a>
-        <a href={url('case-studies/')}>Case studies</a>
-        <a href={url('people/')}>People</a>
-        <a href={url('consoles/')}>Consoles</a>
-      </nav>
+    <div class="sources-page">
+      <LibraryTabs />
+      <header>
+        <h1 class="page-title">The <em>reference</em> shelf</h1>
+        <p class="lead">What the lessons are built on. Pick a chapter to see what to read first, or search everything.</p>
+      </header>
+      <SourceTools counts={counts} />
 
-      <div class="filters">
-        <input
-          class="field"
-          type="search"
-          aria-label="Filter sources"
-          placeholder="Title, author, year or DOI"
-          data-res-search
-        />
-        <select class="field" name="type" aria-label="Source type">
-          <option value="">All formats</option>
-          {sourceFormats.map((kind) => <option value={kind}>{formatKind(kind)}</option>)}
-        </select>
-        <select class="field" name="chapter" aria-label="Chapter">
-          <option value="">All chapters</option>
-          {chapters.map((ch) => <option value={ch.id}>{ch.title}</option>)}
-        </select>
+      <div class="source-overview" data-base>
+        <section aria-labelledby="shelf-title">
+          <h2 id="shelf-title">Books worth owning</h2>
+          <BookShelf />
+          <p><a href="?kind=book" data-format-link="book">All {counts.book} books and chapters →</a></p>
+        </section>
+
+        <div class="source-columns">
+          {lists.map(({ id, label, rows }) => (
+            <section aria-labelledby={`top-${id}`}>
+              <h2 id={`top-${id}`}>{label}</h2>
+              <ul class="source-list">
+                {rows.map((row) => <SourceRow row={row} used />)}
+              </ul>
+              <p><a href={`?kind=${id}`} data-format-link={id}>All {counts[id].toLocaleString('en')} →</a></p>
+            </section>
+          ))}
+        </div>
       </div>
-
-      <div class="resource-tools">
-        <select class="field" aria-label="Sort results" name="sort">
-          <option value="">Most cited</option>
-          <option value="year">Newest first</option>
-          <option value="az">A–Z</option>
-        </select>
-        <label><input type="checkbox" name="recommended" />Best first reads</label>
-        <label><input type="checkbox" name="saved" />Saved</label>
-        <button type="button" class="quiet" data-clear>Clear</button>
-        <span role="status">Showing {initialRows.length.toLocaleString('en')} of {sourceRows.length.toLocaleString('en')}</span>
-      </div>
-
-      <div class="results">
-        {
-          initialRows.map((row) => {
-            const meta = sourceMetaParts(row).join(' · ');
-            const head = row.lessons.slice(0, 3);
-            const rest = row.lessons.slice(3);
-            const citedPeople = peopleForSlugs(row.personSlugs);
-            return (
-              <article>
-                <a class="ref-title" href={row.url} target="_blank" rel="noopener noreferrer">
-                  {row.title}
-                </a>
-                {meta && <p class="meta">{meta}</p>}
-                <p>
-                  <span set:html={renderInline(row.why ?? '')} />
-                  {row.where && (
-                    <>
-                      {' '}
-                      <span class="meta">See {row.where}.</span>
-                    </>
-                  )}
-                </p>
-                {citedPeople.length > 0 && (
-                  <p class="resource-links">
-                    People:{' '}
-                    {citedPeople.map((person, i) => (
-                      <>
-                        {i > 0 && ', '}
-                        <a href={personPageUrl(person.slug)}>{person.name}</a>
-                      </>
-                    ))}
-                  </p>
-                )}
-                <p class="resource-links">
-                  Lessons:{' '}
-                  {head.map((lesson, i) => (
-                    <>
-                      {i > 0 && ', '}
-                      <a href={lessonPageUrl(lesson.slug)}>{lesson.name}</a>
-                    </>
-                  ))}
-                  {rest.length > 0 && (
-                    <>
-                      {' '}
-                      <button type="button" class="quiet" data-reveal>
-                        and {rest.length} more
-                      </button>
-                      <span hidden>
-                        {rest.map((lesson) => (
-                          <>
-                            , <a href={lessonPageUrl(lesson.slug)}>{lesson.name}</a>
-                          </>
-                        ))}
-                      </span>
-                    </>
-                  )}
-                </p>
-                <button type="button" class="quiet" data-save={row.key} aria-pressed="false">
-                  Save
-                </button>
-              </article>
-            );
-          })
-        }
-      </div>
-
-      <button type="button" class="button more-sources" hidden={!hasMore}>Show more</button>
-
-      <noscript>
-        <p class="noscript-note">
-          Showing the {initialRows.length} most-cited sources. Search, filtering and loading all {sourceRows.length} sources require JavaScript; every lesson in the{' '}
-          <a href={url('lessons/')}>lesson directory</a> also lists its own sources.
-        </p>
-      </noscript>
-    </section>
+    </div>
   </div>
 </Base>
 
 <script>
-  import { mountResourcesPage } from '../../scripts/resources-page';
+  import { mountSources } from '../../scripts/sources';
 
-  document.querySelectorAll<HTMLElement>('[data-resources-view]').forEach(mountResourcesPage);
+  mountSources(document.querySelector<HTMLElement>('[data-sources]')!);
 </script>

@@ -229,6 +229,7 @@
     modelNote: 'The three hundred players are simple programs that play this game for real. They see a shot late, sometimes overlook it, and tire while nothing lets up. New and skilled ones differ in how late and how often. Those habits are invented, so read the shape of the result and not the seconds. Runs last about a third as long as the example in the lesson, so that you can watch. Coins an hour counts the average run plus four seconds to change places.',
     play: { controls: 'tap to turn round', tap: 'Space' },
     hint: 'Every light is a player of the same game. They circle the sun and can only turn round. When one is hit, a coin drops under that moment: yellow for new players, blue for regulars, violet for skilled ones. The colored bars show how long a run should last, and the diamonds how long the middle player of that group really lasts. Draw on the line to change how hard the sun fires, or pick one of the four shapes. A line that touches the floor is a rest. Then tap the sky and play it yourself. Space turns round too.',
+    watch: 'Every light is a player of the same game. The sun fires harder and harder, and each hit drops a coin under that moment: yellow for new players, violet for skilled ones. New players last 24 seconds and skilled ones 62, so with this climb skill buys little extra time.',
     params: [],
     init() { const S = { t: 0, now: 0, tour: 0, anger: 0, fire: 0, sleep: 0, eye: [0, 0], shake: 0, flip: 0, mine: false, me: null, brush: null, painted: false }; choose(S, RAMPS[0]); return S; },
     update(S, dt, P, I) {

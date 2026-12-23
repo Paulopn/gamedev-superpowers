@@ -328,6 +328,7 @@
     modelNote: 'A made-up game with two deeds. The player that takes over when you rest looks only at the coins: it picks the nearest thing that pays and never reads the page. Real players also care about the story, some more than others.',
     play: { controls: 'tap a house, a person or the hill', tap: 'Tap' },
     hint: 'Tap a house and Olm jumps on it. Tap a person and Olm picks them up, then tap the hill to put them down where it is dry. The page tells you who Olm is, the coins tell you what pays, and the book writes down what you did. Tap one of the two cards to change the story or the reward, and play the page again. Both cards can close the gap.',
+    watch: 'The page says that Olm is the kindest soul in the valley. The coins pay for flat houses, so Olm flattens nine of them. Then the game pays for saved people instead, and the same giant carries them up the hill. The line at the bottom counts how many deeds fit the story.',
     params: [],
     init() { const S = { t: 0, story: 'kind', pays: 'flat', pageNo: 1, leaf: 0.68, flip: { story: 0, pays: 0 }, bump: 0, mine: false, tour: 0, hover: null, hand: null, turn: 1 }; S.dry = () => S.folk.filter((p) => p.state === 'dry' || (p.state === 'off')).length - S.carry.length; page(S); return S; },
     update(S, dt, P, I) {

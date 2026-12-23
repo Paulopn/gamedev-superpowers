@@ -154,7 +154,12 @@ const gapCount = recall.cards.reduce((sum, { terms }) => sum + terms.length, 0);
     background: var(--keycap);
     box-shadow: var(--key-shadow);
     font-weight: var(--weight-medium);
-    transition: transform var(--duration-fast), opacity var(--duration-fast);
+    transition: transform var(--duration-fast), border-color var(--duration-fast), opacity var(--duration-fast);
+  }
+
+  .recall-tiles button:hover:enabled {
+    border-color: var(--color-control-line);
+    transform: var(--hover-lift);
   }
 
   .recall-tiles button:active:enabled {

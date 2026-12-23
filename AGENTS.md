@@ -16,7 +16,7 @@ GameDev Superpowers is two products built from one body of lessons in `data/`: t
 | `tools/` | Builds, checks and browser tests in Python. Each file starts with its usage |
 | `evals/sprint/` | The test of the plugin: two weeks of work on one real game. [Its README](evals/sprint/README.md) says how to run and read it |
 | `media/film/` | The film at the top of the README, and the longer showcase with sound. [Its README](media/film/README.md) says how to render them |
-| `media/retro/` | Blender scripts for the 3D hardware on the site. `cartridge.py` builds the case-study cartridge |
+| `media/retro/` | Blender scripts for the 3D hardware on the site. `cartridge.py` builds the case-study cartridge, and `monitor.py` the screen the handbook shows demos on |
 | `media/demo-art/` | Blender scripts for the art in the demos. `render.sh` renders the sheets and `pack.py` puts them in `web/public/handbook/assets/kit/` |
 | `design/logo/` | The logo |
 | `supabase/functions/newsletter/` | The newsletter sign-up endpoint |
@@ -89,6 +89,7 @@ To measure one design decision, build a variant into its own folder, for example
 - Colors, type, spacing and sizes come from `web/public/handbook/styles/tokens.css`. `npm run check` rejects raw values in styles.
 - A demo is `Demo.define('<slug>', { h, params, init, update, draw })` in `web/public/handbook/demos/`. The header of `core.js` documents the shape. Use the palette, type and layout helpers in `core.js` for the header, controls and labels. The scene may have any art style that is good enough to show to others. For a main character, start with our robot (`U.hero` in `world.js`), and make a new one only when the idea is better for it.
 - `draw()` repaints the whole canvas every frame. The demo test fails one that leaves the last frame showing.
+- The picture a shared link shows is drawn by the build from `web/src/lib/cards.ts`. A new section page needs an entry there, or it shows the card of the home page. To see one, open `/og/lessons/coyote-time.jpg` on the dev server.
 - Render a demo and look at the picture before calling it done. A demo can run without errors and still show nothing, or the wrong thing.
 
 ## Checks
@@ -101,7 +102,7 @@ Run the checks for what you changed, once, at the end. Do not run a passing chec
 | --- | --- |
 | Anything in `data/` | `python tools/build.py`, then `python tools/build_skills.py` |
 | `web/`, or lesson text | In `web/`: `npm ci`, `npm run check`, `npm run build` |
-| A demo | `python tools/demo_shot.py <slug> out.png` and look at the PNG |
+| A demo | `python tools/demo_shot.py <slug> out.png` and look at the PNG. Then `python tools/posters.py --only <slug>` saves the still picture the site shows until the demo runs |
 | The look of a page | `python tools/page_shots.py <folder> --pages home,lessons/coyote-time` for desktop and phone, dark and light |
 | A game in `data/cases.json` | Name its cover in `data/covers.json`, then `python tools/covers.py --only "<game>"`. A game without a cover gets a printed label |
 | A console in `data/consoles.json` | Name its Wikimedia Commons photo in `data/console-photos.json`, run `python tools/consoles.py --only <slug>` and look at the picture |

@@ -251,6 +251,7 @@
     modelNote: 'Each switch is a tiny stand-in for one rule of a much larger game. The hills, the fox and the numbers are made up for the demo. When nobody plays, a small program does: it knows nothing about a danger until the first meeting, and after that it jumps in time as well as it can. What happens when rules meet is not scripted.',
     play: { controls: 'tap to jump', tap: 'Space' },
     hint: 'The fox runs by itself. Tap or press Space to jump, and hold to glide when climbing is on. Each card borrows one rule from a landmark game. Switch one on and watch which problem goes away, then switch two on and see whether they get along. The dotted line is the way the fox went before. Keys 1 to 5 switch the cards.',
+    watch: 'A fox crosses a hill, and each card is one rule borrowed from a landmark game. With two of them on, the first danger is harmless and the dragon waits for the fox. Then they go off, and the fox learns about thorns by falling on them.',
     params: [],
     init() { const S = { t: 0, random: U.rng(8), rules: { waits: true, safe: true }, last: 'safe', tour: 0, pages: 0, falls: 0, crossed: 0, bits: [], shake: 0, cam: { x: -3, y: 0.3, near: 0 }, mine: false, hold: false, clock: 0, foot: [1, BASE], line: null }; reader(S); turnPage(S); return S; },
     update(S, dt, P, I) {

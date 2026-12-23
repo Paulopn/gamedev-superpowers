@@ -605,12 +605,13 @@ const listUrl = chapterUrl(chapterId);
     font-size: var(--text-small);
     font-weight: var(--weight-medium);
     text-decoration: none;
-    transition: border-color var(--duration-fast), background-color var(--duration-fast), transform var(--duration-fast);
+    transition: border-color var(--duration-fast), background-color var(--duration-fast), box-shadow var(--duration-fast), transform var(--duration-fast);
   }
 
   .check-btn:hover {
     border-color: var(--color-control-line);
-    background: var(--color-surface-raised);
+    background: var(--glass-hover);
+    transform: var(--hover-lift);
   }
 
   .check-btn-primary {
@@ -625,7 +626,8 @@ const listUrl = chapterUrl(chapterId);
   .check-btn-primary:hover {
     border-color: transparent;
     background: var(--color-action-hover);
-    transform: translateY(calc(-1 * var(--size-hairline)));
+    box-shadow: var(--lens-shadow-hover);
+    transform: var(--hover-lift);
   }
 
   /* After a wrong answer the next step is to try again, so retry takes the primary style and comes first. */

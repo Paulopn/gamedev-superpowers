@@ -1,0 +1,214 @@
+---
+// The books several lessons come back to, as spines on a shelf. Pull one out to see what it is good for.
+import { bookMetaParts, shelfBooks } from '../lib/resources';
+import { lessonPageUrl } from '../lib/site';
+
+const LOOKS = ['dark', 'red', 'grey', 'cream', 'dark', 'grey', 'red', 'dark', 'cream', 'grey', 'dark'];
+const HEIGHTS = [96, 88, 100, 82, 92, 86, 98];
+const THICK = 30;
+
+const cut = (title: string) => title.replace(/,? (\d\w+|Special) ed(\.|ition)$/i, '');
+const short = (title: string) => cut(title).split(':')[0];
+const books = shelfBooks.map((book, index) => {
+  // Two books of one series keep their subtitles.
+  const shared = shelfBooks.some((other) => other !== book && short(other.title) === short(book.title));
+  return {
+    ...book,
+    name: shared ? cut(book.title) : short(book.title),
+    look: LOOKS[index % LOOKS.length],
+    height: `${HEIGHTS[index % HEIGHTS.length]}%`,
+  };
+});
+---
+
+<div class="shelf" data-shelf>
+  <ol>
+    {books.map((book, index) => (
+      <li>
+        <button
+          type="button"
+          class:list={['spine', `look-${book.look}`]}
+          data-book={index}
+          data-thick={book.name.length > THICK ? '' : undefined}
+          aria-pressed={index === 0}
+          aria-label={book.title}
+          style={{ height: book.height }}
+        >
+          <span>{book.name}</span>
+        </button>
+      </li>
+    ))}
+  </ol>
+
+  {books.map((book, index) => (
+    <article data-book-panel={index} hidden={index !== 0} data-source={book.key}>
+      <div>
+        <h3><a href={book.url} target="_blank" rel="noopener noreferrer">{book.title}</a></h3>
+        <p class="book-line">{bookMetaParts(book).join(' · ')}</p>
+        <p>{book.blurb}</p>
+      </div>
+      <div>
+        <h4>Read it for</h4>
+        <ul>
+          {book.lessons.map((lesson) => (
+            <li><a href={lessonPageUrl(lesson.slug)}>{lesson.name}</a>{lesson.where && <small>{lesson.where}</small>}</li>
+          ))}
+        </ul>
+      </div>
+    </article>
+  ))}
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-shelf]').forEach((shelf) => {
+    const spines = [...shelf.querySelectorAll<HTMLButtonElement>('[data-book]')];
+    const panels = [...shelf.querySelectorAll<HTMLElement>('[data-book-panel]')];
+    const pull = (index: number) => {
+      spines.forEach((spine, i) => spine.setAttribute('aria-pressed', String(i === index)));
+      panels.forEach((panel, i) => (panel.hidden = i !== index));
+    };
+    spines.forEach((spine, index) => spine.addEventListener('click', () => pull(index)));
+    shelf.addEventListener('keydown', (event) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+      const at = spines.indexOf(document.activeElement as HTMLButtonElement);
+      const next = step && at >= 0 && spines[at + step];
+      if (!next) return;
+      event.preventDefault();
+      next.focus();
+      next.click();
+    });
+  });
+</script>
+
+<style>
+  .shelf {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+  }
+
+  ol {
+    display: flex;
+    align-items: flex-end;
+    gap: var(--space-half);
+    height: calc(var(--size-spine) + var(--space-5));
+    padding-inline: var(--space-4);
+    overflow: auto hidden;
+    border-bottom: var(--space-2) solid var(--color-line-strong);
+    border-radius: var(--radius-mark);
+    scrollbar-width: none;
+  }
+
+  ol > li {
+    display: flex;
+    flex: 1 0 auto;
+    align-items: flex-end;
+    height: var(--size-spine);
+  }
+
+  .spine {
+    --ink: var(--spine-foil);
+    --face: var(--spine-dark);
+
+    display: grid;
+    place-items: center;
+    width: 100%;
+    min-width: var(--size-spine-thin);
+    padding: var(--space-5) var(--space-1);
+    border: 0;
+    border-radius: var(--radius-mark) var(--radius-mark) 0 0;
+    background: var(--spine-round), var(--face);
+    box-shadow: inset 0 var(--space-3) 0 calc(-1 * var(--space-2)) var(--ink), inset 0 calc(-1 * var(--space-3)) 0 calc(-1 * var(--space-2)) var(--ink);
+    color: var(--ink);
+    transition: transform var(--duration-slow) var(--ease-out), filter var(--duration-fast);
+  }
+
+  .spine[data-thick] {
+    min-width: var(--size-spine-thick);
+  }
+
+  .look-red { --face: var(--spine-red); }
+  .look-grey { --face: var(--spine-grey); --ink: var(--spine-cream); }
+  .look-cream { --face: var(--spine-cream); --ink: var(--spine-dark); }
+
+  .spine span {
+    max-height: 100%;
+    font-size: var(--text-small);
+    font-weight: var(--weight-strong);
+    line-height: var(--leading-display);
+    text-align: center;
+    text-wrap: balance;
+    writing-mode: vertical-rl;
+  }
+
+  .spine:hover {
+    filter: brightness(1.15);
+    transform: translateY(calc(-1 * var(--space-2)));
+  }
+
+  .spine[aria-pressed='true'] {
+    transform: translateY(calc(-1 * var(--space-4)));
+  }
+
+  article {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--space-5) var(--space-7);
+    min-height: var(--size-book);
+  }
+
+  article[hidden] {
+    display: none;
+  }
+
+  article > div {
+    display: grid;
+    align-content: start;
+    gap: var(--space-2);
+  }
+
+  h3 {
+    font-size: var(--text-h2);
+    line-height: var(--leading-tight);
+  }
+
+  h3 a {
+    text-decoration: none;
+  }
+
+  h3 a:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--signal);
+    text-underline-offset: 0.18em;
+  }
+
+  h4,
+  .book-line {
+    color: var(--color-text-muted);
+    font-family: var(--font-sans);
+    font-size: var(--text-small);
+    font-weight: var(--weight-regular);
+    letter-spacing: var(--tracking-normal);
+  }
+
+  article ul {
+    display: grid;
+    gap: var(--space-2) var(--space-5);
+    max-height: var(--size-stage-banner);
+    overflow-y: auto;
+    font-size: var(--text-small);
+    scrollbar-width: thin;
+  }
+
+  article ul small {
+    display: block;
+    color: var(--color-text-muted);
+    font-size: var(--text-tiny);
+  }
+
+  @media (width < 48rem) {
+    article {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

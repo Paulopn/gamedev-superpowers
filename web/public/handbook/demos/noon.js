@@ -335,7 +335,7 @@
   const landing = (S) => (S.role ? (S.press == null ? S.up[1] : Math.max(toss(S.rule, S.ping / 1000, S.press).youLand, toss(S.rule, S.ping / 1000, S.press).hostLand)) : S.blast);
 
   define('who-shot-first', {
-    h: H, params: [], hint: 'Tap the picture to raise the shield as late as you dare. Then watch the same moment on both machines.',
+    h: H, params: [], hint: 'Tap the picture to raise the shield as late as you dare. Then watch the same moment on both machines.', watch: 'The button is pressed in time, but the press needs a moment to reach the host, and there the bomb lands first. Watch the same moment on both machines. Of the three ways to settle it, the one that shipped shortens the wind-up on the host.',
     modelNote: 'The three-frame wind-up (100 ms) and the three versions follow the talk about Halo: Reach. The throws in the first two versions were its made-up examples. The live try runs at half speed, the replay slower still. Times on both rows are when they reach your screen, so the whole round trip shows up on the way to the host. How long the shield and the flight last is made up.',
     play: { controls: 'tap the picture to shield', tap: 'Press' },
     init() { const S = { wall: 0, random: U.rng(12), role: 0, rule: 1, ping: 80, step: 0, mine: false, hover: null, drag: null, score: [0, 1].map(() => [0, 1, 2].map(() => ({ right: 0, lived: 0 }))) }; begin(S); return S; },

@@ -64,9 +64,10 @@ export async function createLessonPlayer(canvas: HTMLCanvasElement, slug: string
 
 let turn: Promise<unknown> = Promise.resolve();
 
+/** Runs the demo of a canvas while it is on the screen, or with data-on-point only while its card is pointed at. */
 export function mountLessonDemo(canvas: HTMLCanvasElement) {
   let play: ((shouldPlay: boolean) => void) | undefined;
-  let visible = false;
+  let active = false;
   let started = false;
   let rest = 0;
 
@@ -80,7 +81,7 @@ export function mountLessonDemo(canvas: HTMLCanvasElement) {
     const tick = (now: number) => {
       if (!canvas.isConnected) {
         cancelAnimationFrame(frame);
-        observer.disconnect();
+        observer?.disconnect();
         return;
       }
       frame = requestAnimationFrame(tick);
@@ -89,31 +90,40 @@ export function mountLessonDemo(canvas: HTMLCanvasElement) {
       previous = now;
     };
 
-    play = (active) => {
+    play = (shouldPlay) => {
       cancelAnimationFrame(frame);
-      if (!active || !canvas.isConnected) return;
+      if (!shouldPlay || !canvas.isConnected) return;
       previous = performance.now();
       frame = requestAnimationFrame(tick);
     };
-    play(visible);
+    play(active);
   };
 
-  const observer = new IntersectionObserver(
-    ([entry]) => {
-      visible = entry.isIntersecting;
-      play?.(visible);
-      clearTimeout(rest);
-      if (!visible || started) return;
-      rest = window.setTimeout(() => {
-        turn = turn.then(() => {
-          if (!visible || started) return;
-          started = true;
-          const ready = start().catch(console.error);
-          return Promise.race([ready, new Promise((done) => setTimeout(done, NEXT_MS))]);
-        });
-      }, REST_MS);
-    },
-    { rootMargin: '160px' },
-  );
-  observer.observe(canvas);
+  const wake = (awake: boolean) => {
+    active = awake;
+    play?.(active);
+    clearTimeout(rest);
+    if (!active || started) return;
+    rest = window.setTimeout(() => {
+      turn = turn.then(() => {
+        if (!active || started) return;
+        started = true;
+        const ready = start().catch(console.error);
+        return Promise.race([ready, new Promise((done) => setTimeout(done, NEXT_MS))]);
+      });
+    }, REST_MS);
+  };
+
+  let observer: IntersectionObserver | undefined;
+  const watch = (rootMargin: string) => {
+    observer = new IntersectionObserver(([entry]) => wake(entry.isIntersecting), { rootMargin });
+    observer.observe(canvas);
+  };
+  if (!('onPoint' in canvas.dataset)) return watch('160px');
+  if (matchMedia('(hover: none)').matches) return watch('-45% 0px');
+  const card = canvas.closest('a') ?? canvas;
+  card.addEventListener('pointerenter', () => wake(true));
+  card.addEventListener('pointerleave', () => wake(card.matches(':focus-visible')));
+  card.addEventListener('focus', () => wake(true));
+  card.addEventListener('blur', () => wake(card.matches(':hover')));
 }

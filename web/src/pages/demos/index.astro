@@ -1,68 +1,107 @@
 ---
+import DemoPreview from '../../components/DemoPreview.astro';
 import ListFilter from '../../components/ListFilter.astro';
 import Base from '../../layouts/Base.astro';
-import { chapterIds, chapterTitle, findDemoScripts, lessons } from '../../lib/handbook';
+import { findDemoScripts } from '../../lib/handbook';
+import { areas } from '../../lib/learn';
 import { renderInline, stripMarks } from '../../lib/markdown';
 import { lessonPageUrl } from '../../lib/site';
 
-const chapters = chapterIds
-  .map((id) => ({
-    id,
-    title: chapterTitle(id),
-    demos: lessons
-      .filter(({ category_id }) => category_id === id)
-      .map((lesson) => ({ lesson, scripts: findDemoScripts(lesson.slug) }))
-      .filter(({ scripts }) => scripts),
-  }))
-  .filter((chapter) => chapter.demos.length > 0);
-const total = chapters.reduce((sum, chapter) => sum + chapter.demos.length, 0);
+const parts = areas.map((area) => ({
+  ...area,
+  id: `part-${area.number}`,
+  chapters: area.chapters.map((chapter) => ({
+    ...chapter,
+    demos: chapter.lessons.filter((lesson) => findDemoScripts(lesson.slug)),
+  })),
+}));
+const total = parts.flatMap((part) => part.chapters.flatMap((chapter) => chapter.demos)).length;
 ---
 
 <Base
   title="Interactive game development demos | GameDev Superpowers"
   description={`${total} live simulations of game development techniques, from coyote time to path tracing. Open one to change its numbers and watch what happens.`}
 >
-  <section class="container gallery" data-list-filter>
+  <section class="container gallery" data-list-filter data-demos>
     <header class="head">
-      <h1>{total} interactive demos</h1>
-      <p class="lead">Every card plays as it scrolls into view. Open the lesson for controls, sliders, real code, and what the demo actually computes.</p>
+      <h1 class="page-title">Play with <em>everything.</em></h1>
+      <p class="lead">Every demo on the site, running. Open one to change its numbers and see what breaks.</p>
       <ListFilter label="Filter demos" placeholder="Filter by topic, technique or term…" total={total} noun="demos" />
-      <nav class="jumps" aria-label="Jump to chapter">
-        {chapters.map((chapter) => <a href={`#${chapter.id}`}>{chapter.title}</a>)}
-      </nav>
     </header>
-    {
-      chapters.map((chapter) => (
-        <section class="chapter" id={chapter.id} data-chapter>
-          <h2>{chapter.title}</h2>
-          <ul>
-            {chapter.demos.map(({ lesson, scripts }) => (
-              <li data-item data-search={[lesson.name, stripMarks(lesson.tagline), chapter.title, ...lesson.symptoms, ...(lesson.terms ?? [])].join(' ').toLowerCase()}>
-                <a href={lessonPageUrl(lesson.slug)}>
-                  <canvas data-demo={lesson.slug} data-scripts={scripts} data-rate="24" width="640" height="380" aria-hidden="true" />
-                  <b>{lesson.name}</b>
-                  <span set:html={renderInline(lesson.tagline)} />
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ))
-    }
+    <nav class="segments" aria-label="Parts" data-parts>
+      {parts.map((part, index) => <a href={`#${part.id}`} aria-current={index === 0 ? 'page' : undefined}>{part.name}</a>)}
+    </nav>
+    {parts.map((part, index) => (
+      <div class="part" id={part.id} data-part data-open={index === 0 || undefined}>
+        {part.chapters.map((chapter) => (
+          <section class="chapter" id={chapter.id} data-chapter>
+            <h2>{chapter.title}</h2>
+            <ul>
+              {chapter.demos.map((lesson) => (
+                <li data-item data-search={[lesson.name, stripMarks(lesson.tagline), chapter.title, ...lesson.symptoms, ...(lesson.terms ?? [])].join(' ').toLowerCase()}>
+                  <a href={`${lessonPageUrl(lesson.slug)}#simulation`}>
+                    <DemoPreview slug={lesson.slug} onPoint />
+                    <b>{lesson.name}</b>
+                    <span set:html={renderInline(lesson.tagline)} />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    ))}
   </section>
 </Base>
 
 <script>
-  import { mountLessonDemo } from '../../scripts/lesson-demo';
+  // One part shows at a time. A filter looks through all of them.
+  const root = document.querySelector<HTMLElement>('[data-demos]')!;
+  const links = [...root.querySelectorAll<HTMLAnchorElement>('[data-parts] a')];
+  const parts = [...root.querySelectorAll<HTMLElement>('[data-part]')];
+  const input = root.querySelector<HTMLInputElement>('[data-filter]')!;
 
-  document.querySelectorAll<HTMLCanvasElement>('canvas[data-demo]').forEach(mountLessonDemo);
+  function open(part: HTMLElement) {
+    parts.forEach((other) => other.toggleAttribute('data-open', other === part));
+    links.forEach((link) => {
+      if (link.hash === `#${part.id}`) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  const sync = () => root.toggleAttribute('data-filtering', input.value.trim() !== '');
+  links.forEach((link, index) =>
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      history.replaceState(null, '', link.hash);
+      if (input.value) {
+        input.value = '';
+        input.dispatchEvent(new Event('input'));
+      }
+      open(parts[index]);
+    }),
+  );
+  input.addEventListener('input', sync);
+  root.querySelector('[data-clear]')!.addEventListener('click', sync);
+
+  /** An address can name a part, or a chapter inside one. */
+  function follow() {
+    const target = location.hash ? document.getElementById(location.hash.slice(1)) : null;
+    const part = target?.closest<HTMLElement>('[data-part]');
+    if (!part) return;
+    open(part);
+    if (target !== part) target!.scrollIntoView();
+  }
+  addEventListener('hashchange', follow);
+  follow();
+  sync();
 </script>
 
 <style>
   .gallery {
     display: grid;
-    gap: var(--space-7);
-    padding-top: var(--space-7);
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+    padding-block: var(--space-7) var(--space-8);
   }
 
   .head {
@@ -70,38 +109,32 @@ const total = chapters.reduce((sum, chapter) => sum + chapter.demos.length, 0);
     gap: var(--space-4);
   }
 
-  h1 {
-    font-size: var(--text-heading);
-    line-height: var(--leading-heading);
-    letter-spacing: var(--tracking-heading);
+  [data-parts] {
+    position: sticky;
+    top: var(--space-2);
+    z-index: var(--layer-content);
+    background: var(--panel);
   }
 
-  .jumps {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2);
+  .part {
+    display: grid;
+    gap: var(--space-7);
   }
 
-  .jumps a {
-    display: inline-flex;
-    align-items: center;
-    min-height: var(--size-control-small);
-    padding-inline: var(--space-3);
-    border: var(--size-hairline) solid var(--color-line);
-    border-radius: var(--radius-full);
-    background: var(--color-surface);
-    color: var(--color-text-muted);
-    font-size: var(--text-small);
-    text-decoration: none;
-    transition: border-color var(--duration-fast), color var(--duration-fast);
+  .gallery:not([data-filtering]) .part:not([data-open]) {
+    display: none;
   }
 
-  .jumps a:hover {
-    border-color: var(--color-accent);
-    color: var(--color-text);
+  [data-filtering] [data-parts] {
+    display: none;
+  }
+
+  [data-filtering] .part:not(:has([data-chapter]:not([hidden]))) {
+    display: none;
   }
 
   .chapter {
+    scroll-margin-top: var(--space-8);
     display: grid;
     gap: var(--space-4);
   }
@@ -122,23 +155,18 @@ const total = chapters.reduce((sum, chapter) => sum + chapter.demos.length, 0);
     text-decoration: none;
   }
 
-  .chapter canvas {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 10;
-    object-fit: contain;
+  .chapter a :global(.demo-preview) {
     margin-bottom: var(--space-2);
     border: var(--size-hairline) solid var(--color-line);
     border-radius: var(--radius-panel);
-    background: var(--color-stage);
     transition: border-color var(--duration-fast);
   }
 
-  .chapter a:hover canvas {
+  .chapter a:hover :global(.demo-preview) {
     border-color: var(--color-accent);
   }
 
-  .chapter span {
+  .chapter a > span:last-child {
     color: var(--color-text-muted);
     font-size: var(--text-small);
   }

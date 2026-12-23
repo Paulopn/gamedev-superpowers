@@ -1,0 +1,23 @@
+---
+// Keeps a sidebar's list where it was on the page before, with the open entry in view. Goes right after the list.
+interface Props {
+  name: string;
+}
+
+const { name } = Astro.props;
+---
+
+<script is:inline define:vars={{ key: `gds.scroll.${name}` }}>
+  const list = document.querySelector('[data-nav-list]');
+  try {
+    list.scrollTop = Number(sessionStorage.getItem(key));
+    addEventListener('pagehide', () => sessionStorage.setItem(key, String(list.scrollTop)));
+  } catch {
+    // Storage blocked: the list starts at the open entry.
+  }
+  const here = list.querySelector('[aria-current]');
+  if (here) {
+    const top = here.getBoundingClientRect().top - list.getBoundingClientRect().top;
+    if (top < 0 || top > list.clientHeight - 80) list.scrollTop += top - list.clientHeight / 3;
+  }
+</script>

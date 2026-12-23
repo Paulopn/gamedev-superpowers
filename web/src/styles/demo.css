@@ -239,10 +239,27 @@ body.noscroll {
   .demo[data-slug="shadow-maps"] .dp:has(select) { order: -1; }
 }
 
+/* The still picture of the demo covers the stage until the demo has drawn a whole one. */
+.demo[style]:not([data-ready]) .demo-stage::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--poster) center / contain no-repeat var(--color-stage);
+}
+
 .demo:empty {
   min-height: var(--results-height);
   background: var(--color-skeleton);
   animation: skeleton-pulse var(--duration-skeleton) ease-in-out infinite;
+}
+
+/* On a page that knows the still picture, it stands there from the start. */
+.demo[style]:empty {
+  aspect-ratio: 16 / 10;
+  min-height: 0;
+  border-radius: var(--radius-control);
+  background: var(--poster) center / contain no-repeat, var(--color-skeleton);
+  animation: none;
 }
 
 /* The stage: the canvas plus what floats over it (your-turn hint, play button). */
@@ -419,11 +436,13 @@ body.noscroll {
   color: var(--color-on-action);
   font-weight: var(--weight-medium);
   white-space: nowrap;
-  transition: border-color var(--duration-fast), background-color var(--duration-fast), color var(--duration-fast);
+  transition: transform var(--duration-fast) var(--ease-out), border-color var(--duration-fast), background-color var(--duration-fast), box-shadow var(--duration-fast), color var(--duration-fast);
 }
 
-.demo-bar [data-a='mode']:hover {
+.demo-bar [data-a='mode']:not([aria-pressed='true']):hover {
   background: var(--color-action-hover);
+  box-shadow: var(--lens-shadow-hover);
+  transform: var(--hover-lift);
 }
 
 .demo-bar [data-a='mode'][aria-pressed='true'] {
@@ -839,4 +858,9 @@ body.noscroll {
   .demo-more {
     margin-left: auto;
   }
+}
+
+/* The page already says what to do, above or beside the demo. */
+.demo[data-told] :is(.demo-hint, .demo-help:not(:has(.demo-note))) {
+  display: none;
 }

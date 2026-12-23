@@ -1,0 +1,16 @@
+---
+// The two ways through a lesson: its steps, or its text as one page of the handbook.
+import { handbookPageUrl, lessonPageUrl } from '../lib/site';
+
+interface Props {
+  slug: string;
+  mode: 'steps' | 'read';
+}
+
+const { slug, mode } = Astro.props;
+---
+
+<nav class="view-switch lesson-modes" aria-label="How to go through this lesson">
+  <a href={lessonPageUrl(slug)} aria-current={mode === 'steps' ? 'page' : undefined} data-mode-link={mode === 'steps' ? undefined : ''}>Step by step</a>
+  <a href={handbookPageUrl(slug)} aria-current={mode === 'read' ? 'page' : undefined} data-mode-link={mode === 'read' ? undefined : ''}>Read only</a>
+</nav>

@@ -210,6 +210,7 @@
     modelNote: 'A made-up store and a small made-up game, with five checks out of the many a real store has. The game really runs, and the letters are measured in the picture it draws at 1280 by 800. The 9 pixels come from the public rules for Steam Deck. Every store has its own list and changes it, so read the current one, and passing your own list is no promise of approval.',
     play: { controls: 'pull the plug, then try the rest', tap: 'Tap' },
     hint: 'Tap the cards, or the things on the desk: the cable, the console, the handheld, the keyboard and the television. When something fails, tap the card again to fix it, and once more to see that it holds. You can send the game to the store at any time. It looks for the same five things.',
+    watch: 'The game runs fine on this desk, so it goes to the store, and the store sends it back: the controller dropped out and the game played on. Then the robot pulls the plug itself, and the game waits. Finding that at home would have been cheaper.',
     params: [],
     init() { return clean({ t: 0, dt: 0, near: 0, want: 0, tv: 1, out: 0, rest: 0, type: 0, cover: 0, push: 0, press: 0, sparks: 0, shake: 0, px: 0, hands: 'pad', asleep: false, loud: 0, mine: false, hover: null, down: null, hand: null, step: 0, wait: 0 }); },
     update(S, dt, P, I) {

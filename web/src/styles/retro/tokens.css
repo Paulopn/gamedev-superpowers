@@ -5,6 +5,7 @@
   --cream: light-dark(#191a1b, #f6f4ec);
   --rule: light-dark(#d3d1ca, #303235);
   --signal: light-dark(#c42b22, #ff5a4e);
+  --color-skeleton: light-dark(#e2dfd7, #2b2f32);
   --color-surface-raised: light-dark(#eae8e3, #25282a);
   --color-text-muted: light-dark(#565654, #b6b9ba);
   --color-line-strong: light-dark(#c2bfb7, #424649);
@@ -111,6 +112,10 @@
   --lens: radial-gradient(ellipse 100% 64% at 48% 0, #ffffff38, transparent 90%), linear-gradient(170deg, #f0463a, #c92a21 85%);
   --lens-ink: #fff;
   --lens-shadow: inset 0 1px 1px #fff9, inset 0 -2px 4px #6e0f0a4d, 0 6px 26px #ff3b2e2e;
+  /* Under the pointer: the red lens glows, glass clears, and both lift a little. */
+  --lens-shadow-hover: inset 0 1px 1px #fff9, inset 0 -2px 4px #6e0f0a4d, 0 10px 34px #ff3b2e80;
+  --glass-hover: linear-gradient(155deg, light-dark(#fff, #ffffff2b), transparent 70%), light-dark(#e6e3dc, #34383b);
+  --hover-lift: translateY(-2px);
   --inset: inset 0 2px 5px #0003,0 1px 0 #fff1;
   --studio-width: 104rem;
   --mast: 4.25rem;

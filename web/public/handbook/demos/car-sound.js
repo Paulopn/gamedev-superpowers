@@ -73,6 +73,7 @@
 
   define('engine-sound', {
     h: 420, fidelity: 'model', play: { controls: 'hold Space or press on the car to rev', tap: 'Space' },
+    hint: 'Switch the sound on and rev the car. One loop has to be stretched over the whole range of the engine. Loops that fade are each stretched only a little. Change the number of cylinders and watch how many bangs a second the engine makes.',
     params: [
       { k: 'sound', label: 'Sound', type: 'bool', v: false },
       { k: 'way', label: 'Played as', type: 'select', options: ['One loop', 'Loops that fade', 'Grains'], v: 'Loops that fade' },

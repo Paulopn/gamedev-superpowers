@@ -1,0 +1,436 @@
+/* The handbook: the chapter on the left, the text in the middle, its sections on the right. */
+@import './side-nav.css';
+
+/* Sidebar: the open chapter as a numbered list, then the parts of the handbook */
+.handbook-nav .nav-top {
+  display: flex;
+  align-items: center;
+}
+
+.handbook-nav .nav-search {
+  flex: 1;
+}
+
+.handbook-nav .nav-chapter h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-2) var(--space-3);
+  color: var(--color-text);
+  font-family: var(--font-serif);
+  font-size: var(--text-feature);
+  font-weight: var(--weight-strong);
+  line-height: var(--leading-tight);
+}
+
+.nav-chapter h2 svg {
+  flex: none;
+  width: var(--space-5);
+  height: var(--space-5);
+  color: var(--signal);
+}
+
+.nav-chapter ol {
+  counter-reset: lesson;
+}
+
+.nav-chapter li {
+  counter-increment: lesson;
+}
+
+.nav-list .nav-chapter li a {
+  display: grid;
+  grid-template-columns: var(--space-5) minmax(0, 1fr);
+  gap: var(--space-3);
+  padding: var(--space-2);
+}
+
+.nav-list .nav-chapter li a::before {
+  content: counter(lesson);
+  color: var(--color-text-muted);
+  font-weight: var(--weight-regular);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+/* A lesson that was read trades its number for a check. */
+.nav-list .nav-chapter li[data-done] a::before {
+  content: '✓';
+  color: var(--color-positive);
+}
+
+.nav-list .nav-chapter li[data-done] a::after {
+  content: none;
+}
+
+.nav-parts {
+  margin-top: var(--space-5);
+  padding-top: var(--space-4);
+  border-top: var(--size-hairline) solid var(--color-line);
+}
+
+.nav-list .nav-parts h2 {
+  padding: 0 var(--space-2) var(--space-2);
+}
+
+.nav-parts h2 a {
+  text-decoration: none;
+}
+
+.nav-parts h2 a:hover {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.nav-list .nav-parts summary {
+  grid-template-columns: minmax(0, 1fr) auto;
+  font-weight: var(--weight-medium);
+}
+
+.nav-parts summary::after {
+  content: '+';
+  color: var(--color-text-muted);
+  font-family: var(--font-mono);
+}
+
+.nav-parts [open] > summary::after {
+  content: '−';
+}
+
+.nav-parts [open] {
+  padding-bottom: var(--space-3);
+}
+
+.nav-parts .nav-row {
+  color: var(--color-text-muted);
+}
+
+.nav-parts .nav-row:is(:hover, [data-here]) {
+  color: var(--color-text);
+}
+
+.nav-parts .nav-row[data-here] svg {
+  color: var(--signal);
+}
+
+/* Sections of the page */
+.handbook-toc {
+  align-content: start;
+  gap: var(--space-6);
+}
+
+.handbook-toc nav {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.handbook-toc li a {
+  display: block;
+  padding: var(--space-2) var(--space-3);
+  margin-inline: calc(-1 * var(--space-3));
+  border-radius: var(--radius-control);
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  line-height: var(--leading-tight);
+  text-decoration: none;
+  transition: background-color var(--duration-fast), color var(--duration-fast);
+}
+
+.handbook-toc a:is(:hover, [aria-current]) {
+  background: var(--color-surface-raised);
+  color: var(--color-text);
+}
+
+.toc-next {
+  display: grid;
+  gap: var(--space-1);
+  padding-top: var(--space-4);
+  border-top: var(--size-hairline) solid var(--color-line);
+  text-decoration: none;
+}
+
+.toc-next small {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+}
+
+.toc-next strong {
+  font-family: var(--font-serif);
+  font-size: var(--text-lead);
+  line-height: var(--leading-tight);
+}
+
+.toc-next:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+/* Page: the opening spans it, figures fill the column, and text keeps to a width that is easy to read. */
+.handbook-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-7);
+  min-width: 0;
+  padding-block: var(--space-4) var(--space-8);
+}
+
+.page-opening {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr;
+  gap: var(--space-2);
+  min-height: var(--size-page-opening);
+  padding: var(--space-5) var(--space-6);
+  overflow: hidden;
+  border-radius: var(--radius-panel);
+  background: var(--color-stage);
+  color: var(--color-on-banner);
+  color-scheme: dark;
+  isolation: isolate;
+}
+
+.page-opening canvas {
+  position: absolute;
+  inset: 0;
+  z-index: var(--layer-behind);
+  width: 100%;
+  height: 100%;
+}
+
+.page-opening::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: var(--layer-behind);
+  background: var(--page-scrim);
+}
+
+.page-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-self: start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: var(--text-small);
+}
+
+.page-opening .view-switch {
+  border-color: var(--color-banner-pill-line);
+  background: var(--color-banner-pill-bg);
+}
+
+.page-opening .view-switch a:not([aria-current]) {
+  color: var(--color-on-banner);
+}
+
+.page-opening h1 {
+  max-width: 22ch;
+  font-size: var(--text-display);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+  text-wrap: balance;
+}
+
+.page-tagline {
+  max-width: var(--size-prose);
+  color: var(--color-on-banner-muted);
+  font-family: var(--font-serif);
+  font-size: var(--text-feature);
+  line-height: var(--leading-snug);
+}
+
+.page-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+  color: var(--color-on-banner-muted);
+  font-size: var(--text-small);
+}
+
+.handbook-page [data-section] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  scroll-margin-top: calc(var(--mast) + var(--space-6));
+}
+
+.handbook-page .prose {
+  max-width: none;
+}
+
+.handbook-page .prose > :is(p, ul, ol, dl, blockquote, h2, h3, h4) {
+  max-width: var(--size-page-text);
+  text-wrap: pretty;
+}
+
+.handbook-page #idea .prose > p:first-child {
+  font-size: var(--text-lead-prose);
+}
+
+.handbook-page .section-title {
+  font-size: var(--text-h2);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-heading);
+}
+
+/* What to look for stands above the demo, so the fold below it only keeps the note on how real it is. */
+.demo-lead {
+  max-width: var(--size-page-text);
+  margin-top: calc(-1 * var(--space-2));
+  font-size: var(--text-prose);
+  line-height: var(--leading-prose);
+  text-wrap: pretty;
+}
+
+.demo[data-watch] :is(.demo-fidelity, .demo-more) {
+  display: none;
+}
+
+.demo[data-watch] [data-a='mode']:not([aria-pressed='true']) {
+  border-color: var(--color-line-strong);
+  background: none;
+  box-shadow: none;
+  color: var(--color-text);
+}
+
+.demo[data-watch] [data-a='mode']:not([aria-pressed='true']):hover {
+  border-color: var(--color-control-line);
+  background: var(--color-surface-raised);
+  box-shadow: none;
+}
+
+.handbook-page .variant h3 {
+  font-size: var(--text-feature);
+}
+
+.handbook-page > footer {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.page-practise {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-5);
+  color: var(--color-text-muted);
+}
+
+.page-turn {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: var(--space-4);
+}
+
+.page-turn a {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-5);
+  border: var(--size-hairline) solid var(--glass-edge);
+  border-radius: var(--radius-panel);
+  background: var(--glass);
+  box-shadow: var(--glass-depth);
+  text-decoration: none;
+  transition: transform var(--duration-fast) var(--ease-out), border-color var(--duration-fast), background-color var(--duration-fast);
+}
+
+.page-turn a:hover {
+  border-color: var(--color-control-line);
+  background: var(--glass-hover);
+  transform: var(--hover-lift);
+}
+
+.page-turn [data-next] {
+  grid-column: 2;
+}
+
+.page-turn span {
+  color: var(--color-text-muted);
+}
+
+.page-turn small {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+}
+
+.page-turn strong {
+  font-family: var(--font-serif);
+  font-size: var(--text-feature);
+  line-height: var(--leading-tight);
+}
+
+@media (width < 64rem) {
+  .side-layout .handbook-toc {
+    inset: 0 0 0 auto;
+  }
+
+  .handbook-toc:popover-open {
+    display: grid;
+  }
+}
+
+@media (width < 44rem) {
+  .page-opening {
+    padding: var(--space-4) var(--space-5) var(--space-5);
+  }
+
+  .page-opening::after {
+    background: var(--page-scrim-narrow);
+  }
+
+  .page-turn {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .page-turn [data-next] {
+    grid-row: 1;
+    grid-column: 1;
+  }
+}
+
+@media (width >= 64rem) {
+  .side-layout .handbook-toc {
+    display: none;
+  }
+
+  .handbook-page {
+    padding-top: var(--space-5);
+  }
+}
+
+@media (width >= 80rem) {
+  .side-layout:has(> .handbook-toc) {
+    grid-template-columns: var(--size-side-nav) minmax(0, 1fr) var(--size-handbook-toc);
+  }
+
+  /* The opening runs above the sections list too, so that list starts below it. */
+  .page-opening {
+    width: calc(100% + var(--space-7) + var(--size-handbook-toc));
+  }
+
+  .handbook-page > :not(.page-opening) {
+    width: min(100%, var(--size-handbook-page));
+  }
+
+  .side-layout .handbook-toc {
+    position: sticky;
+    inset: var(--mast) auto auto;
+    display: grid;
+    width: auto;
+    max-height: calc(100svh - var(--mast));
+    margin: calc(var(--space-5) + var(--size-page-opening)) 0 0;
+    padding: var(--space-7) var(--space-3) var(--space-5);
+    overflow-y: auto;
+    border: 0;
+    background: none;
+    color: var(--color-text);
+    scrollbar-width: none;
+  }
+}

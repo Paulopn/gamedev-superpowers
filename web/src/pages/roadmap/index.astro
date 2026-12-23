@@ -734,6 +734,13 @@ const curriculumSpine = [
     color: var(--color-on-action);
     font-weight: var(--weight-strong);
     text-decoration: none;
+    transition: transform var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast);
+  }
+
+  .cta-link:hover {
+    background: var(--color-action-hover);
+    box-shadow: var(--lens-shadow-hover);
+    transform: var(--hover-lift);
   }
 
   @media (max-width: 56rem) {

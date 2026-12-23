@@ -1,44 +1,194 @@
 ---
-import StudioObject from './StudioObject.astro';
+// The four ways in, for somebody who does not know the site yet.
+import { Image } from 'astro:assets';
+import bug from '../assets/studio-bug.png';
+import shell from '../assets/cartridge-shell.webp';
 import { totals } from '../lib/handbook';
-import { peopleProfiles } from '../lib/people';
-import { READY_PATHS } from '../lib/paths';
 import { url } from '../lib/site';
+import DemoPreview from './DemoPreview.astro';
+import DemoMonitor from './DemoMonitor.astro';
+import StudioObject from './StudioObject.astro';
+
+const READ = 'mode-7';
+const BUILD = 'raycast-rendering';
 ---
 
-<section class="container section entry-doors" aria-label="Explore the library">
-  <div class="door">
-    <StudioObject art="learn" />
-    <p class="kicker">Lessons</p>
-    <h2>Pick a <em>path.</em></h2>
-    <p>Follow one of {READY_PATHS.length} paths or make your own from {totals.lessons} lessons.</p>
-    <a class="link-primary" href={url('learn/')}>Choose a path →</a>
-    <a class="link-quiet" href={url('lessons/')}>All lessons</a>
-  </div>
-  <div class="door">
-    <StudioObject art="sources" />
-    <p class="kicker">Research</p>
-    <h2>Trace an <em>idea.</em></h2>
-    <p>Find talks, books and papers from {peopleProfiles.length} people who make games.</p>
-    <a class="link-primary" href={url('sources/')}>Browse sources →</a>
-    <a class="link-quiet" href={url('people/')}>People</a>
-  </div>
+<section class="container section" aria-labelledby="ways">
+  <h2 id="ways">What are you <em>here for?</em></h2>
+  <ul>
+    <li>
+      <div class="art" inert><StudioObject art="learn" /></div>
+      <h3><a href={url('learn/')}>Learn step by step</a></h3>
+      <p>Pick a path. Play with an idea, then answer a question about it.</p>
+    </li>
+    <li>
+      <div class="art" inert><DemoMonitor width={480}><DemoPreview slug={READ} /></DemoMonitor></div>
+      <h3><a href={url('handbook/')}>Just read</a></h3>
+      <p>The handbook has all {totals.lessons} lessons as articles, with the demos running in them.</p>
+    </li>
+    <li>
+      <div class="art" inert>
+        <span class="blank-cartridge" style={`--shell: url(${shell.src})`}>
+          <Image src={shell} alt="" loading="lazy" />
+          <DemoPreview slug={BUILD} />
+        </span>
+      </div>
+      <h3><a href={url('build/')}>Build something</a></h3>
+      <p>Make a raycaster, a physics engine or netcode from an empty file.</p>
+    </li>
+    <li>
+      <div class="art" inert><Image src={bug} alt="" loading="lazy" width={480} quality={86} /></div>
+      <h3><a href={url('symptoms/')}>Fix a bug</a></h3>
+      <p>Say what looks wrong in your game and get the cause.</p>
+    </li>
+  </ul>
 </section>
 
 <style>
-  .entry-doors { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--space-5); }
-  .door {
+  section {
+    display: grid;
+    gap: var(--space-6);
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
+
+  li {
     position: relative;
-    padding: var(--space-6);
-    background: var(--desk), var(--glass);
+    display: grid;
+    align-content: start;
+    gap: var(--space-2);
+    padding: var(--space-5);
     border: var(--size-hairline) solid var(--glass-edge);
     border-radius: var(--radius-panel);
+    background: var(--glass);
     box-shadow: var(--glass-depth);
+    transition: transform var(--duration-fast) var(--ease-out), border-color var(--duration-fast), background-color var(--duration-fast);
   }
-  .door :global(.studio-object) { position: absolute; width: 39%; height: auto; right: 0; top: 14%;  }
-  .door h2 { font-size: var(--card-title); margin-block: var(--space-3); }
-  .door p:not(.kicker) { max-width: 62%; color: var(--color-text-muted); }
-  .door a { display: inline-block; margin: var(--space-5) var(--space-4) 0 0; }
-  @media (width < 63rem) { .entry-doors { grid-template-columns: 100%; } .door :global(.studio-object) { max-width: var(--size-card-min); top: 5%; } }
-  @media (width < 34rem) { .door { padding: var(--space-4); } .door :global(.studio-object) { top: 36%; } }
+
+  li:hover {
+    border-color: var(--color-control-line);
+    background: var(--glass-hover);
+    transform: var(--hover-lift);
+  }
+
+  .art {
+    display: grid;
+    place-items: center;
+    height: var(--size-door-art);
+    margin-bottom: var(--space-3);
+  }
+
+  .art > :global(*) {
+    width: 100%;
+    max-width: var(--size-door-object);
+  }
+
+  .art > :global(img) {
+    height: auto;
+  }
+
+  .blank-cartridge {
+    position: relative;
+    isolation: isolate;
+    max-width: calc(var(--size-door-art) * 0.7);
+  }
+
+  .blank-cartridge > :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .blank-cartridge::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--lens);
+    mix-blend-mode: multiply;
+    mask: var(--shell) center / 100% 100%;
+  }
+
+  .blank-cartridge :global(.demo-preview) {
+    z-index: var(--layer-content);
+    position: absolute;
+    inset: 11.9% 13.3% 13.7%;
+    width: 73.4%;
+    height: 74.4%;
+    border-radius: var(--radius-mark);
+    aspect-ratio: auto;
+  }
+
+  .blank-cartridge :global(.demo-preview > *) {
+    object-fit: cover;
+    object-position: left;
+  }
+
+  .art :global(.tube .demo-preview) {
+    height: 100%;
+  }
+
+  h3 {
+    font-family: var(--font-serif);
+    font-size: var(--text-title);
+    font-weight: var(--weight-strong);
+    line-height: var(--leading-tight);
+  }
+
+  h3 a {
+    text-decoration: none;
+  }
+
+  h3 a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+  }
+
+  li p {
+    color: var(--color-text-muted);
+    font-size: var(--text-small);
+  }
+
+  @media (width < 63rem) {
+    ul {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (width < 40rem) {
+    ul {
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-3);
+    }
+
+    li {
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      grid-template-rows: 1fr auto auto 1fr;
+      column-gap: var(--space-4);
+      padding: var(--space-4);
+    }
+
+    .art {
+      grid-row: 1 / -1;
+      height: var(--size-door-art-small);
+      margin: 0;
+    }
+
+    h3 {
+      grid-area: 2 / 2;
+    }
+
+    li p {
+      grid-area: 3 / 2;
+    }
+
+    .blank-cartridge {
+      max-width: calc(var(--size-door-art-small) * 0.7);
+    }
+  }
 </style>

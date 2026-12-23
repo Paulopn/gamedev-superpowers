@@ -203,6 +203,7 @@
     modelNote: `The level and both versions of its design are made up for this demo. The document has ${WORDS} words and the page holds the same answers. Your times are real, but three questions each are not a study, and you learn the level as you go. When the demo plays itself, its reader skims about 22 words a second, and looks at three notes on the page before it answers. Those numbers are made up.`,
     play: { controls: 'tap the answer', tap: 'Tap' },
     hint: 'A teammate asks a question about a level. Tap the sentence that answers it. Then the words fold up into one page, and you answer the next question from the drawing: tap the note, or the thing beside it. Two of the six questions have no answer, because nobody decided it. Then tap "It is not in here". Compare how sure you feel in the document and on the page. At the end you see your average time for each.',
+    watch: 'The same level, written down twice. In the document, somebody has to search 239 words to find out what the cat wants. On one page the answer sits beside the cat. Compare the times at the bottom. Two of the six questions have no answer at all, and the page is where you notice.',
     params: [],
     init() { const S = { t: 0, fold: 0, heroAt: 0, shown: 0, mine: false, tags: [], set: 0, wait: 0 }; start(S, 0); return S; },
     update(S, dt, P, I) {

@@ -129,6 +129,7 @@ main:focus {
   max-width: var(--size-prose);
   color: var(--color-text-muted);
   font-size: var(--text-lead);
+  text-wrap: pretty;
 }
 
 .section-head {

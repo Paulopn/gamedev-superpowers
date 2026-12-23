@@ -62,7 +62,7 @@
   font-weight: var(--weight-strong);
   text-decoration: none;
   white-space: nowrap;
-  transition: border-color var(--duration-fast), background-color var(--duration-fast);
+  transition: transform var(--duration-fast) var(--ease-out), border-color var(--duration-fast), background-color var(--duration-fast), box-shadow var(--duration-fast);
 }
 
 .cta-primary {
@@ -73,6 +73,8 @@
 
 .cta-primary:hover {
   background: var(--color-action-hover);
+  box-shadow: var(--lens-shadow-hover);
+  transform: var(--hover-lift);
 }
 
 .cta-secondary {
@@ -83,6 +85,8 @@
 
 .cta-secondary:hover {
   border-color: var(--color-control-line);
+  background: var(--glass-hover);
+  transform: var(--hover-lift);
 }
 
 /* Continue */
@@ -352,6 +356,12 @@
   color: var(--color-text);
   font: inherit;
   font-size: var(--text-small);
+  transition: border-color var(--duration-fast);
+}
+
+.list-tools :is(input, select):hover,
+.field-label :is(input, select):hover {
+  border-color: var(--color-control-line);
 }
 
 .list-area {

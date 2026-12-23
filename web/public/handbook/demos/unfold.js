@@ -184,6 +184,7 @@
     modelNote: 'This is a small copy made for the demo, not the Godot editor. The kinds of nodes are real and the tree is shortened: the real editor has far more nodes, and a container in Godot moves its children back into place the next time it arranges them. The code shows the idea of each script; how strongly it moves is set by the demo.',
     play: { controls: 'tap any part', tap: 'Space' },
     hint: 'Move the yellow slider to pull the editor apart. Choose a script and tap any part, in the editor or in the game, to let it run there. Tap again to stop it. Drag a part onto another part to hang it there: put the moon on the top bar, then spin the bar. Drag the empty background to look around.',
+    watch: 'The editor is pulled apart into its pieces. The same small script runs on a button of the editor and on the moon in the game, because both are nodes in one tree. When the moon is hung on the top bar, it moves with the bar.',
     params: [],
     init() { return { ...blank(), t: 0, jump: 0, spread: 0, want: 0, yaw: 0, pitch: 0, script: 0, mine: false, stop: 0, clock: 0, did: false, last: [W * 0.6, VIEW], hand: null }; },
     update(S, dt, P, I) {

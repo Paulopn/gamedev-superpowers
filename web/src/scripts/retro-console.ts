@@ -398,9 +398,14 @@ export function mountConsole(root: HTMLElement) {
     steer(0);
     release();
   });
-  // Opening the graphics card can hold up a cold browser, so the page appears first and the PC switches on.
-  turnOn();
-  const boot = () => setTimeout(() => request || load(0), Math.max(0, asked + GREETING_MS - performance.now()));
+  // The PC switches on once its picture is there: before that, a screen would hang in the air.
+  const picture = find<HTMLImageElement>('.machine img');
+  const greeted = picture.decode().catch(() => {}).then(turnOn);
+  // Opening the graphics card can hold up a cold browser, so the page appears first and the game loads after it.
+  const boot = async () => {
+    await greeted;
+    setTimeout(() => request || load(0), Math.max(0, asked + GREETING_MS - performance.now()));
+  };
   if (document.readyState === 'complete') boot();
   else window.addEventListener('load', boot, { once: true });
 
@@ -423,7 +428,6 @@ export function mountConsole(root: HTMLElement) {
     if (zoom) return;
     const glass = screen.getBoundingClientRect();
     const pc = machine.getBoundingClientRect();
-    const image = find<HTMLImageElement>('.machine img');
     const cx = glass.left + glass.width / 2;
     const cy = glass.top + glass.height / 2;
     const scale = Math.max(innerWidth / glass.width, innerHeight / glass.height) * 1.2;
@@ -462,7 +466,7 @@ export function mountConsole(root: HTMLElement) {
       ctx.globalAlpha = Math.min(1, progress * 6);
       ctx.fillRect(0, 0, overlay.width, overlay.height);
       ctx.globalAlpha = Math.min(1, (1 - t) / .16);
-      if (image.naturalWidth) ctx.drawImage(image, x, y, pc.width * k, pc.height * k);
+      if (picture.naturalWidth) ctx.drawImage(picture, x, y, pc.width * k, pc.height * k);
       ctx.drawImage(display, x, y, pc.width * k, pc.height * k);
       if (t >= 1) enter();
       else frame = requestAnimationFrame(draw);

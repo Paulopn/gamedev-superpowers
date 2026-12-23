@@ -350,6 +350,8 @@ export function mountLessonMap(map: HTMLElement, chapters: HTMLElement[]) {
       const media = element('span', 'map-card-media');
       const demo = element('canvas', '');
       Object.assign(demo.dataset, { demo: stop.slug, scripts: row.dataset.scripts, rate: '30' });
+      demo.style.background = `center / contain no-repeat url(${row.dataset.poster})`;
+      demo.dataset.still = '';
       media.append(demo);
       card.prepend(media);
       mountLessonDemo(demo);

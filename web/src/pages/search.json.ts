@@ -1,0 +1,71 @@
+import { builds } from '../lib/builds';
+import { KIND_LABEL, releaseYear } from '../lib/consoles';
+import { cases, caseSlug, chapterTitle, consoles, courseOrder } from '../lib/handbook';
+import { stripMarks } from '../lib/markdown';
+import { peopleProfiles } from '../lib/people';
+import { buildPageUrl, casePageUrl, consolePageUrl, lessonPageUrl, personPageUrl, url } from '../lib/site';
+
+export interface SearchEntry {
+  kind: 'page' | 'lesson' | 'build' | 'case' | 'person' | 'console';
+  name: string;
+  note: string;
+  url: string;
+  /** More words to find it by, in lowercase. */
+  words: string;
+}
+
+const page = (name: string, note: string, path: string, words: string): SearchEntry => ({ kind: 'page', name, note, url: url(path), words });
+
+const entries: SearchEntry[] = [
+  page('Handbook', 'Every lesson, just to read', 'handbook/', 'read articles contents book'),
+  page('Learning paths', 'Step by step, in an order that builds up', 'learn/', 'lessons course start'),
+  page('All lessons', 'Every chapter as a map or a list', 'lessons/', 'chapters course map list'),
+  page('Demos', 'Everything you can play with', 'demos/', 'play interactive simulations'),
+  page('Build', 'Projects to make from scratch', 'build/', 'projects make tutorial'),
+  page('Fix a bug', 'Say what looks wrong, get the cause', 'symptoms/', 'symptoms problems wrong'),
+  page('Library', 'Games, people, consoles and sources', 'library/', ''),
+  page('Case studies', 'How shipped games were made', 'case-studies/', 'games talks gdc postmortems'),
+  page('People', 'Designers, engineers and artists', 'people/', 'makers authors'),
+  page('Consoles', 'The machines games ran on', 'consoles/', 'hardware specs'),
+  page('Sources', 'Papers, talks and books', 'sources/', 'references books articles'),
+  page('GameDev Daily', 'A new bug to beat every day', 'daily/', 'game quiz'),
+  page('Agent plugin', 'The lessons in your coding agent', '#install', 'claude code codex cursor skill install'),
+  page('Roadmap', 'What comes next', 'roadmap/', ''),
+  ...courseOrder.map((lesson): SearchEntry => ({
+    kind: 'lesson',
+    name: lesson.name,
+    note: chapterTitle(lesson.category_id),
+    url: lessonPageUrl(lesson.slug),
+    words: [stripMarks(lesson.tagline), chapterTitle(lesson.category_id), ...(lesson.terms ?? [])].join(' ').toLowerCase(),
+  })),
+  ...builds.map((build): SearchEntry => ({
+    kind: 'build',
+    name: build.name,
+    note: build.level,
+    url: buildPageUrl(build.slug),
+    words: build.level.toLowerCase(),
+  })),
+  ...cases.map((study): SearchEntry => ({
+    kind: 'case',
+    name: study.game,
+    note: study.title,
+    url: casePageUrl(caseSlug(study)),
+    words: [study.title, study.by, study.studio, study.year].filter(Boolean).join(' ').toLowerCase(),
+  })),
+  ...peopleProfiles.map((person): SearchEntry => ({
+    kind: 'person',
+    name: person.name,
+    note: person.knownFor,
+    url: personPageUrl(person.slug),
+    words: [person.role, person.knownFor].join(' ').toLowerCase(),
+  })),
+  ...consoles.map((item): SearchEntry => ({
+    kind: 'console',
+    name: item.name,
+    note: `${KIND_LABEL[item.kind]}, ${releaseYear(item)}`,
+    url: consolePageUrl(item.slug),
+    words: [item.maker, item.alsoCalled].filter(Boolean).join(' ').toLowerCase(),
+  })),
+];
+
+export const GET = () => Response.json(entries);

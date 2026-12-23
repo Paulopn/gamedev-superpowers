@@ -278,6 +278,7 @@
     modelNote: 'Nine jobs with one gnome each are a simplification. Titles differ between studios, one person often holds several of them, and most features need more people than this. The knight walks a fixed route, and each missing part changes what happens on it.',
     play: { controls: 'tap a gnome', tap: 'Tap' },
     hint: 'Tap a gnome to wake it. It runs to the door and does its part. Tap it again to send it back to sleep, and its part disappears. The knight uses the door after every change and says what is missing. Try the finished door with only one gnome asleep, and see how far a door with eight of its nine jobs is from done. Tap the picture to send the knight again. Keys: 1 to 9 for the gnomes, Space for the knight. The door makes sound once the sound designer is awake.',
+    watch: 'The knight needs one door. At first only the programmer is awake, and the door opens in the middle of nowhere. Each gnome that wakes up adds one job, such as the wall around it or a test. Watch what the door still gets wrong after each one.',
     params: [],
     init() { const S = { t: 0, dt: 0, has: {}, gnomes: JOBS.map((_, k) => ({ t: -1, up: k ? 0 : 1 })), door: { open: 0, want: 0, v: 0 }, puffs: [], rings: [], word: -1, moved: 0, shake: 0, mine: false, over: -1, idle: 0 }; reset(S); S.puffs.length = 0; return S; },
     update(S, dt, P, I) {

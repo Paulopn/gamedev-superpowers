@@ -1,13 +1,14 @@
 ---
 import CartridgeFan from './CartridgeFan.astro';
 import ConsoleStack from './ConsoleStack.astro';
+import LibraryTabs from './LibraryTabs.astro';
 import StudioObject from './StudioObject.astro';
-interface Props { art: 'learn' | 'cases' | 'people' | 'consoles' | 'sources'; label: string }
-const {art, label} = Astro.props;
+interface Props { art: 'cases' | 'people' | 'consoles'; tabs?: boolean }
+const { art, tabs = true } = Astro.props;
 ---
 <header class="cover" data-art={art}>
   <div>
-    <p class="issue">{label}</p>
+    {tabs && <LibraryTabs />}
     <slot />
   </div>
   {art === 'cases' ? <CartridgeFan /> : art === 'consoles' ? <ConsoleStack /> : <StudioObject art={art} eager />}
@@ -16,30 +17,14 @@ const {art, label} = Astro.props;
 <style>
   .cover {
     display: grid;
-    grid-template-columns: minmax(0,1fr) min(32%,var(--cover-art));
+    grid-template-columns: minmax(0,1fr) min(24%,var(--cover-art));
     align-items: center;
     gap: var(--space-5);
-    padding: var(--space-4) 0 var(--space-6);
+    padding-bottom: var(--space-5);
     background: var(--etched) bottom / 100% var(--size-hairline) no-repeat, var(--desk);
   }
   .cover > div:first-child { display: grid; gap: var(--space-3); min-width: 0; }
-  .issue {
-    display: flex;
-    align-items: center;
-    gap: var(--space-3);
-    font: var(--weight-strong) var(--text-small) var(--font-code);
-    color: var(--signal);
-    text-transform: uppercase;
-    letter-spacing: var(--spaced);
-  }
-  .issue::before {
-    content: '';
-    width: var(--space-2);
-    height: var(--space-2);
-    border-radius: var(--radius-full);
-    background: var(--phosphor);
-    box-shadow: var(--lamp);
-  }
+  .cover :global(.segments) { margin-bottom: var(--space-4); }
   header.cover :global(h1) {
     font-size: var(--cover-title);
     font-weight: var(--weight-strong);
@@ -54,14 +39,12 @@ const {art, label} = Astro.props;
     color: var(--color-text-muted);
     max-width: var(--size-measure);
   }
-  [data-art="sources"] { margin-bottom: var(--space-5); }
   @media (width < 46rem) {
-    .cover { grid-template-columns: 100%; position: relative; padding-top: var(--space-3); }
+    .cover { grid-template-columns: 100%; }
     /* No haze on narrow screens: it would sit behind the headline as a grey column. */
     .cover { background: var(--etched) bottom / 100% var(--size-hairline) no-repeat; }
     .cover > div:first-child { gap: var(--space-4); }
-    .issue { min-height: min(20vw, var(--space-section)); font-size: var(--text-tiny); max-width: 66%; }
-    .cover > :global(:last-child) { position: absolute; width: min(34%,var(--mobile-art)); right: 0; top: 0; }
-    .cover[data-art="consoles"] > :global(:last-child) { width: min(27%,var(--mobile-art)); }
+    /* The shelf right below shows the same objects. */
+    .cover > :global(:last-child) { display: none; }
   }
 </style>

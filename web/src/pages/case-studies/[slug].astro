@@ -4,6 +4,7 @@ import Cartridge from '../../components/Cartridge.astro';
 import CaseShelf from '../../components/CaseShelf.astro';
 import ConsolePhoto from '../../components/ConsolePhoto.astro';
 import LevelBadge from '../../components/LevelBadge.astro';
+import DemoPreview from '../../components/DemoPreview.astro';
 import Base from '../../layouts/Base.astro';
 import {
   caseSlug,
@@ -186,7 +187,7 @@ const bylinePills = [
               <div class="tech-surface">
                 {scripts && (
                   <a class="tech-media" href={lessonPageUrl(lesson.slug)} aria-hidden="true" tabindex="-1">
-                    <canvas data-demo={lesson.slug} data-scripts={scripts} data-rate="12" width="320" height="200" />
+                    <DemoPreview slug={lesson.slug} />
                   </a>
                 )}
                 <div class="tech-body">
@@ -250,13 +251,6 @@ const bylinePills = [
     </nav>
   </article>
 </Base>
-
-<script>
-  import { mountLessonDemo } from '../../scripts/lesson-demo';
-
-  const root = document.querySelector<HTMLElement>('[data-case-detail]')!;
-  root.querySelectorAll<HTMLCanvasElement>('canvas[data-demo]').forEach(mountLessonDemo);
-</script>
 
 <style>
   .page {
@@ -558,13 +552,6 @@ const bylinePills = [
     border-bottom: var(--size-hairline) solid var(--color-line);
     background: var(--color-stage);
     aspect-ratio: 16 / 10;
-  }
-
-  .tech-media canvas {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
   }
 
   .tech-body {

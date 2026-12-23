@@ -232,6 +232,7 @@
     modelNote: `The level really is cut again on every change: the blue lines are the splits of the BSP tree, and the mole asks that same tree where the rock is. The ${WAIT} seconds of the slow way are made up, and so is the cave. The text picture is drawn in the spirit of ZZT and is not taken from it.`,
     play: { controls: 'drag the stones', tap: 'Space' },
     hint: 'The mole runs and jumps by itself, always the same way. Drag the yellow stones until it gets home. With "See it at once" the level is rebuilt while you drag, even under its feet. Then fix the same cave with "Build, then play". Every dot on the two lines is one time you saw the answer.',
+    watch: 'The mole always runs the same way, and somebody moves the stones until it gets home. First the level is rebuilt while a stone moves, and the cave is fixed in seconds. Then every change costs a build of seven seconds. Each dot on the two lines is one time the answer was seen. Compare how far apart they are.',
     params: [],
     init() { const S = { t: 0, random: U.rng(5), cave: FIRST, mode: 0, log: [null, null], version: 0, flash: 0, bits: [], old: [], path: [], mine: false, grab: null, round: 0, text: false, bot: { n: 0, t: 0 } }; begin(S, 0); return S; },
     update(S, dt, P, I) {

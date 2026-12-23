@@ -58,15 +58,9 @@ red=mat('Cherry enamel',(.67,.014,.012),.21,.12)
 iron=mat('Steel',(.17,.15,.14),.2,.86)
 ink=mat('Key legends',(.81,.68,.46))
 led=mat('Power lamp',(1,.35,.036),.23,0,5)
-glass=mat('Phosphor',(.01,.01,.04),.2)
-tex=glass.node_tree.nodes.new('ShaderNodeTexImage')
-tex.image=bpy.data.images.load(str(folder/'cartridge.png'))
-tex.image.pack()
-tex.interpolation='Closest'
-screen_bsdf=glass.node_tree.nodes.get('Principled BSDF')
-glass.node_tree.links.new(tex.outputs['Color'],screen_bsdf.inputs['Emission Color'])
-screen_bsdf.inputs['Emission Strength'].default_value=1.7
-screen_bsdf.inputs['Specular IOR Level'].default_value=.14
+# The screen is off: the page draws the picture on it, and nothing else may show before that.
+glass=mat('Phosphor',(.01,.012,.018),.2)
+glass.node_tree.nodes.get('Principled BSDF').inputs['Specular IOR Level'].default_value=.14
 
 def finish(o,m,b=0):
     o.data.materials.append(m)
@@ -175,16 +169,12 @@ for w,h,r,d,m in [(2.55,1.81,.16,-.586,shell),(2.49,1.75,.14,-.62,shell),
     nxt=loop(w,h,r,d)
     join(prev,nxt,m,'Bezel')
     prev=nxt
-# Curved glass with a planar UV projection
+# Curved glass
 rings=[loop(2.06*i/16,1.38*i/16,.4*i/16,-.367-.105*(1-(i/16)**2)) for i in range(16,0,-1)]
 n=len(rings[0])
-screen=mesh('Live display',sum(rings,[]),[(k+i,k+(i+1)%n,k+n+(i+1)%n,k+n+i) for k in range(0,15*n,n) for i in range(n)]+[tuple(range(15*n,16*n))],glass)
-uv=screen.data.uv_layers.new()
+screen=mesh('Glass',sum(rings,[]),[(k+i,k+(i+1)%n,k+n+(i+1)%n,k+n+i) for k in range(0,15*n,n) for i in range(n)]+[tuple(range(15*n,16*n))],glass)
 for p in screen.data.polygons:
     p.use_smooth=True
-    for i in p.loop_indices:
-        x,y,z=screen.data.vertices[screen.data.loops[i].vertex_index].co
-        uv.data[i].uv=(x/4.12+.5,(z-z0)/2.76+.5)
 box('Chin',(0,-.697,1.46),(5.16,.36,.52),shell,.06,.11)
 box('Pilot bezel',(2.07,-.91,1.46),(.41,.08,.257),black,.035,.11)
 box('Power',(2.07,-.96,1.46),(.30,.07,.18),led,.032,.11)

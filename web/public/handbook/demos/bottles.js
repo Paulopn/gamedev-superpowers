@@ -287,6 +287,7 @@
     modelNote: 'The five percentages are from the text of "What Went Right and What Went Wrong", a 2016 study of 155 postmortems. Which bottle says what is made up, only the totals are real. How many games sink without a postmortem is not known, so you set that number yourself. The pink range is arithmetic: the lower end is when none of the sunk games had the problem, the upper end when all of them did.',
     play: { controls: 'drag across the picture', tap: 'Tap' },
     hint: 'Each bottle is one published postmortem. Drag across the sea until the lit part is your guess, and let go: the bottles that name the problem sail to the left. Pick another card for the next question. Then look under the sea. The sunk games wrote nothing, and dragging their number shows how little the percentages say about the odds of your own project. Keys: left and right set a guess, Space confirms, down and up move through the water.',
+    watch: 'Each bottle is one published postmortem, 155 in all. First comes a guess, then the bottles that name the problem light up. Make your own guess before they do: how many teams say the schedule went wrong?',
     params: [],
     init: () => ({
       t: 0, topic: 0, phase: 'aim', clock: 0, hold: null, truth: 0, guess: TOPICS.map(() => null), dive: 0, down: false, torch: { x: W / 2, y: 280 }, lost: 1, sunk: 1, falls: GRAVES.map((_, i) => (i < BOTTLES ? 1 : 0)), grab: null, mine: false, step: 0, beat: 0, hand: { x: 90, y: 330, down: false }, sorted: null,

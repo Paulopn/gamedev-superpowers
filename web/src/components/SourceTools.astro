@@ -1,0 +1,49 @@
+---
+// Search and formats, above the overview and above each chapter, with the place where results go.
+import SourceRow from './SourceRow.astro';
+import { FORMATS, type FormatId } from '../lib/resources';
+import { sourceIcons } from '../lib/source-icons';
+
+interface Props {
+  counts: Record<FormatId, number>;
+}
+
+const { counts } = Astro.props;
+const pixels = (rows: string[]) => rows.flatMap((row, y) => [...row].flatMap((key, x) => (key === '#' ? `M${x} ${y}h1v1h-1z` : []))).join('');
+---
+
+<svg class="source-symbols" aria-hidden="true">
+  {FORMATS.map(({ id }) => <symbol id={`format-${id}`} viewBox="0 0 9 8"><path d={pixels(sourceIcons[id])} /></symbol>)}
+</svg>
+
+<div class="source-tools" role="search" data-source-tools hidden>
+  <label class="nav-search">
+    <span class="visually-hidden">Search all sources</span>
+    <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12L17 17"/></svg>
+    <input type="search" placeholder="Search all sources: a topic, title, author or year" autocomplete="off" data-find />
+    <kbd aria-hidden="true">/</kbd>
+  </label>
+  <div class="source-formats" role="group" aria-label="Format">
+    <button type="button" data-format-choice="" aria-pressed="true">All</button>
+    {FORMATS.map(({ id, label }) => (
+      <button type="button" data-format-choice={id} aria-pressed="false" disabled={counts[id] === 0}>
+        <svg viewBox="0 0 9 8" shape-rendering="crispEdges" aria-hidden="true"><use href={`#format-${id}`} /></svg>
+        {label} <small data-format-count>{counts[id]}</small>
+      </button>
+    ))}
+  </div>
+</div>
+
+<section class="source-results" data-results hidden aria-label="Results">
+  <header>
+    <h2 role="status" data-results-title></h2>
+    <div class="view-switch" role="group" aria-label="Order">
+      <button type="button" data-order="used" aria-pressed="true">Most used</button>
+      <button type="button" data-order="new" aria-pressed="false">Newest</button>
+    </div>
+  </header>
+  <ul class="source-list" data-results-list></ul>
+  <p class="source-empty" data-results-empty hidden></p>
+  <button type="button" class="btn btn-secondary" data-results-more hidden>Show more</button>
+</section>
+<template data-blank><SourceRow /></template>

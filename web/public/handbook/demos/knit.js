@@ -175,7 +175,7 @@
   function steer(S) { let best = null; for (const b of S.berries.values()) if (b.frame > S.now && (!best || b.frame < best.frame)) best = b; if (!best) return 0; const d = best.x - S.move.x; return Math.abs(d) < 1.1 ? 0 : Math.sign(d); }
 
   define('ecs-netcode', {
-    h: H, params: [], hint: 'Hold the left or right side of the picture to move the fox. Send the ram and watch the rows come off.',
+    h: H, params: [], hint: 'Hold the left or right side of the picture to move the fox. Send the ram and watch the rows come off.', watch: 'Each row of knitting is one 16 ms frame. Pale rows are a guess, made before the server has answered. When the server says no, the wrong rows are ripped off and knitted again. Count the rows that go.',
     modelNote: 'The client and the server both run in this tab with the same code, and no packet is lost. Frames of 16 ms, a client that runs ahead by the round trip plus one frame before it hears back, and replaying from the last confirmed state follow the Overwatch talk. The game is made up and runs at a quarter of its speed. A real replay finishes within one frame.',
     play: { controls: 'hold left or right to catch pom-poms', tap: 'Side' },
     init() { const S = { wall: 0, chance: U.rng(21), ping: 176, whole: true, once: true, hover: null, drag: false, mine: false, step: 0, left: TOUR[0].long, side: 0 }; begin(S); for (let k = 0; k < 34; k++) { tick(S, steer(S)); if (S.rip) finish(S); } S.top = S.now; return S; },

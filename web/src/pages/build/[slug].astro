@@ -1,4 +1,5 @@
 ---
+import DemoPreview from '../../components/DemoPreview.astro';
 import Base from '../../layouts/Base.astro';
 import { buildScaffolds } from '../../lib/build-scaffolds';
 import { buildPreviewSlug, builds, getBuild } from '../../lib/builds';
@@ -68,7 +69,7 @@ const schema = {
           <p class="task">{build.result}</p>
           {previewScripts && previewSlug && (
             <figure>
-              <canvas data-demo={previewSlug} data-scripts={previewScripts} data-rate="24" width="640" height="400" aria-hidden="true" />
+              <DemoPreview slug={previewSlug} />
               <figcaption><a href={lessonPageUrl(previewSlug)}>Explore {getLesson(previewSlug).name} →</a></figcaption>
             </figure>
           )}
@@ -93,7 +94,7 @@ const schema = {
               <p class="task">{step.do}</p>
               {demo && (
                 <figure>
-                  <canvas data-demo={demo} data-scripts={findDemoScripts(demo)} data-rate="24" width="640" height="340" aria-hidden="true" />
+                  <DemoPreview slug={demo} />
                   <figcaption><a href={lessonPageUrl(demo) + '#simulation'}>Try {getLesson(demo).name} →</a></figcaption>
                 </figure>
               )}
@@ -137,13 +138,11 @@ const schema = {
 </Base>
 
 <script>
-  import { mountLessonDemo } from '../../scripts/lesson-demo';
 
   const root = document.querySelector<HTMLElement>('[data-build-slug]')!;
   const slug = root.dataset.buildSlug!;
   const storageKey = `gfg.build.${slug}`;
 
-  root.querySelectorAll<HTMLCanvasElement>('canvas[data-demo]').forEach(mountLessonDemo);
 
   root.querySelectorAll<HTMLButtonElement>('[data-copy-code]').forEach((button) => {
     button.addEventListener('click', async () => {
@@ -294,7 +293,7 @@ const schema = {
   section { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); outline: none; }
   .task { font-size: var(--text-lead); }
   figure { display: grid; justify-items: center; gap: var(--space-2); margin: var(--space-2) 0; }
-  canvas { display: block; width: 100%; height: auto; background: var(--demo-bg); border-radius: var(--radius-control); }
+  figure :global(.demo-preview) { border-radius: var(--radius-control); }
   .check { padding: var(--space-4); border-radius: var(--radius-control); background: var(--color-surface-raised); display: grid; gap: var(--space-2); justify-items: start; }
   .links, .pager { display: flex; gap: var(--space-3); align-items: center; flex-wrap: wrap; }
   .pager { margin-top: var(--space-5); border-top: var(--size-hairline) solid var(--rule); padding-top: var(--space-4); }
@@ -304,10 +303,10 @@ const schema = {
   details span, details p { color: var(--color-text-muted); }
   summary { cursor: pointer; }
   button, .pager a { padding: var(--space-2) var(--space-4); background: var(--panel); color: var(--cream); border: var(--size-hairline) solid var(--glass-edge); border-radius: var(--radius-full); text-decoration: none; }
-  button, .pager a { transition: background-color var(--duration-fast), border-color var(--duration-fast), transform var(--duration-fast) var(--ease-out); }
-  button:hover, .pager a:hover { border-color: var(--color-line-strong); background: var(--color-surface-raised); }
+  button, .pager a { transition: box-shadow var(--duration-fast), background-color var(--duration-fast), border-color var(--duration-fast), transform var(--duration-fast) var(--ease-out); }
+  button:hover, .pager a:hover { border-color: var(--color-control-line); background: var(--color-surface-raised); }
   .pager [data-next] { margin-left: auto; border-color: transparent; background: var(--color-action); box-shadow: var(--lens-shadow); color: var(--color-on-action); font-weight: var(--weight-strong); }
-  .pager [data-next]:hover { background: var(--color-action-hover); color: var(--color-on-action); transform: translateY(-1px); }
+  .pager [data-next]:hover { background: var(--color-action-hover); color: var(--color-on-action); box-shadow: var(--lens-shadow-hover); transform: var(--hover-lift); }
   button[aria-pressed="true"] { color: var(--color-positive); }
   .deck a:not(.pager a):hover { color: var(--signal); }
   @media (width < 54rem) {

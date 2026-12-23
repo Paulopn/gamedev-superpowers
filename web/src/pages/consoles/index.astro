@@ -50,27 +50,13 @@ const columns = [
   description={`${systems} video game consoles and their add-ons, ${boards} arcade boards and ${computers} home computers, ${Math.min(...years)} to ${Math.max(...years)}: photos, release dates, hardware specs, and what each one meant for the people making its games.`}
 >
   <section class="container page" data-consoles-page>
-    <StudioCover art="consoles" label="Consoles">
+    <StudioCover art="consoles">
       <h1>Know the <em>machine.</em></h1>
       <p class="lead">
         Every machine sets the rules its games are made under: console, arcade board or home computer. See what was
         inside, when it came out, and what developers did about its limits.
       </p>
-      <ul class="hero-stats" aria-label="Consoles overview">
-        <li><strong>{systems}</strong><span>consoles</span></li>
-        <li><strong>{boards + computers}</strong><span>boards and computers</span></li>
-        <li><strong>{Math.min(...years)}–{Math.max(...years)}</strong><span>first to latest</span></li>
-        <li><strong>{new Set(consoles.flatMap((item) => item.lessons)).size}</strong><span>lessons linked</span></li>
-      </ul>
     </StudioCover>
-
-    <nav class="segments" aria-label="Research sections">
-      <a href={url('sources/')}>Papers and talks</a>
-      <a href={url('books/')}>Books</a>
-      <a href={url('case-studies/')}>Case studies</a>
-      <a href={url('people/')}>People</a>
-      <a href={url('consoles/')} aria-current="page">Consoles</a>
-    </nav>
 
     <div class="controls" role="region" aria-label="Filter machines">
       <input
@@ -269,30 +255,6 @@ const columns = [
     max-width: var(--size-wide);
     padding-top: var(--space-7);
     padding-bottom: var(--space-8);
-  }
-
-  .hero-stats {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2) var(--space-5);
-    padding-top: var(--space-2);
-  }
-
-  .hero-stats li {
-    display: inline-flex;
-    align-items: baseline;
-    gap: var(--space-2);
-  }
-
-  .hero-stats strong {
-    font-family: var(--font-mono);
-    font-size: var(--text-title);
-    font-weight: var(--weight-strong);
-  }
-
-  .hero-stats span {
-    color: var(--color-text-muted);
-    font-size: var(--text-small);
   }
 
   .controls {
