@@ -50,7 +50,7 @@ Everything is generated from `data/`. Do not edit `skills/`, `web/src/generated/
 | `data/library.json` | Curated books that lessons cite |
 | `data/builds.json` | The from-scratch projects on `/build/` and in the `gamedev` skill: steps, each with a check, lessons and sources |
 | `data/verify/` | The `game-verify` skill as it ships: measurement recipes (`*.md`) and the per-engine pages under `data/verify/engines/` |
-| `hooks/` | The session hook shipped with the plugin (`hooks.json` and `game-project.sh`) |
+| `hooks/` | The session hook shipped with the plugin (`session-start.json` and `game-project.sh`) |
 | `web/public/handbook/demos/*.js` | Demos, registered with `define('<slug>', { ... })` |
 
 A new lesson needs an entry in `data/chapters.json`, each of its chapter's four files (`human.json`, `agent.json`, `refs.json`, `questions.json`), and a demo with the same slug. If you add a new demo script, register it in `tools/demo-test.html`. Lesson pages find a demo's script on their own. If the script reuses another demo script, other than the shared 3D (`GL`, `Diorama`) and post-effect (`FX`) helpers, name it in a header line such as `// needs: light`.

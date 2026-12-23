@@ -108,7 +108,7 @@ Three mechanisms exist. They are not alternatives; they reach the model at diffe
 
 ### The hook we ship
 
-`hooks/hooks.json` registers one `SessionStart` command hook (matcher `startup|clear|compact`) that runs `sh "${CLAUDE_PLUGIN_ROOT}/hooks/game-project.sh"`. The script:
+`hooks/session-start.json` registers one `SessionStart` command hook (matcher `startup|clear|compact`) that runs `sh "${CLAUDE_PLUGIN_ROOT}/hooks/game-project.sh"`. The script:
 
 - looks for a game project by file: `project.godot`, `ProjectSettings/ProjectVersion.txt`, `*.uproject`, `*.yyp`, `game.project`, `conf.lua` with `main.lua`, a game library named in `package.json`, `Cargo.toml`, `requirements.txt`, `pyproject.toml`, a `.csproj` or `CMakeLists.txt`, a Python file importing a game library, or a top-level source file with both a `requestAnimationFrame` loop and a canvas;
 - prints one note of about 130 tokens when it finds one, and nothing otherwise;
