@@ -6,6 +6,10 @@ const MIN_SCALE = 0.5;
 const TIMER_SLACK = 2;
 const POSTER_WARMUP_SECONDS = 1.0;
 const POSTER_BUDGET_MS = 28;
+/** A demo that is only scrolled past does not start. */
+const REST_MS = 160;
+/** The next demo on a page starts when the last one is ready, or after this long. */
+const NEXT_MS = 400;
 
 export async function createLessonPlayer(canvas: HTMLCanvasElement, slug: string, scripts: string, fixedScale?: number) {
   const engine = await loadEngine(...scripts.split(' '));
@@ -18,7 +22,7 @@ export async function createLessonPlayer(canvas: HTMLCanvasElement, slug: string
   const params = Object.fromEntries(definition.params.map(({ k, v }) => [k, v]));
   const mouse = { x: -1, y: -1, down: false, clicked: false, inside: false };
   const input = { keys: new Set<string>(), pressed: new Set<string>(), mouse, auto: true };
-  const state = definition.init(params);
+  let state = definition.init(params);
   let accumulator = 0;
 
   canvas.width = width * scale;
@@ -36,24 +40,35 @@ export async function createLessonPlayer(canvas: HTMLCanvasElement, slug: string
     definition.draw(context, state, params, width, height, input);
   };
 
-  // Draw one crisp poster frame immediately (capped so a grid of cards never janks)
-  const t0 = performance.now();
-  engine._mouse = mouse;
-  for (let elapsed = 0; elapsed < POSTER_WARMUP_SECONDS && performance.now() - t0 < POSTER_BUDGET_MS; elapsed += STEP) {
-    definition.update(state, STEP, params, input);
+  // The first picture shows the demo a moment after its start. The time is capped so that a grid of cards stays smooth.
+  const warmUp = () => {
+    const start = performance.now();
+    for (let elapsed = 0; elapsed < POSTER_WARMUP_SECONDS && performance.now() - start < POSTER_BUDGET_MS; elapsed += STEP) {
+      definition.update(state, STEP, params, input);
+    }
+  };
+  const draw = () => {
+    engine._mouse = mouse;
+    definition.draw(context, state, params, width, height, input);
+  };
+  warmUp();
+  if (await engine.art.first(draw)) {
+    // The demo may have measured a picture that was not complete yet.
+    definition.dispose?.(state);
+    state = definition.init(params);
+    warmUp();
+    draw();
   }
-  definition.draw(context, state, params, width, height, input);
-  // Drawing asks for the art this demo needs. Draw again once it is there.
-  await engine.art.settled();
-  engine._mouse = mouse;
-  definition.draw(context, state, params, width, height, input);
   return { advance, params, input, state };
 }
+
+let turn: Promise<unknown> = Promise.resolve();
 
 export function mountLessonDemo(canvas: HTMLCanvasElement) {
   let play: ((shouldPlay: boolean) => void) | undefined;
   let visible = false;
   let started = false;
+  let rest = 0;
 
   const start = async () => {
     const { advance } = await createLessonPlayer(canvas, canvas.dataset.demo!, canvas.dataset.scripts!);
@@ -87,9 +102,16 @@ export function mountLessonDemo(canvas: HTMLCanvasElement) {
     ([entry]) => {
       visible = entry.isIntersecting;
       play?.(visible);
+      clearTimeout(rest);
       if (!visible || started) return;
-      started = true;
-      start().catch(console.error);
+      rest = window.setTimeout(() => {
+        turn = turn.then(() => {
+          if (!visible || started) return;
+          started = true;
+          const ready = start().catch(console.error);
+          return Promise.race([ready, new Promise((done) => setTimeout(done, NEXT_MS))]);
+        });
+      }, REST_MS);
     },
     { rootMargin: '160px' },
   );

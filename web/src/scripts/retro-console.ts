@@ -1,5 +1,6 @@
 import { cartridges, type Cartridge } from './arcade-cartridges';
 import { createLessonPlayer } from './lesson-demo';
+import { drawSetup, GREETING_MS, POWER_ON_MS, SETUP } from './power-on';
 
 const FRAME_MS = 1000 / 60;
 const TIMER_SLACK = 2;
@@ -11,6 +12,8 @@ const BURST_S = 0.7;
 const TOUR: [seconds: number, on: boolean][] = [[6, true], [10.5, false], [15, true]];
 const SECRET = cartridges.length - 1;
 const SPILL_MS = 60;
+/** A game that loads faster than this needs no loading screen. */
+const PATIENCE_MS = 120;
 
 async function insert(cartridge: Cartridge, scripts: string) {
   const buffer = document.createElement('canvas');
@@ -109,6 +112,7 @@ export function mountConsole(root: HTMLElement) {
   let current: Awaited<ReturnType<typeof insert>> | undefined;
   let request = 0;
   let animation = 0;
+  let waiting = 0;
   let previous = 0;
   let spilled = 0;
   let elapsed = 0;
@@ -116,16 +120,40 @@ export function mountConsole(root: HTMLElement) {
   let paused = false;
   let touring = !matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function paint() {
-    const { buffer, frame } = current!;
-    const [x0, y0, width, height] = frame();
+  function project(picture: HTMLCanvasElement, x0: number, y0: number, width: number, height: number) {
     // Project narrow strips to follow the perspective of the glass.
     const strips = 40;
     for (let i = 0; i < strips; i++) {
       const u = i / strips;
-      tube.drawImage(buffer, x0 + width * u, y0, width / strips, height,
+      tube.drawImage(picture, x0 + width * u, y0, width / strips, height,
         glassLeft + glassWidth * u, glassTop, glassWidth / strips + 1, glassHeight(u));
     }
+    // The light of the screen falls on the wall behind the PC.
+    if (previous - spilled < SPILL_MS) return;
+    spilled = previous;
+    spill.globalAlpha = 0.18;
+    spill.drawImage(picture, x0, y0, width, height, 0, 0, spill.canvas.width, spill.canvas.height);
+  }
+
+  const setup = document.createElement('canvas');
+  Object.assign(setup, SETUP);
+  const setupContext = setup.getContext('2d')!;
+  let asked = 0;
+  let cold = true;
+
+  /** Until the game is there, the PC switches on and says what it is loading. */
+  function wait(now: number) {
+    if (current || !root.isConnected) return;
+    waiting = requestAnimationFrame(wait);
+    if (!cold && now - asked < PATIENCE_MS) return;
+    previous = now;
+    drawSetup(setupContext, Math.max(0, now - asked) / 1000, cartridges[index].name, cold);
+    project(setup, 0, 0, setup.width, setup.height);
+  }
+
+  function paint() {
+    const { buffer, frame } = current!;
+    project(buffer, ...frame());
     const { trick: name } = cartridges[index];
     tube.font = '13px "Departure Mono", ui-monospace, monospace';
     const words = `${name} ${trick.checked ? 'ON' : 'OFF'}`.toUpperCase();
@@ -133,11 +161,6 @@ export function mountConsole(root: HTMLElement) {
     tube.fillRect(glassLeft + 21, glassTop + 19, tube.measureText(words).width + 16, 22);
     tube.fillStyle = trick.checked ? '#b9f2cf' : '#ff9d92';
     tube.fillText(words, glassLeft + 29, glassTop + 35);
-    // The light of the screen falls on the wall behind the PC.
-    if (previous - spilled < SPILL_MS) return;
-    spilled = previous;
-    spill.globalAlpha = 0.18;
-    spill.drawImage(buffer, x0, y0, width, height, 0, 0, spill.canvas.width, spill.canvas.height);
   }
 
   function tick(now: number) {
@@ -181,11 +204,18 @@ export function mountConsole(root: HTMLElement) {
     current?.set(on);
   }
 
+  function turnOn() {
+    cancelAnimationFrame(waiting);
+    if (!cold || !asked) asked = performance.now();
+    waiting = requestAnimationFrame(wait);
+  }
+
   async function load(slot: number) {
     const id = ++request;
     cancelAnimationFrame(animation);
     current = undefined;
     index = slot;
+    turnOn();
     elapsed = 0;
     const cartridge = cartridges[index];
     const { slug, name, action, steer, trick: technique } = cartridge;
@@ -206,13 +236,17 @@ export function mountConsole(root: HTMLElement) {
     setTrick(true);
     try {
       const player = await insert(cartridge, scripts[slug]);
+      if (cold) await new Promise((done) => setTimeout(done, asked + POWER_ON_MS - performance.now()));
       if (id !== request) return;
+      cancelAnimationFrame(waiting);
+      cold = false;
       current = player;
       paint();
       tube.canvas.dataset.ready = '';
       sync();
     } catch (error) {
       if (id !== request) return;
+      cancelAnimationFrame(waiting);
       tube.clearRect(0, 0, 960, 720);
       find('.lesson-words').textContent = 'This preview could not load.';
       console.error(error);
@@ -364,8 +398,9 @@ export function mountConsole(root: HTMLElement) {
     steer(0);
     release();
   });
-  // Opening the graphics card can hold up a cold browser, so the page appears first.
-  const boot = () => requestAnimationFrame(() => setTimeout(() => request || load(0)));
+  // Opening the graphics card can hold up a cold browser, so the page appears first and the PC switches on.
+  turnOn();
+  const boot = () => setTimeout(() => request || load(0), Math.max(0, asked + GREETING_MS - performance.now()));
   if (document.readyState === 'complete') boot();
   else window.addEventListener('load', boot, { once: true });
 

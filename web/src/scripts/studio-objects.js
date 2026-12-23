@@ -31,6 +31,7 @@ async function mount(element) {
   const camera = new T.OrthographicCamera(-scale/2, scale/2, scale*3/8, -scale*3/8, .1, 40);
   camera.position.set(4, 3.3, 11);
   camera.lookAt(0,0,0);
+  await renderer.compileAsync(scene, camera);
   let yaw = 0, pitch = 0, rest = 0, frame = 0;
   let drag;
   let moved = false;

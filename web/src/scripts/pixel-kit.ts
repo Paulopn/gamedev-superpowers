@@ -61,6 +61,7 @@ export interface DemoDefinition {
   play?: { controls: string };
   visible?(param: DemoParam, values: Record<string, unknown>): boolean;
   init(params: Record<string, number>): unknown;
+  dispose?(state: unknown): void;
   update(state: unknown, dt: number, params: Record<string, number>, input: object): void;
   draw(context: Context, state: unknown, params: Record<string, number>, width: number, height: number, input: object): void;
 }
@@ -70,7 +71,7 @@ declare global {
     Demo?: {
       U: PixelKit;
       defs: Record<string, DemoDefinition>;
-      art: { settled(): Promise<void> };
+      art: { settled(): Promise<void>; first(draw: () => void): Promise<boolean> };
       _mouse?: object;
       tuned?: Record<string, Record<string, unknown>>;
       mount?(host: HTMLElement, slug: string): unknown;

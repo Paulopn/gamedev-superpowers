@@ -11,7 +11,7 @@
 
   // ---------- shared WebGL 2 full-screen pass helper ----------
   const FX = (() => {
-    let gl = null, canvas = null, tried = false, floatOK = false, vao = null;
+    let gl = null, canvas = null, tried = false, floatOK = false, vao = null, parallel = null;
     const programs = {}, targets = {};
     const HEAD = `#version 300 es
 precision highp float;
@@ -35,6 +35,7 @@ vec3 srgb(vec3 c){ return pow(clamp(c,0.,1.),vec3(1./2.2)); }
         gl = canvas.getContext('webgl2', { antialias: false, premultipliedAlpha: false, preserveDrawingBuffer: true });
         if (!gl) return null;
         floatOK = !!gl.getExtension('EXT_color_buffer_float');
+        parallel = gl.getExtension('KHR_parallel_shader_compile');
         gl.getExtension('OES_texture_float_linear');
         vao = gl.createVertexArray();
       } catch (e) { console.warn('[post] WebGL 2 unavailable', e); gl = null; }
@@ -42,10 +43,10 @@ vec3 srgb(vec3 c){ return pow(clamp(c,0.,1.),vec3(1./2.2)); }
     }
     function program(key, frag) {
       if (programs[key]) return programs[key];
+      const shaders = [];
       const compile = (type, src) => {
         const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
-        if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(`[post] ${key}: ${gl.getShaderInfoLog(s)}`);
-        return s;
+        shaders.push(s); return s;
       };
       const p = gl.createProgram();
       gl.attachShader(p, compile(gl.VERTEX_SHADER, `#version 300 es
@@ -53,9 +54,20 @@ out vec2 uv;
 void main(){ vec2 v=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2)); uv=v; gl_Position=vec4(v*2.-1.,0.,1.); }`));
       gl.attachShader(p, compile(gl.FRAGMENT_SHADER, HEAD + frag));
       gl.linkProgram(p);
-      if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(`[post] ${key}: ${gl.getProgramInfoLog(p)}`);
-      p.loc = {};
+      Object.assign(p, { key, shaders });
       return (programs[key] = p);
+    }
+    // False while the driver still compiles and the demo prepares its first picture. Any other time this waits, as WebGL does.
+    function linked(p) {
+      if (p.loc) return true;
+      const { art } = window.Demo, compiled = () => !parallel || gl.isContextLost() || gl.getProgramParameter(p, parallel.COMPLETION_STATUS_KHR);
+      if (art.patient() && !compiled()) {
+        art.later(art.until(compiled));
+        return false;
+      }
+      if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(`[post] ${p.key}: ${p.shaders.map((s) => gl.getShaderInfoLog(s)).join('') || gl.getProgramInfoLog(p)}`);
+      p.loc = {};
+      return true;
     }
     function target(key, w, h, hdr = true) {
       w = Math.max(1, Math.round(w)); h = Math.max(1, Math.round(h));
@@ -91,6 +103,7 @@ void main(){ vec2 v=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2)); uv=v; 
     });
     // run one full-screen pass. uniforms: number -> float, [a,b(,c,d)] -> vec, {tex} -> sampler
     function pass(prog, uniforms, out, w, h) {
+      if (!linked(prog)) return;
       w = Math.round(w); h = Math.round(h);
       if (!out && (canvas.width < w || canvas.height < h)) { canvas.width = Math.max(canvas.width, w); canvas.height = Math.max(canvas.height, h); }
       gl.bindFramebuffer(gl.FRAMEBUFFER, out ? out.fb : null);

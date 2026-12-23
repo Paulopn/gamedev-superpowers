@@ -310,7 +310,7 @@
       const paint = (fn, srgb) => GL.canvasTex(w, h, (c) => { const img = c.createImageData(w, h); for (let k = 0; k < w * h; k++) { const v = fn(chip[k], k); img.data.set([v[0], v[1], v[2], 255], k * 4); } c.putImageData(img, 0, 0); }, { srgb });
       const nz = (k) => U.hash(k % w, Math.floor(k / w), 2) * 20;
       const maps = { albedo: paint((m, k) => (m ? [200, 200, 206] : [168 + nz(k), 64, 40]), true), rough: paint((m, k) => { const v = m ? 40 + nz(k) : 150 + nz(k); return [v, v, v]; }, false), metal: paint((m) => (m ? [255, 255, 255] : [0, 0, 0]), false) };
-      const r = GL.get(), env = r ? new T.PMREMGenerator(r).fromScene(new T.RoomEnvironment(), 0.04).texture : null;
+      const r = GL.get(), env = r ? GL.now(() => new T.PMREMGenerator(r).fromScene(new T.RoomEnvironment(), 0.04).texture) : null;
       const scene = new T.Scene(); scene.background = new T.Color(C.bg); const sun = new T.DirectionalLight('#ffffff', 2.2); sun.position.set(3, 2.5, 3); scene.add(sun);
       const mat = new T.MeshStandardMaterial({ map: maps.albedo }), ball = new T.Mesh(new T.SphereGeometry(1, 96, 48), mat); scene.add(ball);
       const cam = new T.PerspectiveCamera(30, 1.4, 0.1, 50); cam.position.set(0, 0.4, 4.3); cam.lookAt(0, 0, 0);

@@ -274,7 +274,7 @@
     const sky = Glow.cover(SKY, { uTime: time, uTop: { value: level } }); scene.add(sky);
     // What shiny things reflect: a plain sky with a bright sun over sand.
     const around = new T.Scene(); around.add(new T.Mesh(new T.SphereGeometry(10, 32, 16), new T.ShaderMaterial({ side: T.BackSide, vertexShader: 'varying vec3 vP; void main() { vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'varying vec3 vP; void main() { vec3 d = normalize(vP); vec3 c = d.y > 0.0 ? mix(vec3(0.8, 0.95, 1.05), vec3(0.10, 0.36, 0.80), pow(d.y, 0.6)) : vec3(0.62, 0.47, 0.30) * 0.8; c += 22.0 * smoothstep(0.965, 0.99, dot(d, normalize(vec3(-4.0, 7.0, 4.5)))); c += 0.8 * smoothstep(0.3, 0.7, sin(d.x * 5.0 + d.z * 3.0) * d.y); gl_FragColor = vec4(c, 1.0); }' })));
-    const oven = new T.PMREMGenerator(view.r); scene.environment = oven.fromScene(around, 0.02).texture; oven.dispose();
+    const oven = new T.PMREMGenerator(view.r); scene.environment = GL.now(() => oven.fromScene(around, 0.02).texture); oven.dispose();
     const sun = new T.DirectionalLight(0xffe9c0, 3.9); sun.position.set(-4.4, 8.2, 5.0); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -8, right: 8, top: 8, bottom: -8, near: 0.5, far: 26 }); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.03; sun.shadow.radius = 2.5;
     scene.add(sun, new T.HemisphereLight(0xbfe4ff, 0xc98f58, 0.42)); scene.environmentIntensity = 0.42;
     const flat = new T.PlaneGeometry(260, 130, 1, 1); flat.rotateX(-Math.PI / 2); flat.translate(0, 0, -56);

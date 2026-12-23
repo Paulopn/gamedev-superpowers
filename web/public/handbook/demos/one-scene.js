@@ -541,7 +541,7 @@
       m.uniforms.uFlap.value = flap || 0; m.uniforms.uJaw.value = jaw; m.uniforms.uHaze.value = new Four(...(haze || []));
       const mesh = new T.Mesh(soup.geometry, m); mesh.matrixAutoUpdate = false; mesh.matrix.copy(matrix); mesh.matrixWorldNeedsUpdate = true; mesh.frustumCulled = false; scene.add(mesh);
     }
-    renderer.setRenderTarget(target); renderer.setClearColor(0x000000, 0); renderer.clear(); renderer.render(scene, camera);
+    renderer.setRenderTarget(target); renderer.setClearColor(0x000000, 0); renderer.clear(); GL.now(() => renderer.render(scene, camera));
     const raw = new Uint8Array(sw * sh * 4); renderer.readRenderTargetPixels(target, 0, 0, sw, sh, raw);
     renderer.setRenderTarget(null); target.dispose(); scene.children.forEach((mesh) => mesh.material.dispose());
     const src = new Uint32Array(raw.buffer), out = new Uint8ClampedArray(pw * ph * 4), dst = new Uint32Array(out.buffer);

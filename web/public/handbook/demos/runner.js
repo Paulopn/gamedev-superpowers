@@ -311,10 +311,11 @@
       U.captions = [];
       try { ctx.setTransform(sc, 0, 0, sc, 0, 0); window.Demo._mouse = I.mouse; def.draw(ctx, st.S, P, U.W, H, I); } catch (err) { console.error(slug, err); }
     };
+    // A demo may have measured a picture that was not complete yet, so it starts over.
+    const begin = () => { restart(); try { def.update(st.S, 1 / 60, P, I); } catch (err) { console.error(slug, err); } };
     try { def.update(st.S, 1 / 60, P, I); } catch (err) { console.error(slug, err); }
-    first();
+    window.Demo.art.first(first).then((incomplete) => { if (incomplete) { begin(); first(); } ready = true; });
     syncCaptions();
-    window.Demo.art.settled().then(() => { ready = true; first(); });
     host.querySelector('.demo-help').open = !captionItems.length;
     requestAnimationFrame(frame);
     return demo;
