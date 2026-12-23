@@ -52,6 +52,20 @@ jobs:
           force_orphan: true
           cname: gamedevsuperpowers.com
           full_commit_message: Build ${{ github.sha }}
+      - name: Tell IndexNow which pages changed
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        continue-on-error: true
+        run: python tools/indexnow.py web/dist previous
+
+  # A job of its own: the publish action cannot run twice in one job, because its SSH agent stays open.
+  plugin:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
       - name: Package the plugin
         run: python tools/package_plugin.py plugin-dist
       - name: Copy the plugin to its own repository
@@ -64,7 +78,3 @@ jobs:
           publish_dir: plugin-dist
           disable_nojekyll: true
           full_commit_message: Build ${{ github.sha }}
-      - name: Tell IndexNow which pages changed
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-        continue-on-error: true
-        run: python tools/indexnow.py web/dist previous
