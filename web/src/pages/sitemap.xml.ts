@@ -5,6 +5,7 @@ import { caseSlug, cases, chapterIds, consoles, lessons, peopleRecords, symptomF
 const pages = [
   '',
   'lessons/',
+  'handbook/',
   'build/',
   'symptoms/',
   'library/',

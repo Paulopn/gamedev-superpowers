@@ -101,6 +101,7 @@ def status(key):
 
 chapters, stages, concepts, questions = {}, [], [], {}
 seen_slugs = set()
+titles = set()
 
 for stage in curriculum:
     stages.append({"name": stage["name"], "ids": list(stage["chapters"])})
@@ -132,6 +133,11 @@ for stage in curriculum:
 
             refs = [complete(resolve(r, slug, f"{key}/refs.json {slug}")) for r in raw_refs]
             refs.sort(key=lambda r: not r.get("first"))
+
+            assert h.get("title"), f"{slug}: human.json needs a 'title', what a search engine shows"
+            assert len(h["title"]) <= 60, f"{slug}: the title has {len(h['title'])} characters, and search engines cut it after 60"
+            assert h["title"] not in titles, f"{slug}: another lesson has the title {h['title']!r}"
+            titles.add(h["title"])
 
             tagline = h["tagline"][0].upper() + h["tagline"][1:]
             h["tagline"] = tagline if ". " in tagline else tagline.rstrip(".")

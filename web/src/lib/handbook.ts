@@ -187,6 +187,8 @@ export type Level = 'intro' | 'core' | 'deep';
 export interface Lesson {
   slug: string;
   name: string;
+  /** What a search engine and the browser tab show. It fits in 60 characters. */
+  title: string;
   level?: Level | string;
   tagline: string;
   text: string;
@@ -335,6 +337,23 @@ export const totals = {
 export function firstSentences(text: string, count: number): string {
   const sentences = [...new Intl.Segmenter('en', { granularity: 'sentence' }).segment(text)];
   return sentences.slice(0, count).map((part) => part.segment).join('').trim();
+}
+
+const SNIPPET_LENGTH = 160;
+
+/** The description a search engine shows under the title: as many sentences as fit, and part of the next one if they are few. */
+export function searchDescription(text: string): string {
+  const sentences = [...new Intl.Segmenter('en', { granularity: 'sentence' }).segment(stripMarks(text).replace(/\s+/g, ' '))].map(({ segment }) => segment.trim());
+  let shown = '';
+  for (const sentence of sentences) {
+    const longer = `${shown} ${sentence}`.trim();
+    if (longer.length <= SNIPPET_LENGTH) {
+      shown = longer;
+      continue;
+    }
+    return shown.length >= SNIPPET_LENGTH * 0.7 ? shown : `${longer.slice(0, SNIPPET_LENGTH).replace(/[\s,;:.]*\s\S*$/, '')}…`;
+  }
+  return shown;
 }
 
 const demoDirectory = resolve('public/handbook/demos');

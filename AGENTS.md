@@ -40,7 +40,7 @@ A chapter is a folder, `data/chapters/<chapter>/`, with four files. `data/chapte
 
 | File | Shape | What it holds |
 | --- | --- | --- |
-| `human.json` | List of lessons | `slug`, `num`, `name`, `level`, `tagline`, `text`, `sections`, `related`, and the optional `brain` (why it works on a player, with a source) and `family` (the variants of a technique, compared) |
+| `human.json` | List of lessons | `slug`, `num`, `name`, `title` (what a search engine shows: up to 60 characters, with the words somebody would type), `level`, `tagline`, `text`, `sections`, `related`, and the optional `brain` (why it works on a player, with a source) and `family` (the variants of a technique, compared) |
 | `agent.json` | Object by slug | `prompt`, `symptoms`, `engines`, `vr`, `avoid`, `verify`, `terms`, and the optional `levers` and `bar` |
 | `refs.json` | Object by slug | The sources. One has `"first": true`, the one to open first |
 | `questions.json` | Object by slug | A question with three answers, the right one first, a `why`, and the optional `practice` list with more of them |

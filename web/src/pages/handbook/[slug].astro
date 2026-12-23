@@ -11,15 +11,15 @@ import {
   courseNeighbours,
   demoText,
   findDemoScripts,
-  firstSentences,
   lessonLevel,
   lessonMinutes,
   lessons,
   posterUrl,
+  searchDescription,
 } from '../../lib/handbook';
 import { areas } from '../../lib/learn';
 import { lessonContent } from '../../lib/lesson-steps';
-import { renderInline, stripMarks } from '../../lib/markdown';
+import { renderInline } from '../../lib/markdown';
 import { handbookPageUrl, lessonPageUrl } from '../../lib/site';
 import '../../styles/demo.css';
 import '../../styles/handbook.css';
@@ -44,7 +44,7 @@ const { place } = areas.flatMap((area) => area.chapters).find(({ id }) => id ===
 
 <Base
   title={`${lesson.name} | The handbook | GameDev Superpowers`}
-  description={stripMarks(firstSentences(lesson.text, 2))}
+  description={searchDescription(`${lesson.tagline}. ${lesson.text}`)}
   type="article"
   canonicalPath={lessonPageUrl(lesson.slug)}
   reading

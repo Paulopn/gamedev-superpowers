@@ -33,7 +33,7 @@ Everything is generated from `data/`. Do not edit `skills/`, `web/src/generated/
 | File | What it holds |
 | --- | --- |
 | `data/chapters.json` | The chapter order, descriptions, and lesson membership |
-| `data/chapters/<chapter>/human.json` | Human-facing lesson content: `slug`, `name`, `level`, `tagline`, `text`, `sections`, `related`, optional `brain` and `family` |
+| `data/chapters/<chapter>/human.json` | Human-facing lesson content: `slug`, `name`, `title` (what a search engine shows, up to 60 characters), `level`, `tagline`, `text`, `sections`, `related`, optional `brain` and `family` |
 | `data/chapters/<chapter>/agent.json` | Agent-facing spec per lesson: `prompt`, `symptoms`, `engines` (Unity, Unreal, Godot), `vr`, `avoid`, `verify`, `terms`, and the optional `levers` and `bar` (see [`AGENTS.md`](AGENTS.md)) |
 | `data/chapters/<chapter>/refs.json` | Primary sources cited by each lesson in the chapter |
 | `data/sources.json` | One record for each source that two or more lessons cite. A lesson cites it as `{"source": "<id>"}` (see [`AGENTS.md`](AGENTS.md)) |
