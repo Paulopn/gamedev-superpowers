@@ -31,7 +31,7 @@ Store inputs as frame numbers, not times. Frames survive a change in frame rate.
 ]
 ```
 
-Replay loop, in any language: on each fixed step, apply every event whose `frame` equals the step count, then run one update. In Godot that is `Input.action_press` or `action_release` before `await get_tree().physics_frame`. In Unity with the Input System it is `Press` and `Release` on a test device. In a web page it is your own `__game.input(action, pressed)` hook.
+Replay loop, in any language: on each fixed step, apply every event whose `frame` equals the step count, then run one update. In Godot that is `Input.action_press` or `action_release` before `await get_tree().physics_frame`: `is_action_pressed` sees it in that step and `is_action_just_pressed` in the next one. In Unity with the Input System it is `Press` and `Release` on a test device. In a web page it is your own `__game.input(action, pressed)` hook.
 
 Let the game write the same format while a person plays. Then a bug report becomes a file you can replay.
 
