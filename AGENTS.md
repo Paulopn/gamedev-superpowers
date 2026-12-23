@@ -11,6 +11,7 @@ GameDev Superpowers is two products built from one body of lessons in `data/`: t
 | `data/` | The source of everything: lessons, sources, case studies, people, build projects and the hand-written pages of the two skills |
 | `skills/` | The plugin's skills, `gamedev` and `game-verify`. Generated |
 | `hooks/` | The plugin's session hook, hand-written |
+| `assets/icon.png` | The icon plugin directories show, drawn from `design/logo/mark.svg` |
 | `web/src/` | The Astro site |
 | `web/public/handbook/` | The demos (`demos/`), and the tokens, fonts and libraries they share with the site |
 | `tools/` | Builds, checks and browser tests in Python. Each file starts with its usage |
@@ -31,6 +32,8 @@ GameDev Superpowers is two products built from one body of lessons in `data/`: t
 | `web/src/generated/handbook.json`, `web/public/gamedev-superpowers.md` | `build.py` | No. The site does not start until you have run `build.py` once |
 
 CI runs both scripts and fails if `skills/` then differs from what you committed.
+
+On every push to `main`, CI also runs `tools/package_plugin.py` and copies the result to [gamedev-superpowers-plugin](https://github.com/gamedev-superpowers/gamedev-superpowers-plugin), a small repository that plugin directories read. Never edit that one. Claude Code keeps people on the version they installed until `version` changes, so raise it in both `plugin.json` files when a change to the skills should reach them.
 
 Write no counts, such as the number of lessons, in the README or in a film. They go stale.
 
@@ -80,6 +83,7 @@ Agents tend to change the first thing that explains a complaint and to stop at t
 - **`SKILL.md` stays short.** It is loaded whole every time the skill fires. Detail belongs in `research.md` or a lesson page, which are opened when needed.
 - **The description decides whether the skill fires**, and it sits in the context of every session, game or not. Write it in the third person with words a user would type. The limit is 1,024 characters. Keep the frontmatter to `name` and `description`, because some loaders reject other keys.
 - **Give the reason for a rule instead of writing it in capitals.** Models follow strong words too widely.
+- **The hook file is not called `hooks.json`,** because Gemini CLI would load that name and cannot resolve its path. Both manifests point at `hooks/session-start.json`.
 - **The hook runs at the start of every session.** Keep it to file checks: no network, no writes and no output outside a game project.
 
 To measure one design decision, build a variant into its own folder, for example `python tools/build_skills.py --plugin-dir <dir> --variant no-hook`. The docstring lists the variants.

@@ -454,7 +454,10 @@ def write_plugin(plugin_dir, name, variants):
     for manifest in (".claude-plugin/plugin.json", ".codex-plugin/plugin.json"):
         fields = load(manifest)
         fields["name"] = name
+        if "no-hook" in variants:
+            del fields["hooks"]
         write(plugin_dir / manifest, json.dumps(fields, indent=2, ensure_ascii=False) + "\n")
+    shutil.copytree(ROOT / "assets", plugin_dir / "assets", dirs_exist_ok=True)
     shutil.rmtree(plugin_dir / "hooks", ignore_errors=True)
     if "no-hook" not in variants:
         shutil.copytree(ROOT / "hooks", plugin_dir / "hooks")

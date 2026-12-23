@@ -1,6 +1,6 @@
 {
   "name": "gamedev-superpowers",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "A way of working on game requests for coding agents, with a search over game development techniques: outcomes to measure, every lever, what shipped games do, Unity, Unreal and Godot notes, traps, checks and primary sources.",
   "author": { "name": "GameDev Superpowers", "url": "https://github.com/gamedev-superpowers" },
   "homepage": "https://gamedevsuperpowers.com/",
@@ -8,9 +8,10 @@
   "license": "MIT",
   "keywords": ["gamedev", "game-design", "unity", "unreal", "godot", "skills"],
   "skills": "./skills/",
+  "hooks": "./hooks/session-start.json",
   "interface": {
     "displayName": "GameDev Superpowers",
-    "shortDescription": "A working method and technique search for games",
+    "shortDescription": "Game dev method and lessons",
     "longDescription": "Two skills. gamedev gives the agent a way of working on a game request: state the outcome in numbers, list every cause, find what already exists, build, then measure. It includes a search over lessons on game feel, rendering, physics, AI, multiplayer, audio, art and design, each with its levers, traps, Unity, Unreal and Godot notes, checks and sources. game-verify has measurement recipes and headless commands for Godot, Unity, Unreal and browser games. A session hook adds one line of context when the folder is a game project.",
     "developerName": "GameDev Superpowers",
     "category": "Developer Tools",
@@ -19,6 +20,9 @@
       "The jump in my platformer feels unfair. What should I change?",
       "My bullets pass through walls. Find out why."
     ],
-    "websiteURL": "https://gamedevsuperpowers.com/"
+    "websiteURL": "https://gamedevsuperpowers.com/",
+    "supportURL": "https://github.com/gamedev-superpowers/gamedev-superpowers/issues",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
   }
 }
