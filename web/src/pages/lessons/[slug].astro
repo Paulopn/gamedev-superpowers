@@ -13,16 +13,16 @@ import {
   courseNeighbours,
   demoText,
   findDemoScripts,
-  firstSentences,
   lessonLevel,
   lessonMinutes,
   lessons,
   posterUrl,
+  searchDescription,
   questions,
   stageTone,
 } from '../../lib/handbook';
 import { ACT_LABELS, lessonContent, lessonRecall, type Act } from '../../lib/lesson-steps';
-import { renderInline, stripMarks } from '../../lib/markdown';
+import { renderInline } from '../../lib/markdown';
 import { chapterUrl, lessonPageUrl } from '../../lib/site';
 import '../../styles/demo.css';
 import '../../styles/lesson.css';
@@ -45,9 +45,8 @@ const acts = (Object.keys(ACT_LABELS) as Act[])
   .map((act) => ({ act, steps: steps.filter((step) => step.act === act) }))
   .filter((group) => group.steps.length > 0);
 
-const plainTagline = stripMarks(lesson.tagline);
 const tagline = lesson.tagline.charAt(0).toUpperCase() + lesson.tagline.slice(1) + (lesson.tagline.endsWith('.') ? '' : '.');
-const description = stripMarks(firstSentences(lesson.text, 2));
+const description = searchDescription(`${tagline} ${lesson.text}`);
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'LearningResource',
@@ -66,7 +65,7 @@ const schema = {
 };
 ---
 
-<Base title={`${lesson.name}: ${plainTagline} | GameDev Superpowers`} description={description} type="article" schema={schema} reading>
+<Base title={`${lesson.title} | GameDev Superpowers`} description={description} type="article" schema={schema} reading>
   <article
     class="lesson"
     data-lesson={lesson.slug}
