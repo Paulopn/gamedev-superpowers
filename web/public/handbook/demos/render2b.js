@@ -672,7 +672,7 @@ void main(){
       const d = cellDir(i, j); cam.up.set(0, 1, 0); if (d.y > 0.98) cam.up.set(0, 0, -1);
       cam.position.copy(center).addScaledVector(d, 8); cam.lookAt(center);
       rt.viewport.set(i * CELL, j * CELL, CELL, CELL); rt.scissor.set(i * CELL, j * CELL, CELL, CELL);
-      r.setRenderTarget(rt); r.render(scene, cam);
+      r.setRenderTarget(rt); GL.now(() => r.render(scene, cam));
     }
     rt.scissorTest = false; rt.viewport.set(0, 0, FR * CELL, FR * CELL);
     r.setRenderTarget(prevRT); r.setClearColor(prevC, prevA);

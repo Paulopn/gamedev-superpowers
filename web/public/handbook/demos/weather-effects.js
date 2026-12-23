@@ -330,10 +330,9 @@
     if (studio.failed) return studio;
     const images = {};
     const load = async (name) => {
-      const image = new Image();
-      image.crossOrigin = 'anonymous'; image.src = at(`${name}.webp`);
-      await image.decode();
-      images[name] = image;
+      // The images hold numbers, not colours: no colour management on the way in.
+      const file = await fetch(at(`${name}.webp`));
+      images[name] = await createImageBitmap(await file.blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
     };
     const loading = Promise.all([fetch(at('info.json')).then((r) => r.json()), ...LAYERS.map(load)])
       .then(async ([info]) => Object.assign(studio, await build(gl, info, images), { ready: true }))
@@ -350,8 +349,6 @@
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
       return x;
     };
-    // The images hold numbers, not colours: no colour management on the way in.
-    gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, gl.NONE); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
     const x = Object.fromEntries(LAYERS.map((name) => [name, texture(name === 'roof' ? gl.LINEAR : gl.NEAREST, () => gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE, images[name]))]));
     const target = (width, height) => {
       const image = texture(gl.LINEAR, () => gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, width, height, 0, gl.RGBA, gl.HALF_FLOAT, null)), frame = gl.createFramebuffer();
@@ -372,7 +369,7 @@
     // Asking a program anything before the driver has compiled it freezes the page until it has.
     async function compiled(programs) {
       const parallel = gl.getExtension('KHR_parallel_shader_compile');
-      while (parallel && !gl.isContextLost() && !programs.every(({ id }) => gl.getProgramParameter(id, parallel.COMPLETION_STATUS_KHR))) await new Promise((done) => setTimeout(done, 16));
+      if (parallel) await window.Demo.art.until(() => gl.isContextLost() || programs.every(({ id }) => gl.getProgramParameter(id, parallel.COMPLETION_STATUS_KHR)));
     }
     function program({ id, shaders }, fixed = {}) {
       if (!gl.getProgramParameter(id, gl.LINK_STATUS)) throw new Error(shaders.map((s) => gl.getShaderInfoLog(s)).join('') || gl.getProgramInfoLog(id));

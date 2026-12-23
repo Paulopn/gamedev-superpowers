@@ -2,7 +2,7 @@
 // (browsers cap live WebGL contexts at ~16). A demo renders into the shared canvas,
 // copies the pixels into a rectangle of its own 2D canvas, then draws annotations on top.
 (() => {
-  const { U } = window.Demo; const T = window.THREE;
+  const { Demo } = window, { U } = Demo; const T = window.THREE;
   const pool = {}, rts = {};
   const _size = T ? new T.Vector2() : null;
   const _bg = T ? new T.Color() : null;
@@ -16,10 +16,43 @@
         const opts = { antialias: kind !== 'noaa', alpha: false, powerPreference: 'high-performance', preserveDrawingBuffer: false };
         if (kind === 'log') opts.logarithmicDepthBuffer = true;
         const r = new T.WebGLRenderer(opts); r.setPixelRatio(1); r.outputColorSpace = T.SRGBColorSpace;
-        pool[kind] = r;
+        pool[kind] = r; compileFirst(r);
       } catch (e) { console.warn('[demos] WebGL unavailable', e); pool[kind] = null; }
     }
     return pool[kind];
+  }
+
+  // A first draw makes the page wait until the driver has compiled every shader in it, for up to seconds.
+  // While a demo prepares its first picture, a scene with new shaders is left out and drawn when they are ready.
+  // A picture that is drawn once and kept has to be right at once: draw it inside GL.now().
+  let atOnce = false;
+  function now(work) { const was = atOnce; atOnce = true; try { return work(); } finally { atOnce = was; } }
+  function compileFirst(r) {
+    if (!r.extensions.has('KHR_parallel_shader_compile')) return;
+    const render = r.render, rounds = {}; // material -> is it ready? One list for each kind of output, because each needs its own shaders
+    r.render = (scene, camera) => {
+      const draw = () => now(() => render.call(r, scene, camera));
+      if (atOnce || !Demo.art.patient()) return draw();
+      const asked = (rounds[[r.getRenderTarget() === null, r.toneMapping, r.shadowMap.enabled, r.shadowMap.type]] ||= new WeakMap());
+      const used = new Set();
+      scene.traverse(({ material }) => { if (material) [material].flat().forEach((m) => used.add(m)); });
+      if ([...used].some((m) => !asked.has(m))) {
+        const fresh = [...now(() => r.compile(scene, camera))].filter((m) => !asked.has(m));
+        const programs = fresh.flatMap((m) => [...(r.properties.get(m).programs?.values() ?? [])]);
+        const compiled = () => programs.every((program) => program.isReady());
+        const done = (is) => fresh.forEach((m) => asked.set(m, is));
+        done(compiled());
+        if (!compiled()) Demo.art.later((async () => {
+          const start = performance.now();
+          await Demo.art.until(() => performance.now() - start > 20000 || compiled());
+          done(true);
+        })());
+      }
+      if ([...used].every((m) => asked.get(m) ?? true)) return draw();
+      // Labels on top of the picture need to know where things are.
+      if (scene.matrixWorldAutoUpdate) scene.updateMatrixWorld();
+      if (!camera.parent && camera.matrixWorldAutoUpdate) camera.updateMatrixWorld();
+    };
   }
 
   function isSoftwareRenderer(kind = 'default') {
@@ -157,5 +190,5 @@
     cam.position.set(target[0] + r * Math.cos(e) * Math.sin(th), target[1] + r * Math.sin(e), target[2] + r * Math.cos(e) * Math.cos(th));
     cam.lookAt(target[0], target[1], target[2]);
   }
-  window.Demo.GL = { T, get, isSoftwareRenderer, render, renderViews, renderVia, target, read, toScreen, canvasTex, orbitInput, orbitCam, ok: () => !!get() };
+  window.Demo.GL = { T, get, now, isSoftwareRenderer, render, renderViews, renderVia, target, read, toScreen, canvasTex, orbitInput, orbitCam, ok: () => !!get() };
 })();

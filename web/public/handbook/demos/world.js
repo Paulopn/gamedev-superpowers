@@ -105,8 +105,33 @@
     // For a demo that loads pictures of its own.
     const wait = (name, promise) => { loading.set(name, promise); };
     // Resolves when everything asked for so far is there. A still picture waits for this and draws again.
+    let arrived = 0; // how many of the things asked for are known to be there
     async function settled() {
       for (let known = -1; known !== loading.size;) { known = loading.size; await Promise.all(loading.values()); }
+      arrived = loading.size;
+    }
+    // Draws the first picture until nothing in it is missing: its art, or shaders the driver still has to compile.
+    // Resolves to true when a part had to be left out, because a demo that measured such a picture has to start over.
+    let missing = null;
+    async function first(draw) {
+      let incomplete = false;
+      for (let tries = 0; tries < 8; tries++) {
+        const late = (missing = []);
+        try { draw(); } catch (error) { if (!late.length) throw error; } finally { missing = null; }
+        if (arrived === loading.size && !late.length) break;
+        incomplete ||= late.length > 0;
+        await Promise.all([settled(), ...late]);
+      }
+      return incomplete;
+    }
+    const later = (promise) => missing.push(promise);
+    // Resolves when `ready()` says yes. Asking the graphics card can hold up the page for 100 ms while the card is
+    // busy with another program, so a slow answer means a longer wait before the next question.
+    async function until(ready) {
+      for (let asked = performance.now(); !ready(); asked = performance.now()) {
+        const pause = Math.min(1000, 16 + 8 * (performance.now() - asked));
+        await new Promise((done) => setTimeout(done, pause));
+      }
     }
     const everything = () => { [...SPRITES, ...Object.keys(scenes)].forEach(has); return settled(); };
 
@@ -475,7 +500,7 @@
       });
       blit(ctx, image, x, y - over, w, d + over);
     }
-    return { scenes, has, keep, wait, settled, everything, enter, lamp, world: scene, scenery: picture, ground, hero: figure, prop: thing, sharpen: (n) => { detail = n; }, doll, blade: sword };
+    return { scenes, has, keep, wait, settled, first, later, until, patient: () => Boolean(missing), everything, enter, lamp, world: scene, scenery: picture, ground, hero: figure, prop: thing, sharpen: (n) => { detail = n; }, doll, blade: sword };
   })();
 
   function cached(key, width, height, paint) {

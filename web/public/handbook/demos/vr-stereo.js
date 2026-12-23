@@ -120,7 +120,7 @@
     const mask = hiddenAreaMesh(), color = r.getClearColor(new T.Color()), alpha = r.getClearAlpha();
     mask.material.uniforms.uNose.value = NOSE;
     only.add(mask);
-    r.setClearColor(0, 0); r.setRenderTarget(target); r.clear(); r.render(only, g.flat);
+    r.setClearColor(0, 0); r.setRenderTarget(target); r.clear(); GL.now(() => r.render(only, g.flat));
     const pixels = GL.read(r, target, w, h);
     r.setRenderTarget(null); r.setClearColor(color, alpha);
     mask.geometry.dispose(); mask.material.dispose();

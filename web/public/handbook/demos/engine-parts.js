@@ -241,7 +241,7 @@
   }
   function draw(ctx, S, P, w, h) {
     ctx.fillStyle = C.bg; ctx.fillRect(0, 0, w, h); const parts = art(); if (!parts || !GL.ok()) { U.text(ctx, GL.ok() ? 'Unpacking the machine' : 'WebGL is not available in this browser', W / 2, H / 2, C.ink, 14, 'center'); return; }
-    const r = GL.get(), auto = r.autoClear; r.autoClear = true; if (!stage) { stage = build(parts); stamp(stage, r); } const G = stage; pose(G, S);
+    const r = GL.get(), auto = r.autoClear; r.autoClear = true; if (!stage) { stage = build(parts); } if (!stage.stamped && !window.Demo.art.patient()) { stage.stamped = true; stamp(stage, r); } const G = stage; pose(G, S);
     if (S.on.rendering || !S.still) { show(G, S, ctx, r); if (!S.on.rendering) { const a = ctx.getTransform().a, s = (S.still = document.createElement('canvas')); s.width = Math.round(W * a); s.height = Math.round(VIEW * a); s.getContext('2d').drawImage(ctx.canvas, 0, 0, s.width, s.height, 0, 0, s.width, s.height); } } else { ctx.drawImage(S.still, 0, 0, W, VIEW); ctx.fillStyle = '#10111240'; ctx.fillRect(0, 0, W, VIEW); }
     bench(G, S, ctx, r); r.autoClear = auto; const [tone, say] = words(S); pill(ctx, say, 12, 12, tone, { size: 15.5 }); if (S.hand) U.pointer?.(ctx, ...S.hand);
     const s = (S.mean ||= {}); for (const k of ['input', 'game', 'collision', 'physics', 'rendering']) s[k] = lerp(s[k] ?? S.cost[k] ?? 0, S.cost[k] ?? 0, 0.02); const ms = (k) => `${(s[k] || 0).toFixed(2)} ms`;
