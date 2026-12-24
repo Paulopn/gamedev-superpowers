@@ -1,0 +1,169 @@
+{
+ "game": "Road to Vostok",
+ "studio": "Antti Leinonen",
+ "genre": "Hardcore single-player survival shooter",
+ "steam": 1963610,
+ "released": "2026-04-07",
+ "title": "How Road to Vostok got 600,000 wishlists with demos and devlogs",
+ "strategy": "Show the work on video from the start, and give away every stage of the game as a free demo.",
+ "takeaway": "Players of survival games had been let down many times. Leinonen answered with proof: a new demo at each stage, with a clear note about what it was not yet.",
+ "tldr": {
+  "play": "A solo developer filmed devlogs for four years and released ==seven free demos== and demo updates.",
+  "payoff": "==Over 600,000 wishlists== and a million demo downloads two months before launch, with ==no marketing budget==.",
+  "catch": "It took four years with no proper break, after ==giving up a safe career==.",
+  "steal": "Call the first demo what it is, and ==list what is missing== before a player finds it."
+ },
+ "wishlists": {
+  "total": "600,000+",
+  "when": "two months before the Early Access launch",
+  "points": [
+   ["2026-02-01", 600000, "announce", "The release date is announced"]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "Antti Leinonen full-time, with contractors. More than 95 percent of the game is their own work.", "launch"],
+  ["Publisher", "None", "They turned down several good deals, to keep the company and every decision.", "launch"],
+  ["Experience", "First game", "They had sold assets for Unity and taught game design.", "gamepressure"],
+  ["Funding", "A prize and Patreon", "No investors and no loans. The money from a business competition paid for freelancers. [[chapter]] [[demo]]", "launch"],
+  ["Time to make", "4 years", "to Early Access.", "launch"],
+  ["Audience before", null],
+  ["Ad spend", "$0", "Leinonen calls it a game with a zero marketing budget.", "stats"],
+  ["Engine", "Godot", "It began in Unity, and moved in 2023.", "engine"],
+  ["Price", "€19.99", "with 25 percent off at launch.", "announce"],
+  ["Sold", "250,000+", "copies in under three weeks.", "next"]
+ ],
+ "story": [
+  {
+   "title": "The lieutenant resigns",
+   "at": "2022-02-14",
+   "clip": [257309466, 4],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the first devlog", "url": "https://www.youtube.com/watch?v=9OmnsnopobM" }
+   ],
+   "text": [
+    "Antti Leinonen had left the Finnish army to make games. In February 2022 ==the first devlog== went up. It is half an hour long, and it explains a game that was only starting. [[devlog]]",
+    "Leinonen served for ==almost five years== and could have stayed until retirement. After resigning they learned Unity, sold assets, and taught game design at a school. [[devlog]] [[launch]] [[gamepressure]]",
+    "The game is set in the part of Finland where Leinonen grew up, near the Russian border, and is built from ==real abandoned places==. The video has been watched more than 630,000 times. [[launch]] [[devlog]]"
+   ]
+  },
+  {
+   "title": "Not an alpha, not a beta",
+   "at": "2022-09-26",
+   "gain": ["400,000+", "players of the first demo"],
+   "clip": [257309466, 32],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the demo video", "url": "https://www.youtube.com/watch?v=9R0vyL-pxSc" }
+   ],
+   "text": [
+    "The first demo was a patch of forest, some guns and a village. In the video Leinonen says it is ==not even an alpha==. It got ==over 400,000 players==. [[demo]] [[pcgamer]]",
+    "Leinonen called the demo ==a test of trust==. Anybody can show cool features on video, they said. Letting people play them is another matter. The demo had signs that explained the controls, and a roadmap. [[demo]]",
+    "It was rough. Gamepressure wrote that it ==could hardly be called a demo==, and that there were no reload animations. The same writer liked the forest and the guns, and asked for an interview. [[gamepressure]]",
+    "Leinonen also gave away most of the art from the demo, ==free for anybody to use==. [[demo]]"
+   ]
+  },
+  {
+   "title": "Everything goes back in",
+   "at": "2023-01-26",
+   "clip": [257309466, 44],
+   "text": [
+    "Leinonen had won ==a business competition== and saved all the money. Now it paid for freelancers, for gun sounds, characters and vehicles. There was still only one full-time developer. [[chapter]]",
+    "The devlog of January 2023 calls this ==planned risk==. The prize would buy speed in the areas where one person is slow, and the rest stayed with Leinonen. [[chapter]]",
+    "By launch they still counted ==more than 95 percent of the game== as their own work. [[launch]]"
+   ]
+  },
+  {
+   "title": "615 hours to stand still",
+   "at": "2023-09-27",
+   "when": "September to December 2023",
+   "gain": ["615", "hours to change engine"],
+   "clip": [257309466, 56],
+   "watch": [
+    { "where": "YouTube", "what": "Watch them explain the choice", "url": "https://www.youtube.com/watch?v=5xqcc384SD8" }
+   ],
+   "text": [
+    "Unity announced new fees, and Leinonen no longer trusted it. They moved ==the whole game to Godot==. It took ==615 hours==, and at the end the players got the same demo again. [[engine]] [[pcgamer]]",
+    "Leinonen had used Unity for over 11 years and had taught it. In a 24 minute video they explained the decision, with the hours spent testing Unreal and Godot, and told others that ==staying could be right for them==. [[engine]]",
+    "The port was done in ==about three months==. PC Gamer wrote about the new version of the demo, which was close to the old one but ran on Godot. [[pcgamer]]"
+   ]
+  },
+  {
+   "title": "The empty page",
+   "at": "2026-02-01",
+   "gain": ["600,000+", "wishlists"],
+   "clip": [257309466, 76],
+   "watch": [
+    { "where": "Steam", "what": "Read the first post", "url": "https://store.steampowered.com/news/app/1963610/view/1823191198608398" }
+   ],
+   "text": [
+    "Road to Vostok got ==a release date==. It was the first official post on its Steam page in about four years. Leinonen called that ==a mistake==, and gave the numbers. [[announce]]",
+    "The count was ==over a million demo downloads==, over 600,000 wishlists, more than 1,000 social posts, 43 YouTube videos and seven demos or updates of them. [[announce]]",
+    "In 2022 Leinonen had decided to keep Steam news for the time after the demos. Looking back, they wrote, that was ==not the right decision==. [[announce]]"
+   ]
+  },
+  {
+   "title": "In front of the camera",
+   "at": "2026-04-07",
+   "clip": [257309466, 80],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the launch video", "url": "https://www.youtube.com/watch?v=SXwoX-Napoc" }
+   ],
+   "text": [
+    "On launch day Leinonen ==showed their face for the first time==. They were asking for money now, so it seemed fair. They explained why people should trust them. [[launch]]",
+    "The case was simple. They gave up ==a career with lifelong security== for this game. They turned down several good publishing deals. They own all of the company, so what the game earns goes back into it. [[launch]]",
+    "In 2023 they had told PC Gamer why trust was a problem: the genre was ==full of false promises==. [[pcgs]]",
+    "One part of the video was recorded at ==four in the morning==, the night before launch, because they had forgotten it. [[launch]]"
+   ]
+  },
+  {
+   "title": "11,000 emails",
+   "at": "2026-04-11",
+   "gain": ["~140,000", "copies in five days"],
+   "clip": [257309466, 84],
+   "text": [
+    "Five days later, about ==140,000 people== had bought the game. There were ==11,000 unread emails== and one person to read them. Leinonen decided to sleep before touching the code. [[stats]]",
+    "The post says that the launch ==paid for the whole roadmap==. It also asks players with a crash to wait. A tired person who fixes one thing breaks two others, Leinonen wrote, so rest came first. [[stats]]",
+    "Two weeks after that, sales were ==over 250,000==. [[next]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Free demos", "did": "Seven demos and demo updates from September 2022 on.", "brought": "Over a million downloads by February 2026", "source": "announce" },
+  { "name": "YouTube devlogs", "did": "Long videos on the work, and on the hard decisions too.", "brought": "Not measured in wishlists", "source": "devlog" },
+  { "name": "Social posts", "did": "Small updates through all four years.", "brought": "Not measured in wishlists", "source": "announce" },
+  { "name": "Press", "did": "PC Gamer and others wrote about the demos and the change of engine.", "brought": "Not measured in wishlists", "source": "pcgamer" }
+ ],
+ "misses": [
+  { "text": "About four years without an official post on Steam. Leinonen calls it the wrong decision.", "source": "announce" },
+  { "text": "About three months of work went into a new engine, with almost nothing new for players.", "source": "pcgamer" },
+  { "text": "Nobody was ready for the mail after launch, and help could only be hired the month after.", "source": "stats" }
+ ],
+ "luck": [
+  "Escape from Tarkov had shown how many people want this kind of shooter. Leinonen says so. A version to play alone was easy to explain.",
+  "An army officer who makes a game about their own border region is a story that the press likes to tell.",
+  "Leinonen never said how many wishlists each demo brought, so nobody can tell which part did the most."
+ ],
+ "copy": [
+  "Release a demo when the first part works, and say plainly what it is not.",
+  "Film the hard decisions as well as the new features.",
+  "Bring out the next demo when there is a real step to show.",
+  "Post on Steam too. The people who wishlisted are there.",
+  "Plan a week of rest and somebody to answer mail right after launch."
+ ],
+ "quotes": [
+  { "text": "I'm not interested in making any other games, titles, or projects in my career anymore.", "by": "Antti Leinonen", "source": "pcgs" }
+ ],
+ "lessons": ["running-a-playtest", "store-page-and-wishlists", "early-access", "choosing-an-engine"],
+ "sources": [
+  { "id": "announce", "kind": "article", "title": "Early Access Trailer & Release Date Announcement", "by": "Antti Leinonen", "year": 2026, "url": "https://store.steampowered.com/news/app/1963610/view/1823191198608398", "first": true, "why": "Four years of work in five numbers, and one regret." },
+  { "id": "launch", "kind": "video", "title": "Early Access Launch | Road to Vostok", "by": "Antti Leinonen", "year": 2026, "url": "https://www.youtube.com/watch?v=SXwoX-Napoc", "why": "Why they turned down publishers, and why you should trust them." },
+  { "id": "stats", "kind": "article", "title": "Launch Stats & Hotfixes", "by": "Antti Leinonen", "year": 2026, "url": "https://store.steampowered.com/news/app/1963610/view/1829528821313016", "why": "The first five days, from sales to unread emails." },
+  { "id": "next", "kind": "article", "title": "What's Next (Build 2)", "by": "Antti Leinonen", "year": 2026, "url": "https://store.steampowered.com/news/app/1963610/view/1830797770239400", "why": "Sales after two weeks, and the plan." },
+  { "id": "devlog", "kind": "video", "title": "Introduction | Devlog #1 | Road to Vostok", "by": "Antti Leinonen", "year": 2022, "url": "https://www.youtube.com/watch?v=9OmnsnopobM", "why": "The first devlog, with the way from the army to games." },
+  { "id": "demo", "kind": "video", "title": "Public Demo 1 | Road to Vostok", "by": "Antti Leinonen", "year": 2022, "url": "https://www.youtube.com/watch?v=9R0vyL-pxSc", "why": "How to present a rough demo honestly." },
+  { "id": "chapter", "kind": "video", "title": "The Next Chapter | Devlog #5 | Road to Vostok", "by": "Antti Leinonen", "year": 2023, "url": "https://www.youtube.com/watch?v=UdZDrRhEizc", "why": "Where the prize money went." },
+  { "id": "engine", "kind": "video", "title": "New Beginning | Road to Vostok", "by": "Antti Leinonen", "year": 2023, "url": "https://www.youtube.com/watch?v=5xqcc384SD8", "why": "The decision to leave Unity, step by step." },
+  { "id": "pcgamer", "kind": "article", "title": "Hardcore survival shooter Road to Vostok is looking really good after switching engines from Unity to Godot", "by": "Jon Bolding, PC Gamer", "year": 2023, "url": "https://www.pcgamer.com/hardcore-survival-shooter-road-to-vostok-is-looking-really-good-after-switching-engines-from-unity-to-godot/", "why": "The hours of the port, and the players of the first demo." },
+  { "id": "pcgs", "kind": "article", "title": "Ultra-hardcore survival shooter Road To Vostok's getting a big new public build", "by": "Phil Iwaniuk, PC Gamer", "year": 2023, "url": "https://www.pcgamer.com/au/road-to-vostok-trailer-pcgs-2023/", "why": "Leinonen on the broken promises of the genre, and on making only this game." },
+  { "id": "gamepressure", "kind": "article", "title": "Is Road to Vostok STALKER from Finland? We Ask the Developer", "by": "Gamepressure", "year": 2022, "url": "https://www.gamepressure.com/newsroom/is-road-to-vostok-finnish-stalker-indeed-we-ask-the-developer/z24c74", "why": "An honest look at the first demo, then the developer's answers." }
+ ]
+}

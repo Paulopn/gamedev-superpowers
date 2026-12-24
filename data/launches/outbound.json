@@ -1,0 +1,176 @@
+{
+ "game": "Outbound",
+ "studio": "Square Glade Games",
+ "genre": "Cozy open-world crafting game with a camper van",
+ "steam": 2681030,
+ "released": "2026-05-11",
+ "title": "How Outbound got a million wishlists with a camper van",
+ "strategy": "Pick a dream that many people already have, test it as a picture first, and give the press a new reason to write every few months.",
+ "takeaway": "The idea did most of the work. It was so clear that people filled in the rest themselves, and the studio spent two years telling them what the game was not.",
+ "tldr": {
+  "play": "Two developers ==tested several ideas on their small community==, announced the winner with a trailer on IGN, and ran a Kickstarter six months later.",
+  "payoff": "About 100,000 wishlists in the first month and ==a million before release==.",
+  "catch": "Many wishlists came from people who ==imagined another game==, and about three in ten early reviews were negative.",
+  "steal": "==Post one picture of the idea== before you build it, and see if it travels."
+ },
+ "wishlists": {
+  "total": "1,000,000",
+  "when": "six months before launch",
+  "points": [
+   ["2024-03-12", 100000, "kickstarter", "A month after the IGN trailer", true],
+   ["2024-08-31", 400000, "kickstarter", "During the Kickstarter", true],
+   ["2025-01-06", 622000, "gdco", "Festivals and videos", true],
+   ["2025-10-24", 1000000, "million"]
+  ]
+ },
+ "setup": [
+  ["Team", "2 founders and a few others", "Tobi Schnackenberg and Marc Volger, with a small team. It has an office in a shared building for game makers.", "kickstarter"],
+  ["Publisher", "None on PC", "Silver Lining Interactive publishes the console versions and the boxed game. No source says that it helped with the PC wishlists.", "gamesmarkt"],
+  ["Experience", "One game before", "Above Snakes sold over 60,000 copies in six months.", "studio"],
+  ["Funding", "Their first game and Kickstarter", "Above Snakes paid for part of it. The Kickstarter brought 265,000 euros. [[backers]]", "kickstarter"],
+  ["Time to make", "Under 3 years", "from the prototypes in the summer of 2023.", "kickstarter"],
+  ["Audience before", "A small Patreon", "About ten paying fans, and the players of Above Snakes.", "kickstarter"],
+  ["Ad spend", "Google ads, amount not public", "The console publisher ran five ads with Outbound trailers between January and May 2026. The game had passed a million wishlists before that. [[million]]", "ads"],
+  ["Engine", "Unity", "", "kickstarter"],
+  ["Price", "$24.99", "", "steam"],
+  ["Sold", null]
+ ],
+ "story": [
+  {
+   "title": "Thirty people choose",
+   "at": "2023-07",
+   "when": "Summer 2023",
+   "clip": [257334710, 65.5],
+   "text": [
+    "Square Glade had just released its first game. The two founders made small prototypes and showed them to ==30 to 50 fans==. There was a shooter and a pirate game. ==The camper van won.== [[epic]] [[kickstarter]]",
+    "The fans came from the Kickstarter and Patreon of their first game, Above Snakes. The founders had also read what players liked and missed in other games, and saw room for ==survival with less pressure==. [[epic]]",
+    "The van came from talks about wind turbines, greenhouses and bases that move. Both founders had been on road trips. ==Many people want that life== and cannot have it, co-founder Tobi Schnackenberg said later. [[kickstarter]] [[epic]] [[gdco]]",
+    "Then they posted a picture on social media, ==a small scene with a van at a lake==. It took off, and they knew they had something. [[epic]]"
+   ]
+  },
+  {
+   "title": "A month beats two years",
+   "at": "2024-02-12",
+   "gain": ["~100,000", "wishlists in the first month"],
+   "clip": [257334710, 10],
+   "watch": [
+    { "where": "Steam", "what": "Read the first post", "url": "https://store.steampowered.com/news/app/2681030/view/5589599109280227444" }
+   ],
+   "text": [
+    "IGN showed the first trailer, and ==about 100,000 people== wishlisted the game in a month. Their first game had needed ==two or three years== for that. [[kickstarter]]",
+    "Schnackenberg remembers ==400,000 to 450,000 views== on IGN, then news sites and TikToks with millions of views. These numbers are from memory. [[kickstarter]]",
+    "The first post on Steam already told people about the coming Kickstarter, and ==where to follow it==. [[plan]]"
+   ]
+  },
+  {
+   "title": "Funded before the party",
+   "at": "2024-08-13",
+   "gain": ["265,000", "euros in the end"],
+   "clip": [257334710, 36],
+   "watch": [
+    { "where": "YouTube", "what": "Watch Schnackenberg explain the campaign", "url": "https://www.youtube.com/watch?v=Pra2tRweDz0" }
+   ],
+   "text": [
+    "The Kickstarter asked for 30,000 euros. It had the money ==in under two hours==. The team had no update ready, so they wrote one at their own launch party. [[kickstarter]]",
+    "It looked sudden, but the campaign took about ==three months of work==. There was a new trailer, a page that looks like postcards, and four weeks of giveaways to bring people there on day one. [[kickstarter]]",
+    "==There was no demo==. With so many people watching, they were afraid that a rough one would end the excitement. [[kickstarter]]",
+    "The quick success became news. GamesRadar wrote about the game when it closed, with ==over 5,000 backers== and almost nine times the goal. [[backers]]"
+   ]
+  },
+  {
+   "title": "Can we bring a dog?",
+   "at": "2024-08-20",
+   "clip": [257334710, 74.5],
+   "text": [
+    "Players had asked for co-op, so the studio added it. Then they asked for ==a dog==, every day. That was not in the plan. The team tested it for a few days and said yes. [[kickstarter]]",
+    "Co-op began with luck. ==A developer in the same shared office== knew how to build it and offered to help. [[kickstarter]] [[coop]]",
+    "The dog became ==a goal of the Kickstarter==, and the backers reached it. [[kickstarter]] [[backers]]"
+   ]
+  },
+  {
+   "title": "Are there bears?",
+   "at": "2025-01-06",
+   "when": "January 2025",
+   "gain": ["622,000", "wishlists"],
+   "clip": [257334710, 24],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the 17 minutes of guessing", "url": "https://www.youtube.com/watch?v=0Mq_G-ZtSO4" }
+   ],
+   "text": [
+    "Nobody outside had played it yet. One YouTuber talked for ==17 minutes over the trailer== and guessed what was in the game. Others wrote to ask if they could hunt. [[gdco]]",
+    "Outbound was now in the top 50 of games not yet out on Steam. It showed up in Steam festivals it had not entered, because Valve ==fills those pages by tag==. [[gdco]]",
+    "The newsletter GameDiscoverCo saw the risk. ==People expected things that were not there==, such as hunting or freezing. Schnackenberg planned to make the page clearer before release. [[gdco]]"
+   ]
+  },
+  {
+   "title": "No rush, no threats",
+   "at": "2026-02-17",
+   "gain": ["81%", "positive demo reviews"],
+   "clip": [257334710, 50],
+   "text": [
+    "After a million wishlists, ==people could play==. The demo came out a week before Next Fest. The first thing the team changed was ==the text on the Steam page==. [[demo]] [[feedback]]",
+    "The count had passed a million in October 2025. The demo lasted ==about three hours== and could be played with friends. [[million]] [[demo]]",
+    "The new text said that the game is ==cozy first, with no survival pressure==. In April a video called Before you buy said it again. [[feedback]] [[before]]"
+   ]
+  },
+  {
+   "title": "Out of the way of a sea monster",
+   "at": "2026-05-11",
+   "gain": ["40,000+", "players on the first day"],
+   "clip": [257334710, 86],
+   "text": [
+    "Subnautica 2 picked the same day, so Outbound ==moved up by three days==. Over 40,000 people played on day one. Then the studio answered bad reviews, and it went wrong. [[date]] [[thanks]] [[reviews]]",
+    "Moving the PC and Xbox date was announced with ==a joke about dodging the Leviathan==. [[date]] [[thanks]]",
+    "The studio had asked some unhappy players to ==take a refund and remove their review==. It apologized within days, deleted the comments and promised not to do it again. [[reviews]]",
+    "A marketing newsletter put reviews at ==71 percent positive== a week later, and guessed at under 100,000 copies sold on Steam. The studio has not confirmed a number. [[newsletter]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "IGN trailer", "did": "Gave IGN the first trailer.", "brought": "400,000 to 450,000 views, from memory, and the first wave of wishlists", "source": "kickstarter" },
+  { "name": "TikTok and YouTube", "did": "Other people made videos from the trailer, without a demo.", "brought": "Spikes in the daily wishlists", "source": "gdco" },
+  { "name": "Kickstarter", "did": "Asked for a small sum, and prepared for three months.", "brought": "Over 5,000 backers and a second round of news", "source": "backers" },
+  { "name": "Steam festivals", "did": "Nothing. The tags put the game on the pages.", "brought": "More spikes, with no number given", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "The studio asked players to change bad reviews. A review about that became the most liked negative one.", "source": "newsletter" },
+  { "text": "Some backers were angry that streamers played the full game before them.", "source": "newsletter" },
+  { "text": "They were not ready for a quick success on Kickstarter, and had to make the texts and pictures on the spot.", "source": "kickstarter" }
+ ],
+ "luck": [
+  "Van life was already a huge trend on social media.",
+  "They had fans and a finished game from before, so the Kickstarter was easier to trust.",
+  "The developer who could build co-op worked in the same office."
+ ],
+ "copy": [
+  "Show rough ideas to your first fans and watch which one they talk about.",
+  "Before you build it, post one picture that explains the idea.",
+  "Set a Kickstarter goal you can reach on the first day, and have the next update written.",
+  "When people ask for things that are not in the game, say so on the store page early.",
+  "Do not ask anybody to change a review."
+ ],
+ "quotes": [
+  { "text": "I think that a strong player fantasy goes a long way.", "by": "Tobi Schnackenberg", "source": "gdco" }
+ ],
+ "lessons": ["store-page-and-wishlists", "player-motivation-sdt", "rapid-prototyping", "running-a-playtest"],
+ "sources": [
+  { "id": "kickstarter", "kind": "video", "title": "How This Indie Dev Crushed Kickstarter", "by": "Thomas Stewart, with Tobi Schnackenberg", "year": 2024, "url": "https://www.youtube.com/watch?v=Pra2tRweDz0", "first": true, "why": "An hour with the founder in the middle of the campaign." },
+  { "id": "gdco", "kind": "article", "title": "How Outbound motored its way to >600k Steam wishlists", "by": "Simon Carless, GameDiscoverCo", "year": 2025, "url": "https://newsletter.gamediscover.co/p/how-outbound-motored-its-way-to-600k", "why": "The studio's own wishlist data, with a reason for each spike." },
+  { "id": "epic", "kind": "article", "title": "Inside Outbound with vanlife true-believers, researchers, and cozy game dev Square Glade", "by": "Dave Tach, Epic Games Store", "year": 2026, "url": "https://store.epicgames.com/news/inside-outbound-with-vanlife-true-believers-researchers-and-cozy-game-dev-square-glade", "why": "How the van beat the other prototypes." },
+  { "id": "plan", "kind": "article", "title": "How we plan to develop Outbound!", "by": "Square Glade Games", "year": 2024, "url": "https://store.steampowered.com/news/app/2681030/view/5589599109280227444", "why": "The first post on Steam." },
+  { "id": "coop", "kind": "article", "title": "Play Outbound TOGETHER!", "by": "Square Glade Games", "year": 2024, "url": "https://store.steampowered.com/news/app/2681030/view/6909171012613797781", "why": "Co-op, added because players asked." },
+  { "id": "backers", "kind": "article", "title": "Cozy co-op crafting game with Stardew Valley and The Sims vibes obliterates Kickstarter with 8x its funding goals", "by": "GamesRadar+", "year": 2024, "url": "https://www.gamesradar.com/games/simulation/cozy-co-op-crafting-game-with-stardew-valley-and-the-sims-vibes-obliterates-kickstarter-with-8x-its-funding-goals-now-theres-fishing-a-dog-and-a-character-editor", "why": "How the Kickstarter ended." },
+  { "id": "million", "kind": "article", "title": "One Million Wishlists & October Update!", "by": "Square Glade Games", "year": 2025, "url": "https://store.steampowered.com/news/app/2681030/view/1814309641467724", "why": "The news of the first million." },
+  { "id": "demo", "kind": "article", "title": "Free Outbound Demo OUT NOW!", "by": "Square Glade Games", "year": 2026, "url": "https://store.steampowered.com/news/app/2681030/view/1824644522847824", "why": "What was in the demo, and why it came early." },
+  { "id": "feedback", "kind": "article", "title": "Outbound Demo Update: Thank You All!", "by": "Square Glade Games", "year": 2026, "url": "https://store.steampowered.com/news/app/2681030/view/1825093633189935", "why": "What the demo taught them about the store page." },
+  { "id": "before", "kind": "article", "title": "Before you buy guide", "by": "Square Glade Games", "year": 2026, "url": "https://store.steampowered.com/news/app/2681030/view/1829528821307182", "why": "A trailer that tells some people not to buy." },
+  { "id": "date", "kind": "article", "title": "Coming earlier! May 11th!", "by": "Square Glade Games", "year": 2026, "url": "https://store.steampowered.com/news/app/2681030/view/1831432155568822", "why": "Why the date moved." },
+  { "id": "thanks", "kind": "article", "title": "Thank you!", "by": "Square Glade Games", "year": 2026, "url": "https://store.steampowered.com/news/app/2681030/view/1832065502824167", "why": "The first day in numbers." },
+  { "id": "reviews", "kind": "article", "title": "Devs behind one of Steam's most-wishlisted games respond after asking players to change negative reviews", "by": "GamesRadar+", "year": 2026, "url": "https://www.gamesradar.com/games/open-world/devs-behind-one-of-steams-most-wishlisted-games-respond-after-asking-players-to-change-negative-reviews-and-kicking-up-a-stink-online/", "why": "The mistake and the apology." },
+  { "id": "newsletter", "kind": "article", "title": "This game had 1.5 million wishlists and still underperformed on launch", "by": "Game Marketing newsletter", "year": 2026, "url": "https://gamemarketing.substack.com/p/this-game-had-15-million-wishlists", "why": "An outside view of the launch. The sales are an estimate." },
+  { "id": "gamesmarkt", "kind": "article", "title": "Outbound", "by": "GamesMarkt", "year": 2026, "url": "https://www.gamesmarket.global/outbound/", "why": "Who publishes which version." },
+  { "id": "steam", "kind": "article", "title": "Outbound on Steam", "by": "Square Glade Games", "year": 2026, "url": "https://store.steampowered.com/app/2681030/", "why": "The price in the United States, read in December 2026." },
+  { "id": "studio", "kind": "article", "title": "Tobias Schnackenberg of Square Glade Games Reflects on 2025 and Looks Ahead to 2026", "by": "GamesMarkt", "year": 2025, "url": "https://www.gamesmarket.global/tobias-schnackenberg-of-square-glade-games-reflects-on-2025-and-looks-ahead-to-2026/", "why": "The founder who does the marketing, and how the first game sold." },
+  { "id": "ads", "kind": "article", "title": "Silver Lining Interactive in the Ads Transparency Center", "by": "Google", "year": 2026, "url": "https://adstransparency.google.com/advertiser/AR02173556762366443521", "why": "The publisher's ads with their dates. It does not show what they cost." }
+ ]
+}

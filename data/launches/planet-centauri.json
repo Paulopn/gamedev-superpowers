@@ -1,0 +1,153 @@
+{
+ "game": "Planet Centauri",
+ "studio": "Permadeath",
+ "genre": "2D sandbox adventure",
+ "steam": 385380,
+ "released": "2024-12-12",
+ "title": "Planet Centauri: 138,675 wishlists and 581 sales",
+ "strategy": "Collect wishlists for eight years in Early Access, and count on them for the big day.",
+ "takeaway": "The wishlists were real, but the email that should have told people never went out. The plan had nothing else in it.",
+ "tldr": {
+  "play": "A tiny French studio sold its sandbox game ==in Early Access for eight years== and saved its hopes for version 1.0.",
+  "payoff": "==138,675 wishlists==, and ==581 copies== in the first five days.",
+  "catch": "A rare mistake at Steam ==stopped the launch emails==. The team found out nine months later.",
+  "steal": "On launch day, ==tell people yourself==, in every place you have."
+ },
+ "wishlists": {
+  "total": "138,675",
+  "when": "at version 1.0",
+  "points": [
+   ["2024-12-12", 138675, "radar", "Version 1.0"]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people at the center", "Laurent Lechat and a partner. [[radar]] They also thanked freelancers.", "one"],
+  ["Publisher", null],
+  ["Experience", null],
+  ["Funding", "Early Access sales and saving", "The two shared an apartment and sold a car.", "radar"],
+  ["Time to make", "More than 10 years", "with eight of them in Early Access.", "pressure"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", "Their own", "The team says that its bugs ate about 80 percent of their time.", "mein"],
+  ["Price", "$14.99", "", "store"],
+  ["Sold", "103,400", "copies before version 1.0.", "radar"]
+ ],
+ "story": [
+  {
+   "title": "Eight years in the open",
+   "at": "2016-06",
+   "clip": [257077445, 11],
+   "text": [
+    "Planet Centauri went into Early Access in 2016. You dig, build, fight and catch monsters. It was a huge plan for a tiny team, and they made ==their own engine== for it too. [[radar]] [[mein]]",
+    "Most of their time went into bugs in that engine, the developers said later. They thought they could have made ==four other games== in those years. [[mein]] [[pressure]]"
+   ]
+  },
+  {
+   "title": "One apartment, no car",
+   "at": "2020-01",
+   "when": "The years in between",
+   "gain": ["103,400", "copies in eight years"],
+   "clip": [257077445, 30],
+   "text": [
+    "The game sold, but slowly for so many years. Laurent Lechat and a partner ==shared an apartment== to save money, and ==a car was sold==. They kept going, because the big day was still to come. [[radar]]",
+    "The total before version 1.0 was 103,400 copies. Lechat said that the number ==sounds incredible==, until you think of the years behind it. [[radar]]"
+   ]
+  },
+  {
+   "title": "The big day",
+   "at": "2024-12-12",
+   "gain": ["138,675", "wishlists"],
+   "clip": [257077445, 67],
+   "watch": [
+    { "where": "Steam", "what": "Read the launch post", "url": "https://store.steampowered.com/news/app/385380/view/1785774543530753" }
+   ],
+   "text": [
+    "Version 1.0 arrived with ==138,675 people== waiting for it. Steam sends them all ==an email== when a game launches, and that can put it on the front page. [[radar]]",
+    "With so many wishlists they expected ==a place in New and Trending==. The post on launch day thanks the players for their patience. [[radar]] [[one]]"
+   ]
+  },
+  {
+   "title": "Nothing",
+   "at": "2024-12-17",
+   "gain": ["581", "copies in five days"],
+   "clip": [257077445, 38],
+   "text": [
+    "Five days later they had sold ==581 copies==. The game was not even on the second page of Steam's list. They looked for the reason in themselves. [[radar]]",
+    "The reviews were ==76 percent positive==. For months the team doubted itself. [[radar]]",
+    "There was ==no money left== to go on with updates, so they began a smaller, second game with the same engine. [[radar]] [[gamer]]"
+   ]
+  },
+  {
+   "title": "An email from Valve",
+   "at": "2025-09-12",
+   "clip": [257077445, 56],
+   "watch": [
+    { "where": "GamesRadar+", "what": "Read what Valve wrote", "url": "https://www.gamesradar.com/games/action/dev-says-steam-bug-ruined-more-than-10-years-of-work-and-tanked-their-games-1-0-launch-valve-says-oops-and-offers-a-daily-deal-slot-to-help-make-up-for-lost-visibility" }
+   ],
+   "text": [
+    "Nine months later Valve wrote to them. ==The launch emails were never sent.== Fewer than 100 games since 2015 had this mistake, and theirs was one of them. [[radar]]",
+    "Valve offered them a day on the front page as ==a Daily Deal==. Lechat called it ==winning the lottery==. [[radar]]",
+    "Lechat also said that part of the result was ==their own responsibility==. But 500 copies made no sense to them. [[radar]]"
+   ]
+  },
+  {
+   "title": "The story sells",
+   "at": "2025-09-20",
+   "when": "September 2025",
+   "clip": [257077445, 78],
+   "text": [
+    "Lechat told the story online, and ==game sites everywhere== wrote about it. People who had never heard of the game bought it now. [[second]]",
+    "These days sold ==more copies than the Daily Deal== did later. [[second]]"
+   ]
+  },
+  {
+   "title": "Of all days",
+   "at": "2025-11-12",
+   "gain": ["5,000+", "copies from the deal"],
+   "clip": [257077445, 86],
+   "text": [
+    "They picked a day for the Daily Deal, more or less at random. On that same day Valve showed ==its new Steam Machine==, and nobody looked at anything else. They still sold ==over 5,000 copies==. [[cursed]]",
+    "It was less than they had hoped, but enough to live for ==at least a year== and finish the second game. [[cursed]]",
+    "The next one will ==skip Early Access== and have a demo as soon as possible. [[cursed]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Early Access", "did": "Eight years on sale while the game grew.", "brought": "No source says where the wishlists came from", "source": "radar" },
+  { "name": "Launch email", "did": "Steam should have written to everybody with the game on their wishlist.", "brought": "581 copies in five days", "source": "radar" },
+  { "name": "The story of the mistake", "did": "One honest post by the developer, picked up by game sites around the world.", "brought": "More copies than the Daily Deal", "source": "second" },
+  { "name": "Daily Deal", "did": "A day on Steam's front page with half off, offered by Valve.", "brought": "Money for at least a year", "source": "cursed" }
+ ],
+ "misses": [
+  { "text": "The team would start with something smaller today, and add to it later.", "source": "pressure" },
+  { "text": "Their own engine cost them most of their time in bugs.", "source": "mein" },
+  { "text": "They saw that the launch was strange, but did not learn the reason for nine months.", "source": "gamer" }
+ ],
+ "luck": [
+  "Bad luck, twice. First the emails, then the date of the deal.",
+  "Good luck, once. The story was so strange that everybody wanted to tell it.",
+  "Old wishlists were a risk in any case. One player told the team they had lost interest since 2016."
+ ],
+ "copy": [
+  "Do not count on one email. Write on Discord, on Steam and to creators the same day.",
+  "Put your own game on your wishlist with a second account, and check that the email comes.",
+  "If your numbers make no sense on launch day, ask Steam at once.",
+  "Do not save all your hopes for version 1.0.",
+  "Start with a small game and add to it.",
+  "If something goes wrong, tell the story honestly."
+ ],
+ "quotes": [
+  { "text": "Over the years, I really get the feeling that Planet Centauri is cursed.", "by": "Laurent Lechat", "source": "cursed" }
+ ],
+ "lessons": ["store-page-and-wishlists", "early-access", "in-house-engines", "scope-and-cutting"],
+ "sources": [
+  { "id": "radar", "kind": "article", "title": "Dev says Steam bug ruined \"more than 10 years\" of work and tanked their game's 1.0 launch", "by": "GamesRadar+", "year": 2025, "url": "https://www.gamesradar.com/games/action/dev-says-steam-bug-ruined-more-than-10-years-of-work-and-tanked-their-games-1-0-launch-valve-says-oops-and-offers-a-daily-deal-slot-to-help-make-up-for-lost-visibility", "first": true, "why": "The numbers, the email from Valve and what the developer said." },
+  { "id": "gamer", "kind": "article", "title": "9 months after its 1.0 launch flopped, an indie dev just learned that Steam never emailed the 130,000 people who wishlisted its game", "by": "PC Gamer", "year": 2025, "url": "https://www.pcgamer.com/games/survival-crafting/9-months-after-its-1-0-launch-flopped-an-indie-dev-just-learned-that-steam-never-emailed-the-130-000-people-who-wishlisted-its-game", "why": "What the missing email may have cost." },
+  { "id": "cursed", "kind": "article", "title": "Valve accidentally steps on the make-up deal it offered to the indie game whose 2024 release was ruined by a Steam bug", "by": "PC Gamer", "year": 2025, "url": "https://www.pcgamer.com/games/valve-accidentally-steps-on-the-make-up-deal-it-offered-to-the-indie-game-whose-2024-release-was-ruined-by-a-steam-bug-i-really-get-the-feeling-that-planet-centauri-is-cursed", "why": "The second stroke of bad luck." },
+  { "id": "second", "kind": "article", "title": "Valve accidentally smothers indie game with 138,000 wishlists by not telling anyone it existed", "by": "GamesRadar+", "year": 2025, "url": "https://www.gamesradar.com/games/survival/valve-accidentally-smothers-indie-game-with-138-000-wishlists-by-not-telling-anyone-it-existed-then-apologizes-to-studio-by-accidentally-revealing-steam-machine-on-the-same-day-of-promotion", "why": "How the deal went, next to the days of the story." },
+  { "id": "pressure", "kind": "article", "title": "10 years of developer work gone to waste, all because of a bug", "by": "Gamepressure", "year": 2025, "url": "https://www.gamepressure.com/newsroom/10-years-of-developer-work-gone-to-waste-all-because-of-a-bug-tha/z485dc", "why": "What the developers would do differently." },
+  { "id": "mein", "kind": "article", "title": "Developers say Steam wasted 10 years of work due to a bug that affected less than 100 games", "by": "Mein-MMO", "year": 2025, "url": "https://mein-mmo.de/en/developers-say-steam-wasted-10-years-of-work-due-to-a-bug-that-affected-less-than-100-games,1525579", "why": "The engine and its bugs." },
+  { "id": "one", "kind": "article", "title": "The 1.0 of Planet Centauri is HERE!", "by": "Permadeath", "year": 2024, "url": "https://store.steampowered.com/news/app/385380/view/1785774543530753", "why": "The post on the day it should have gone well." },
+  { "id": "store", "kind": "article", "title": "Planet Centauri on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/385380/", "why": "The price, read in December 2026." }
+ ]
+}

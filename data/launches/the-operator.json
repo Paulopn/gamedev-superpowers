@@ -1,0 +1,160 @@
+{
+ "game": "The Operator",
+ "studio": "Bureau 81",
+ "genre": "Detective puzzle game",
+ "steam": 1771980,
+ "released": "2024-07-22",
+ "title": "How The Operator went from 4,500 to 120,000 wishlists",
+ "strategy": "Hire an agency instead of signing with a publisher, and put the big shows, the demo and the release close together.",
+ "takeaway": "Two years of work alone brought 4,500 wishlists. Two shows, a demo festival and a launch, all close together, brought the rest.",
+ "tldr": {
+  "play": "A solo developer ==worked with an agency==, and about $60,000 went into trailers, two big shows and ten paid creators.",
+  "payoff": "4,500 wishlists in March 2024, and ==120,000 a week after the launch== in July.",
+  "catch": "==The budget was real money==, and 100,000 was passed around the launch, not long before it.",
+  "steal": "Keep your best show, your demo and your release ==close together==."
+ },
+ "wishlists": {
+  "total": "120,000",
+  "when": "nine days after launch",
+  "points": [
+   ["2024-03-21", 4500, "pnt", "Before the Future Games Show"],
+   ["2024-07-31", 120000, "thirty", "Nine days after launch"],
+   ["2025-07-22", 161696, "talk", "A year after launch", true]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person, mostly", "Bastien Giafferi, with friends for sound and music, a writer and somebody for the cutscenes.", "dcdl"],
+  ["Publisher", "None in the West", "The agency ICO Partners did the plan, the logo, the trailers, the press and the creators. [[ico]] Indienova published it in China, and paid for the translation and the marketing there.", "pnt"],
+  ["Experience", "First game of their own", "Before that, about four years as a programmer at Digixart, on Road 96 and 11-11: Memories Retold.", "dcdl"],
+  ["Funding", "Unemployment benefits", "Giafferi had a right to two years of them after the job, and used them to start the studio. Who paid for the marketing is not public.", "dcdl"],
+  ["Time to make", "3 years", "", "thirty"],
+  ["Audience before", null],
+  ["Ad spend", "$3,500", "for ads and media kits together. Another $40,000 went into shows and creators, and $17,000 into trailers and key art.", "talk"],
+  ["Engine", "Unity", "", "pnt"],
+  ["Price", "$13.99", "", "store"],
+  ["Sold", "120,000+", "copies in the first year.", "talk"]
+ ],
+ "story": [
+  {
+   "title": "The person on the phone",
+   "at": "2021-07",
+   "when": "About three years before launch",
+   "clip": [257010227, 6],
+   "text": [
+    "Bastien Giafferi was watching The X-Files again. An agent calls the lab, and Giafferi wondered about ==the person who picks up==. What if you play that one? [[gd]] [[dcdl]]",
+    "Giafferi had left a job as a programmer to make a game alone. They cannot draw, but they are good at interfaces. So the whole game happens ==on the screen of an old computer==. [[dcdl]] [[gd]]"
+   ]
+  },
+  {
+   "title": "Two years, 4,500 wishlists",
+   "at": "2022-06",
+   "when": "2022 and 2023",
+   "gain": ["4,500", "wishlists in two years"],
+   "clip": [257010227, 12],
+   "watch": [
+    { "where": "Point'n Think", "what": "Read about the two slow years", "url": "https://www.pointnthink.fr/en/bastien-giafferi-the-operator/" }
+   ],
+   "text": [
+    "Giafferi streamed the work on Twitch and showed the game at events. People there loved it. One event brought ==maybe 100 wishlists==. After two years there were ==4,500==. [[pnt]]",
+    "The first wishlists had come from a visit to ==a big Twitch show==. [[pnt]]",
+    "The search for a publisher was hard. Some said no, and some deals fell apart in the last minute. ==China was the good surprise==, where Indienova wanted the game. [[pnt]]"
+   ]
+  },
+  {
+   "title": "A trailer in a big show",
+   "at": "2024-03-21",
+   "gain": ["10,600", "wishlists in the weeks after"],
+   "clip": [257010227, 1],
+   "text": [
+    "An agency was helping by now, and it made ==a new trailer for the Future Games Show==. That one evening did more than the two years before. [[ico]] [[pnt]]",
+    "The count went ==from 4,500 to 10,600== by the time of an interview that spring. [[pnt]] [[debut]]",
+    "The agency was ==ICO Partners==. It had worked on the game from an early point, on the price, the logo, the trailers and the press. [[ico]]"
+   ]
+  },
+  {
+   "title": "Say the weak points out loud",
+   "at": "2024-04",
+   "when": "Spring 2024",
+   "clip": [257010227, 14.5],
+   "text": [
+    "The game was only three hours long and nobody knew the studio. So they ==said exactly that==: a conspiracy you can solve ==in one evening==, made by one person. [[talk]]",
+    "The agency's word for it was ==a 3 hour conspiracy puzzler==. For people who had grown up in the 1990s, it named The X-Files. [[talk]]",
+    "Journalists got ==a kit with clues==, and had to solve it to find their key for the game. [[ico]]"
+   ]
+  },
+  {
+   "title": "Everything in June",
+   "at": "2024-06-07",
+   "clip": [257030303, 8],
+   "watch": [
+    { "where": "Steam", "what": "Read the post from that week", "url": "https://store.steampowered.com/news/app/1771980/view/6890025005349213836" }
+   ],
+   "text": [
+    "In one week the game was in the Future Games Show for the second time, and ==its demo was in Next Fest==. Everybody asked when it would come out. Next month, they said. [[july]]",
+    "The two shows and ten paid creators were the biggest part of the budget, ==at $40,000==. [[talk]] [[july]]",
+    "The ads were on social media, ==for Next Fest and for the launch==. [[ico]]"
+   ]
+  },
+  {
+   "title": "Your face in the game",
+   "at": "2024-07-16",
+   "clip": [257030303, 10],
+   "text": [
+    "The game has a database of people, and with a week to go they asked ==players to send a photo== to be in it. The launch was on a Monday, to be high in Steam's list of ==upcoming games== before that. The agency had picked the day for this. [[face]] [[talk]]"
+   ]
+  },
+  {
+   "title": "Now there are two of them",
+   "at": "2024-07-31",
+   "gain": ["120,000", "wishlists"],
+   "clip": [257030303, 20],
+   "text": [
+    "The game came out on July 22. After eight days it had sold ==31,000 copies==, and ==120,000 people== had it on their wishlist. Giafferi was not alone any more and thought about a second part. [[thirty]]",
+    "It was on the front page of ==New and Trending for seven days==. [[thirty]]",
+    "After a year, ==161,696 people== had it on their wishlist. The goal had been 50,000. It had sold more than 120,000 copies and made $1.27 million. [[talk]]",
+    "==The second game== was announced in July 2025. [[two]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Future Games Show", "did": "Two paid places, in March and in June, with a new trailer each time.", "brought": "More wishlists in some weeks than in the two years before", "source": "pnt" },
+  { "name": "Creators", "did": "Together with the two shows this cost $40,000.", "brought": "What they brought is not public", "source": "talk" },
+  { "name": "Press", "did": "A media kit that was a puzzle.", "brought": "The goal had been four reviews", "source": "talk" },
+  { "name": "Ads", "did": "Ads on social media during Next Fest and the launch.", "brought": "The agency says they did better than expected, without numbers", "source": "talk" },
+  { "name": "Events with visitors", "did": "Giafferi showed the game at Stunfest and other events in France.", "brought": "Good comments from players, and meetings with publishers", "source": "pnt" }
+ ],
+ "misses": [
+  { "text": "Two years of streams and events brought only 4,500 wishlists. Giafferi says marketing is not their strong side.", "source": "pnt" },
+  { "text": "The search for a publisher took a lot of time and ended with many rejections.", "source": "pnt" }
+ ],
+ "luck": [
+  "Many players love The X-Files and wanted a game like it.",
+  "Giafferi had about two years of benefits to live on while starting.",
+  "The game fits on one computer screen, so one person could make it."
+ ],
+ "copy": [
+  "If you cannot find a publisher, ask what an agency would cost.",
+  "Say what looks like a weakness first, and say it as a plus.",
+  "Pay for one or two shows close to your release, not for many through the year.",
+  "Make the game around what you do well.",
+  "Give journalists something fun to open.",
+  "Look for a partner in China who pays for the translation."
+ ],
+ "quotes": [
+  { "text": "I really like to use my constraints as a creative tool.", "by": "Bastien Giafferi", "source": "gd" }
+ ],
+ "lessons": ["store-page-and-wishlists", "creative-constraints", "scope-and-cutting", "finishing-a-game"],
+ "sources": [
+  { "id": "talk", "kind": "article", "title": "GDC 2026: A Personal Account", "by": "A visitor's notes on Lewis Burnell's talk", "year": 2026, "url": "https://www.invisiblefriends.net/gdc-2026-a-personal-account/", "why": "The budget and the results, from the agency's talk. Look for The Operator." },
+  { "id": "pnt", "kind": "article", "title": "Bastien Giafferi, creator of The Operator", "by": "Point'n Think", "year": 2024, "url": "https://www.pointnthink.fr/en/bastien-giafferi-the-operator/", "first": true, "why": "The slow years, told before anybody knew how it would end." },
+  { "id": "ico", "kind": "article", "title": "The Operator - Marketing, PR, Creative & Creators", "by": "ICO Partners", "year": 2025, "url": "https://icopartners.com/the-op/", "why": "What the agency did." },
+  { "id": "dcdl", "kind": "article", "title": "Interview exclusive de Bastien Giafferi", "by": "Des Clics et des Lettres", "year": 2024, "url": "https://www.desclicsetdeslettres.fr/index.php/interview-exclusive-de-bastien-giafferi-sur-dcdl/", "why": "Who helped, and how it was paid for at the start. In French." },
+  { "id": "gd", "kind": "article", "title": "The Operator is a crime solving game delivered entirely with UI", "by": "Game Developer, with Bastien Giafferi", "year": 2024, "url": "https://www.gamedeveloper.com/design/the-operator-is-a-crime-solving-game-delivered-entirely-with-ui", "why": "Where the idea came from." },
+  { "id": "debut", "kind": "article", "title": "The Operator debuts at The Future Game Show", "by": "Bureau 81", "year": 2024, "url": "https://store.steampowered.com/news/app/1771980/view/5686430301721423577", "why": "The first big show." },
+  { "id": "july", "kind": "article", "title": "The Operator Set To Launch July 2024", "by": "Bureau 81", "year": 2024, "url": "https://store.steampowered.com/news/app/1771980/view/6890025005349213836", "why": "The week of the show and Next Fest." },
+  { "id": "face", "kind": "article", "title": "Be Part Of The Operator!", "by": "Bureau 81", "year": 2024, "url": "https://store.steampowered.com/news/app/1771980/view/6000566704283259659", "why": "The call for photos." },
+  { "id": "thirty", "kind": "article", "title": "The Operator Has Now Sold Over 30,000 Copies!", "by": "Bastien Giafferi", "year": 2024, "url": "https://store.steampowered.com/news/app/1771980/view/5963413728331208482", "why": "All the numbers of the first eight days." },
+  { "id": "two", "kind": "article", "title": "The Operator 2 Is In Development", "by": "Bureau 81", "year": 2025, "url": "https://store.steampowered.com/news/app/1771980/view/1806064758604986", "why": "What came next." },
+  { "id": "store", "kind": "article", "title": "The Operator on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/1771980/", "why": "The price, read in December 2026." }
+ ]
+}

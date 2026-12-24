@@ -1,0 +1,165 @@
+{
+ "game": "Dome Keeper",
+ "studio": "Bippinbits",
+ "genre": "Mining and defense roguelike",
+ "steam": 1637320,
+ "released": "2022-09-27",
+ "title": "How Dome Keeper got 189,000 wishlists from a jam game",
+ "strategy": "Make many tiny games, then build the one that strangers cannot stop playing.",
+ "takeaway": "Nine months of posts brought about 1,000 wishlists. A demo that people played for an hour and a half brought 40,000 in a month.",
+ "tldr": {
+  "play": "A couple in Germany turned ==their best jam game== into a demo, meant to leave it up for three days and ==left it for two months==.",
+  "payoff": "From 1,174 wishlists to 40,000 more in a month, and ==189,000 just before launch==.",
+  "catch": "They had made ==more than ten small games== before, and a publisher paid for the last part of the marketing.",
+  "steal": "Make several small games and compare them. ==Continue with the one that gets far more attention==."
+ },
+ "wishlists": {
+  "total": "189,000",
+  "when": "just before launch",
+  "points": [
+   ["2022-02-14", 1174, "htmag", "The day before the demo took off"],
+   ["2022-03-14", 40000, "htmag", "One month of the demo", true],
+   ["2022-04-21", 60000, "markt", "The publisher is announced"],
+   ["2022-09-26", 189000, "htmag", "Just before launch", true]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people", "René and Anne Habermann, a married couple near Dresden. Others helped, with the music for example.", "htmag"],
+  ["Publisher", "Raw Fury", "Found them on Twitter in September 2021. [[deal]] It wrote to hundreds of creators, posted a lot on TikTok and Instagram, and paid for ads.", "htmag"],
+  ["Experience", "14 small games", "on itch.io, most of them from game jams, and one small game on Steam.", "htmag"],
+  ["Funding", null],
+  ["Time to make", "About 17 months", "from the jam to the launch. It was a hobby for the first six months or so. [[htmag]]", "last"],
+  ["Audience before", "Very small", "The studio had little more than 1,000 followers on Twitter, even after the launch.", "htmag"],
+  ["Ad spend", "Paid ads, sum not public", "Raw Fury had ads on Facebook around the launch.", "htmag"],
+  ["Engine", "Godot", "", "wiki"],
+  ["Price", "$17.99", "", "store"],
+  ["Sold", "500,000+", "copies, by the time of a German podcast. It passed $1 million in sales within days. [[gwo]]", "podcast"]
+ ],
+ "story": [
+  {
+   "title": "The tenth jam",
+   "at": "2021-04",
+   "when": "Spring 2021",
+   "gain": ["278", "reviews in the jam"],
+   "clip": [256970593, 8],
+   "text": [
+    "René and Anne Habermann made small games in three days, again and again. The tenth time, ==278 people reviewed the game==. The nine before had got 26 to 79. Anne said: drop everything else and make this one. [[htmag]]",
+    "You dig for metal under a glass dome, and run back up before the monsters come. In the jam it was called Dome Romantik. [[htmag]] [[last]]",
+    "Both ==kept their jobs== until there were signs of a hit. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A page nobody visits",
+   "at": "2021-05-20",
+   "gain": ["1,000", "wishlists in nine months"],
+   "clip": [256970593, 20],
+   "text": [
+    "The Steam page opened, and they posted on Twitter and Reddit for months. ==Almost nothing happened.== The best day was a YouTube video about new games, with 300 wishlists. [[htmag]]",
+    "René remembers a lot of posts, and ==a lot of people who did not care==. [[htmag]]",
+    "By August they had a first test with players on Discord. Even when it was ==only ten people==, René says, it helped a lot. [[alpha]] [[htmag]]"
+   ]
+  },
+  {
+   "title": "One person is watching",
+   "at": "2021-09",
+   "clip": [256970593, 44],
+   "watch": [
+    { "where": "Steam", "what": "Read how René tells it", "url": "https://store.steampowered.com/news/app/1637320/view/4348798430282181085" }
+   ],
+   "text": [
+    "On a Sunday, a scout from the publisher Raw Fury looked through ==the small posts on Twitter==, not the popular ones. One about the dome had 19 retweets. The scout wrote to René. [[htmag]] [[deal]]",
+    "René made a ==quick pitch== and sent the demo. A few days later both sides wanted to work together. [[deal]]",
+    "They had planned to be in the October Next Fest, and now they waited to make the game better first. They ==kept the rights to the game== and the last word on it. [[deal]]"
+   ]
+  },
+  {
+   "title": "Three days become sixty",
+   "at": "2022-02-14",
+   "gain": ["40,000", "wishlists in a month"],
+   "clip": [256970593, 34],
+   "watch": [
+    { "where": "Steam", "what": "Read the post, with the surprised update", "url": "https://store.steampowered.com/news/app/1637320/view/6154735015629452750" }
+   ],
+   "text": [
+    "Steam had a small festival for games from Germany, and the demo went up ==for three days==. Then YouTubers found it, one after the other. The two did not want to turn that off, so they left it on. [[htmag]] [[pax]]",
+    "Retromation was first on February 15, then Splattercat, Wanderbots and Real Civil Engineer. ==Nobody had asked them to==. [[htmag]]",
+    "Half of the players stayed ==for an hour and a half or more==. In a survey of other demos it was 25 minutes. [[htmag]]",
+    "The demo stayed until April 17. [[pax]]"
+   ]
+  },
+  {
+   "title": "A new name",
+   "at": "2022-04-21",
+   "gain": ["60,000", "wishlists"],
+   "clip": [256970593, 52],
+   "text": [
+    "Dome Romantik was only a pun, and the game is not romantic at all. At a show in Boston it became ==Dome Keeper==, with a new trailer and Raw Fury's name on it. [[pax]] [[markt]]",
+    "The old demo had reached ==more than 70,000 players==. [[markt]] [[pax]]"
+   ]
+  },
+  {
+   "title": "The better demo",
+   "at": "2022-06-06",
+   "clip": [256970593, 62],
+   "text": [
+    "The second demo had new graphics, new monsters and more to find under the ground. A week later it was in ==Next Fest==. René played it live and read every comment. [[second]] [[next]]",
+    "René wanted to share the numbers from the festival, but could not trust them. They think that about ==half a million bots== had been counted. [[next]] [[second]]"
+   ]
+  },
+  {
+   "title": "Launch",
+   "at": "2022-09-27",
+   "gain": ["189,000", "wishlists just before launch"],
+   "clip": [256970593, 64.8],
+   "text": [
+    "In the last weeks ==Raw Fury did the loud part==, with TikTok, ads and hundreds of creators. The game came out in 20 languages, and made its money back ==in a few hours==. [[htmag]] [[gwo]]",
+    "People could buy it ==five days before==, with 10 percent off and an owl as a pet. Steam rarely lets small games do this. [[htmag]] [[preorder]]",
+    "Raw Fury's boss wrote on September 30 that sales had ==passed $1 million==. [[gwo]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "The first demo", "did": "Planned for three days in a small festival, and left up for two months.", "brought": "After that, about 300 new wishlists a day", "source": "htmag" },
+  { "name": "YouTubers", "did": "They found the demo on their own. Each video seemed to lead to the next.", "brought": "Steam then showed the page to more people in its Discovery Queue", "source": "htmag" },
+  { "name": "Twitter and Reddit", "did": "Regular posts, some with the screenshotsaturday tag.", "brought": "Few wishlists, and the publisher", "source": "htmag" },
+  { "name": "The publisher", "did": "Hundreds of messages to creators, short videos, ads and a sale before the release.", "brought": "From 60,000 in April to 189,000 at launch, together with the second demo", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "The first name promised a romance. The game had none.", "source": "alpha" },
+  { "text": "Nine months of posts brought about 1,000 wishlists.", "source": "htmag" },
+  { "text": "Some ideas did not make it to launch and were moved to later updates.", "source": "back" }
+ ],
+ "luck": [
+  "A scout read the small posts on a Sunday.",
+  "Steam had a festival for German games just when the demo was ready.",
+  "The YouTubers who love this kind of game all found it within a few weeks."
+ ],
+ "copy": [
+  "Join game jams, and compare how many people care about each game.",
+  "Keep your job until the numbers say something.",
+  "If people are playing your demo, leave it up.",
+  "Measure how long people play the demo before you worry about marketing.",
+  "Send your demo to the channels that already play your kind of game.",
+  "Ask a publisher to put in the contract that the game stays yours."
+ ],
+ "quotes": [
+  { "text": "When people played the demo they got hooked on it.", "by": "René Habermann", "source": "htmag" }
+ ],
+ "lessons": ["store-page-and-wishlists", "core-loop-and-verbs", "running-a-playtest", "risk-reward"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "How Dome Keeper Achieved A Million Dollar Launch", "by": "Chris Zukowski, How To Market A Game", "year": 2022, "url": "https://howtomarketagame.com/2022/10/17/how-dome-keeper-achieved-a-million-dollar-launch/", "first": true, "why": "The whole campaign, with the developer and the publisher." },
+  { "id": "deal", "kind": "article", "title": "Raw Fury publishes Dome Keeper!", "by": "Bippinbits", "year": 2022, "url": "https://store.steampowered.com/news/app/1637320/view/4348798430282181085", "why": "René on how they met the publisher and what changed." },
+  { "id": "alpha", "kind": "article", "title": "Alpha Playtest via Discord", "by": "Bippinbits", "year": 2021, "url": "https://store.steampowered.com/news/app/1637320/view/4018887653999473965", "why": "The first test, and doubts about the name." },
+  { "id": "pax", "kind": "article", "title": "Dome at PAX East", "by": "Bippinbits", "year": 2022, "url": "https://store.steampowered.com/news/app/1637320/view/5493837466479868139", "why": "The end of the first demo, and the new name." },
+  { "id": "markt", "kind": "article", "title": "bippinbits sichert Publishing-Deal mit Raw Fury für Dome Keeper", "by": "GamesMarkt", "year": 2022, "url": "https://www.gamesmarket.global/bippinbits-sichert-publishing-deal-mit-raw-fury-fuer-dome-keeper-23188ec8e394f671f9b5b3e84eb78a43/", "why": "Players and wishlists in April. In German." },
+  { "id": "second", "kind": "article", "title": "Dome Keeper Demo out now!", "by": "Bippinbits", "year": 2022, "url": "https://store.steampowered.com/news/app/1637320/view/4469272893507515769", "why": "What was new in the second demo." },
+  { "id": "next", "kind": "article", "title": "Thank you for a great Next Fest!", "by": "Bippinbits", "year": 2022, "url": "https://store.steampowered.com/news/app/1637320/view/4474904295726604015", "why": "Next Fest, and the bots." },
+  { "id": "back", "kind": "article", "title": "The Demo Is Back!", "by": "Bippinbits", "year": 2022, "url": "https://store.steampowered.com/news/app/1637320/view/4606641560263054869", "why": "Two weeks before launch." },
+  { "id": "preorder", "kind": "article", "title": "Dome Keeper Pre-Order Live Now!", "by": "Raw Fury", "year": 2022, "url": "https://store.steampowered.com/news/app/1637320/view/4589754330732615704", "why": "What people got for buying early." },
+  { "id": "last", "kind": "article", "title": "Assessing Our Upcoming Plans and Last Day of Launch Sale", "by": "Bippinbits", "year": 2022, "url": "https://store.steampowered.com/news/app/1637320/view/4588629064125408465", "why": "The way from the jam to the launch." },
+  { "id": "gwo", "kind": "article", "title": "How indie roguelike miner Dome Keeper generated $1 million at launch, and why Raw Fury laid eyes on it", "by": "Game World Observer", "year": 2022, "url": "https://gameworldobserver.com/2022/10/17/dome-keeper-1-million-revenue-wishlists-success-raw-fury", "why": "The publisher's words about the first days." },
+  { "id": "podcast", "kind": "article", "title": "Im Gespräch: René Habermann", "by": "Spielvertiefung", "year": 2023, "url": "https://steadyhq.com/en/spielvertiefung/posts/5e03491d-1df3-49c5-a9f0-483dfa2280b4", "why": "Copies sold. The podcast is in German." },
+  { "id": "wiki", "kind": "article", "title": "Dome Keeper", "by": "Wikipedia", "year": 2026, "url": "https://en.wikipedia.org/wiki/Dome_Keeper", "why": "The engine." },
+  { "id": "store", "kind": "article", "title": "Dome Keeper on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/1637320/", "why": "The price, read in December 2026." }
+ ]
+}

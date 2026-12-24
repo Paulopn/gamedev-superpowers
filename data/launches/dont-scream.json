@@ -1,0 +1,163 @@
+{
+ "game": "DON'T SCREAM",
+ "studio": "Joure & Joe",
+ "genre": "Horror you play with a microphone",
+ "steam": 2497900,
+ "released": "2023-10-27",
+ "title": "How Don't Scream got 130,000 wishlists in two weeks",
+ "strategy": "Build the whole game around one rule that is fun to watch, and show it two weeks before Halloween.",
+ "takeaway": "The idea sold itself, because anybody could repeat it after hearing it once. The short game behind it brought many refunds.",
+ "tldr": {
+  "play": "Two people made a short horror game with one rule, ==if you scream you restart==, and announced it on Friday the 13th of October.",
+  "payoff": "==130,000 wishlists from zero in two weeks==, and over 100,000 copies sold in less than a week.",
+  "catch": "One of the two markets games for a living, and ==had known press and streamers for years==.",
+  "steal": "Find ==a rule that makes a good challenge video==, and build the game on it."
+ },
+ "wishlists": {
+  "total": "130,000",
+  "when": "in the two weeks before Early Access",
+  "points": [
+   ["2023-10-27", 130000, "gdco", "Two weeks after the reveal"]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people", "Joure led the development. Joe Henson did the design and the marketing. [[joe]]", "gdco"],
+  ["Publisher", "None at launch", "Digital Cybercherries, a studio Henson helped to start, joined two months later. [[about]]", "roadmap"],
+  ["Experience", "First game as a pair on Steam", "Henson had worked on Hypercharge: Unboxed. The two were also making Paranormal Tales. [[about]] [[gdco]]", "hear"],
+  ["Funding", null],
+  ["Time to make", "5 months", "and two weeks of marketing before launch.", "gdco"],
+  ["Audience before", "Years of contacts", "Henson knew press and streamers from marketing other games. How many followers they had then is not public.", "hitmarker"],
+  ["Ad spend", "$0", "No budget for marketing, says Henson. It took a lot of work instead. [[hitmarker]]", "gdco"],
+  ["Engine", "Unreal Engine 5", "", "reveal"],
+  ["Price", "$7.99", "It was about $9 when it came out. [[before]]", "store"],
+  ["Sold", "126,600", "copies in the first weeks, and 29 percent were given back.", "lv"]
+ ],
+ "story": [
+  {
+   "title": "One rule",
+   "at": "2023-05",
+   "when": "The five months before launch",
+   "clip": [257069107, 4.5],
+   "text": [
+    "Joe Henson was watching videos where you must not laugh, and wondered if a horror game could work like that. You walk through a dark forest with ==a microphone== on. ==One scream and you start again.== [[hitmarker]] [[gdco]]",
+    "Henson and Joure had already shown Paranormal Tales, a bigger horror game that got ==70,000 wishlists in its first week==. That one needed more time, so they made something small for Halloween. [[gdco]]",
+    "Henson wanted a rule that is fun to watch as well as to play, and had streamers ==in mind from the first day==. [[hitmarker]]",
+    "Time in the game ==only moves when you move==. You need 18 minutes to win. [[reveal]]"
+   ]
+  },
+  {
+   "title": "Japan is first",
+   "at": "2023-10",
+   "when": "Before the announcement",
+   "gain": ["8.1 million", "views of one post in Japan"],
+   "clip": [257069107, 9],
+   "text": [
+    "The Steam page went up with a proper Japanese translation. Somebody in Japan found it, and the game went ==viral there before it had been announced==. [[gdco]]",
+    "Henson had paid for ==a professional translation== of the page into Japanese. One post about the game on Twitter had 8.1 million views. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Friday the 13th",
+   "at": "2023-10-13",
+   "clip": [257069107, 14],
+   "watch": [
+    { "where": "Steam", "what": "Read the reveal", "url": "https://store.steampowered.com/news/app/2497900/view/6438516944124634921" }
+   ],
+   "text": [
+    "They announced it on ==a Friday the 13th==, and said it would come out in two weeks. The post dared you to let your mom play. [[reveal]]",
+    "The post says what the game is in its first lines: a scare simulator with ==no story and one challenge==. It also has answers for people who are ==afraid of spiders==. [[reveal]] [[joe]]"
+   ]
+  },
+  {
+   "title": "10,000 a day",
+   "at": "2023-10-16",
+   "when": "The two weeks before launch",
+   "gain": ["130,000", "wishlists in two weeks"],
+   "clip": [257069107, 19.5],
+   "text": [
+    "Big streamers ==watched the trailer live, and it made them jump==. Their fans saw that and went to Steam. On good days more than 10,000 people added the game to their wishlist. [[gdco]]",
+    "xQc was one of the streamers who watched the trailer and got a fright. There were ==rarely fewer than 5,000== new wishlists in a day until launch. [[gdco]]",
+    "Henson wrote ==personal messages== to people who already covered this kind of game. [[hitmarker]]"
+   ]
+  },
+  {
+   "title": "Before you buy",
+   "at": "2023-10-27",
+   "gain": ["100,000+", "copies in under a week"],
+   "clip": [257069107, 24],
+   "watch": [
+    { "where": "Steam", "what": "Read what they told buyers", "url": "https://store.steampowered.com/news/app/2497900/view/5229301621577891192" }
+   ],
+   "text": [
+    "Early Access began four days before Halloween. They also posted ==a list of what the game is not==. In less than a week it sold ==100,000 copies==. [[before]] [[gdco]]",
+    "The post on launch day said who they were, that you need a microphone, and that there would be bugs. [[before]]",
+    "Streamers like Markiplier and Pokimane played it. The next day the two wrote that they were ==very tired== and had heard the complaints. [[gdco]] [[hear]]",
+    "By the time the numbers were published, wishlists had grown to ==267,000==. [[lv]]"
+   ]
+  },
+  {
+   "title": "The bill for a short game",
+   "at": "2023-11",
+   "gain": ["29.1%", "of copies refunded"],
+   "clip": [257069107, 26.5],
+   "text": [
+    "Half of the players were done after ==39 minutes==, and Steam gives money back for two hours. Almost ==three in ten copies were refunded==. $940,000 in sales became $433,000. [[gdco]]",
+    "Henson shared the sales page with GameDiscoverCo. The refunds were ==among the highest they had seen== for a popular game. [[gdco]]",
+    "The $433,000 is what Steam pays out, before taxes. A normal game keeps 58 percent, and this one ==kept 46==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "What it needed",
+   "at": "2023-12-21",
+   "clip": [257069107, 31],
+   "text": [
+    "Players loved the idea and ==wanted a better game==. Joure left for new projects. Henson went on with a studio of old friends, and a year later the game was finished. [[roadmap]] [[one]]",
+    "People had asked for a better microphone setup, ==fewer cheap scares== and more to do. The two wrote that they had reached the limits of what they could do alone. [[roadmap]] [[about]]",
+    "Version 1.0 came out on October 28, 2024. [[one]]",
+    "==A version for four players== followed in December 2025. The marketing worked again, but the microphone failed for many players, and the reviews began as Mostly Negative. [[hitmarker]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Streamers", "did": "Personal messages to people who already played horror games. The trailer itself scared them live.", "brought": "xQc, Markiplier and Pokimane, among others", "source": "gdco" },
+  { "name": "Japan", "did": "A professional translation of the Steam page from the first day.", "brought": "A viral post before the announcement", "source": "gdco" },
+  { "name": "The date", "did": "Announced on Friday the 13th, out two weeks later, just before Halloween.", "brought": "130,000 wishlists in between", "source": "gdco" },
+  { "name": "Steam itself", "did": "Steam showed the game in its Discovery Queue once people were searching for it.", "brought": "A quarter of the visits in the week after launch", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "The game was short and many people wanted more. 29.1 percent of the copies were refunded.", "source": "gdco" },
+  { "text": "The first version had no way to change basic settings, because they ran out of time.", "source": "settings" },
+  { "text": "The second game had trouble with microphones that their own tests had not shown.", "source": "hitmarker" }
+ ],
+ "luck": [
+  "October 2023 had a Friday the 13th, two weeks before Halloween.",
+  "A post in Japan took off before they had announced anything.",
+  "Henson had learned marketing for years, on other games."
+ ],
+ "copy": [
+  "Say your game as one rule. If a friend can repeat it, it can spread.",
+  "Think of the video people will make, while you are still designing.",
+  "Pick a date that fits the game.",
+  "Have your store page translated by a professional before the reveal.",
+  "Make a trailer that gets a reaction from the person who watches it.",
+  "A short game with a wide audience will get many refunds. Plan with less money."
+ ],
+ "quotes": [
+  { "text": "I designed the game to market itself. The entire game is one rule: if you scream, you restart.", "by": "Joe Henson", "source": "hitmarker" }
+ ],
+ "lessons": ["store-page-and-wishlists", "early-access", "creative-constraints", "running-a-playtest"],
+ "sources": [
+  { "id": "hitmarker", "kind": "article", "title": "How to get your indie game noticed, according to Indie Game Joe", "by": "Hitmarker, with Joe Henson", "year": 2026, "url": "https://hitmarker.net/news/how-to-get-your-indie-game-noticed-according-to-indie-game-joe-5798896", "first": true, "why": "Henson on where the idea came from and what others can copy." },
+  { "id": "gdco", "kind": "article", "title": "Don't Scream: jumpscaring a giant 'hook' to >100k sales in 2 weeks!", "by": "Simon Carless, GameDiscoverCo", "year": 2023, "url": "https://newsletter.gamediscover.co/p/dont-scream-jumpscaring-a-giant-hook", "why": "The real numbers, with the refunds." },
+  { "id": "joe", "kind": "article", "title": "Don't Scream", "by": "Joe Henson", "year": 2023, "url": "https://indiegamejoe.com/success-stories/dont-scream/", "why": "The short version, by the person who planned it." },
+  { "id": "about", "kind": "article", "title": "About me", "by": "Joe Henson", "year": 2025, "url": "https://indiegamejoe.com/about-me/", "why": "How a house painter became a marketer of games." },
+  { "id": "lv", "kind": "article", "title": "UE5-Powered Indie Horror Game Generated Over $900K in Two Weeks", "by": "80 Level", "year": 2023, "url": "https://80.lv/articles/ue5-powered-indie-horror-game-generated-over-usd900k-in-two-weeks", "why": "Sales and wishlists after launch." },
+  { "id": "reveal", "kind": "article", "title": "DON'T SCREAM - Official Gameplay Reveal", "by": "Joure & Joe", "year": 2023, "url": "https://store.steampowered.com/news/app/2497900/view/6438516944124634921", "why": "The announcement." },
+  { "id": "before", "kind": "article", "title": "BEFORE YOU BUY!", "by": "Joure & Joe", "year": 2023, "url": "https://store.steampowered.com/news/app/2497900/view/5229301621577891192", "why": "What they told people on launch day." },
+  { "id": "hear", "kind": "article", "title": "We hear you.", "by": "Joure & Joe", "year": 2023, "url": "https://store.steampowered.com/news/app/2497900/view/5229301621581753273", "why": "The day after." },
+  { "id": "settings", "kind": "article", "title": "Settings Update (Part 2)", "by": "Joure & Joe", "year": 2023, "url": "https://store.steampowered.com/news/app/2497900/view/5288974951217873493", "why": "What was missing at launch." },
+  { "id": "roadmap", "kind": "article", "title": "Major Update #1: Performance Improvements + Dev Roadmap", "by": "Joe Henson", "year": 2023, "url": "https://store.steampowered.com/news/app/2497900/view/5410576585131165668", "why": "What players asked for, and the change of team." },
+  { "id": "one", "kind": "article", "title": "Welcome to 1.0 - MAJOR UPDATE!", "by": "Joe Henson", "year": 2024, "url": "https://store.steampowered.com/news/app/2497900/view/6212245217911958736", "why": "The finished game." },
+  { "id": "store", "kind": "article", "title": "DON'T SCREAM on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/2497900/", "why": "The regular price, read in December 2026." }
+ ]
+}

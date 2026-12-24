@@ -1,0 +1,174 @@
+{
+ "game": "Manor Lords",
+ "studio": "Slavic Magic",
+ "genre": "Medieval city builder with battles",
+ "steam": 1363080,
+ "released": "2024-04-26",
+ "title": "How Manor Lords got 3.2 million wishlists before launch",
+ "strategy": "Show the real game and nothing else, take the time to rework it, and tell people what it is not before they pay.",
+ "takeaway": "One person hoped for 14,000 wishlists. The number went far past that, and each later step was a chance to see the game being played, never a promise.",
+ "tldr": {
+  "play": "Greg Styczeń showed a trailer of a medieval town in 2020, delayed the game, and put ==a city building demo into Next Fest== in 2022.",
+  "payoff": "500,000 wishlists by the time a publisher signed, about 500,000 more from the demo event, and ==3.2 million at launch==.",
+  "catch": "It took ==almost seven years==, and part of that went into reworks after the reveal.",
+  "steal": "A week before launch, write down ==what your game is not==."
+ },
+ "wishlists": {
+  "total": "3.2 million",
+  "when": "at launch",
+  "points": [
+   ["2022-06-01", 500000, "pcgamesn", "When Hooded Horse signed the game", true],
+   ["2024-01-18", 2000000, "two"],
+   ["2024-04-26", 3200000, "release", "Launch day"]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person, then freelancers", "Greg Styczeń made most of it. Freelance artists came later, with money from Patreon and the grant.", "unreal"],
+  ["Publisher", "Hooded Horse", "Announced on June 1, 2022, with 500,000 wishlists already there. It handled the marketing, press, creators, stores and translations. [[pcgamesn]] [[unreal]]", "signing"],
+  ["Experience", "First serious game", "Before that, small Flash games as a hobby.", "unreal"],
+  ["Funding", "A day job, Patreon and a grant", "An Epic MegaGrant let them stop taking video work. The publisher added more budget. The amounts are not public. [[unreal]]", "alpha"],
+  ["Time to make", "Almost 7 years", "The first years were part-time.", "unreal"],
+  ["Audience before", null],
+  ["Ad spend", "The publisher's job, amount not public", "Styczeń told fans that any Facebook ads would be the publisher's work. In 2023 Hooded Horse said it guaranteed at least $100,000 per game for ads and other marketing. [[horse]]", "signing"],
+  ["Engine", "Unreal Engine 4", "", "unreal"],
+  ["Price", "$39.99", "with 25 percent off for the first two weeks. [[release]]", "store"],
+  ["Sold", "2 million+", "copies in under three weeks.", "gamedeveloper"]
+ ],
+ "story": [
+  {
+   "title": "Maybe 14,000",
+   "at": "2020-07",
+   "clip": [257018065, 2],
+   "text": [
+    "Greg Styczeń made videos by day and a medieval game by night. Before the first trailer, their girlfriend guessed 7,000 wishlists. Styczeń said ==14,000==, and that would have been great. They told the story later, when the number had passed two million. [[pcgamer]] [[unreal]]",
+    "Within days the trailer had ==over 100,000 views on YouTube==, and a thread on Reddit had more than 6,000 likes. By then Styczeń had worked on the game alone for three years. [[gamepressure]]",
+    "The plan was to release in Early Access ==that same fall==. [[gamepressure]]"
+   ]
+  },
+  {
+   "title": "Shut up and work",
+   "at": "2020-09-22",
+   "clip": [257018065, 28],
+   "watch": [
+    { "where": "Steam", "what": "Read the post about the delay", "url": "https://store.steampowered.com/news/app/1363080/view/3819572206285604551" }
+   ],
+   "text": [
+    "Thousands of people had opinions now, and some of them were too good to ignore. Styczeń said ==the game would be late== and stopped giving dates. [[delay]]",
+    "Styczeń wrote that they would ==rather work than make up release dates==. The feedback had led to bigger regions and a new way to raise an army. [[delay]]",
+    "It had a price. Styczeń later called the time after the trailer ==a spiral of endless reworks==. It made the game better, but it was hard to know which comments to follow. [[unreal]]"
+   ]
+  },
+  {
+   "title": "Half a million, and still no publisher",
+   "at": "2022-06",
+   "when": "June and July 2022",
+   "gain": ["500,000", "wishlists when the publisher signed"],
+   "clip": [257018065, 18.3],
+   "watch": [
+    { "where": "Steam", "what": "Read the long post", "url": "https://store.steampowered.com/news/app/1363080/view/4539082035566397815" }
+   ],
+   "text": [
+    "Two years later a grant from Epic and money from Patreon had replaced the day job. And a publisher joined, when the game ==already had 500,000 wishlists==. [[alpha]] [[pcgamesn]]",
+    "Styczeń had wanted to stay independent. Another developer introduced them to Tim Bender of Hooded Horse, who kept helping with problems and giving advice ==before there was any deal==. [[unreal]] [[alpha]]",
+    "The publisher took over translations and marketing, and Styczeń ==kept full freedom==. They compared it to writing 1,000 emails to the press or making the game. [[alpha]] [[unreal]]",
+    "A long post in July looked for testers, and told everybody who only wanted to play early to ==please wait==. [[alpha]]"
+   ]
+  },
+  {
+   "title": "Now you can touch it",
+   "at": "2022-10-03",
+   "gain": ["~500,000", "wishlists from one festival"],
+   "clip": [257018065, 24],
+   "text": [
+    "The demo joined ==Steam Next Fest==. It had the city building and no battles. In that one event about ==500,000 people== added the game to their wishlist. [[demo]] [[gamedeveloper]]",
+    "The demo was announced three weeks before, with a trailer and a clear line about what was in it. [[demo]]",
+    "GamesRadar found it at ==the top of the wishlist chart== of the festival. For Hooded Horse this was the first sign of how big it could get. [[gamesradar]] [[gamedeveloper]]"
+   ]
+  },
+  {
+   "title": "Six more months",
+   "at": "2023-10-25",
+   "gain": ["2 million", "wishlists by January 2024"],
+   "clip": [256978207, 18],
+   "watch": [
+    { "where": "Steam", "what": "See the release date trailer", "url": "https://store.steampowered.com/news/app/1363080/view/5229301621573075408" }
+   ],
+   "text": [
+    "The game was meant to come out this month. It got a new date instead, ==half a year away==. People kept adding it, and in January the count passed ==two million==. [[trailer]] [[two]]",
+    "Bender said the game was already fun as a demo in 2022, but that players ==expect more from Early Access== than they used to. The extra months were for that. [[gdco]] [[trailer]]",
+    "When the two million were announced, the press wrote about ==the guess of 14,000==. [[two]] [[pcgamer]]"
+   ]
+  },
+  {
+   "title": "What this game is not",
+   "at": "2024-04-17",
+   "gain": ["800,000", "wishlists in the last two weeks"],
+   "clip": [257018065, 87],
+   "watch": [
+    { "where": "Steam", "what": "Read the list", "url": "https://store.steampowered.com/news/app/1363080/view/5762994032386883137" }
+   ],
+   "text": [
+    "Nine days before launch Styczeń wrote ==a list==. Not a rival of Total War. Not a role-playing game. Not a fast one either. Then they asked people to ==watch a stream before they buy==. [[words]]",
+    "Creators all over the world had the game already, so there was plenty to watch. In the last two weeks ==800,000 more people== wishlisted it. Bender trusted those numbers, because these people had seen it being played. [[words]] [[pcgamesn]]",
+    "==The price stayed secret==, and Hooded Horse explained why. It did not want to help shops that sold fake pre-orders, and it did not want people in poorer countries to see the dollar price and give up. The post was well liked. [[pcgamesn]]"
+   ]
+  },
+  {
+   "title": "No pressure to buy",
+   "at": "2024-04-26",
+   "gain": ["1 million", "copies in 24 hours"],
+   "clip": [257018065, 48.5],
+   "text": [
+    "Launch day, with 3.2 million wishlists. The publisher's post said that ==nobody should feel rushed==, and that there would be more discounts. ==A million people== bought it in a day. [[release]] [[gamedeveloper]]",
+    "More than ==173,000 people== played at the same time on Steam that day. Two million copies were sold in under three weeks. [[release]] [[pcgamesn]] [[gamedeveloper]]",
+    "Bender said they had hoped for half of that crowd. By May 11, ==26 percent of the wishlists== had become sales. [[gamedeveloper]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "First trailer", "did": "A trailer of the game as it was, posted by one person.", "brought": "Nobody published a count for it", "source": "gamepressure" },
+  { "name": "Next Fest demo", "did": "The city building part, free for the week in October 2022.", "brought": "About 500,000 wishlists during the event", "source": "gamedeveloper" },
+  { "name": "Creators and press", "did": "Hooded Horse gave out the game before launch.", "brought": "800,000 wishlists in the last two weeks", "source": "gamedeveloper" },
+  { "name": "Honest posts", "did": "Said what the game was not, and why the price was secret.", "brought": "Not measured in wishlists", "source": "pcgamesn" }
+ ],
+ "misses": [
+  { "text": "The game was promised for fall 2020 and came out in spring 2024.", "source": "gamepressure" },
+  { "text": "After the trailer, feedback led to years of reworks. Styczeń says development was faster before anybody was watching.", "source": "unreal" },
+  { "text": "Styczeń built features that the testers did not care about, so there was no roadmap at launch.", "source": "words" }
+ ],
+ "luck": [
+  "The game is beautiful, and it mixes two genres with many fans.",
+  "The first trailer did well by itself. Styczeń had no idea if they would be bad at marketing.",
+  "A grant from Epic came at the right time to leave the day job."
+ ],
+ "copy": [
+  "Use only pictures and video of the real game.",
+  "Put the part that works into the demo, and say which part is missing.",
+  "Look for a publisher after people want the game. Then you can choose.",
+  "Write a list of what your game is not, and post it the week before launch.",
+  "Let creators play before launch, and send unsure buyers to their videos."
+ ],
+ "quotes": [
+  { "text": "I hope this is encouraging for other devs who struggle to get their games out there.", "by": "Greg Styczeń", "source": "pcgamer" }
+ ],
+ "lessons": ["store-page-and-wishlists", "early-access", "running-a-playtest", "scope-and-cutting"],
+ "sources": [
+  { "id": "unreal", "kind": "article", "title": "Solo dev makes sophisticated sim Manor Lords using Unreal Engine", "by": "Greg Styczeń, Epic Games", "year": 2024, "url": "https://www.unrealengine.com/en-US/developer-interviews/solo-dev-makes-sophisticated-sim-manor-lords-using-unreal-engine", "first": true, "why": "The developer on the day job, the grant, the publisher and the endless reworks." },
+  { "id": "alpha", "kind": "article", "title": "Manor Lords - Tester applications open!", "by": "Slavic Magic", "year": 2022, "url": "https://store.steampowered.com/news/app/1363080/view/4539082035566397815", "why": "Two years of changes in one post, with the grant and the publisher." },
+  { "id": "words", "kind": "article", "title": "A few words from the Dev before the launch into Early Access", "by": "Slavic Magic", "year": 2024, "url": "https://store.steampowered.com/news/app/1363080/view/5762994032386883137", "why": "The list of what the game is not. Copy this one." },
+  { "id": "pcgamesn", "kind": "article", "title": "Manor Lords exposes the good and bad sides of Steam wishlists", "by": "PCGamesN, with Tim Bender", "year": 2024, "url": "https://www.pcgamesn.com/manor-lords/interview-hooded-horse-ceo", "why": "The publisher on which wishlists can be trusted." },
+  { "id": "gamedeveloper", "kind": "article", "title": "Manor Lords has sold over 2 million copies in under three weeks", "by": "Game Developer", "year": 2024, "url": "https://www.gamedeveloper.com/business/manor-lords-has-sold-2-million-copies-in-under-three-weeks", "why": "Wishlists from the demo and from the last two weeks, and how many became sales." },
+  { "id": "gdco", "kind": "article", "title": "Deep dive: inside Manor Lords' 2 million-selling success", "by": "Simon Carless, GameDiscoverCo", "year": 2024, "url": "https://newsletter.gamediscover.co/p/deep-dive-inside-manor-lords-2-million", "why": "A chart of the wishlists over the years." },
+  { "id": "pcgamer", "kind": "article", "title": "The developer of strategy city builder Manor Lords expected 14,000 Steam wishlists... and wound up with 2 million", "by": "PC Gamer", "year": 2024, "url": "https://www.pcgamer.com/the-developer-of-strategy-city-builder-manor-lords-expected-14000-steam-wishlists-and-wound-up-with-2-million/", "why": "The two guesses, in Styczeń's words." },
+  { "id": "gamepressure", "kind": "article", "title": "Manor Lords Announcement Takes Gaming Community by Storm", "by": "Paul Wozniak, Gamepressure", "year": 2020, "url": "https://www.gamepressure.com/newsroom/manor-lords-announcement-takes-gaming-community-by-storm/z01fa8", "why": "Written days after the first trailer." },
+  { "id": "delay", "kind": "article", "title": "New Manor Lords Gameplay Overview video", "by": "Slavic Magic", "year": 2020, "url": "https://store.steampowered.com/news/app/1363080/view/3819572206285604551", "why": "The first delay, two months after the reveal." },
+  { "id": "demo", "kind": "article", "title": "Demo Announcement Trailer", "by": "Slavic Magic", "year": 2022, "url": "https://store.steampowered.com/news/app/1363080/view/4606641560266356196", "why": "The demo in three sentences." },
+  { "id": "gamesradar", "kind": "article", "title": "The most wishlisted game in Steam Next Fest is a medieval city builder", "by": "GamesRadar+", "year": 2022, "url": "https://www.gamesradar.com/the-most-wishlisted-game-in-steam-next-fest-is-a-medieval-city-builder/", "why": "The demo during the festival." },
+  { "id": "trailer", "kind": "article", "title": "Manor Lords release date trailer: April 26, 2024", "by": "Slavic Magic", "year": 2023, "url": "https://store.steampowered.com/news/app/1363080/view/5229301621573075408", "why": "The new date." },
+  { "id": "two", "kind": "article", "title": "2 Million Wishlists", "by": "Slavic Magic", "year": 2024, "url": "https://store.steampowered.com/news/app/1363080/view/5510784213098175561", "why": "The count in January 2024." },
+  { "id": "release", "kind": "article", "title": "Manor Lords Release News", "by": "Tim Bender, Hooded Horse", "year": 2024, "url": "https://store.steampowered.com/news/app/1363080/view/5759616966668199596", "why": "A launch post that tells people they can wait." },
+  { "id": "store", "kind": "article", "title": "Manor Lords on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/1363080/", "why": "The regular price, read in December 2026." },
+  { "id": "signing", "kind": "article", "title": "Twitter share 01.06.2022", "by": "Greg Styczeń, copied on the Steam forum", "year": 2022, "url": "https://steamcommunity.com/app/1363080/discussions/0/3425563679841413340/", "why": "The developer on why they took a publisher after all." },
+  { "id": "horse", "kind": "article", "title": "How indie publisher Hooded Horse aims to do right by developers", "by": "Game Developer, with Tim Bender", "year": 2023, "url": "https://www.gamedeveloper.com/marketing/how-hooded-horse-seeks-to-do-right-by-developers", "why": "What the publisher promises to spend on each game." }
+ ]
+}

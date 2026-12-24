@@ -1,0 +1,146 @@
+{
+ "game": "Eye of the Match: The VAR Game",
+ "studio": "Mix and Jam",
+ "genre": "Football referee sim",
+ "steam": 3799530,
+ "released": "",
+ "title": "How Eye of the Match passed 100,000 wishlists with a referee",
+ "strategy": "Give players a job that everybody shouts about, explain it in two seconds of video, and have the store page open before the first post.",
+ "takeaway": "Cardoso almost posted the first video without a link. The page cost 100 dollars, and it caught a crowd that came once.",
+ "tldr": {
+  "play": "A weekend prototype about the video referee in football ==got a Steam page before its first post==, then one trailer on Twitter and many short videos after it.",
+  "payoff": "Thousands of wishlists in a few days, and ==100,000 within months==. The first video had ==about 10 million views==, as Cardoso remembers it.",
+  "catch": "Cardoso ==already had a following== from the Mix and Jam YouTube channel, and football has fans everywhere.",
+  "steal": "Open the Steam page ==before you show anyone the game==."
+ },
+ "wishlists": {
+  "total": "100,000",
+  "when": "by the summer of 2026, with no demo and no release date",
+  "points": [
+   ["2026-08-03", 100000, "podcast", "Announced on a podcast", true]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person, mostly", "André Cardoso, with freelancers for some of the work.", "podcast"],
+  ["Publisher", null],
+  ["Experience", "First game of their own", "Cardoso had worked on many games for other people.", "podcast"],
+  ["Funding", "A day job", "They worked on it after a nine to five, and went full-time after the first posts took off.", "podcast"],
+  ["Time to make", "18 months so far", "It began as a weekend prototype in mid 2025.", "podcast"],
+  ["Audience before", "A following on Twitter", "It came from their YouTube channel and older projects.", "podcast"],
+  ["Ad spend", null],
+  ["Engine", "Unity", "Each new build goes from Unity to Steam by itself, ready for testers.", "podcast"],
+  ["Price", null],
+  ["Sold", "Not out yet", "", "devlog"]
+ ],
+ "story": [
+  {
+   "title": "You are not on the field",
+   "at": "2025-07",
+   "when": "Second half of 2025",
+   "clip": [257295737, 18],
+   "text": [
+    "André Cardoso wanted a football game where ==you are the referee==. But running around a field means building a whole football game. So you sit in a room, and ==the replay comes to you on a tape==. [[podcast]]",
+    "The first idea was a referee who runs with the players. Cardoso expected to do most of the work alone, and did not want to build a football simulation for that. Then ==Papers, Please== came to mind, where people bring you things to inspect one by one. What if the thing is a replay? [[podcast]]",
+    "So the player sits at a desk, puts a tape in a machine, ==looks for the foul and files a report==. Cardoso worked on it on some weekends, next to a job, from about the middle of 2025. Adding sound was the moment it began to feel good. [[podcast]]"
+   ]
+  },
+  {
+   "title": "Just open a Steam page",
+   "at": "2026-02",
+   "clip": [257295737, 3.5],
+   "text": [
+    "Cardoso went home to Brazil for carnival in February 2026 and showed the prototype to friends. They all said the same: do it, ==open a Steam page==. [[podcast]]",
+    "Cardoso had always waited with a Steam page, because ==100 dollars is a lot== for a game you may not finish. This time the fee was the point: ==it made the game real==. [[podcast]]",
+    "The art was not final. Cardoso had made the models, some pictures were placeholders from Google, and the goal had no net. ==It was enough to understand the game==, and that was the test. [[podcast]]"
+   ]
+  },
+  {
+   "title": "Two seconds to get it",
+   "at": "2026-03-01",
+   "gain": ["10M", "views, as Cardoso remembers it"],
+   "clip": [257295737, 0],
+   "watch": [
+    { "where": "X", "what": "Watch the first post", "url": "https://twitter.com/andre_mc/status/2028095432623091868" }
+   ],
+   "text": [
+    "A trailer went up on Twitter with one line: you play as the virtual referee. It opens like a football match. ==Two seconds later== the camera pulls back, and you are in the review room. [[podcast]]",
+    "It was ==a normal wide trailer==, not a vertical video. Cardoso puts the number of views at ==about 10 million==. [[podcast]]",
+    "Thousands of wishlists came in a few days. Cardoso had nearly posted it with ==nothing to click==, and says those people would have been hard to find again. Gaming sites in India and Indonesia wrote about it that month, and both told readers to wishlist it. [[podcast]] [[khelnow]] [[detik]]"
+   ]
+  },
+  {
+   "title": "Leaving the room full of developers",
+   "at": "2026-05",
+   "when": "From spring 2026",
+   "gain": ["1.1M", "views on the best Instagram video"],
+   "clip": [257295737, 7.5],
+   "watch": [
+    { "where": "YouTube", "what": "Watch one of the short videos", "url": "https://www.youtube.com/shorts/h_qcgUADD7M" }
+   ],
+   "text": [
+    "Twitter is full of ==people who make games==. Football fans are on Instagram, TikTok and Shorts. So Cardoso explained the same idea again and again, in short vertical videos. [[podcast]]",
+    "Once the game had a plan and deadlines, Cardoso moved to short videos. The first followers came from the YouTube channel and were ==mostly developers==. The players are younger and somewhere else. [[podcast]]",
+    "TikTok worked first, then Instagram did best, with ==1.1 million views on one video==. Shorts brought a steady flow and no big hit. The job of these videos was to keep the game on people's minds after the first wave. [[podcast]]"
+   ]
+  },
+  {
+   "title": "One hundred thousand, and a new job",
+   "at": "2026-08-03",
+   "when": "Summer 2026",
+   "gain": ["100,000", "wishlists"],
+   "clip": [257295737, 10],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the interview", "url": "https://www.youtube.com/watch?v=hEdwubH03AE" }
+   ],
+   "text": [
+    "The count passed ==100,000== a few months after the first post. Cardoso quit the nine to five and went ==full-time==. [[podcast]]",
+    "In an interview published in August, Cardoso talks about passing 100,000 wishlists and says the game has only just become a full-time job. The first post was ==about four months old== when they spoke. [[podcast]]",
+    "Asked why it works, Cardoso talks about football first. Everybody who watches it has ==argued with the referee==, and suspects that something is going on behind the door. The game lets you in. [[podcast]]"
+   ]
+  },
+  {
+   "title": "Playtests before a demo",
+   "at": "2026-11",
+   "gain": ["1,000+", "people on the Discord"],
+   "clip": [257295737, 20.5],
+   "text": [
+    "Cardoso had hoped for a demo in October. Instead ==a small group== got to play in November, picked from people who had applied. Then more keys went out on Discord. [[podcast]] [[devlog]]",
+    "In the interview Cardoso had said the October Next Fest would be a great moment for a demo, and that ==promising dates felt risky==. The year-end post mentions no demo. [[podcast]] [[devlog]]",
+    "The same post counts over 100,000 wishlists, ==over 1,000 people on Discord==, and close to 10,000 followers on Instagram. The attention let the team put more into the quality of the game. [[devlog]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Twitter", "did": "One wide trailer with one line of text, on March 1, 2026.", "brought": "Thousands of wishlists in a few days", "source": "podcast" },
+  { "name": "Instagram", "did": "Short vertical videos that explain the same idea.", "brought": "The best of the short video channels. Not measured in wishlists", "source": "podcast" },
+  { "name": "YouTube Shorts", "did": "The same short videos.", "brought": "A steady flow, often 20,000 to 50,000 views each", "source": "podcast" },
+  { "name": "Press", "did": "Sites in India and Indonesia wrote about it in March 2026.", "brought": "Not measured", "source": "khelnow" },
+  { "name": "Discord", "did": "A place to apply for playtests and get keys.", "brought": "Over 1,000 members by December 2026", "source": "devlog" }
+ ],
+ "misses": [
+  { "text": "Cardoso hoped to have a demo for the October Next Fest. By the end of the year there were playtests, and no demo.", "source": "devlog" },
+  { "text": "For years Cardoso did not open Steam pages for prototypes because of the fee, and now regrets it.", "source": "podcast" }
+ ],
+ "luck": [
+  "Cardoso already had followers from the Mix and Jam YouTube channel, so the first post did not start at zero.",
+  "Football is the subject. Cardoso says they underestimated how much that would do.",
+  "One post reached about 10 million views. Cardoso says that if they knew how, they would do it every time."
+ ],
+ "copy": [
+  "Pay for the Steam page before the first post, even for a prototype.",
+  "Make the first two seconds of the trailer explain what the player does.",
+  "Give players a role they have shouted at but never had.",
+  "Go where players are after developers have seen it.",
+  "Show it when people can understand it, not when it is finished."
+ ],
+ "quotes": [
+  { "text": "It's not to convince anyone. You're not convincing people. It's more like give me two seconds.", "by": "André Cardoso", "source": "podcast" }
+ ],
+ "lessons": ["store-page-and-wishlists", "agency-and-meaningful-choices", "what-is-game-feel"],
+ "sources": [
+  { "id": "podcast", "kind": "video", "title": "How A First Time Game Dev Went Viral", "by": "Blake Gocey, with André Cardoso", "year": 2026, "url": "https://www.youtube.com/watch?v=hEdwubH03AE", "first": true, "why": "An hour with Cardoso on the prototype, the first post and the Steam page." },
+  { "id": "devlog", "kind": "article", "title": "December 2026 Devlog", "by": "Mix and Jam", "year": 2026, "url": "https://store.steampowered.com/news/app/3799530/view/1852363463725496", "why": "The team's own count at the end of the year, and what they worked on each month." },
+  { "id": "khelnow", "kind": "article", "title": "Eye of the Match: New virtual referee football game", "by": "Khel Now", "year": 2026, "url": "https://khelnow.com/gaming/eye-of-the-match-new-virtual-referee-football-game-202603", "why": "Written in March 2026, when the Steam page was already open for wishlists." },
+  { "id": "detik", "kind": "article", "title": "Unik, Game Eye of the Match Minta Pemain Jadi Wasit VAR", "by": "detikINET", "year": 2026, "url": "https://inet.detik.com/games-news/d-8420851/unik-game-eye-of-the-match-minta-pemain-jadi-wasit-var", "why": "How a large Indonesian site explained the game, in Indonesian." }
+ ]
+}
