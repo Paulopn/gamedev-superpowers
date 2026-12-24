@@ -228,6 +228,49 @@ export interface CaseStudy {
   cartridge?: { cover: string; shell: string };
 }
 
+/** A total that was published, on the day it was true or about then. */
+export type WishlistPoint = [date: string, total: number, source: string, event?: string, about?: boolean];
+
+export interface LaunchSource {
+  id: string;
+  kind: string;
+  title: string;
+  by: string;
+  year: number;
+  url: string;
+  why: string;
+  first?: boolean;
+}
+
+/** How a game found its players, from data/launches/. `[[id]]` in the story cites a source. */
+export interface Launch {
+  slug: string;
+  game: string;
+  studio: string;
+  team: string;
+  genre: string;
+  steam: number;
+  /** Empty when the game is not out. */
+  released: string;
+  title: string;
+  strategy: string;
+  takeaway: string;
+  wishlists: { total: string; when: string; points: WishlistPoint[] };
+  facts: [label: string, value: string][];
+  story: { title: string; text: string[] }[];
+  channels: { name: string; did: string; brought: string; source: string }[];
+  misses: { text: string; source: string }[];
+  luck: string[];
+  copy: string[];
+  quotes?: { text: string; by: string; source: string }[];
+  /** A YouTube video of the creator telling it. */
+  video?: string;
+  posts?: { where: string; what: string; url: string }[];
+  lessons: string[];
+  sources: LaunchSource[];
+  cartridge: { cover: string; shell: string };
+}
+
 export interface LessonQuestion {
   question: string;
   answers: string[];
@@ -241,6 +284,7 @@ interface Handbook {
   chapters: Record<string, [title: string, summary: string]>;
   concepts: Lesson[];
   cases: CaseStudy[];
+  launches: Launch[];
   library: LibraryBook[];
   sources: SourceRow[];
   books: BookRow[];
@@ -248,10 +292,14 @@ interface Handbook {
   consoles: ConsoleRecord[];
 }
 
+const wishlisted = ({ wishlists }: Launch) => parseInt(wishlists.total.replaceAll(',', ''), 10);
+
 const data = JSON.parse(readFileSync(resolve('src/generated/handbook.json'), 'utf8')) as Handbook;
 
 export const lessons = data.concepts;
 export const cases = data.cases;
+/** The ones with the most wishlists first. */
+export const launches = data.launches.sort((a, b) => wishlisted(b) - wishlisted(a));
 export const questions = data.questions;
 export const library = data.library;
 export const canonicalSources = data.sources;
@@ -281,6 +329,18 @@ export const casesFor = (slug: string) => cases.filter((study) => study.concepts
 export const consolesFor = (slug: string) => consoles.filter((item) => item.lessons.includes(slug));
 
 export const getConsole = (slug: string) => consoles.find((item) => item.slug === slug)!;
+
+/** A launch as its cartridge shows it. */
+export const launchStudy = (launch: Launch): CaseStudy => ({
+  game: launch.game,
+  title: launch.title,
+  by: launch.studio,
+  venue: '',
+  url: launch.sources[0].url,
+  takeaway: launch.takeaway,
+  concepts: launch.lessons,
+  cartridge: launch.cartridge,
+});
 
 export const caseSlug = (study: CaseStudy) =>
   study.title

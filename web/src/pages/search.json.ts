@@ -1,9 +1,9 @@
 import { builds } from '../lib/builds';
 import { KIND_LABEL, releaseYear } from '../lib/consoles';
-import { cases, caseSlug, chapterTitle, consoles, courseOrder } from '../lib/handbook';
+import { cases, caseSlug, chapterTitle, consoles, courseOrder, launches } from '../lib/handbook';
 import { stripMarks } from '../lib/markdown';
 import { peopleProfiles } from '../lib/people';
-import { buildPageUrl, casePageUrl, consolePageUrl, lessonPageUrl, personPageUrl, url } from '../lib/site';
+import { buildPageUrl, casePageUrl, consolePageUrl, launchPageUrl, lessonPageUrl, personPageUrl, url } from '../lib/site';
 
 export interface SearchEntry {
   kind: 'page' | 'lesson' | 'build' | 'case' | 'person' | 'console';
@@ -25,6 +25,7 @@ const entries: SearchEntry[] = [
   page('Fix a bug', 'Say what looks wrong, get the cause', 'symptoms/', 'symptoms problems wrong'),
   page('Library', 'Games, people, consoles and sources', 'library/', ''),
   page('Case studies', 'How shipped games were made', 'case-studies/', 'games talks gdc postmortems'),
+  page('How games found players', 'Marketing of indie games, step by step', 'case-studies/marketing/', 'marketing wishlists steam launch indie promotion'),
   page('People', 'Designers, engineers and artists', 'people/', 'makers authors'),
   page('Consoles', 'The machines games ran on', 'consoles/', 'hardware specs'),
   page('Sources', 'Papers, talks and books', 'sources/', 'references books articles'),
@@ -51,6 +52,13 @@ const entries: SearchEntry[] = [
     note: study.title,
     url: casePageUrl(caseSlug(study)),
     words: [study.title, study.by, study.studio, study.year].filter(Boolean).join(' ').toLowerCase(),
+  })),
+  ...launches.map((launch): SearchEntry => ({
+    kind: 'case',
+    name: launch.game,
+    note: launch.title,
+    url: launchPageUrl(launch.slug),
+    words: [launch.studio, launch.genre, 'marketing wishlists', ...launch.channels.map(({ name }) => name)].join(' ').toLowerCase(),
   })),
   ...peopleProfiles.map((person): SearchEntry => ({
     kind: 'person',

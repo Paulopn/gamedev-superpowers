@@ -774,5 +774,75 @@
   "shells": [
    "#34363a"
   ]
+ },
+ "Balatro": {
+  "steam": 2379780,
+  "slug": "balatro",
+  "shells": [
+   "#2f6193"
+  ]
+ },
+ "Choo-Choo Charles": {
+  "steam": 1766740,
+  "slug": "choo-choo-charles",
+  "shells": [
+   "#bf7022"
+  ]
+ },
+ "DREADMOOR": {
+  "steam": 3629430,
+  "slug": "dreadmoor",
+  "shells": [
+   "#bf7022"
+  ]
+ },
+ "Gambonanza": {
+  "steam": 3509230,
+  "slug": "gambonanza",
+  "shells": [
+   "#933f2f"
+  ]
+ },
+ "Lost Ember": {
+  "steam": 563840,
+  "slug": "lost-ember",
+  "shells": [
+   "#2f8293"
+  ]
+ },
+ "Slotbound": {
+  "steam": 4459590,
+  "slug": "slotbound",
+  "shells": [
+   "#34363a"
+  ]
+ },
+ "The Wandering Village": {
+  "steam": 1121640,
+  "slug": "the-wandering-village",
+  "shells": [
+   "#933f2f"
+  ]
+ },
+ "Thronefall": {
+  "steam": 2239150,
+  "slug": "thronefall",
+  "shells": [
+   "#bf7022"
+  ]
+ },
+ "Tiny Glade": {
+  "steam": 2198150,
+  "slug": "tiny-glade",
+  "shells": [
+   "#bf7022"
+  ]
+ },
+ "We Harvest Shadows": {
+  "steam": 1559720,
+  "slug": "we-harvest-shadows",
+  "shells": [
+   "#bf7022"
+  ]
  }
 }

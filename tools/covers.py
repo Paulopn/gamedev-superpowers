@@ -104,6 +104,7 @@ def main():
     options = parser.parse_args()
     sources = json.loads(SOURCES.read_text(encoding="utf-8"))
     cases = Counter(case["game"] for case in json.loads((ROOT / "data/cases.json").read_text(encoding="utf-8")))
+    cases.update(json.loads(path.read_text(encoding="utf-8"))["game"] for path in (ROOT / "data/launches").glob("*.json"))
     chosen = {game: entry for game, entry in sources.items() if options.only in (None, game)}
     steam = [entry["steam"] for entry in chosen.values() if "steam" in entry]
     microsoft = [entry["microsoft"] for entry in chosen.values() if "microsoft" in entry]

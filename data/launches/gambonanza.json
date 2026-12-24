@@ -1,0 +1,96 @@
+{
+ "game": "Gambonanza",
+ "studio": "Blukulélé",
+ "team": "One developer, with Stray Fawn Studio and Sidekick Interactive as publishers",
+ "genre": "Chess roguelike",
+ "steam": 3509230,
+ "released": "2026-05-01",
+ "title": "How Gambonanza got to 200,000 wishlists from a channel with 12 subscribers",
+ "strategy": "Open the store page with a trailer that explains the joke at once, then enter Steam events, even with a demo that still breaks.",
+ "takeaway": "The two games before it had 115 and about 2,000 wishlists at launch. The developer was the same. The idea was different.",
+ "wishlists": {
+  "total": "200,000",
+  "when": "at launch",
+  "points": [
+   ["2025-03-21", 3500, "automaton", "Five days after the page opened", true],
+   ["2025-04-06", 10000, "automaton", "Three weeks in", true],
+   ["2026-02-23", 100000, "automaton", "Next Fest begins", true],
+   ["2026-03-02", 138000, "automaton", "Next Fest ends", true],
+   ["2026-05-01", 200000, "automaton", "Launch"]
+  ]
+ },
+ "facts": [
+  ["Subscribers when the trailer went up", "12"],
+  ["Views on that trailer", "About 580,000"],
+  ["Wishlists that became sales", "12.1 percent after two weeks"],
+  ["Kept by the developer", "About $220,000 after taxes and fees"]
+ ],
+ "story": [
+  {
+   "title": "Two games nobody bought",
+   "text": [
+    "Before this, Blukulélé released a twin-stick shooter and a tower defense game. They launched with about 115 and 2,000 wishlists, and together sold fewer than 700 copies. Their trailers had a few thousand views each. [[automaton]]"
+   ]
+  },
+  {
+   "title": "Then a trailer on an empty channel",
+   "text": [
+    "Gambonanza is chess as a roguelike: the pieces are familiar, the rules get bent. The store page opened in the spring of 2025 together with a reveal trailer, on a YouTube channel with 12 subscribers. YouTube started to recommend it, and X picked it up as well. [[automaton]]",
+    "The page had 3,500 wishlists after five days and 10,000 within three weeks, at more than 1,000 a day in the best stretch. The trailer has since passed half a million views. [[automaton]]",
+    "Blukulélé has looked for the reason and not found one. Asked about it a year later, the answer was that it still feels a bit random. [[automaton]]"
+   ]
+  },
+  {
+   "title": "A buggy demo in a small festival",
+   "text": [
+    "In July 2025 the strategy festival TactiCon ran on Steam. The demo was early and had bugs, and Blukulélé was nervous about sending it. The week brought 6,240 wishlists. [[automaton]]",
+    "A festival like that is small, but everybody who opens it already likes strategy games. [[automaton]]"
+   ]
+  },
+  {
+   "title": "Next Fest, late",
+   "text": [
+    "The game waited for Steam Next Fest until February 2026, about two months before release. It went in with around 100,000 wishlists and came out with 138,000. Blukulélé counts Steam events among the most effective things they did. [[automaton]]"
+   ]
+  },
+  {
+   "title": "Launch, on the phone too",
+   "text": [
+    "On May 1 it had about 200,000 wishlists and came out on Steam, iOS and Android on the same day. It sold 20,000 copies in 24 hours, 50,000 in four days and 100,000 in eight. After two weeks Steam stood at about 130,000 and phones at another 70,000. [[automaton]]",
+    "One of the two publishers, Stray Fawn, had tried the same thing with its own Dungeon Clawer: when a game is all over YouTube, viewers look for it on their phone as well. [[tyroller]]",
+    "Wishlists went on growing after release, past 300,000, from clips and streams. [[automaton]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "YouTube", "did": "One reveal trailer, on a channel with 12 subscribers.", "brought": "580,000 views and most of the early wishlists, with X", "source": "automaton" },
+  { "name": "TactiCon", "did": "An early, buggy demo in a strategy festival on Steam.", "brought": "6,240 in a week", "source": "automaton" },
+  { "name": "Steam Next Fest", "did": "The February 2026 edition, two months before release.", "brought": "About 38,000", "source": "automaton" },
+  { "name": "Clips and streams", "did": "Players and streamers posted after launch.", "brought": "More than 100,000 after release", "source": "automaton" }
+ ],
+ "misses": [
+  { "text": "The two earlier games, by the numbers. A few thousand views on a trailer was the sign, and it came before release.", "source": "automaton" }
+ ],
+ "luck": [
+  "YouTube chose to recommend a trailer from a channel nobody followed. The developer calls it random.",
+  "Chess needs no explaining, and Balatro had just shown what happens when a classic game meets a roguelike."
+ ],
+ "copy": [
+  "Post the trailer even if nobody follows you yet. A recommendation does not check.",
+  "If a trailer gets a few thousand views and stops, take that as an answer about the idea.",
+  "Enter a festival for your genre before the big one, and let it find the bugs.",
+  "Keep Next Fest for the last months before release.",
+  "If the game fits a phone, release it there on the same day."
+ ],
+ "quotes": [
+  { "text": "It still feels a bit random to me honestly.", "by": "Blukulélé, on why the trailer spread", "source": "automaton" }
+ ],
+ "posts": [
+  { "where": "X", "what": "Blukulélé's thread with the real numbers", "url": "https://twitter.com/Blukulele/status/2056661597817352439" }
+ ],
+ "lessons": ["store-page-and-wishlists"],
+ "sources": [
+  { "id": "automaton", "kind": "article", "title": "Solo indie dev whose breakout hit sold 200,000 units in two weeks shares detailed breakdown of sales and what boosted Wishlists", "by": "Automaton, quoting Blukulélé", "year": 2026, "url": "https://automaton-media.com/en/news/it-still-feels-a-bit-random-honestly-solo-indie-dev-whose-breakout-hit-sold-200000-units-in-two-weeks-shares-detailed-breakdown-of-sales-and-what-boosted-wishli/", "first": true, "why": "Goes through the thread in which the developer published every number." },
+  { "id": "tyroller", "kind": "video", "title": "Marketing Indie Games as a Developer vs. Publisher", "by": "Jonas Tyroller, Philomena Schwab", "year": 2025, "url": "https://www.youtube.com/watch?v=NDaZ8sqRnZM", "why": "The publisher's co-founder on releasing for PC and phones on one day." }
+ ]
+}

@@ -1,0 +1,268 @@
+---
+// The wishlists a game had, at every date somebody published. Between two dates nobody did, so the line is dashed.
+import type { WishlistPoint } from '../lib/handbook';
+
+interface Props { points: WishlistPoint[]; game: string }
+const { points, game } = Astro.props;
+
+const MONTH = 30.44 * 86_400_000;
+const time = (date: string) => Date.parse(date);
+const from = time(points[0][0]);
+const to = time(points.at(-1)![0]);
+const top = Math.max(...points.map((point) => point[1]));
+
+// Four or five round lines, the last one at or above the highest total.
+const rough = top / 4;
+const unit = 10 ** Math.floor(Math.log10(rough));
+const step = [1, 2, 2.5, 5, 10].map((times) => times * unit).find((size) => size >= rough)!;
+const high = Math.ceil(top / step) * step;
+const totals = Array.from({ length: high / step + 1 }, (_, index) => index * step);
+
+const every = [1, 2, 3, 6, 12, 24].find((months) => (to - from) / MONTH / months <= 5)!;
+const start = new Date(from);
+const months = Array.from({ length: Math.ceil((to - from) / MONTH / every) + 2 }, (_, index) => {
+  const month = every >= 12 ? 0 : start.getUTCMonth() + 1;
+  return Date.UTC(start.getUTCFullYear() + (every >= 12 ? 1 : 0), month + index * every, 1);
+}).filter((month) => month <= to);
+
+const share = (value: number) => `${(value * 100).toFixed(2)}%`;
+const x = (at: number) => share((at - from) / (to - from));
+const y = (total: number) => share(total / high);
+const short = (total: number) => (total >= 1e6 ? `${total / 1e6}M` : total >= 1e3 ? `${total / 1e3}K` : String(total));
+const day = (date: string | number, options: Intl.DateTimeFormatOptions) =>
+  new Date(date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short', ...options });
+const when = ([date, , , , about]: WishlistPoint) => (about ? `About ${day(date, {})}` : day(date, { day: 'numeric' }));
+
+const line = points.map(([date, total]) => `${((time(date) - from) / (to - from)) * 100},${100 - (total / high) * 100}`).join(' ');
+---
+
+<figure class="wishlists" data-wishlists>
+  <div class="frame">
+    <div class="totals" aria-hidden="true">
+      {totals.map((total) => <span style={`--y: ${y(total)}`}>{short(total)}</span>)}
+    </div>
+    <div class="plot">
+      {totals.map((total) => <i class="line" style={`--y: ${y(total)}`} aria-hidden="true" />)}
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points={`0,100 ${line} 100,100`} />
+        <polyline points={line} />
+      </svg>
+      <ul aria-label={`Wishlists of ${game}. Use the arrow keys to move between dates.`}>
+        {points.map((point) => (
+          <li style={`--x: ${x(time(point[0]))}; --y: ${y(point[1])}`}>
+            <button
+              type="button"
+              data-total={point[1].toLocaleString('en-US')}
+              data-facts={[when(point), point[3]].filter(Boolean).join(' · ')}
+              aria-label={[when(point), `${point[1].toLocaleString('en-US')} wishlists`, point[3]].filter(Boolean).join(', ')}
+            >
+              <i class="mark" aria-hidden="true" />
+            </button>
+          </li>
+        ))}
+      </ul>
+      <p class="tip" data-tip aria-hidden="true" hidden><strong></strong><span></span></p>
+    </div>
+    <div class="months" aria-hidden="true">
+      {months.map((month) => <span style={`--x: ${x(month)}`}>{every >= 12 ? new Date(month).getUTCFullYear() : day(month, {})}</span>)}
+    </div>
+  </div>
+  <figcaption>Total wishlists on Steam. The dots are the published numbers, and the dashes only join them.</figcaption>
+</figure>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-wishlists]').forEach((chart) => {
+    const plot = chart.querySelector<HTMLElement>('.plot')!;
+    const points = [...plot.querySelectorAll<HTMLButtonElement>('[data-total]')];
+    const tip = plot.querySelector<HTMLElement>('[data-tip]')!;
+
+    const show = (point: HTMLElement) => {
+      const { style } = point.parentElement!;
+      tip.querySelector('strong')!.textContent = point.dataset.total!;
+      tip.querySelector('span')!.textContent = point.dataset.facts!;
+      tip.style.setProperty('--x', style.getPropertyValue('--x'));
+      tip.style.setProperty('--y', style.getPropertyValue('--y'));
+      tip.hidden = false;
+    };
+    const hide = () => (tip.hidden = true);
+    const at = (clientX: number) => {
+      const middle = (point: HTMLElement) => {
+        const box = point.getBoundingClientRect();
+        return Math.abs(box.left + box.width / 2 - clientX);
+      };
+      return points.reduce((near, point) => (middle(point) < middle(near) ? point : near));
+    };
+
+    // Anywhere in the plot shows the nearest date.
+    plot.addEventListener('pointermove', (event) => show(at(event.clientX)));
+    plot.addEventListener('pointerdown', (event) => show(at(event.clientX)));
+    plot.addEventListener('pointerleave', hide);
+
+    // One tab stop for the whole chart, and the arrow keys walk through the dates.
+    const reach = (index: number) => points.forEach((point, order) => (point.tabIndex = order === index ? 0 : -1));
+    reach(points.length - 1);
+    points.forEach((point, index) => {
+      point.addEventListener('focus', () => show(point));
+      point.addEventListener('blur', hide);
+      point.addEventListener('keydown', (event) => {
+        const next = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: points.length - 1 }[event.key];
+        if (next === undefined || !points[next]) return;
+        event.preventDefault();
+        reach(next);
+        points[next].focus();
+      });
+    });
+  });
+</script>
+
+<style>
+  .wishlists {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+
+  .frame {
+    display: grid;
+    grid-template-columns: var(--chart-axis) minmax(0, 1fr);
+    gap: var(--space-2) var(--space-3);
+    padding: var(--space-6) var(--space-6) var(--space-3) var(--space-3);
+    border: var(--size-hairline) solid var(--color-line);
+    border-radius: var(--radius-panel);
+    background: var(--color-surface);
+  }
+
+  .totals,
+  .plot,
+  .months {
+    position: relative;
+  }
+
+  .plot {
+    height: var(--chart-height-small);
+  }
+
+  .months {
+    grid-column: 2;
+    height: var(--space-5);
+  }
+
+  .totals span,
+  .months span {
+    position: absolute;
+    color: var(--color-text-muted);
+    font-size: var(--text-tiny);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .totals span {
+    right: 0;
+    bottom: var(--y);
+    translate: 0 50%;
+  }
+
+  .months span {
+    left: var(--x);
+    translate: calc(-1 * var(--x)) 0;
+  }
+
+  .line {
+    position: absolute;
+    bottom: var(--y);
+    left: 0;
+    width: 100%;
+    border-top: var(--size-hairline) solid var(--color-line);
+  }
+
+  svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+
+  polygon {
+    fill: var(--color-accent-soft);
+  }
+
+  polyline {
+    fill: none;
+    stroke: var(--color-accent);
+    stroke-width: var(--size-focus);
+    stroke-dasharray: 6 5;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .plot li {
+    position: absolute;
+    bottom: var(--y);
+    left: var(--x);
+    translate: -50% 50%;
+  }
+
+  /* The hit area is larger than the mark. */
+  .plot button {
+    display: grid;
+    place-items: center;
+    width: var(--space-5);
+    height: var(--space-5);
+    padding: 0;
+    border: none;
+    border-radius: var(--radius-full);
+    background: none;
+  }
+
+  .mark {
+    display: block;
+    width: var(--chart-mark);
+    height: var(--chart-mark);
+    border-radius: var(--radius-full);
+    background: var(--color-accent);
+    box-shadow: 0 0 0 var(--size-focus) var(--color-surface);
+  }
+
+  .tip {
+    position: absolute;
+    bottom: var(--y);
+    left: var(--x);
+    z-index: var(--layer-content);
+    display: grid;
+    width: max-content;
+    max-width: 90%;
+    margin-bottom: var(--space-4);
+    padding: var(--space-2) var(--space-3);
+    border: var(--size-hairline) solid var(--color-line-strong);
+    border-radius: var(--radius-control);
+    background: var(--color-surface-raised);
+    box-shadow: var(--shadow-subtle);
+    font-size: var(--text-small);
+    line-height: var(--leading-snug);
+    pointer-events: none;
+    translate: calc(-1 * var(--x)) 0;
+  }
+
+  .tip[hidden] {
+    display: none;
+  }
+
+  .tip span,
+  figcaption {
+    color: var(--color-text-muted);
+  }
+
+  figcaption {
+    font-size: var(--text-small);
+  }
+
+  @media (width < 40rem) {
+    .frame {
+      padding-inline: var(--space-2) var(--space-4);
+    }
+
+    .months span:nth-child(even) {
+      display: none;
+    }
+  }
+</style>

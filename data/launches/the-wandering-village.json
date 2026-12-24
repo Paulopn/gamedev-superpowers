@@ -1,0 +1,123 @@
+{
+ "game": "The Wandering Village",
+ "studio": "Stray Fawn Studio",
+ "team": "A Swiss studio on its third game. Self-published",
+ "genre": "City builder",
+ "steam": 1121640,
+ "released": "2022-09-14",
+ "title": "How The Wandering Village went from a sketch on Facebook to 500,000 wishlists",
+ "strategy": "Test the idea in public before building it, open the Steam page on the same day as a Kickstarter, then show up at every festival for two years.",
+ "takeaway": "Marketing was part of choosing the idea. A village on the back of a giant animal explains itself in one picture, so every post, show and festival after that was easier.",
+ "wishlists": {
+  "total": "500,000",
+  "when": "before Early Access",
+  "points": [
+   ["2020-10-20", 8000, "kickstarter", "First week", true],
+   ["2020-11-12", 30000, "kickstarter", "Kickstarter and a city-builder sale", true],
+   ["2022-09-14", 500000, "tyroller", "Early Access", true],
+   ["2025-07-17", 900000, "tyroller", "Version 1.0", true]
+  ]
+ },
+ "facts": [
+  ["Kickstarter", "€155,000 from about 6,500 people. The goal was €30,000"],
+  ["Festivals on Steam", "More than ten"],
+  ["Cost to make", "$1.5 million"],
+  ["First half year", "224,000 copies, $3.55 million gross"]
+ ],
+ "story": [
+  {
+   "title": "Everybody said yes",
+   "text": [
+    "Philomena Schwab and her business partner walked through an exhibition and stopped at a drawing of a turtle with a city on its back. Both had been thinking about a game like that. Usually half of the studio likes a pitch. This time everybody did, and the artists started to draw right away. [[tyroller]]",
+    "Schwab put the sketches on Facebook and asked what the game should be called. There was not even a screenshot, and hundreds of people answered. In May 2020 a tweet for the #PitchYaGame event spread much further than usual. [[tyroller]] [[kickstarter]]",
+    "The studio had chosen the idea with this in mind. A good part of the first talks was about whether one picture could tell people what is special. [[kickstarter]]"
+   ]
+  },
+  {
+   "title": "Six prototypes to catch up with the picture",
+   "text": [
+    "The picture was easy and the game was not. It took about six prototypes. For the Kickstarter one team built what the trailer needed, and another checked in an ugly version that each thing in the trailer could work. They did not want to promise anything they would have to drop. [[tyroller]]"
+   ]
+  },
+  {
+   "title": "A thousand people before day one",
+   "text": [
+    "They set a goal: 1,000 people on Discord before the campaign starts. A bot gave every newcomer a role for the place they came from. When the studio posted on Imgur, it could call the Imgur people and nobody else. [[kickstarter]]",
+    "They also wrote down everybody with an audience who had ever reacted to a post. On launch day those people were asked first. [[kickstarter]]"
+   ]
+  },
+  {
+   "title": "Kickstarter and Steam on one day",
+   "text": [
+    "A Kickstarter alone is not news. So on October 13, 2020, the first trailer and the Steam page came out with it, as one announcement. The €30,000 were there in less than 24 hours. [[kickstarter]]",
+    "The first stretch goal was to let villagers pet the giant. The clip went to accounts that love cute animals, and Wholesome Games shared it. Fifteen other Kickstarter projects mentioned the campaign to their backers, in return for the same. [[kickstarter]]",
+    "There was no demo, for the first time, so the studio tried ads instead: about €20,000 on Facebook, which brought back about €50,000 in pledges. In 30 days the Steam page collected 30,000 wishlists. Half of them came from one city-builder sale on Steam that featured the game for a week. [[kickstarter]]"
+   ]
+  },
+  {
+   "title": "Two years of showing up",
+   "text": [
+    "Then came the PC Gaming Show, Day of the Devs, Next Fest in February 2022 with a wave of YouTube videos, and more than ten smaller festivals on Steam. TikTok became the studio's biggest own channel. A button on the page of its older game, Niche, sent over about 50 wishlists a day. [[gdc]] [[five]]"
+   ]
+  },
+  {
+   "title": "One giant egg in one basket",
+   "text": [
+    "An early version was nearly ready about a year before it came out. But so many wishlists came from Asia that an English-only release would have let those people down. The studio put its whole reserve into the game, and the account was empty on launch day. [[tyroller]]",
+    "About 8,000 people had tested it for months. The studio mostly read the feedback from testers who gave it four out of ten or less, and fixed that. The average went from seven to nine, and the Steam reviews came out the same. [[tyroller]]",
+    "In half a year it brought in more than twice what it had cost, before Steam's share. [[gdc]]"
+   ]
+  },
+  {
+   "title": "What Schwab thinks now",
+   "text": [
+    "At version 1.0 in 2025 the game had over 900,000 wishlists. Schwab had assumed those people were waiting for the finished version, and says that was completely wrong. [[tyroller]]",
+    "Schwab now runs a publishing label too, and does the same work for games that take off and games that do not. It changed an old belief about how much marketing decides. Schwab compares a game to firewood: with good wood a lighter is enough, and with a twig a flamethrower does not help. [[tyroller]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Steam sale", "did": "Featured for seven days in a city-builder sale, during the Kickstarter.", "brought": "15,000 wishlists", "source": "kickstarter" },
+  { "name": "Kickstarter", "did": "Same day as the trailer and the Steam page.", "brought": "€155,000. 45 percent of backers found it on Kickstarter itself", "source": "kickstarter" },
+  { "name": "Facebook ads", "did": "€20,000 through two agencies that know Kickstarter.", "brought": "About €50,000 in pledges", "source": "kickstarter" },
+  { "name": "Reddit and Imgur", "did": "Regular posts about the making of the game.", "brought": "Two viral posts, one of which saved the last stretch goal", "source": "kickstarter" },
+  { "name": "Shows and festivals", "did": "PC Gaming Show, Day of the Devs, Next Fest, and ten or more on Steam.", "brought": "Most of the way from 30,000 to 500,000", "source": "gdc" },
+  { "name": "Their older game", "did": "A button on its Steam page.", "brought": "About 50 wishlists a day", "source": "five" }
+ ],
+ "misses": [
+  { "text": "Kickstarter add-ons were set up for physical rewards only, so most backers could not pick one.", "source": "kickstarter" },
+  { "text": "They forgot to use tracking links, for the third campaign in a row, and could not tell which post worked.", "source": "kickstarter" },
+  { "text": "Indiegogo afterwards brought €1,500 for two days of work.", "source": "kickstarter" },
+  { "text": "They took the 900,000 wishlists before version 1.0 for people waiting to buy.", "source": "tyroller" }
+ ],
+ "luck": [
+  "A newsletter with about 100,000 readers from two earlier games.",
+  "Two finished Kickstarters. Eleven percent of the backers had been there before.",
+  "The Steam sale for their exact genre came during the campaign."
+ ],
+ "copy": [
+  "Post the sketch before you build the game, and see whether strangers answer.",
+  "Tie the store page to another event, so there is one big day.",
+  "Keep a list of people with an audience who liked a post, and ask them on that day.",
+  "Read the feedback from testers who disliked the game first.",
+  "Put a link to the new game on the page of the old one."
+ ],
+ "quotes": [
+  { "text": "This game is just doing all my work for me.", "by": "Philomena Schwab, at GDC 2023", "source": "gdc" }
+ ],
+ "video": "NDaZ8sqRnZM",
+ "posts": [
+  { "where": "X", "what": "The first sketches, February 2020", "url": "https://twitter.com/StrayFawnStudio/status/1233889370375102469" },
+  { "where": "X", "what": "The #PitchYaGame tweet", "url": "https://twitter.com/PhilomenaSchwab/status/1265981420280872961" },
+  { "where": "X", "what": "Launch day", "url": "https://twitter.com/StrayFawnStudio/status/1316021917250277376" },
+  { "where": "Reddit", "what": "The post in r/gaming that went viral", "url": "https://www.reddit.com/r/gaming/comments/jahg7z/im_working_on_a_game_where_you_build_a_village_on/" },
+  { "where": "X", "what": "Wholesome Games on petting the giant", "url": "https://twitter.com/_wholesomegames/status/1316417526964850690" }
+ ],
+ "lessons": ["store-page-and-wishlists", "early-access"],
+ "sources": [
+  { "id": "kickstarter", "kind": "article", "title": "The Wandering Village: Kickstarter success without a playable demo", "by": "Philomena Schwab", "year": 2021, "url": "https://www.gamedeveloper.com/business/the-wandering-village---kickstarter-success-without-a-playable-demo", "first": true, "why": "The campaign step by step from the person who ran it, mistakes included." },
+  { "id": "tyroller", "kind": "video", "title": "Marketing Indie Games as a Developer vs. Publisher", "by": "Jonas Tyroller, Philomena Schwab", "year": 2025, "url": "https://www.youtube.com/watch?v=NDaZ8sqRnZM", "why": "Schwab on the idea, the empty bank account and what marketing can do." },
+  { "id": "gdc", "kind": "article", "title": "Validate, hype, release: The Wandering Village", "by": "Simon Carless", "year": 2023, "url": "https://newsletter.gamediscover.co/p/validate-hype-release-the-wandering", "why": "Notes from Schwab's GDC talk, with costs and sales." },
+  { "id": "five", "kind": "article", "title": "5 ways to boost your Steam wishlists: The Wandering Village edition", "by": "Simon Carless", "year": 2021, "url": "https://www.gamedeveloper.com/business/5-ways-to-boost-your-steam-wishlists-the-wandering-village-edition", "why": "The daily chart, with what caused each spike." }
+ ]
+}

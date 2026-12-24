@@ -4,7 +4,7 @@ import CartridgeFan from '../components/CartridgeFan.astro';
 import ConsoleStack from '../components/ConsoleStack.astro';
 import StudioObject from '../components/StudioObject.astro';
 import Base from '../layouts/Base.astro';
-import { cases, consoles, totals } from '../lib/handbook';
+import { cases, consoles, launches, totals } from '../lib/handbook';
 import { peopleProfiles } from '../lib/people';
 import { url } from '../lib/site';
 
@@ -26,8 +26,8 @@ const count = (n: number, what: string) => `${n.toLocaleString('en')} ${what}`;
       <article>
         <div class="art" inert><CartridgeFan /></div>
         <h2><a href={url('case-studies/')}>Case studies</a></h2>
-        <p>The problem a team faced, what they chose, and what it cost.</p>
-        <small>{count(cases.length, 'games and talks')}</small>
+        <p>How a game was built, and how it found its players.</p>
+        <small>{count(cases.length + launches.length, 'games and talks')}</small>
       </article>
       <article>
         <div class="art" inert><StudioObject art="people" eager /></div>
