@@ -1,0 +1,153 @@
+{
+ "game": "20 Minutes Till Dawn",
+ "studio": "flanne",
+ "genre": "Survival shooter roguelite",
+ "steam": 1966900,
+ "released": "2022-06-08",
+ "title": "How 20 Minutes Till Dawn got 143,000 wishlists in 47 days",
+ "strategy": "Make a small game in a genre people are hungry for, and give half of it away for free.",
+ "takeaway": "The free version did the marketing. It was good enough to climb Steam's lists by itself, and it pointed at the paid game.",
+ "tldr": {
+  "play": "A solo developer took a break from a five-year project, made a small shooter and ==released half of it as a free game==.",
+  "payoff": "==143,196 wishlists== 47 days after the Steam page opened, and ==220,523 copies== in the first four days.",
+  "catch": "==Vampire Survivors== had just made this kind of game popular, and a publisher in China helped there.",
+  "steal": "Put a playable version on itch.io first, and ==see how long strangers stay==."
+ },
+ "wishlists": {
+  "total": "143,196",
+  "when": "on launch day",
+  "points": [
+   ["2022-06-08", 143196, "htmag", "Launch, 47 days after the page"]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "Flanne, on the East Coast of the United States.", "htmag"],
+  ["Publisher", "None in the West", "Erabit published it in China, and Flanne says this helped a lot there.", "htmag"],
+  ["Experience", "5 years on one game", "Spiritlink Tactics, which was not finished. Before that, Flanne was a programmer.", "htmag"],
+  ["Funding", null],
+  ["Time to make", "About 2 months", "from the start to Early Access, with the marketing.", "htmag"],
+  ["Audience before", "Small", "Flanne had 720 followers on Twitter, even after the launch.", "htmag"],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$2.99", "at launch, to match Vampire Survivors, and with no discount.", "htmag"],
+  ["Sold", "220,523", "copies in the first four days, and only 2 percent were given back.", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "A break from the big game",
+   "at": "2022-04",
+   "when": "Spring 2022",
+   "clip": [256889575, 36],
+   "text": [
+    "Flanne had worked on a tactics RPG for ==more than five years== and was tired of it. Everybody was playing Vampire Survivors. A small game like that would be a way to learn what a launch feels like. [[htmag]]",
+    "They had read a blog post about why Vampire Survivors worked. They wrote ==a plan for the development and the marketing== before they made anything. [[htmag]]",
+    "Flanne did not like that Vampire Survivors shoots for you. In this game ==you aim and reload yourself==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Look who plays",
+   "at": "2022-04-15",
+   "when": "Before the page opened",
+   "clip": [256889575, 8.5],
+   "text": [
+    "Horror does well on itch.io, so the game got monsters and darkness. Many of the free games on Steam came from China, so ==the heroes look like anime==. [[htmag]]",
+    "Flanne picked the look on purpose ==for players in Asia==. When the free version came out, they saw many players from China, and think this was a big part of the success. [[htmag]]",
+    "==The horror tag== was one of the biggest sources of players in the first hours on itch.io. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Strangers play it",
+   "at": "2022-04-22",
+   "gain": ["200", "wishlists from itch.io"],
+   "clip": [256889575, 20],
+   "watch": [
+    { "where": "How To Market A Game", "what": "See all the numbers", "url": "https://howtomarketagame.com/2022/06/14/20-minutes-till-dawn/" }
+   ],
+   "text": [
+    "The Steam page and a free version went up together. The version on itch.io brought ==only 200 wishlists==. But people kept playing for a long time, and they said what was missing. [[htmag]]",
+    "Half of the players stayed ==for an hour and 15 minutes or more==. For a normal demo it was 12 minutes in the same survey. [[htmag]]",
+    "Players wanted more ways to build a character, more enemies and a harder game. Flanne worked on that next. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A crowded festival",
+   "at": "2022-05-02",
+   "gain": ["2,700", "wishlists after one video"],
+   "clip": [256889575, 12],
+   "text": [
+    "A Steam festival for roguelikes began, and it was very full. The demo got a couple of hundred wishlists. It also climbed ==high enough in the list for YouTubers to see it==. [[htmag]]",
+    "Wanderbots played it two days after the start. Four days later Splattercat did, and ==that brought 2,700 wishlists==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Ten free minutes",
+   "at": "2022-05-11",
+   "gain": ["11,983", "wishlists on one day"],
+   "clip": [256889575, 22],
+   "watch": [
+    { "where": "Steam", "what": "Read the post about the free game", "url": "https://store.steampowered.com/news/app/1966900/view/4288001105333390584" }
+   ],
+   "text": [
+    "Then came the trick. Flanne released the demo as ==its own free game==, 10 Minutes Till Dawn. Steam treated it like a new release and put it in ==New and Trending==. [[htmag]] [[ten]]",
+    "A demo could not get into that list at the time, but ==a free game could==. About 3,500 people were soon playing at once. [[htmag]] [[ten]]",
+    "In the second half of May ==more than 10,000 people a day== added the full game to their wishlist. When the free game left the list, it was 6,000 a day, and then 2,000. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Out in Early Access",
+   "at": "2022-06-08",
+   "gain": ["143,196", "wishlists at launch"],
+   "clip": [256889575, 38],
+   "text": [
+    "Four weeks later the full game came out for $2.99, with 143,196 wishlists. After a day and a half it had sold ==110,042 copies==. [[htmag]]",
+    "42,319 of the wishlists had turned into sales by then. In four days the game made ==$538,035==, before Steam's share. [[htmag]]",
+    "Five hours before the launch Flanne ==changed the free game== so that it told people about the new one. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The big game waits",
+   "at": "2022-06-14",
+   "when": "After the launch",
+   "clip": [256889575, 23.3],
+   "text": [
+    "The small game had passed the wishlists of the big one ==after two weeks==. The tactics RPG was put away. [[htmag]]",
+    "Flanne feels bad for the fans who had sent long feedback on Spiritlink Tactics, but it made too much sense to stay with the new game. [[htmag]]",
+    "Version 1.0 came out on June 8, 2023, ==exactly one year after Early Access==. [[one]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "The free game", "did": "The demo was released as its own free game, which could enter New and Trending.", "brought": "Most of the wishlists came while it was there", "source": "htmag" },
+  { "name": "YouTubers", "did": "They found the demo in the festival. Wanderbots came first, then Splattercat.", "brought": "2,700 wishlists from Splattercat, and the push into New and Trending", "source": "htmag" },
+  { "name": "itch.io", "did": "A version to play in the browser, from the first day.", "brought": "Feedback, and proof that people stay", "source": "htmag" },
+  { "name": "Steam festival", "did": "The demo was in Going Rogue, a crowded festival for roguelikes.", "brought": "It was seen by the right YouTubers", "source": "htmag" },
+  { "name": "Twitter and TikTok", "did": "Almost nothing.", "brought": "No effect, by the numbers", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "Two games with almost the same name confused people. Flanne would not do it again.", "source": "htmag" },
+  { "text": "More than five years went into a first game that was too big for one new developer. Flanne calls it a huge mistake.", "source": "htmag" },
+  { "text": "Flanne thinks a dollar more would have been fine too.", "source": "htmag" }
+ ],
+ "luck": [
+  "Vampire Survivors had just become a hit, and players wanted more like it.",
+  "A few large YouTube channels were looking for this kind of game that month.",
+  "A free game could enter New and Trending when a demo could not. Check today's rules before you copy this."
+ ],
+ "copy": [
+  "If the big project is stuck, make a small one and finish it.",
+  "Change the thing you do not like about the game that inspires you.",
+  "Measure how long strangers play. An hour is a very good sign.",
+  "Write the marketing plan before you start.",
+  "Check which countries play this kind of game, and choose the look with them in mind.",
+  "Point to the full game from the free one on launch day."
+ ],
+ "quotes": [
+  { "text": "I actually laid out my marketing plan before even touching development at all.", "by": "Flanne", "source": "htmag" }
+ ],
+ "lessons": ["store-page-and-wishlists", "early-access", "scope-and-cutting", "finishing-a-game"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "20 Minutes Till Dawn's half-million-dollar week", "by": "Chris Zukowski, How To Market A Game", "year": 2022, "url": "https://howtomarketagame.com/2022/06/14/20-minutes-till-dawn/", "first": true, "why": "The developer's own numbers and answers, a week after launch." },
+  { "id": "ten", "kind": "article", "title": "10 Minutes Till Dawn Released! (And future plans for 20 Minutes Till Dawn)", "by": "flanne", "year": 2022, "url": "https://store.steampowered.com/news/app/1966900/view/4288001105333390584", "why": "The day the free game came out." },
+  { "id": "one", "kind": "article", "title": "20 Minutes Till Dawn - 1.0 Released!", "by": "flanne", "year": 2023, "url": "https://store.steampowered.com/news/app/1966900/view/5129083846338804693", "why": "The finished game." }
+ ]
+}

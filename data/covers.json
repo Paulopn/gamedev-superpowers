@@ -38,7 +38,8 @@
   "steam": 1637320,
   "slug": "dome-keeper",
   "shells": [
-   "#bf7022"
+   "#bf7022",
+   "#2f6193"
   ]
  },
  "Subnautica": {
@@ -843,6 +844,111 @@
   "slug": "we-harvest-shadows",
   "shells": [
    "#bf7022"
+  ]
+ },
+ "20 Minutes Till Dawn": {
+  "steam": 1966900,
+  "slug": "20-minutes-till-dawn",
+  "shells": [
+   "#932f3f"
+  ]
+ },
+ "CloverPit": {
+  "steam": 3314790,
+  "slug": "cloverpit",
+  "shells": [
+   "#34363a"
+  ]
+ },
+ "Cuffbust": {
+  "steam": 2592220,
+  "slug": "cuffbust",
+  "shells": [
+   "#2f8293"
+  ]
+ },
+ "DON'T SCREAM": {
+  "steam": 2497900,
+  "slug": "don-t-scream",
+  "shells": [
+   "#2f6193"
+  ]
+ },
+ "Dungeon Clawler": {
+  "steam": 2356780,
+  "slug": "dungeon-clawler",
+  "shells": [
+   "#3f2f93"
+  ]
+ },
+ "Eye of the Match: The VAR Game": {
+  "steam": 3799530,
+  "slug": "eye-of-the-match-the-var-game",
+  "shells": [
+   "#2f9382"
+  ]
+ },
+ "Manor Lords": {
+  "steam": 1363080,
+  "slug": "manor-lords",
+  "shells": [
+   "#82932f"
+  ]
+ },
+ "Outbound": {
+  "steam": 2681030,
+  "slug": "outbound",
+  "shells": [
+   "#2f8293"
+  ]
+ },
+ "Planet Centauri": {
+  "steam": 385380,
+  "slug": "planet-centauri",
+  "shells": [
+   "#3f932f"
+  ]
+ },
+ "Project Shadowglass": {
+  "steam": 3970690,
+  "slug": "project-shadowglass",
+  "shells": [
+   "#34363a"
+  ]
+ },
+ "Road to Vostok": {
+  "steam": 1963610,
+  "slug": "road-to-vostok",
+  "shells": [
+   "#34363a"
+  ]
+ },
+ "Sandcastle": {
+  "steam": 3216520,
+  "slug": "sandcastle",
+  "shells": [
+   "#bf7022"
+  ]
+ },
+ "The Operator": {
+  "steam": 1771980,
+  "slug": "the-operator",
+  "shells": [
+   "#34363a"
+  ]
+ },
+ "Twisted Tower": {
+  "steam": 1575990,
+  "slug": "twisted-tower",
+  "shells": [
+   "#bf7022"
+  ]
+ },
+ "YAPYAP": {
+  "steam": 3834090,
+  "slug": "yapyap",
+  "shells": [
+   "#933f2f"
   ]
  }
 }

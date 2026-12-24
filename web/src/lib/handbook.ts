@@ -301,7 +301,8 @@ interface Handbook {
   consoles: ConsoleRecord[];
 }
 
-const wishlisted = ({ wishlists }: Launch) => parseInt(wishlists.total.replaceAll(',', ''), 10);
+const wishlisted = ({ wishlists: { total } }: Launch) =>
+  parseFloat(total.replace(/[^\d.]/g, '')) * (total.includes('million') ? 1_000_000 : 1);
 
 const data = JSON.parse(readFileSync(resolve('src/generated/handbook.json'), 'utf8')) as Handbook;
 

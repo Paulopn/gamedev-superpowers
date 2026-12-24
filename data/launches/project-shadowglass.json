@@ -1,0 +1,149 @@
+{
+ "game": "Project Shadowglass",
+ "studio": "Starhelm Studios",
+ "genre": "Stealth immersive sim",
+ "steam": 3970690,
+ "released": "",
+ "title": "How Project Shadowglass passed 100,000 wishlists in four weeks",
+ "strategy": "Show a real version of a picture people had just been arguing about, then turn every doubt into another clip.",
+ "takeaway": "The argument was already going when the game arrived. John had spent years on the look, and could answer with a running scene instead of a comment.",
+ "tldr": {
+  "play": "A solo developer showed a real game that ==looked like the AI videos people had called impossible==, and kept posting proof that it was real.",
+  "payoff": "Over 58,000 wishlists by October 9, 2025, and ==100,000 by October 26==, less than four weeks after the start.",
+  "catch": "==More than ten years of experiments== with 3D pixel art came first.",
+  "steal": "When people doubt your clip, ==film the answer== and post that too."
+ },
+ "wishlists": {
+  "total": "100,000",
+  "when": "in under four weeks, with no gameplay shown",
+  "points": [
+   ["2025-10-09", 58000, "larian", "The head of Larian replies to the update", true],
+   ["2025-10-26", 100000, "video", "Less than four weeks in"]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "Dominick John, after work.", "presskit"],
+  ["Publisher", "None", "The press kit says that no publisher has been chosen or accepted.", "presskit"],
+  ["Experience", "20 years as a hobby", "Mobile games, game jams and many experiments, all made on the side.", "larian"],
+  ["Funding", "A day job", "John pays for it and works on it in their free time.", "presskit"],
+  ["Time to make", null],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", "Godot, modified", "It is open source, so John could rip out the rendering and write their own.", "video"],
+  ["Price", null],
+  ["Sold", "Not out yet", "", "presskit"]
+ ],
+ "story": [
+  {
+   "title": "The picture people called impossible",
+   "at": "2025-07-20",
+   "when": "July 2025",
+   "clip": [257194584, 21],
+   "watch": [
+    { "where": "X", "what": "The AI video that started the argument", "url": "https://x.com/de5imulate/status/1947024682118488116" }
+   ],
+   "text": [
+    "In July 2025 an AI animation of a fantasy game in 3D pixel art went viral. Many developers answered that ==a real game could not look like that==. [[gamepressure]] [[larian]]",
+    "Dominick John had been making small games as a hobby ==for two decades==, and had prototypes of this look going back to the 2010s. The year before, a version seen from above had worked. John says the AI videos did not inspire the style. They were ==the last push to finish it==. [[larian]] [[interview]] [[video]]"
+   ]
+  },
+  {
+   "title": "The answer runs in an engine",
+   "at": "2025-09-29",
+   "clip": [257194584, 12.5],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the first teaser", "url": "https://www.youtube.com/watch?v=FONl-1O_VBY" },
+    { "where": "X", "what": "John on having to prove it is not AI", "url": "https://x.com/dominickjohn/status/1972752352814985397" }
+   ],
+   "text": [
+    "John put out a short teaser with a working title. It opens on ==a view much like the AI one==. The website says that everything in it is real and ==runs in the engine==, and that ==no art in the game will be made by AI==. [[rps]]",
+    "The pitch next to it was short: ==a love letter to Thief, Deus Ex and System Shock==, about a thief in a dark fantasy kingdom. The Steam page was up, so everybody who came to argue also had a place to wishlist. [[impossible]]"
+   ]
+  },
+  {
+   "title": "Every doubt becomes a clip",
+   "at": "2025-10",
+   "clip": [257301856, 14],
+   "text": [
+    "People kept asking if it was AI, or a video made in advance. John showed unfinished areas, threw the camera around, and ==replied to comments with new videos==. One time John ==filmed the screen while the project opened== and started. [[interview]]",
+    "GamesRadar wrote about the game after seeing those clips. The angle was ==the argument itself==: a real game that looked like the impossible one. [[impossible]]"
+   ]
+  },
+  {
+   "title": "The head of Larian says good luck",
+   "at": "2025-10-09",
+   "gain": ["58,000", "wishlists so far"],
+   "clip": [257301856, 7.5],
+   "watch": [
+    { "where": "X", "what": "Read Vincke's post", "url": "https://x.com/LarAtLarian/status/1976315548763038062" }
+   ],
+   "text": [
+    "John posted an update on Patreon when the game passed ==58,000 wishlists==, and told the story of the years behind it. ==Swen Vincke==, who directed Baldur's Gate 3, wrote that the game had ==come out of nowhere== and looked lovely. The press wrote about it again. [[larian]]",
+    "Gamepressure reported ==over 60,000 wishlists in one week==, and made Vincke's comment part of the headline. [[gamepressure]]"
+   ]
+  },
+  {
+   "title": "Thank you, and what it is not",
+   "at": "2025-10-26",
+   "gain": ["100,000", "wishlists in under four weeks"],
+   "clip": [257301856, 20],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the thank-you video", "url": "https://www.youtube.com/watch?v=v9FMp5QgOvY" }
+   ],
+   "text": [
+    "Less than four weeks in, it passed ==100,000==. The thank-you video is seven minutes long. John strolls through the newest test area and answers the questions people keep asking. It is ==one person, in free time==. It is made in Godot, because its source is open and the rendering can be replaced. How the look works stays a secret for now. [[video]]",
+    "Much of it lowers expectations. There is no gameplay to show yet. Play Thief 1 and 2 to know what it will be like. It will be ==small and dense, and not a Skyrim==. John also says that showing a look without gameplay is unusual, and that there is a lot to prove. [[video]]"
+   ]
+  },
+  {
+   "title": "Now show the game",
+   "at": "2026-03-12",
+   "clip": [257301856, 47.5],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the gameplay trailer", "url": "https://www.youtube.com/watch?v=pkCh8drLnNI" }
+   ],
+   "text": [
+    "More than four months later ==the first gameplay trailer== ran in the Future Games Show. It shows climbing, sneaking, arrows that put out torches, and ==a guard who slips on a puddle== the player made. A demo was promised. [[gsc]]",
+    "PC Gamer wrote that the game was even closer to Thief than it had seemed, and that it had come a long way since January. By then John said the work was less about proving that it is real, and ==more about making it good==. [[pcgamer]] [[interview]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "X", "did": "Clips of the work, and answers to people who thought it was AI.", "brought": "The attention that the press picked up. Not measured in wishlists", "source": "impossible" },
+  { "name": "Press", "did": "GamesRadar, Rock Paper Shotgun and Gamepressure told it as the real answer to an AI picture.", "brought": "Not measured", "source": "rps" },
+  { "name": "Swen Vincke", "did": "The head of Larian shared the update and wished them luck.", "brought": "A second round of articles. Not measured in wishlists", "source": "larian" },
+  { "name": "YouTube", "did": "A thank-you video with a new scene and answers to common questions.", "brought": "About 402,000 views", "source": "video" },
+  { "name": "Future Games Show", "did": "The first gameplay trailer, in March 2026.", "brought": "New articles. Not measured in wishlists", "source": "gsc" }
+ ],
+ "misses": [
+  { "text": "For the first weeks a large part of the audience thought it was fake, and John had to spend clips on proving otherwise.", "source": "interview" },
+  { "text": "There was no gameplay to show when the crowd arrived. The first gameplay trailer came more than four months after 100,000.", "source": "gsc" }
+ ],
+ "luck": [
+  "The AI video went viral just as John was close to the same look. Nobody can plan that.",
+  "The head of a famous studio noticed it and said so in public.",
+  "The wishlists came for a look. Nobody knows yet how many of them will buy the game."
+ ],
+ "copy": [
+  "Look for an argument your game settles, and show it settling it.",
+  "Have the Steam page open before the clip goes out.",
+  "Answer doubts with footage: unfinished corners, a filmed screen, the project loading.",
+  "Name two old games people can play today to know what yours will be.",
+  "When the crowd is bigger than the game, say clearly what it will not be."
+ ],
+ "quotes": [
+  { "text": "The 'Is it real?' debate basically turned every early clip I posted into evidence.", "by": "Dominick John", "source": "interview" }
+ ],
+ "lessons": ["store-page-and-wishlists", "pixel-scaling", "palette-ramps"],
+ "sources": [
+  { "id": "video", "kind": "video", "title": "Project Shadowglass hits 100K Wishlists! (New Graphics Demo + Q&A)", "by": "Dominick John, Starhelm Studios", "year": 2025, "url": "https://www.youtube.com/watch?v=v9FMp5QgOvY", "first": true, "why": "John's own account on the day, while walking through the newest scene." },
+  { "id": "interview", "kind": "article", "title": "How Project Shadowglass Creates Its \"Impossible\" 3D Pixel Art Look", "by": "David Jagneaux, with Dominick John", "year": 2026, "url": "https://80.lv/articles/interview-how-project-shadowglass-creates-its-impossible-fully-3d-pixel-art-look", "why": "John on proving that the clips were real, and on the years of prototypes before them." },
+  { "id": "larian", "kind": "article", "title": "Baldur's Gate 3 director wishes indie dev behind \"impossible\" RPG the \"best of luck\" as it hits 58k wishlists on Steam", "by": "Anna Koselke, GamesRadar+", "year": 2025, "url": "https://www.gamesradar.com/games/rpg/baldurs-gate-3-director-wishes-indie-dev-behind-impossible-rpg-reminiscent-of-the-elder-scrolls-daggerfall-the-best-of-luck-as-it-hits-58k-wishlists-on-steam", "why": "The 58,000 count, and parts of John's Patreon post." },
+  { "id": "impossible", "kind": "article", "title": "This Elder Scrolls: Daggerfall-esque indie game proves viral AI posts wrong", "by": "Anna Koselke, GamesRadar+", "year": 2025, "url": "https://www.gamesradar.com/games/rpg/this-elder-scrolls-daggerfall-esque-indie-game-proves-viral-ai-posts-wrong-with-its-stunning-pixel-graphics-and-classic-rpg-vibes-who-was-the-person-who-made-a-tweet-saying-a-game-like-this-is-impossible", "why": "An early article, which shows how the press told the story." },
+  { "id": "gamepressure", "kind": "article", "title": "60,000 people on Steam added the new fantasy game to their wishlists in one week", "by": "Adrian Werner, Gamepressure", "year": 2025, "url": "https://www.gamepressure.com/newsroom/60000-people-on-steam-added-the-new-fantasy-game-to-their-wishlis/z587d2", "why": "The pace of the first week, and the link to the AI video from July." },
+  { "id": "rps", "kind": "article", "title": "Project Shadowglass channels Thief, Deus Ex and System Shock while dunking on generative AI", "by": "Edwin Evans-Thirlwell, Rock Paper Shotgun", "year": 2025, "url": "https://www.rockpapershotgun.com/project-shadowglass-channels-thief-deus-ex-and-system-shock-while-dunking-on-generative-ai", "why": "What the teaser and the website said, with a critical eye." },
+  { "id": "gsc", "kind": "article", "title": "Project Shadowglass Gameplay Debut, Demo Arrives 2026", "by": "Gamer Social Club", "year": 2026, "url": "https://gamersocialclub.ca/2026/03/12/project-shadowglass-gameplay-debut-demo-arrives-2026/", "why": "What the first gameplay trailer showed." },
+  { "id": "pcgamer", "kind": "article", "title": "Fantasy heist sim Project Shadowglass is even more inspired by Thief than I had realised", "by": "PC Gamer", "year": 2026, "url": "https://www.pcgamer.com/games/sim/fantasy-heist-sim-project-shadowglass-is-even-more-inspired-by-thief-than-i-had-realised-as-a-new-trailer-shows-off-water-arrows-blackjack-knockouts-and-authentically-sloppy-swordfighting", "why": "How the press read the gameplay trailer." },
+  { "id": "presskit", "kind": "article", "title": "Press Kit - Project Shadowglass", "by": "Starhelm Studios", "year": 2026, "url": "https://www.shadowglassgame.com/presskit.html", "why": "Who makes it, and who pays for it." }
+ ]
+}

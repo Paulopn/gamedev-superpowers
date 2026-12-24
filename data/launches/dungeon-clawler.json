@@ -1,0 +1,176 @@
+{
+ "game": "Dungeon Clawler",
+ "studio": "Stray Fawn Studio",
+ "genre": "Claw machine deckbuilder",
+ "steam": 2356780,
+ "released": "2024-11-21",
+ "title": "How Dungeon Clawler got 185,000 wishlists with a free demo",
+ "strategy": "Mix two things everybody knows, let people play it two weeks after the page opens, and keep the big push for Next Fest.",
+ "takeaway": "The studio was not sure anybody wanted this. A demo in a small festival answered in one weekend, and only then did the side project grow.",
+ "tldr": {
+  "play": "Two people at Stray Fawn put ==a claw machine in a deckbuilder==, and released a free demo in the same month they announced it.",
+  "payoff": "5,000 wishlists in the first weekend, ==25,000 in two weeks== and ==185,000 before launch==.",
+  "catch": "Stray Fawn had made The Wandering Village, and had players, a newsletter, a marketing team and ==hundreds of creators who knew them==.",
+  "steal": "Leave the demo up, and bring out ==a much bigger one for Next Fest==."
+ },
+ "wishlists": {
+  "total": "185,000",
+  "when": "before the Early Access launch",
+  "points": [
+   ["2024-03-26", 5000, "thanks", "Demo out for Deckbuilder Fest", true],
+   ["2024-04-04", 25000, "stays", "The demo stays up"],
+   ["2024-11-21", 185000, "wnhub", "Next Fest, then launch", true]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people", "A full-time designer and programmer and a part-time artist, with help from the studio's composer and marketing team.", "gdco"],
+  ["Publisher", "None", "Stray Fawn publishes its own games, and those of other studios too.", "studio"],
+  ["Experience", "Several games", "The studio had made The Wandering Village and Niche.", "studio"],
+  ["Funding", null],
+  ["Time to make", "4 months to the demo", "Early Access came about eight months after that. The first version was a prototype from 2022.", "tyroller"],
+  ["Audience before", "A newsletter and old fans", "The studio's list once had about 100,000 people, and 30,000 after a cleanup. The dates are not given.", "tyroller"],
+  ["Ad spend", "A PR agency in Japan", "It was hired for the press there. The price is not public, and no source mentions ads.", "tyroller"],
+  ["Engine", null],
+  ["Price", "$10", "in Early Access on Steam, and $5 on phones.", "gdco"],
+  ["Sold", "350,000+", "copies on Steam by November 2026.", "awards"]
+ ],
+ "story": [
+  {
+   "title": "Too much fun in Japan",
+   "at": "2023-09",
+   "when": "2022 to 2023",
+   "clip": [257010047, 3.5],
+   "text": [
+    "Two founders and a coworker invented ==a claw machine deckbuilder== over food after work. It went ==into the fridge==. Months later the whole team was in Japan, had a great time in the arcades, and remembered it. [[tyroller]] [[faq]]",
+    "The talk began with Peglin, which was a hit at the time. Micha Stettler, one of the founders, built a quick prototype in the hours the studio keeps free for own ideas. It was fun, but there were many others, so ==it waited for about eight months==. [[tyroller]] [[faq]]",
+    "Then the team went to Japan, for Tokyo Game Show and to celebrate The Wandering Village. They saw ==whole floors of claw machines== and thought that this game would do well there. At home Stettler found an artist who loved the machines too. [[bet]] [[tyroller]]",
+    "Peglin had put pachinko into a deckbuilder, and the team liked how it brought ==physics== to the genre. In Dungeon Clawler your cards are things in a tank, and you get what the claw pulls out. [[gdco]]"
+   ]
+  },
+  {
+   "title": "A bet with the office",
+   "at": "2024-03-08",
+   "clip": [257010047, 10],
+   "watch": [
+    { "where": "Steam", "what": "Read the first post", "url": "https://store.steampowered.com/news/app/2356780/view/5679673637655496909" }
+   ],
+   "text": [
+    "The Steam page opened and the team made a promise. If the game got ==10,000 wishlists==, the office would get ==a real claw machine==. [[bet]]",
+    "The first post went up on Steam on March 8, 2024, the day after the Discord opened. It said that a trailer and a demo would come the same month. [[welcome]]",
+    "The studio's FAQ says it took less than a week from the announcement. The number fits the days after the trailer and the demo better than the first post. Either way, the machine was in the office by launch. [[faq]] [[gamesmarkt]]"
+   ]
+  },
+  {
+   "title": "Will anybody want this?",
+   "at": "2024-03-26",
+   "gain": ["+5,000", "wishlists in a few days"],
+   "clip": [257010047, 18],
+   "watch": [
+    { "where": "Steam", "what": "Read the thank-you post", "url": "https://store.steampowered.com/news/app/2356780/view/5686430301734962186" }
+   ],
+   "text": [
+    "A small demo went out in time for ==Steam's Deckbuilder Fest==. Over 5,000 wishlists came in a few days. The team wrote that this was far more than they expected from such a weird idea. [[thanks]]",
+    "The demo came out while Steam was running a festival for deckbuilders, so the people looking at the page ==already liked the genre==. The studio had not known if the game could find players at all, and said so. [[thanks]]",
+    "The game was about four months old by then. The studio wrote to ==some 700 YouTubers and streamers== who had played its earlier games, and no more. ==The big push was being saved==. An agency in Japan told the press there about the team that came home from the arcades with an idea. [[tyroller]]",
+    "The same post sent readers to Peglin, the game that had inspired them, which was on sale that week. [[thanks]]"
+   ]
+  },
+  {
+   "title": "Keep it up",
+   "at": "2024-04-04",
+   "gain": ["25,000", "wishlists after two weeks"],
+   "clip": [257010047, 13.5],
+   "text": [
+    "The demo was going to be taken down. With 25,000 wishlists after two weeks, and many people still in the middle of it, ==they left it online==. [[stays]]",
+    "Two weeks later it had a new character who loves magnets, new items and fixes. ==Each update was a reason to come back==, and to join the Discord to vote on ideas. [[scrappy]] [[thanks]]"
+   ]
+  },
+  {
+   "title": "A second, bigger demo",
+   "at": "2024-06-08",
+   "clip": [257329399, 20],
+   "watch": [
+    { "where": "Steam", "what": "Read what was new in the demo", "url": "https://store.steampowered.com/news/app/2356780/view/5746109972557047995" }
+   ],
+   "text": [
+    "Next Fest was coming, and the studio had ==a much bigger demo== for it. It became the ==11th most played== of the whole festival. [[tyroller]]",
+    "The new demo came out ==two days before Steam Next Fest== in June 2024. It had five new characters, new bosses, enemies and items, and could be played with only a mouse. [[big]]",
+    "During the festival there was ==a raffle for 100 keys==. To join, players had to beat the demo with three characters and bring a code to the Discord. [[raffle]]",
+    "Schwab says the big spike in wishlists was Next Fest with more influencers. Schwab remembers ==about 15,000 emails== to creators for this demo. [[gdco]] [[tyroller]]"
+   ],
+   "gain": ["11th", "most played demo of Next Fest"]
+  },
+  {
+   "title": "Launch",
+   "at": "2024-11-21",
+   "gain": ["50,000", "copies in the first week"],
+   "clip": [257329399, 29.5],
+   "text": [
+    "It came out for $10, on Steam and on phones ==the same day==. [[gdco]] [[wnhub]]",
+    "The studio said it had ==185,000 wishlists before launch==. The demo went offline three days earlier. [[wnhub]] [[date]]",
+    "Six days in, it had sold over 50,000 copies, and ==100,000 after two weeks==. [[week]] [[wnhub]]"
+   ]
+  },
+  {
+   "title": "Videos that do not stop",
+   "at": "2025-01",
+   "when": "The next two months",
+   "gain": ["245,000", "copies on PC and phones"],
+   "clip": [257329399, 23.5],
+   "text": [
+    "Sales never fell to nothing. A YouTuber called Blitz made ==over 20 videos==, because each run breaks the game in a new way. [[gdco]]",
+    "By late January 2025 it had sold 165,000 copies on Steam and 80,000 on phones. Daily sales on Steam had ==hardly dropped below 1,000==. The money that came back was ==five times what it had cost== to make. [[gdco]]",
+    "Strange builds kept giving YouTubers new videos. The studio asked Blitz and others to design skins for the game. In January it took off again with ==streamers in Japan==, which became the second largest group of buyers. [[gdco]] [[holiday]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Deckbuilder Fest", "did": "The first demo came out during a Steam festival for its own genre.", "brought": "Over 5,000 wishlists in a few days, and 25,000 after two weeks", "source": "thanks" },
+  { "name": "Next Fest", "did": "A much larger demo in June 2024, with a raffle for people who beat it.", "brought": "The biggest spike before launch, says the studio. The number was not published", "source": "gdco" },
+  { "name": "YouTubers and streamers", "did": "About 700 emails for the first demo, only to creators who knew the studio, then about 15,000 for the second.", "brought": "11th most played demo of Next Fest", "source": "tyroller" },
+  { "name": "Discord", "did": "Voting on ideas, translation help, raffles and challenges.", "brought": "18,000 members two months after launch", "source": "gdco" },
+  { "name": "Press in Japan", "did": "Hired an agency there, with a story about the team and the arcades.", "brought": "Quite a lot of articles, and Japan became the second biggest country on Steam", "source": "tyroller" },
+  { "name": "Phones", "did": "A paid version for iOS and Android on the same day.", "brought": "80,000 copies in two months", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "The first version of the idea was put away in 2022. It took a trip to get back to it.", "source": "faq" },
+  { "text": "The FAQ promised Early Access for the third quarter of 2024 and phones a year later. It came out in November, on both.", "source": "faq" },
+  { "text": "People took the code of the demo, and about ten copies were on phones before the game was out.", "source": "tyroller" }
+ ],
+ "luck": [
+  "The studio had a hit before, The Wandering Village, and a team for marketing.",
+  "Peglin and Balatro had shown that people like a known game of chance turned into a roguelike.",
+  "Streamers in Japan picked it up two months after launch. The studio had aimed at Japan, but nobody can plan that."
+ ],
+ "copy": [
+  "Put the demo out in the same month as the page, and see if people want it.",
+  "Pick the festival of your own genre first, then Next Fest.",
+  "Leave the demo up, and make the next one much bigger.",
+  "Make a public bet that people can help you win.",
+  "Write to creators who played your earlier games first, and save the big list for Next Fest.",
+  "Build a game that looks different in every video."
+ ],
+ "quotes": [
+  { "text": "Once we landed on the name Dungeon Clawler we knew we had to make it!", "by": "Philomena Schwab", "source": "bet" }
+ ],
+ "lessons": ["store-page-and-wishlists", "combinatorial-ideation", "early-access"],
+ "sources": [
+  { "id": "tyroller", "kind": "video", "title": "Marketing Indie Games as a Developer vs. Publisher", "by": "Jonas Tyroller, Philomena Schwab", "year": 2025, "url": "https://www.youtube.com/watch?v=NDaZ8sqRnZM", "first": true, "why": "Start at 65:31. Schwab tells the whole story, from dinner to 15,000 emails." },
+  { "id": "gdco", "kind": "article", "title": "How Dungeon Clawler 'grabbed' >200k sales in just 2 months", "by": "Simon Carless", "year": 2025, "url": "https://newsletter.gamediscover.co/p/how-dungeon-clawler-grabbed-200k", "why": "The studio's own data and Philomena Schwab's explanation of each spike." },
+  { "id": "faq", "kind": "article", "title": "Dungeon Clawler FAQ", "by": "Stray Fawn Studio", "year": 2024, "url": "https://dungeonclawler.com/faq/", "why": "Where the idea came from, and how the bet ended." },
+  { "id": "bet", "kind": "article", "title": "\"Dungeon Clawler\" is the Next Project From Stray Fawn Studio", "by": "GamesMarkt", "year": 2024, "url": "https://www.gamesmarket.global/new-game-dungeon-clawler-is-the-next-project-from-stray-fawn-studio-ea4efde8c3e4b6f55f76ceffd309f82b/", "why": "The announcement, with Schwab on Japan and the claw machine for the office." },
+  { "id": "gamesmarkt", "kind": "article", "title": "Dungeon Clawler", "by": "GamesMarkt", "year": 2025, "url": "https://www.gamesmarket.global/dungeon-clawler-841c519b7854c971f9bece2b30a78ac1", "why": "How the side project grew, and the machine that ended up in the office." },
+  { "id": "welcome", "kind": "article", "title": "Welcome to the Dungeon! Did you bring your Claw?", "by": "Stray Fawn Studio", "year": 2024, "url": "https://store.steampowered.com/news/app/2356780/view/5679673637655496909", "why": "The first post, on March 8, 2024." },
+  { "id": "thanks", "kind": "article", "title": "Demo Live Now & Thank you", "by": "Stray Fawn Studio", "year": 2024, "url": "https://store.steampowered.com/news/app/2356780/view/5686430301734962186", "why": "The first weekend, and how unsure they had been." },
+  { "id": "stays", "kind": "article", "title": "DEMO Stays Live & Lovecraftian Days", "by": "Stray Fawn Studio", "year": 2024, "url": "https://store.steampowered.com/news/app/2356780/view/5756237364309156619", "why": "25,000 wishlists after two weeks, and the choice to keep the demo online." },
+  { "id": "scrappy", "kind": "article", "title": "Demo Update, meet Scrappy!", "by": "Stray Fawn Studio", "year": 2024, "url": "https://store.steampowered.com/news/app/2356780/view/5762994032390645136", "why": "What an update to a demo looks like." },
+  { "id": "big", "kind": "article", "title": "Huge Demo Update", "by": "Stray Fawn Studio", "year": 2024, "url": "https://store.steampowered.com/news/app/2356780/view/5746109972557047995", "why": "The demo for Next Fest." },
+  { "id": "raffle", "kind": "article", "title": "Steam Next Fest Raffle", "by": "Stray Fawn Studio", "year": 2024, "url": "https://store.steampowered.com/news/app/2356780/view/5746109972564283137", "why": "The rules of the raffle that sent players through the whole demo." },
+  { "id": "date", "kind": "article", "title": "Launching November 21!", "by": "Stray Fawn Studio", "year": 2024, "url": "https://store.steampowered.com/news/app/2356780/view/6148070194801626702", "why": "The launch date, and when the demo went away." },
+  { "id": "week", "kind": "article", "title": "Nominate Dungeon Clawler for the Steam Awards", "by": "Stray Fawn Studio", "year": 2024, "url": "https://store.steampowered.com/news/app/2356780/view/1784506358984986", "why": "50,000 copies in the first week." },
+  { "id": "wnhub", "kind": "article", "title": "Sales of the indie \"roguelike\" Dungeon Clawler exceeded 100,000 copies in two weeks", "by": "WN Hub", "year": 2024, "url": "https://wnhub.io/news/indie/item-46425", "why": "The studio's wishlist count before launch, 185,000." },
+  { "id": "holiday", "kind": "article", "title": "Holiday Update & Skin Challenge", "by": "Stray Fawn Studio", "year": 2024, "url": "https://store.steampowered.com/news/app/2356780/view/1786573930683613", "why": "The skins designed with YouTubers." },
+  { "id": "studio", "kind": "article", "title": "Stray Fawn Studio", "by": "Stray Fawn Studio", "year": 2026, "url": "https://strayfawnstudio.com/", "why": "The games they made, and the ones they publish." },
+  { "id": "awards", "kind": "article", "title": "Steam Awards - Please nominate Dungeon Clawler!", "by": "Stray Fawn Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/2356780/view/1849827110442932", "why": "The sales two years after launch." }
+ ]
+}

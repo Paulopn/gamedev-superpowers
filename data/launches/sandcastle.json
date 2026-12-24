@@ -1,0 +1,168 @@
+{
+ "game": "Sandcastle",
+ "studio": "Bubblebird Studio",
+ "genre": "Cozy building sandbox",
+ "steam": 3216520,
+ "released": "2026-12-15",
+ "title": "How Sandcastle got 350,000 wishlists with sand and water",
+ "strategy": "Throw away the game around the best part, and show only that part in short videos.",
+ "takeaway": "The sand was the good part of a bigger game that was going nowhere. Once it stood alone, a few seconds of video could explain it.",
+ "tldr": {
+  "play": "A solo developer cut a large project ==down to its sand and water==, and showed castles and waves on Instagram and TikTok.",
+  "payoff": "100,000 wishlists about two months after the reveal, 185,000 when the demo came out and ==over 350,000 at launch==.",
+  "catch": "They had worked in animation for years, and had written ==their own simulation== of sand and water.",
+  "steal": "Look at your stuck project and ask ==which part you still like==. That part may be the game."
+ },
+ "wishlists": {
+  "total": "350,000+",
+  "when": "at launch",
+  "points": [
+   ["2026-07-01", 100000, "publisher", "Before there was a demo", true],
+   ["2026-07-28", 165000, "soon", "The demo gets a date"],
+   ["2026-08-06", 185000, "demo", "Demo out"],
+   ["2026-12-08", 300000, "week", "One week before launch"],
+   ["2026-12-15", 350000, "press", "Launch day"]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "Fabien Weibel, in Luxembourg.", "press"],
+  ["Publisher", "Future Friends Games", "Announced on July 1, 2026, in the same post as the first 100,000 wishlists. What it did for the marketing is not public.", "publisher"],
+  ["Experience", "Two games before", "Haven Park in 2021, then Trackline Express. Before that, art director for animated series. [[press]]", "lv"],
+  ["Funding", null],
+  ["Time to make", "About 1 year", "after eight or nine months on a bigger game that did not work out.", "lv"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", "Unity", "with a simulation of sand and water made by Weibel.", "lv"],
+  ["Price", "$9.99", "with 30 percent off for the first two weeks.", "price"],
+  ["Sold", "100,000", "copies in the first week.", "sold"]
+ ],
+ "story": [
+  {
+   "title": "The good part",
+   "at": "2026-01",
+   "when": "The start of 2026",
+   "clip": [257544255, 34.5],
+   "watch": [
+    { "where": "80 Level", "what": "Read how the game began", "url": "https://80.lv/articles/creating-cozy-sandbox-sandcastle-with-a-focus-on-water-sand-simulation" }
+   ],
+   "text": [
+    "Fabien Weibel had spent eight or nine months on ==a big game that kept getting more complicated==. The water and the sand worked. Weibel kept those two and ==dropped the rest==. [[lv]]",
+    "At the end of 2025 Weibel did not know where the project was going. At the start of the new year they ==wrote down what worked and what did not==. Building sandcastles was the obvious game for what was left. [[lv]]",
+    "They looked online for others like it and were surprised to find ==so few==. [[lv]]",
+    "The simulation was the hard part. Weibel had read scientific papers to build it. In the code, the sand is ==a very thick fluid==. [[lv]]"
+   ]
+  },
+  {
+   "title": "Show the water coming in",
+   "at": "2026-05",
+   "clip": [257544255, 4.5],
+   "watch": [
+    { "where": "Steam", "what": "Read the first post", "url": "https://store.steampowered.com/news/app/3216520/view/1832700592799214" }
+   ],
+   "text": [
+    "The reveal was in May. The Steam page went up, and ==videos of waves and castles== went on Instagram and TikTok. [[press]]",
+    "The first post on Steam is from May 18, for ==the Ocean Fest==. It invited people to the Discord, where Weibel showed how the game was made. [[press]] [[ocean]]"
+   ]
+  },
+  {
+   "title": "100,000, then a publisher",
+   "at": "2026-07-01",
+   "gain": ["100,000", "wishlists without a demo"],
+   "clip": [257544255, 30],
+   "text": [
+    "100,000 people wanted the game, and ==nobody had played it yet==. In the same post there was a second piece of news. Weibel had signed with ==the publisher of CloverPit==. [[publisher]]",
+    "The post says that the reaction had been unbelievable since the day the page went live. ==The demo was still being made==. [[publisher]]"
+   ]
+  },
+  {
+   "title": "4.5 million views",
+   "at": "2026-07-28",
+   "gain": ["165,000", "wishlists"],
+   "clip": [257544255, 40],
+   "text": [
+    "The videos on Instagram passed ==4.5 million views==. The demo got a date, nine days away. [[soon]]",
+    "The counter was at 165,000. The demo would be small: ==two beaches, some tools, and no time limit==. [[soon]]"
+   ]
+  },
+  {
+   "title": "Will it feel as good as it looks?",
+   "at": "2026-08-06",
+   "gain": ["185,000", "wishlists when the demo came out"],
+   "clip": [257544255, 13.5],
+   "watch": [
+    { "where": "Steam", "what": "Read what the first patch fixed", "url": "https://store.steampowered.com/news/app/3216520/view/1841579228675747" }
+   ],
+   "text": [
+    "Now people could touch the sand. Weibel was nervous, because ==a video can promise too much==. Most players were happy. Some dug a hole on dry sand, and ==water came out of nowhere==. [[lv]]",
+    "The demo came out during a Steam event by Wholesome Games. [[demo]]",
+    "Weibel had seen the water problem before and thought it was good enough. After the comments they went back to one of the papers and ==rewrote parts of the simulation==. The fix came 18 days after the demo. [[lv]] [[patch]]",
+    "Players on Discord also asked for things to put on the beach. One idea became ==an inflatable penguin==. [[lv]]"
+   ]
+  },
+  {
+   "title": "Summer in winter",
+   "at": "2026-12-03",
+   "gain": ["300,000", "wishlists a week before launch"],
+   "clip": [257544255, 43],
+   "text": [
+    "The demo was in Next Fest in October. Then ==two shows== followed within three days. On December 3 the PC Gaming Show said the game would come this winter, and on December 5 Wholesome Snack said when: ==December 15==. [[next]] [[winter]] [[december]]",
+    "The idea was ==a warm beach for the cold months==. Three days later the counter passed ==300,000==. [[winter]] [[week]]"
+   ]
+  },
+  {
+   "title": "Launch",
+   "at": "2026-12-15",
+   "gain": ["100,000", "copies in the first week"],
+   "clip": [257544255, 48],
+   "text": [
+    "Sandcastle launched with ==over 350,000 wishlists==, for $6.99 in the first two weeks. After two days 50,000 people had bought it, and after a week ==100,000==. [[press]] [[price]] [[fifty]] [[sold]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Instagram", "did": "Short videos of castles, water and waves.", "brought": "No source says how many wishlists came from it", "source": "soon" },
+  { "name": "TikTok", "did": "The same kind of videos.", "brought": "Millions of views together with Instagram", "source": "press" },
+  { "name": "The demo", "did": "Two beaches for free from August, fixed after comments from players.", "brought": "Out with 185,000 wishlists, and over 300,000 four months later", "source": "demo" },
+  { "name": "Shows", "did": "PC Gaming Show for the release window, Wholesome Snack for the date, all in one week.", "brought": "300,000 passed three days after the second one", "source": "december" },
+  { "name": "Steam festivals", "did": "The Ocean Fest in May, a Wholesome Games event in August and Next Fest in October.", "brought": "No numbers published", "source": "ocean" }
+ ],
+ "misses": [
+  { "text": "Eight or nine months went into a larger game that was dropped.", "source": "lv" },
+  { "text": "Water appeared out of nowhere in the demo. Weibel had known, and had thought nobody would mind.", "source": "lv" },
+  { "text": "Finding a toy in the sand was too hard for some players, and was changed two days after launch.", "source": "toys" }
+ ],
+ "luck": [
+  "Everybody has built a sandcastle, so nobody needs an explanation.",
+  "There were very few games about it.",
+  "Weibel can make a pretty beach. They had worked in animation before games."
+ ],
+ "copy": [
+  "Write down what works in your project and what does not. Keep the first list.",
+  "Show the thing that moves. Sand and water look good in a few seconds of video.",
+  "Have the Steam page ready when the videos go out.",
+  "You can talk to publishers after people want the game.",
+  "If you hope that players will not notice a bug, fix it.",
+  "Think about the season. A beach is nice in winter too."
+ ],
+ "quotes": [
+  { "text": "You show a video that looks really cool, but when the players actually try the game, it doesn't feel that nice to play.", "by": "Fabien Weibel, on what worried them", "source": "lv" }
+ ],
+ "lessons": ["store-page-and-wishlists", "scope-and-cutting", "toys-and-goals", "running-a-playtest"],
+ "sources": [
+  { "id": "lv", "kind": "article", "title": "Creating Cozy Sandbox Sandcastle with a Focus on Water & Sand Simulation", "by": "80 Level, with Fabien Weibel", "year": 2026, "url": "https://80.lv/articles/creating-cozy-sandbox-sandcastle-with-a-focus-on-water-sand-simulation", "first": true, "why": "The developer on the big game that became a small one." },
+  { "id": "press", "kind": "article", "title": "Viral Sandcastle builder out now", "by": "Future Friends Games, on Games Press", "year": 2026, "url": "https://www.gamespress.com/Viral-Sandcastle-builder-out-now", "why": "The press release on launch day." },
+  { "id": "ocean", "kind": "article", "title": "A drop in the Ocean Fest", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1832700592799214", "why": "The first post on Steam." },
+  { "id": "publisher", "kind": "article", "title": "A HUGE thankyou on 100k wishlists, and some more exciting news!", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1836506165565804", "why": "The first 100,000, and the publisher." },
+  { "id": "soon", "kind": "article", "title": "First Sandcastle Demo Launching August 6th!", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1839041357038288", "why": "Views and wishlists before anybody could play." },
+  { "id": "demo", "kind": "article", "title": "First demo out now!", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1840310314342344", "why": "The day of the demo." },
+  { "id": "patch", "kind": "article", "title": "Demo 0.31.0 Patch", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1841579228675747", "why": "The water fix." },
+  { "id": "next", "kind": "article", "title": "Check out our demo in this Next Fest!", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1846651706691607", "why": "Next Fest in October." },
+  { "id": "winter", "kind": "article", "title": "Bringing Summer to you this Winter!", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1851095567574843", "why": "The release window." },
+  { "id": "december", "kind": "article", "title": "Sandcastle launches on December 15th!", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1851095567582316", "why": "The date." },
+  { "id": "week", "kind": "article", "title": "Over 300,000 wishlists! Wow!!", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1851095567592103", "why": "The count a week before launch." },
+  { "id": "price", "kind": "article", "title": "How much will Sandcastle cost?", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1851729137129556", "why": "The price, a day before launch." },
+  { "id": "fifty", "kind": "article", "title": "50,000 copies sold!", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1852363463730169", "why": "Two days after launch." },
+  { "id": "toys", "kind": "article", "title": "V1.0.2 - Toy objective rework", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1852363463729159", "why": "A quick fix after launch." },
+  { "id": "sold", "kind": "article", "title": "Wow Sandcastle has reached 100,000 sales in 1 week!", "by": "Bubblebird Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3216520/view/1852363463748505", "why": "The first week." }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "game": "YAPYAP",
+ "studio": "Maison Bap",
+ "genre": "Co-op horror with voice spells",
+ "steam": 3834090,
+ "released": "2026-02-03",
+ "title": "How YAPYAP got about 900,000 wishlists in seven months",
+ "strategy": "Show the feeling of the game on TikTok first, and find out what the game is afterwards.",
+ "takeaway": "Tiny wizards who shout their spells made people send the clip to a friend. The studio then had to build the game fast enough.",
+ "tldr": {
+  "play": "After ==five years on a game that never picked up==, a small team made a co-op game in less than a year and ==showed it on TikTok very early==.",
+  "payoff": "More than 200,000 wishlists before the demo festival, and ==about 900,000 at launch==.",
+  "catch": "There were ==about ten people== on the team, with players from an earlier game to tell about it.",
+  "steal": "Test the look and the joke ==in a short video== before you build the rest."
+ },
+ "wishlists": {
+  "total": "About 900,000",
+  "when": "at launch",
+  "points": [
+   ["2025-10-13", 200000, "htmag", "Before Next Fest", true],
+   ["2026-02-03", 900000, "gdco", "Launch, about", true]
+  ]
+ },
+ "setup": [
+  ["Team", "About 10 people", "The studio's Ray G is in Vancouver, and the others work from around the world.", "gdco"],
+  ["Publisher", "None", "The studio published it.", "wiki"],
+  ["Experience", "6 years as a studio", "Most of them on BAPBAP, a party game that changed its idea about five times.", "gdco"],
+  ["Funding", null],
+  ["Time to make", "Less than a year", "with very little reused from the game before.", "golden"],
+  ["Audience before", "Players and creators from BAPBAP", "The studio could tell them about the new game. How many there were is not public.", "htmag"],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$9.99", "with 20 percent off at launch. [[launch]]", "store"],
+  ["Sold", "500,000", "copies in the first week, and 1 million players by March 18, 2026. [[million]]", "half"]
+ ],
+ "story": [
+  {
+   "title": "Something quick, please",
+   "at": "2025-01",
+   "when": "Early 2025",
+   "clip": [257268066, 4.5],
+   "text": [
+    "The studio had spent ==about five years== on a game that never really picked up. The next one had to take months. What if you ==cast spells with your voice==? [[gdco]]",
+    "BAPBAP had begun as a battle royale and ended as a party game. The team says they spent ==far too long== on it. [[golden]] [[gdco]]",
+    "They looked for ideas that fit into ==three to six months==. Friends shouting into their microphones was the one they picked. Another game with the same idea, Mage Arena, came out in 2025 too. [[gdco]]"
+   ]
+  },
+  {
+   "title": "The clip is ahead of the game",
+   "at": "2025-07",
+   "gain": ["1.5 million", "views of the first TikTok"],
+   "clip": [257268066, 10],
+   "text": [
+    "The first video went on TikTok, and ==1.5 million people== saw it. There was one problem. ==Nobody had decided yet what you do in this game.== [[htmag]] [[gdco]]",
+    "One of the early videos had ==288,000 likes==. [[gdco]]",
+    "==The Steam page opened== around this time. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Break everything",
+   "at": "2025-08",
+   "when": "Summer 2025",
+   "clip": [257268066, 34],
+   "text": [
+    "The team needed a goal, fast. Their wizards were clumsy and things fell over all the time. So that became the job: you break into a tower and ==wreck the place==. [[gdco]]",
+    "The idea was ==not in the plan== during the first month. It worked well with the physics they had. [[gdco]]",
+    "Some spells are there ==because the team laughed about them==. Ray G says that this makes them hard to turn into a deep game. [[gdco]]"
+   ]
+  },
+  {
+   "title": "The trailer",
+   "at": "2025-08-25",
+   "gain": ["200,000+", "wishlists before Next Fest"],
+   "clip": [257268066, 42],
+   "watch": [
+    { "where": "How To Market A Game", "what": "See what the team did before Next Fest", "url": "https://howtomarketagame.com/2025/10/20/steam-next-fest-october-2025-checking-in-on-the-games-that-broke-through/" }
+   ],
+   "text": [
+    "A real trailer came out and got ==434,000 views==. The wishlists climbed ==much faster== from here. Other people on TikTok cut it into their own videos. [[htmag]]",
+    "Most of the views on TikTok came from ==accounts that show new games== and used the trailer for it. The team did not run a big campaign with creators, but wrote to some who had played BAPBAP. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Clips for keys",
+   "at": "2025-10-10",
+   "gain": ["50,000", "clips in a week"],
+   "clip": [257268066, 17.5],
+   "text": [
+    "The demo was ready three days before Next Fest. Whoever played it and ==posted a clip== got the full game, while there were keys. In a week people posted ==50,000 clips==. [[htmag]]",
+    "==Medal== is an app that records games. Players had to connect their Steam account and were asked to add the game to their wishlist. The plan was 1,000 keys. They gave out 3,000, and those were ==gone in four days==. [[htmag]]",
+    "The demo was the ==third most played== of more than 2,900 in that Next Fest, by Valve's count of players. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Out",
+   "at": "2026-02-03",
+   "gain": ["500,000", "copies in a week"],
+   "clip": [257268066, 38.5],
+   "watch": [
+    { "where": "Steam", "what": "Read the thank-you post", "url": "https://store.steampowered.com/news/app/3834090/view/1823825466507052" }
+   ],
+   "text": [
+    "It launched with ==about 900,000 wishlists== and cost $9.99. A week later ==500,000 copies== were sold. [[gdco]] [[half]]",
+    "Players could cast spells in ==Russian and Mandarin== from the first day, and in Japanese five days later. [[mandarin]] [[russian]] [[japanese]]",
+    "The team wrote that many more people had come than they had expected. [[half]]"
+   ]
+  },
+  {
+   "title": "And then?",
+   "at": "2026-03-18",
+   "clip": [257268066, 52],
+   "text": [
+    "==One million players.== Most of them liked it, and many said the same thing: ==there was not enough to do==. The next months went into fixing bugs and planning more. [[million]] [[gdco]]",
+    "The team put ==stability first==. In April they wrote that they wanted deeper play, more goals and new ways to progress. [[million]] [[raven]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "TikTok", "did": "Videos from a very early version, months before the demo.", "brought": "Other accounts picked up the trailer and showed it to more people", "source": "htmag" },
+  { "name": "The trailer", "did": "Out on August 25, seven weeks before Next Fest.", "brought": "The moment when wishlists began to climb much faster", "source": "htmag" },
+  { "name": "Medal", "did": "A free copy for players who posted a clip of the demo.", "brought": "3,000 keys gone in four days", "source": "htmag" },
+  { "name": "Next Fest", "did": "The demo came out three days before the festival, because that is when it was done.", "brought": "Many more people saw it. No source counts the wishlists from that week", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "The game had been popular longer than it had been designed. Many buyers found too little to do.", "source": "gdco" },
+  { "text": "The first game took about five years and never picked up.", "source": "golden" }
+ ],
+ "luck": [
+  "2025 was the year of funny co-op games, and players were looking for the next one.",
+  "The physics made silly things happen by themselves, which is good for clips.",
+  "They could tell players and creators from BAPBAP about the new game."
+ ],
+ "copy": [
+  "Show it early if one look is enough to get the joke.",
+  "Ask what people would shout or laugh about with friends.",
+  "When a video takes off, decide quickly what the player does, and build that.",
+  "Give a reward for posting a clip.",
+  "Let people speak their own language if the game listens to them.",
+  "Plan enough to do for the second evening."
+ ],
+ "lessons": ["store-page-and-wishlists", "toys-and-goals", "core-loop-and-verbs", "scope-and-cutting"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "How YapYap jammed its way to 1 million copies sold in just 6 weeks", "by": "Simon Carless, GameDiscoverCo", "year": 2026, "url": "https://newsletter.gamediscover.co/p/how-yapyap-jammed-its-way-to-1-million", "first": true, "why": "A talk with the team about being famous before the game was ready." },
+  { "id": "htmag", "kind": "article", "title": "Steam Next Fest October 2025: Checking in on the games that broke through", "by": "Chris Zukowski, How To Market A Game", "year": 2025, "url": "https://howtomarketagame.com/2025/10/20/steam-next-fest-october-2025-checking-in-on-the-games-that-broke-through/", "why": "What they did before and during Next Fest, with numbers." },
+  { "id": "golden", "kind": "article", "title": "The optimistic case that indie games are in a golden age right now", "by": "Chris Zukowski, How To Market A Game", "year": 2025, "url": "https://howtomarketagame.com/2025/11/04/the-optimistic-case-that-indie-games-are-in-a-golden-age-right-now/", "why": "The team on the five years before." },
+  { "id": "wiki", "kind": "article", "title": "Yapyap", "by": "Wikipedia", "year": 2026, "url": "https://en.wikipedia.org/wiki/Yapyap", "why": "Who made and published it." },
+  { "id": "launch", "kind": "article", "title": "YAPYAP IS NOW AVAILABLE!", "by": "Maison Bap", "year": 2026, "url": "https://store.steampowered.com/news/app/3834090/view/1823191198617819", "why": "Launch day." },
+  { "id": "mandarin", "kind": "article", "title": "Mandarin Voice Support!", "by": "Maison Bap", "year": 2026, "url": "https://store.steampowered.com/news/app/3834090/view/1823191198617159", "why": "Spells in Mandarin on the first day." },
+  { "id": "russian", "kind": "article", "title": "Russian Voice Support!", "by": "Maison Bap", "year": 2026, "url": "https://store.steampowered.com/news/app/3834090/view/1823191198617454", "why": "Spells in Russian on the first day." },
+  { "id": "japanese", "kind": "article", "title": "Japanese Voice Support!", "by": "Maison Bap", "year": 2026, "url": "https://store.steampowered.com/news/app/3834090/view/1823825466503031", "why": "Japanese a few days later." },
+  { "id": "half", "kind": "article", "title": "THANK YOU FOR PLAYING!", "by": "Maison Bap", "year": 2026, "url": "https://store.steampowered.com/news/app/3834090/view/1823825466507052", "why": "The first 500,000 copies." },
+  { "id": "million", "kind": "article", "title": "1M Players!", "by": "Maison Bap", "year": 2026, "url": "https://store.steampowered.com/news/app/3834090/view/1827626365751526", "why": "The first million players." },
+  { "id": "raven", "kind": "article", "title": "Words From a Raven", "by": "Maison Bap", "year": 2026, "url": "https://store.steampowered.com/news/app/3834090/view/1830797770231878", "why": "What the team wants to add." },
+  { "id": "store", "kind": "article", "title": "YAPYAP on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/3834090/", "why": "The price, read in December 2026." }
+ ]
+}

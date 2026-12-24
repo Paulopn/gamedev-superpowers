@@ -1,0 +1,184 @@
+{
+ "game": "CloverPit",
+ "studio": "Panik Arcade",
+ "genre": "Slot machine roguelite with horror",
+ "steam": 3314790,
+ "released": "2025-09-26",
+ "title": "How CloverPit got 100,000 wishlists in one week",
+ "strategy": "Announce the game in a show and let everybody play the demo the same minute.",
+ "takeaway": "There was no gap between hearing about the game and playing it. The demo then stayed up, and streamers did the rest.",
+ "tldr": {
+  "play": "Two developers in Italy revealed a slot machine you are meant to break, and put out a free demo ==during the same show==.",
+  "payoff": "22,000 wishlists in a day, ==100,000 in a week== and ==over 500,000 at launch==.",
+  "catch": "The show had ==a front page feature on Steam==, and a publisher had the contacts to get them in and to reach streamers early.",
+  "steal": "==Have the demo ready before the reveal==, and never make people wait for it."
+ },
+ "wishlists": {
+  "total": "500,000+",
+  "when": "at launch",
+  "points": [
+   ["2025-04-11", 22000, "day", "One day after the reveal"],
+   ["2025-04-17", 100000, "week", "One week after the reveal"],
+   ["2025-06-08", 300000, "summer", "PC Gaming Show, a day before Next Fest"],
+   ["2025-08-13", 420000, "date", "Release date"],
+   ["2025-09-26", 500000, "launch", "Launch day"]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people", "Matteo and Lorenzo, in Italy. The music and the trailers came from others. [[vinyl]]", "summer"],
+  ["Publisher", "Future Friends Games", "It wrote to creators, gave out over 600 keys, made the short videos and worked with an agency in Japan. When it signed the game is not public.", "sales"],
+  ["Experience", "One game together before", "Yellow Taxi Goes Vroom, from 2024. [[talk]]", "reveal"],
+  ["Funding", null],
+  ["Time to make", "Short, length not public", "The publisher speaks of a short, focused development.", "gamesmarkt"],
+  ["Audience before", "Players of their last game", "They used the Discord of Yellow Taxi Goes Vroom. Its size is not public.", "day"],
+  ["Ad spend", "$0", "The publisher says it paid for no ads and no influencers.", "sales"],
+  ["Engine", null],
+  ["Price", "$9.99", "", "price"],
+  ["Sold", "1 million+", "copies in under seven weeks.", "million"]
+ ],
+ "story": [
+  {
+   "title": "Reveal and demo at once",
+   "at": "2025-04-10",
+   "gain": ["22,000", "wishlists in a day"],
+   "clip": [257206143, 8.5],
+   "watch": [
+    { "where": "Steam", "what": "Read the first post", "url": "https://store.steampowered.com/news/app/3314790/view/1796631172251099" }
+   ],
+   "text": [
+    "You are locked in a cell with a slot machine, and you owe money. There had only been a teaser page on Steam before April 10, 2025. That day the trailer ran in the Triple-i Initiative showcase, and ==the demo came out the same day==. [[gdco]] [[reveal]]",
+    "The show had a large feature on the Steam front page, with ==only a handful of demos in it==. The publisher thinks more eyes landed on CloverPit there than would have in Next Fest, where it would have been one of very many. [[gdco]]",
+    "The next day the studio counted ==over 22,000 wishlists and 11,000 players==, and the demo was first in the chart of trending free games. [[day]]"
+   ]
+  },
+  {
+   "title": "100,000 in a week",
+   "at": "2025-04-17",
+   "gain": ["100,000", "wishlists in seven days"],
+   "clip": [257206143, 45],
+   "watch": [
+    { "where": "Steam", "what": "Read the short, loud post", "url": "https://store.steampowered.com/news/app/3314790/view/1797185861641257" }
+   ],
+   "text": [
+    "By April 17 there were 100,000 wishlists and ==100,000 downloads of the demo==. [[week]]",
+    "Most of it came from streamers and short videos that ==nobody had paid for==. The game is easy to understand in a clip: a slot machine, a debt, and a trapdoor under your feet. [[gdco]]",
+    "Half of the people played the demo ==for more than an hour==. In the first days the studio already sent out a fix with changes players had asked for. [[gdco]] [[fixes]]"
+   ]
+  },
+  {
+   "title": "The demo stays up",
+   "at": "2025-06-08",
+   "gain": ["300,000", "wishlists"],
+   "clip": [257206143, 21],
+   "watch": [
+    { "where": "Steam", "what": "Read what they asked for", "url": "https://store.steampowered.com/news/app/3314790/view/1801617199532653" }
+   ],
+   "text": [
+    "Two months later the demo was ==still there==. [[summer]]",
+    "In the PC Gaming Show on June 8 they said the game would come that summer. They had over 300,000 wishlists and ==half a million downloads== of the demo by then. [[summer]]",
+    "Next Fest began the day after. The studio asked everybody who had played the demo to ==play it once more==, because that helps a game to be seen on Steam. [[fest]]",
+    "There was also a small contest: ==post a clip of your craziest moment== and win a key. [[contest]]"
+   ]
+  },
+  {
+   "title": "A date, three weeks ahead",
+   "at": "2025-08-13",
+   "gain": ["420,000", "wishlists"],
+   "clip": [257206143, 34],
+   "text": [
+    "They announced ==September 3== as the release date. The post listed things they still could not believe. One was 420,000 wishlists. Another was the streamer Northernlion, who had said the demo beats almost every game they ever played. [[date]]",
+    "By then the demo had been downloaded ==over 700,000 times==, and more than 25,000 people had asked to join a playtest. [[date]]",
+    "The publisher had given streamers like Northernlion the full game ==weeks before launch==, so they had time to plan a video if they wanted. [[sales]]"
+   ]
+  },
+  {
+   "title": "Silksong, lol",
+   "at": "2025-08-22",
+   "clip": [257206143, 40],
+   "watch": [
+    { "where": "Steam", "what": "Read the delay post", "url": "https://store.steampowered.com/news/app/3314790/view/1808601382477682" }
+   ],
+   "text": [
+    "Eight days later Silksong picked the day after theirs. They moved, and said exactly why, with ==a lol in the title==. [[delay]]",
+    "Hollow Knight: Silksong was the most wishlisted game on Steam, and it would come out on September 4. The studio wrote that staying ==would put the launch at risk==, and that it wanted to play Silksong too. [[delay]]",
+    "The publisher says the post went viral with ==millions of views==. They chose a Friday, a quieter day for launches on Steam. [[gamesmarkt]]",
+    "On September 3, the old date, fans got ==a larger demo as a thank you==. [[update]]"
+   ]
+  },
+  {
+   "title": "Launch",
+   "at": "2025-09-26",
+   "gain": ["300,000", "copies in four days"],
+   "clip": [257206143, 64.5],
+   "watch": [
+    { "where": "Steam", "what": "Read the post after four days", "url": "https://store.steampowered.com/news/app/3314790/view/1811772772415679" }
+   ],
+   "text": [
+    "It came out for $9.99, with over 500,000 people waiting for it. For a moment ==more people watched it on Twitch than Fortnite==. [[launch]] [[days]]",
+    "300,000 copies were sold in four days and ==750,000 in two weeks==. That beat the best guess of the publisher. [[days]] [[gamesmarkt]]",
+    "Streamers in Japan played it on dozens of channels, many of them ==Hololive VTubers==. Japan bought 9 percent of the copies. [[sales]]"
+   ]
+  },
+  {
+   "title": "One million",
+   "at": "2025-11-12",
+   "gain": ["1,000,000", "copies"],
+   "clip": [257206143, 56],
+   "text": [
+    "Less than seven weeks after launch it had sold ==a million copies==. The same day brought ==a hard mode==, because players kept asking for one. [[million]]",
+    "Some did not like the changes, and the studio promised a fix a few days later. [[million]] [[hard]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Triple-i show", "did": "The reveal trailer, with a front page feature on Steam and the demo out the same day.", "brought": "22,000 wishlists in a day", "source": "day" },
+  { "name": "The demo", "did": "Free from the first day, updated, and never taken down before launch.", "brought": "Over 700,000 downloads by August", "source": "date" },
+  { "name": "Streamers", "did": "Keys for trusted channels. The most important ones had the game weeks early.", "brought": "Many more joined by themselves once it was in the charts", "source": "sales" },
+  { "name": "Reels and TikTok", "did": "Clips made for TikTok, then posted on Instagram and YouTube too.", "brought": "Several Reels with hundreds of thousands of views, some with millions", "source": "sales" },
+  { "name": "Japan", "did": "Worked with an agency there.", "brought": "Dozens of VTuber channels", "source": "sales" }
+ ],
+ "misses": [
+  { "text": "YouTube Shorts brought nothing. The publisher thinks they only work for people who are already big on YouTube.", "source": "sales" },
+  { "text": "The first date was one day before Silksong. They had to move three weeks.", "source": "delay" },
+  { "text": "The hard mode made some players angry, and needed a fix.", "source": "hard" }
+ ],
+ "luck": [
+  "Balatro and Buckshot Roulette had just made this kind of game popular.",
+  "The show had a huge feature on Steam and very few demos beside theirs.",
+  "Silksong gave them a reason to post, and the whole internet was talking about it."
+ ],
+ "copy": [
+  "Put the demo out in the same minute as the reveal.",
+  "Pick a show with few other demos in it.",
+  "Leave the demo up until launch, and update it.",
+  "Give the full game to the few streamers who love this genre weeks before launch.",
+  "If you must delay, say why in plain words. A funny, honest post can travel.",
+  "Say clearly what your game is not. They wrote that no real money is involved."
+ ],
+ "quotes": [
+  { "text": "All the marketing was organic (so we didn’t pay for ads or any influencers) but the viral demo did a lot of work there.", "by": "Thomas Reisenegger, Future Friends Games", "source": "sales" }
+ ],
+ "lessons": ["store-page-and-wishlists", "risk-reward", "combinatorial-ideation", "running-a-playtest"],
+ "sources": [
+  { "id": "sales", "kind": "article", "title": "Real data: how CloverPit hit 750k sales in 2 weeks", "by": "Simon Carless, GameDiscoverCo", "year": 2025, "url": "https://newsletter.gamediscover.co/p/real-data-how-cloverpit-hit-750k", "first": true, "why": "The publisher on the demo, the streamers and what did not work." },
+  { "id": "gdco", "kind": "article", "title": "How CloverPit added 100k Steam wishlists in a week", "by": "Simon Carless, GameDiscoverCo", "year": 2025, "url": "https://newsletter.gamediscover.co/p/how-cloverpit-added-100k-steam-wishlists", "why": "Written in the middle of it, with numbers for the demo." },
+  { "id": "gamesmarkt", "kind": "article", "title": "How CloverPit Completely Beat Future Friends' Best-Case Predictions", "by": "GamesMarkt, with Thomas Reisenegger", "year": 2025, "url": "https://www.gamesmarket.global/750000-copies-sold-how-cloverpit-completely-beat-future-friends-best-case-predictions-6bf7f63be1546a7ae7f40eef3ef99379/", "why": "The publisher on the show and on moving the date." },
+  { "id": "talk", "kind": "article", "title": "CloverPit developers discuss gambling mechanics in video games", "by": "Matt Buckley, Gamepressure", "year": 2025, "url": "https://www.gamepressure.com/newsroom/many-aaa-titles-have-been-exploiting-players-cloverpit-developers/ze89e8", "why": "The two developers on why people get the game at once." },
+  { "id": "reveal", "kind": "article", "title": "Welcome to your new addiction", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1796631172251099", "why": "The first post, with the demo." },
+  { "id": "day", "kind": "article", "title": "Over 22,000 Wishlists and 12k demo players on day 1", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1796631172281542", "why": "The first day in numbers." },
+  { "id": "fixes", "kind": "article", "title": "Demo update!", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1796631172408048", "why": "What they changed after five days." },
+  { "id": "week", "kind": "article", "title": "100k wishlists in a week!", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1797185861641257", "why": "The day of the big number." },
+  { "id": "summer", "kind": "article", "title": "PC gaming show- Release Window announced", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1801617199501666", "why": "The count in June." },
+  { "id": "fest", "kind": "article", "title": "We're in the Steam Next Fest", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1801617199532653", "why": "They ask players to try the demo again." },
+  { "id": "contest", "kind": "article", "title": "Win a free Steam key of the full game at launch!", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1801617199560528", "why": "A contest that makes players post clips." },
+  { "id": "date", "kind": "article", "title": "We're launching on September 3rd!", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1807966710816602", "why": "A list of what had happened since April." },
+  { "id": "delay", "kind": "article", "title": "WE HAVE TO DELAY CLOVERPIT A BIT (SILKSONG lol)!", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1808601382477682", "why": "How to write a delay post." },
+  { "id": "update", "kind": "article", "title": "New demo update!!", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1809869180004139", "why": "The larger demo on the old date." },
+  { "id": "price", "kind": "article", "title": "2 more days before CloverPit!", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1811772772213234", "why": "The price." },
+  { "id": "launch", "kind": "article", "title": "CLOVERPIT IS OUT NOW!!!!", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1811772772282709", "why": "The count on launch day." },
+  { "id": "days", "kind": "article", "title": "300,000 copies sold in 4 days!", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1811772772415679", "why": "The first four days." },
+  { "id": "million", "kind": "article", "title": "Hard Mode Update OUT NOW - celebrating 1 million copies sold!", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1816215235358864", "why": "The million, and the update with it." },
+  { "id": "hard", "kind": "article", "title": "Working on 1.2 hotfix and testing branch coming soon!", "by": "Panik Arcade", "year": 2025, "url": "https://store.steampowered.com/news/app/3314790/view/1816307528974511", "why": "How they answered the complaints." },
+  { "id": "vinyl", "kind": "article", "title": "Soundtrack news (Vinyl!!)", "by": "Panik Arcade", "year": 2026, "url": "https://store.steampowered.com/news/app/3314790/view/1836506165577954", "why": "Who made the music and the trailers." }
+ ]
+}

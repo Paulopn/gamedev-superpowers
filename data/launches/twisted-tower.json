@@ -1,0 +1,158 @@
+{
+ "game": "Twisted Tower",
+ "studio": "Atmos Games",
+ "genre": "First-person horror shooter",
+ "steam": 1575990,
+ "released": "2026-08-18",
+ "title": "How Twisted Tower got 100,000 wishlists, mostly from a demo",
+ "strategy": "Email 200 YouTubers, use each yes to win a bigger one, and point all of them at a demo in the week Steam is watching.",
+ "takeaway": "Brush has 400,000 subscribers and posted for five years. By their own count, the demo and one Next Fest did more than all of it.",
+ "tldr": {
+  "play": "Thomas Brush ==emailed 200 YouTubers== about a demo, and released it ==just before Steam Next Fest== in February 2025.",
+  "payoff": "==About 60,000 wishlists== from that demo, as Brush remembers it. 100,000 in July 2026, and 125,400 eight days before launch.",
+  "catch": "Brush runs a YouTube channel with ==400,000 subscribers== and had a publisher.",
+  "steal": "Get a small YouTuber to say yes first, then ==put that name in the subject line== to the next one."
+ },
+ "wishlists": {
+  "total": "125,400",
+  "when": "eight days before launch",
+  "points": [
+   ["2026-07-12", 100000, "video", "The weekend after the release date", true],
+   ["2026-08-10", 125400, "eight", "Eight days to go"]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person and hired help", "Thomas Brush led a small team, and was alone again from December 2024.", "techtimes"],
+  ["Publisher", "3D Realms", "Announced in September 2023. It paid for two years of work and released the first trailer. Brush wrote to YouTubers personally. [[announce]] [[video]]", "techtimes"],
+  ["Experience", "Two games before", "Pinstripe and Neversong brought in hundreds of thousands of dollars, says Brush.", "course"],
+  ["Funding", "The publisher, then savings", "After a budget cut, Brush's savings and their course on making games paid for the end.", "techtimes"],
+  ["Time to make", "5 years", "", "video"],
+  ["Audience before", "A big YouTube channel", "About 400,000 subscribers by 2026. The count at the start is not known.", "video"],
+  ["Ad spend", null],
+  ["Engine", "Unity", "", "techtimes"],
+  ["Price", "$14.99", "", "store"],
+  ["Sold", null]
+ ],
+ "story": [
+  {
+   "title": "Willy Wonka with a shotgun",
+   "at": "2023-09-30",
+   "clip": [257402336, 22],
+   "watch": [
+    { "where": "Steam", "what": "Read the announcement", "url": "https://store.steampowered.com/news/app/1575990/view/5220291886495094433" }
+   ],
+   "text": [
+    "3D Realms announced in September 2023 that it would publish the game: ==a shooter in a theme park== where the mascots want you dead. It had begun as something else. Brush says nearly every asset was ==thrown away two or three times== before the team knew what it was making. [[announce]] [[demo]]",
+    "What stayed was easy to say in one breath: ==BioShock meets Willy Wonka==, in a creepy Disney park, to rescue your girlfriend. Brush looks for ==three hooks== in a game: one you see, one you play and one in the story. Twisted Tower has two. Brush admits that the way it plays is not a hook. [[video]]"
+   ]
+  },
+  {
+   "title": "Please stop tilting the camera",
+   "at": "2023-12",
+   "when": "By December 2023",
+   "clip": [257402336, 65],
+   "text": [
+    "Brush posted gameplay on Twitter and loved it. Many people watched. By Brush's guess, ==30 to 40 percent of the comments== asked to remove ==the camera tilt==, because it made them sick. [[podcast]]",
+    "Brush had not noticed. Their advice since then is to ==show the game to anybody at all before launch==, because one small thing like that can ruin the reviews. [[podcast]]"
+   ]
+  },
+  {
+   "title": "The money runs out",
+   "at": "2024-12",
+   "clip": [257402336, 15.5],
+   "text": [
+    "The game was ==95 percent done==. Then, in December 2024, Brush wrote that the team had moved on to other projects. The publisher had paid for two years and then had to ==cut the budget==. The last part would come from ==Brush's savings==, and from the YouTube channel and course about making games. [[techtimes]]"
+   ]
+  },
+  {
+   "title": "Climbing the ladder",
+   "at": "2025-02-12",
+   "gain": ["~60,000", "wishlists, as Brush remembers it"],
+   "clip": [257402336, 26.5],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the demo trailer", "url": "https://www.youtube.com/watch?v=sjgq8mKLl90" }
+   ],
+   "text": [
+    "A demo was coming, just before Next Fest. Brush emailed ==200 YouTubers==, small ones first. [[video]]",
+    "Brush calls it ==the ladder==. Write to five or ten people with about 10,000 subscribers. When one agrees to play on the day, write to people with 50,000 and say who is already in. Then go up again. The list was not random: they had played horror, shooters, or Brush's earlier games. ==They were not paid==. [[video]]",
+    "The videos had perhaps 300,000 views in total, which is not much. But the viewers arrived on Steam ==during Next Fest==, and Steam moved the demo up its charts. Brush thinks that brought about 60,000 wishlists, and says they do not have the exact number. [[video]]"
+   ]
+  },
+  {
+   "title": "Leave the demo up",
+   "at": "2025-03",
+   "when": "2025 to 2026",
+   "clip": [257402336, 33.5],
+   "text": [
+    "The festival ended and ==the demo stayed==, for more than a year. ==Wishlists kept trickling in==, from Steam itself. [[video]]",
+    "In that time the score was redone, bugs were fixed, and a black and white mode was added. Brush says that the old demo looked ==far behind== by the end. [[eight]]"
+   ]
+  },
+  {
+   "title": "A date, and 100,000",
+   "at": "2026-07-08",
+   "gain": ["100,000", "wishlists"],
+   "clip": [257402336, 0.5],
+   "watch": [
+    { "where": "YouTube", "what": "Brush on where they came from", "url": "https://www.youtube.com/watch?v=LfsRE38ElF0" }
+   ],
+   "text": [
+    "The release date went out on July 8, 2026. Brush's post had 84,000 views, and they put it at ==2,000 to 4,000 wishlists==. Indie Game Joe posted about the game too, with 91,000 views and about 2,000 or 3,000 wishlists. [[date]] [[video]]",
+    "Days later Brush sat down without notes to explain the 100,000. They ranked their own methods, and ==put posting last==. They also said that after five years and with that channel, the number should probably be higher. [[video]]"
+   ]
+  },
+  {
+   "title": "Not a flop",
+   "at": "2026-08-18",
+   "gain": ["95%", "positive reviews in the first days"],
+   "clip": [257402336, 10],
+   "watch": [
+    { "where": "Steam", "what": "Read the launch post", "url": "https://store.steampowered.com/news/app/1575990/view/1840944183789210" }
+   ],
+   "text": [
+    "Brush expected it to flop. It launched with ==over 125,000 wishlists==, and a few days in, ==95 percent== of its reviews were positive. [[eight]] [[gamesradar]]",
+    "Brush wrote that months earlier the goal was only to avoid something embarrassing. The first reviews said otherwise: ==421 of them within days==. [[gamesradar]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Next Fest demo", "did": "A free demo from February 12, 2025, left up for more than a year.", "brought": "About 60,000 wishlists, most of the total", "source": "video" },
+  { "name": "YouTubers", "did": "About 200 emails, from small channels up to big ones.", "brought": "Up to about 300,000 views, which pushed the demo up during the festival", "source": "video" },
+  { "name": "X", "did": "Five years of posts. The release date did best, with 84,000 views.", "brought": "2,000 to 4,000 wishlists from that post", "source": "video" },
+  { "name": "Indie Game Joe", "did": "Posted about the game in the week of the release date.", "brought": "About 2,000 or 3,000 wishlists", "source": "video" },
+  { "name": "Publisher", "did": "3D Realms announced the game and paid for two years of work.", "brought": "Not measured in wishlists", "source": "techtimes" }
+ ],
+ "misses": [
+  { "text": "Five years of posting. Brush calls it the weakest of the three ways, good for 10,000 or 20,000 wishlists.", "source": "video" },
+  { "text": "The turning halls and odd guns were meant to be the hook of the play. Brush found that people do not care much about them.", "source": "video" },
+  { "text": "The budget was used up a month before the end.", "source": "video" }
+ ],
+ "luck": [
+  "Brush has about 400,000 subscribers on YouTube, and says that it surely helped.",
+  "Some YouTubers knew Brush from Pinstripe and Neversong, so the emails were not from a stranger.",
+  "Most of these numbers are Brush's memory. They say so in the video."
+ ],
+ "copy": [
+  "Make a list of people who already play your kind of game, and write to them weeks before the demo.",
+  "Start with small channels, and use each yes to ask a bigger one.",
+  "Put the demo out just before Next Fest, so their viewers arrive while Steam is counting.",
+  "Leave the demo up after the festival.",
+  "Show what you see and why you are there in the first ten seconds of the trailer."
+ ],
+ "quotes": [
+  { "text": "You never want a wishlist full of sympathy wishlists because they don't convert.", "by": "Thomas Brush", "source": "video" }
+ ],
+ "lessons": ["store-page-and-wishlists", "vertical-slice", "running-a-playtest"],
+ "sources": [
+  { "id": "video", "kind": "video", "title": "My Game Just Got 100,000 Wishlists... Here's How To Do It", "by": "Thomas Brush", "year": 2026, "url": "https://www.youtube.com/watch?v=LfsRE38ElF0", "first": true, "why": "Brush ranks their own methods, with a number for most of them." },
+  { "id": "eight", "kind": "article", "title": "8 days until Twisted Tower launches!", "by": "Thomas Brush", "year": 2026, "url": "https://store.steampowered.com/news/app/1575990/view/1840310314352464", "why": "The last count before launch, 125,400." },
+  { "id": "date", "kind": "article", "title": "Twisted Tower is officially launching on August 18th, 2026", "by": "Thomas Brush", "year": 2026, "url": "https://store.steampowered.com/news/app/1575990/view/1836506165581046", "why": "The release date post of July 8, 2026." },
+  { "id": "demo", "kind": "article", "title": "The Twisted Tower demo is officially live and ready to play!", "by": "Thomas Brush", "year": 2025, "url": "https://store.steampowered.com/news/app/1575990/view/1791482680862504", "why": "The day the demo came out, and how often the game was started over." },
+  { "id": "announce", "kind": "article", "title": "Twisted Tower - Announcement Trailer", "by": "3D Realms", "year": 2023, "url": "https://store.steampowered.com/news/app/1575990/view/5220291886495094433", "why": "The publisher's announcement." },
+  { "id": "podcast", "kind": "video", "title": "How This Game Dev Got 100 Million Views In 1 Day (Full Time Game Dev Podcast Ep. 005)", "by": "Thomas Brush, with Gavin Eisenbeisz", "year": 2023, "url": "https://www.youtube.com/watch?v=kaUupZTEZII", "why": "At 52:52 Brush tells how comments found the camera that made people sick." },
+  { "id": "techtimes", "kind": "article", "title": "Twisted Tower sets August 18 Steam date", "by": "Tech Times", "year": 2026, "url": "https://www.techtimes.com/articles/319993/20260709/twisted-tower-sets-august-18-steam-date-unity-fps-channels-bioshock-dna.htm", "why": "Quotes Brush on the budget cut and on finishing the game alone." },
+  { "id": "gamesradar", "kind": "article", "title": "Devs who spent 5 years making a BioShock-like horror shooter can't believe its Steam reviews", "by": "Dustin Bailey, GamesRadar+", "year": 2026, "url": "https://www.gamesradar.com/games/fps/devs-who-spent-5-years-making-a-bioshock-like-horror-shooter-cant-believe-its-steam-reviews-i-truly-expected-my-game-to-flop/", "why": "The first days after launch, with Brush's own posts." },
+  { "id": "course", "kind": "article", "title": "Full Time Game Dev", "by": "Thomas Brush", "year": 2026, "url": "https://www.fulltimegamedev.com/enroll", "why": "Brush's course page, with what the earlier games earned. It is also an ad." },
+  { "id": "store", "kind": "article", "title": "Twisted Tower on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/1575990/", "why": "The regular price, read in December 2026." }
+ ]
+}

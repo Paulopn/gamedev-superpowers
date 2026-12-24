@@ -1,0 +1,153 @@
+{
+ "game": "Cuffbust",
+ "studio": "Two Star Games",
+ "genre": "Multiplayer prison escape game",
+ "steam": 2592220,
+ "released": "2025-10-15",
+ "title": "How Cuffbust got 100,000 wishlists in a week, and why it was not enough",
+ "strategy": "Work in secret for a year, then show one planned trailer to millions of people at once.",
+ "takeaway": "A big stage brings wishlists fast. It does not tell you if people will like the game, and 210,000 wishlists did not save this launch.",
+ "tldr": {
+  "play": "The maker of Choo-Choo Charles kept a prison escape game ==quiet for a year==, and got ==a free slot at Summer Game Fest== for the trailer.",
+  "payoff": "==100,000 wishlists in one week==, and about 210,000 a year later.",
+  "catch": "The slot came because the last game was a hit, and the launch still drew ==a small crowd and mixed reviews==.",
+  "steal": "Write ==a list of the shots you want== before you record a trailer."
+ },
+ "wishlists": {
+  "total": "210,000",
+  "when": "three months before launch",
+  "points": [
+   ["2024-06-14", 100000, "brush", "One week after Summer Game Fest", true],
+   ["2025-07-20", 210000, "tyroller", "Three months before launch", true]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "Gavin Eisenbeisz, with a hired studio for the level editor. [[tyroller]]", "brush"],
+  ["Publisher", "None", "They published it themselves.", "brush"],
+  ["Experience", "A hit before this", "Choo-Choo Charles did very well. An earlier game took four years and did not really pay. [[older]]", "brush"],
+  ["Funding", null],
+  ["Time to make", "Over 2 years", "One year in secret, then 16 months in public.", "brush"],
+  ["Audience before", "Over 500,000", "YouTube subscribers, most of them there for horror games.", "tyroller"],
+  ["Ad spend", "$0 for the show", "The slot at Summer Game Fest was a gift. No source says if other marketing was paid.", "brush"],
+  ["Engine", "Unreal Engine 5", "", "older"],
+  ["Price", "$9.99", "", "store"],
+  ["Sold", "About 24,000", "copies on Steam. This is an estimate by a tracking site. Two Star Games has not given a number.", "raijin"]
+ ],
+ "story": [
+  {
+   "title": "Why has nobody made this?",
+   "at": "2023-06",
+   "when": "First half of 2023",
+   "clip": [257013927, 0.5],
+   "text": [
+    "Gavin Eisenbeisz was looking at Steam charts and saw Prison Architect. It would be cool to escape from the prison, they thought. Then they noticed that ==nobody had made that game well==. [[brush]]",
+    "Finding the idea took ==about six months==. Prison breaks worked in films, on TV, in Minecraft and in Roblox, but there was no strong game on Steam for it. [[brush]] [[tyroller]]",
+    "Eisenbeisz was looking for a game that ==sells itself==, with a goal far above what one person usually makes. [[tyroller]]"
+   ]
+  },
+  {
+   "title": "A year of saying nothing",
+   "at": "2024-02",
+   "clip": [257013927, 14],
+   "text": [
+    "For a year Eisenbeisz ==told almost nobody==. They would add a cool feature and could not show it. Early on they nearly cancelled the game. In February they stopped to plan the announcement. [[brush]]",
+    "One reason was Choo-Choo Charles. The console version was not out yet, and talking about a new game ==would have looked strange==. After that, the new game was not ready to show. [[brush]]",
+    "Eisenbeisz makes a trailer ==from a list==. They write down the places and features to show, then look for something funny to do in each one, and only then record. [[brush]]"
+   ]
+  },
+  {
+   "title": "A message from Geoff Keighley",
+   "at": "2024-05",
+   "when": "Spring 2024",
+   "clip": [257013927, 26],
+   "text": [
+    "The trailer needed one more week when Geoff Keighley, the host of Summer Game Fest, wrote and asked to see it. Keighley liked it and offered ==a place in the show, for free==. [[brush]]",
+    "The plan had been a post on their own channel at the end of the month. Eisenbeisz had shared a few cryptic teasers, and still does not know how Keighley heard of the game. [[brush]]",
+    "A few places in the show go to small developers each year for nothing. Eisenbeisz says it happened because ==their last game did well==, and calls it the right place at the right time. [[brush]]"
+   ]
+  },
+  {
+   "title": "Two days, 58,000 wishlists",
+   "at": "2024-06-07",
+   "gain": ["100,000", "wishlists in one week"],
+   "clip": [257013927, 36],
+   "text": [
+    "Millions of people watched the show. The first day brought ==28,000 wishlists== and the next one ==30,000==. After a week there were 100,000. [[brush]]",
+    "The best day of Choo-Choo Charles had brought ==about 14,000==. After the two big days the number fell quickly. [[brush]]",
+    "The press helped. PC Gamer wrote about ==alien koalas in prison==, and GamesRadar said it could be the next big multiplayer game. [[pcgamer]] [[gamesradar]]"
+   ]
+  },
+  {
+   "title": "The wrong half million",
+   "at": "2024-07-12",
+   "gain": ["2,000 to 3,000", "wishlists from a devlog"],
+   "clip": [257013927, 48],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the talk right after the show", "url": "https://www.youtube.com/watch?v=l8oJYgQHdGc" }
+   ],
+   "text": [
+    "Eisenbeisz has a huge YouTube channel, but it is ==full of horror fans==. A video about the train game used to bring 20,000 wishlists or more. One about the prison brought 2,000 or 3,000. [[tyroller]] [[brush]]",
+    "A month after the show, Eisenbeisz guessed that ==their own audience== had given 10,000 or 20,000 of the first wishlists. [[brush]]",
+    "They soon made fewer videos. Three or four days of work for so few wishlists was ==not worth it==, they said. [[tyroller]]"
+   ]
+  },
+  {
+   "title": "Everything looks good",
+   "at": "2025-07-20",
+   "gain": ["~210,000", "wishlists"],
+   "clip": [257013927, 74],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the talk about viral games", "url": "https://www.youtube.com/watch?v=2BsC1ywTHKU" }
+   ],
+   "text": [
+    "Three months before launch there were about ==210,000 wishlists==, and around 200 YouTubers were on the list for keys. Eisenbeisz was also tired, and thought this might be the last commercial game. [[tyroller]]",
+    "The count still grew by 200 or 300 a day. A small video with 10,000 or 20,000 views could bring 600 wishlists, and visitors to the page were ==twice as likely to wishlist== as with Choo-Choo Charles. [[tyroller]]",
+    "One worry was out in the open. ==There are only so many ways to escape==, so creators could not make many videos about it. Eisenbeisz had seen that early, and decided it was good enough. [[tyroller]]"
+   ]
+  },
+  {
+   "title": "545 players",
+   "at": "2025-10-15",
+   "gain": ["545", "players at once, at the peak"],
+   "clip": [257214705, 44],
+   "text": [
+    "Cuffbust came out on October 15, 2025. The day after, ==545 people played at the same time==, and it never got higher. About half of the reviews were negative. [[raijin]]",
+    "The tracking site Raijin shows 54 percent positive out of 579 reviews. It estimates ==about 24,000 copies== sold in the first 14 months. [[raijin]]",
+    "In November there was an update with new levels. We found no public account by Eisenbeisz of what went wrong. [[update]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Summer Game Fest", "did": "A trailer of about two minutes in the live show.", "brought": "28,000 and 30,000 wishlists on the two best days", "source": "brush" },
+  { "name": "Own YouTube channel", "did": "A few videos for over 500,000 subscribers.", "brought": "About a tenth of what the horror game got per video", "source": "tyroller" },
+  { "name": "Small videos and articles", "did": "Other people covered the game now and then.", "brought": "Clear jumps, even from 10,000 or 20,000 views", "source": "tyroller" }
+ ],
+ "misses": [
+  { "text": "The crowd at launch was small, with a peak of 545 players, and reviews were mixed.", "source": "raijin" },
+  { "text": "The channel was built for horror. Its fans did not follow to another genre.", "source": "tyroller" },
+  { "text": "The game had little for creators to film again and again. Eisenbeisz knew it early.", "source": "tyroller" }
+ ],
+ "luck": [
+  "Geoff Keighley wrote first. Eisenbeisz had not applied.",
+  "The slot was free, and it came because of an earlier hit.",
+  "Summer Game Fest is live, so millions saw the trailer in the same minute."
+ ],
+ "copy": [
+  "List the places, features and jokes for your trailer before you record.",
+  "Tease that you are working on something. Somebody useful may ask.",
+  "Announce before you spend big money, and use the reaction to decide how much to spend.",
+  "Check if your followers like this genre before you count on them.",
+  "Let strangers play. Wishlists cannot tell you how the game feels."
+ ],
+ "lessons": ["store-page-and-wishlists", "running-a-playtest", "learning-from-postmortems"],
+ "sources": [
+  { "id": "brush", "kind": "video", "title": "How This Game Dev Got 100,000 Wishlists In A Week (Full Time Game Dev Podcast Ep. 014)", "by": "Thomas Brush, with Gavin Eisenbeisz", "year": 2024, "url": "https://www.youtube.com/watch?v=l8oJYgQHdGc", "first": true, "why": "Eisenbeisz a month after the show, with the numbers of each day." },
+  { "id": "tyroller", "kind": "video", "title": "Make Your Indie Game Go Viral", "by": "Jonas Tyroller, with Gavin Eisenbeisz", "year": 2025, "url": "https://www.youtube.com/watch?v=2BsC1ywTHKU", "why": "The thinking behind the game, three months before launch." },
+  { "id": "older", "kind": "video", "title": "How This Game Dev Got 100 Million Views In 1 Day (Full Time Game Dev Podcast Ep. 005)", "by": "Thomas Brush, with Gavin Eisenbeisz", "year": 2023, "url": "https://www.youtube.com/watch?v=kaUupZTEZII", "why": "The games before this one, and the tools." },
+  { "id": "gamesradar", "kind": "article", "title": "With 20-player jailbreaks, the new game from the viral creator of Choo-Choo Charles might be the next Lethal Company-sized multiplayer hit", "by": "GamesRadar+", "year": 2024, "url": "https://www.gamesradar.com/games/co-op/with-20-player-jailbreaks-the-new-game-from-the-viral-creator-of-choo-choo-charles-might-be-the-next-lethal-company-sized-multiplayer-hit/", "why": "What the press expected the morning after." },
+  { "id": "pcgamer", "kind": "article", "title": "Choo-Choo Charles creator is back with bizarre joint-smoking, prison-breaking alien koalas", "by": "PC Gamer", "year": 2024, "url": "https://www.pcgamer.com/games/action/cuffbust-announcement/", "why": "The trailer described by somebody who had never heard of it." },
+  { "id": "raijin", "kind": "article", "title": "CUFFBUST Steam Stats & Charts", "by": "Raijin", "year": 2026, "url": "https://raijin.gg/app/2592220/CUFFBUST", "why": "Players and reviews after launch. The sales are an estimate." },
+  { "id": "update", "kind": "article", "title": "Version 1.0.3 Notes", "by": "Two Star Games", "year": 2025, "url": "https://store.steampowered.com/news/app/2592220/view/1816849002015505", "why": "The update five weeks after launch." },
+  { "id": "store", "kind": "article", "title": "Cuffbust on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/2592220/", "why": "The regular price, read in December 2026." }
+ ]
+}
