@@ -1,0 +1,155 @@
+{
+ "game": "A Game About Digging A Hole",
+ "studio": "Cyberwave",
+ "genre": "Tiny digging game",
+ "steam": 3244220,
+ "released": "2025-02-07",
+ "title": "How a game made on vacation got 140,000 wishlists in eight weeks",
+ "strategy": "Put the whole idea in the name, make it cheap, and show it in a few seconds.",
+ "takeaway": "The publisher hoped for 10,000 wishlists. The name did a lot of the work.",
+ "tldr": {
+  "play": "One of the two developers of Solarpunk made a small game ==from code they had thrown away==. The publisher posted short clips of the hole getting deeper.",
+  "payoff": "==140,000 wishlists in about eight weeks== and 220,000 copies sold in five days.",
+  "catch": "The same publisher ==already had an audience for cozy games==, and Solarpunk was high on Steam's wishlist chart.",
+  "steal": "Look at ==what you cut from your big game==. There may be a small game in it."
+ },
+ "wishlists": {
+  "total": "140,000",
+  "when": "on launch day",
+  "points": [
+   ["2025-02-07", 140000, "markt", "Launch day, after eight weeks"]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "Ben B., one of the two people behind Solarpunk.", "markt"],
+  ["Publisher", "rokaplay Bou·tique", "The label for small, odd games. It did all of the marketing. [[small]]", "markt"],
+  ["Experience", "A bigger game in progress", "Solarpunk was number 41 on Steam's list of most wanted games.", "markt"],
+  ["Funding", "Free time", "Made on vacation and weekends.", "markt"],
+  ["Time to make", "14 days to 4 weeks", "The studio says 14 days, the publisher three to four weeks. [[markt]]", "small"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", "Unreal Engine 5", "The digging began as a test for Solarpunk. [[small]]", "wiki"],
+  ["Price", "$4.99", "on Steam.", "store"],
+  ["Sold", "220,000 in five days", "and a million by August 2025. [[mobile]]", "markt"]
+ ],
+ "story": [
+  {
+   "title": "Too good to throw away",
+   "at": "2024-11",
+   "when": "Before December 2024",
+   "clip": [257095594, 8],
+   "text": [
+    "While making Solarpunk, the team tried out islands you can dig into. It looked cool and was ==too much work for two people==, so they cut it. One of them could not let it go. [[small]]",
+    "On vacation, that developer added ==ores to find and shovels to upgrade==, like in the old web game Motherload. The art was bought, not made. [[small]] [[markt]]"
+   ]
+  },
+  {
+   "title": "The publisher says yes",
+   "at": "2024-12-10",
+   "clip": [257095594, 4],
+   "watch": [
+    { "where": "Steam", "what": "Read the first post", "url": "https://store.steampowered.com/news/app/3244220/view/1785774543526337" }
+   ],
+   "text": [
+    "Ben showed the little game to the publisher and seemed to ==expect a no==. The publisher loved it. The page went up in December, and they hoped for 10,000 wishlists. [[markt]]",
+    "You buy a house, there is ==a red cross in the garden==, and you dig. [[wiki]] [[small]]",
+    "The studio also told fans that Solarpunk ==had not lost a single day==. [[small]]"
+   ]
+  },
+  {
+   "title": "Everybody posts it",
+   "at": "2025-01",
+   "when": "Over eight weeks",
+   "gain": ["14.5 million", "views on Instagram"],
+   "clip": [257095594, 22],
+   "text": [
+    "The clips were short and needed no words: ==a hole, and then a deeper one==. They got 5 million views on TikTok, 2.2 million on YouTube and 14.5 million on Instagram. ==IGN shared it== without being asked. [[markt]]",
+    "The plan was to ==win on social media first==, because then the press would follow. [[markt]]",
+    "December is ==a quiet month for new games==, and that helped. [[markt]]"
+   ]
+  },
+  {
+   "title": "Now with a jetpack",
+   "at": "2025-01-21",
+   "clip": [257095594, 16],
+   "watch": [
+    { "where": "Steam", "what": "Read the date post", "url": "https://store.steampowered.com/news/app/3244220/view/1789039014502176" }
+   ],
+   "text": [
+    "They gave the date and showed ==a jetpack== for the first time. In the same post they asked their fans to share it, so it could go viral once more. [[date]]",
+    "The first post had done very well because the community shared it, ==so they asked for it again==. [[date]]"
+   ]
+  },
+  {
+   "title": "Five dollars",
+   "at": "2025-02-07",
+   "gain": ["140,000", "wishlists"],
+   "clip": [257095594, 30],
+   "watch": [
+    { "where": "Steam", "what": "Read the launch post", "url": "https://store.steampowered.com/news/app/3244220/view/1790848102651234" }
+   ],
+   "text": [
+    "The game came out for $4.99, in the same days as Civilization VII and Kingdom Come 2. It had ==140,000 wishlists==, 14 times what they had hoped for. [[markt]] [[store]]",
+    "Two days later ==almost 7,500 people== were digging at the same time. [[markt]]"
+   ]
+  },
+  {
+   "title": "60,000 people watch a hole",
+   "at": "2025-02-12",
+   "gain": ["220,000", "copies in five days"],
+   "clip": [257095594, 24],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/3244220/view/1791482680853767" }
+   ],
+   "text": [
+    "Streamers loved it, and at one point ==60,000 people== watched on Twitch. After five days the game had sold 220,000 copies. [[launch]] [[markt]]",
+    "It was in the top 30 on Steam. The team added ==small things people had asked for==, like a wider view. The publisher gave the number of copies. [[launch]] [[markt]]"
+   ]
+  },
+  {
+   "title": "A million holes",
+   "at": "2025-08-01",
+   "gain": ["1 million", "copies"],
+   "clip": [257095594, 12],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/3244220/view/1806698490715961" }
+   ],
+   "text": [
+    "The game came to phones, where ==copies of it were already waiting==. By then it had sold over a million. Its maker said it all left them speechless, and went back to Solarpunk. [[mobile]]",
+    "Another company, Headup, made the phone version. The team warned people about ==fake games that used their videos==. [[mobile]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Instagram", "did": "Short clips of the hole, by the publisher and then by everybody.", "brought": "14.5 million views", "source": "markt" },
+  { "name": "TikTok", "did": "The same clips.", "brought": "5 million views", "source": "markt" },
+  { "name": "YouTube Shorts", "did": "The same clips.", "brought": "2.2 million views", "source": "markt" },
+  { "name": "Twitch", "did": "Streamers played it in one sitting after launch.", "brought": "Up to 60,000 people watching at once", "source": "launch" }
+ ],
+ "misses": [
+  { "text": "Digging was cut from Solarpunk, because it was too much for a team of two.", "source": "small" },
+  { "text": "Fake copies of the game were on phones before the real one.", "source": "mobile" }
+ ],
+ "luck": [
+  "December has few new games, so there was room for a joke that was also a real game.",
+  "IGN shared it on all its channels, and nobody had asked."
+ ],
+ "copy": [
+  "Try a name that says exactly what you do in the game.",
+  "Go through the ideas you cut, and see if one can stand alone.",
+  "Set yourself two weeks, and buy the art.",
+  "Post the clip that needs no explanation.",
+  "Ask your fans to share, in plain words, when you have news."
+ ],
+ "quotes": [],
+ "lessons": ["scope-and-cutting", "finishing-a-game", "core-loop-and-verbs"],
+ "sources": [
+  { "id": "markt", "kind": "article", "title": "The Unlikely Smash Hit of 'A Game About Digging A Hole' by Cyberwave & Rokaplay", "by": "Marcel Kleffmann, GamesMarkt", "year": 2025, "url": "https://www.gamesmarket.global/viral-hit-the-unlikely-smash-hit-of-a-game-about-digging-a-hole-by-cyberwave-und-rokaplay-e8a7fdd83064b0ffc558c65513937b0b/", "first": true, "why": "The publisher gives the numbers and the plan." },
+  { "id": "small", "kind": "article", "title": "A Small Game About Digging, Treasures, and Secrets!", "by": "Cyberwave", "year": 2024, "url": "https://store.steampowered.com/news/app/3244220/view/1785774543526337", "why": "Where the idea came from." },
+  { "id": "date", "kind": "article", "title": "Release Date Revealed", "by": "Cyberwave", "year": 2025, "url": "https://store.steampowered.com/news/app/3244220/view/1789039014502176", "why": "The post that asks fans to share." },
+  { "id": "launch", "kind": "article", "title": "Unbelievable Launch & First Updates!", "by": "Cyberwave", "year": 2025, "url": "https://store.steampowered.com/news/app/3244220/view/1791482680853767", "why": "The first days." },
+  { "id": "mobile", "kind": "article", "title": "Mobile Port, 1 million copies sold, the future of AGADAH!", "by": "Cyberwave", "year": 2025, "url": "https://store.steampowered.com/news/app/3244220/view/1806698490715961", "why": "The million, and the fakes." },
+  { "id": "wiki", "kind": "article", "title": "A Game About Digging a Hole", "by": "Wikipedia", "year": 2026, "url": "https://en.wikipedia.org/wiki/A_Game_About_Digging_a_Hole", "why": "The engine and the game itself." },
+  { "id": "store", "kind": "article", "title": "A Game About Digging A Hole on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/3244220/", "why": "The price." }
+ ]
+}

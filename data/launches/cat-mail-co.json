@@ -1,0 +1,130 @@
+{
+ "game": "Cat Mail Co.",
+ "studio": "Maracas Studio",
+ "genre": "Cozy post office simulator",
+ "steam": 4380490,
+ "released": "2026-07-09",
+ "title": "How Cat Mail Co. got 120,000 wishlists in three weeks",
+ "strategy": "Announce the game a few days before Next Fest, bring a finished demo, and launch one month later.",
+ "takeaway": "One month from \"here is our game\" to \"you can buy it\".",
+ "tldr": {
+  "play": "The studio ==kept quiet until the game was almost ready==. Then the page, the demo, the festival and the launch all came within a month.",
+  "payoff": "From 5,293 wishlists before Next Fest to 50,000 after it, and ==120,000 a week later==.",
+  "catch": "This is a risky plan. Other games tried it in the same festival and got ==fewer than 1,000==.",
+  "steal": "If the game is almost done, put the announcement, the demo and the festival ==close together==."
+ },
+ "wishlists": {
+  "total": "120,000",
+  "when": "nine days before launch",
+  "points": [
+   ["2026-06-14", 5293, "htmag", "Before Next Fest"],
+   ["2026-06-22", 50000, "fest", "After Next Fest", true],
+   ["2026-06-30", 120000, "date", "A week later", true]
+  ]
+ },
+ "setup": [
+  ["Team", null],
+  ["Publisher", "Self-published", "together with Gamersky Games.", "store"],
+  ["Experience", "Earlier games of the same kind", "such as Fish Stick Protocol and The Witch's Cookbook.", "htmag"],
+  ["Funding", null],
+  ["Time to make", "Not public", "Only one month passed between the announcement and the launch.", "page"],
+  ["Audience before", null],
+  ["Ad spend", "Paid creators, amount not public", "The agency Jestr ran a campaign with 121 creators. We found no ads by the studio in Meta's library.", "jestr"],
+  ["Engine", null],
+  ["Price", "$14.99", "on Steam today.", "store"],
+  ["Sold", null]
+ ],
+ "story": [
+  {
+   "title": "The game appears",
+   "at": "2026-06-09",
+   "gain": ["5,293", "wishlists in a few days"],
+   "clip": [257354192, 2],
+   "watch": [
+    { "where": "Steam", "what": "Read the announcement", "url": "https://store.steampowered.com/news/app/4380490/view/1834602721201898" }
+   ],
+   "text": [
+    "The Steam page went up ==only days before a big festival==. You run a small post office for cats: take orders, put on stamps, and keep the place clean. [[page]] [[htmag]]",
+    "In those few days it got ==5,293 wishlists==. [[htmag]]",
+    "Zukowski calls the game great, and says the genre is ==one people on Steam love==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A week at the top",
+   "at": "2026-06-15",
+   "gain": ["42,000", "wishlists from Next Fest"],
+   "clip": [257354192, 18],
+   "watch": [
+    { "where": "Steam", "what": "Read the numbers", "url": "https://store.steampowered.com/news/app/4380490/view/1835871199313830" }
+   ],
+   "text": [
+    "Next Fest started, and the demo worked with friends. The game ended as ==number 12 of 4,221==, and had ==50,000 wishlists==. [[fest]]",
+    "The demo was downloaded 41,931 times, and ==95 percent of the reviews== were positive. [[fest]]",
+    "In a survey of games from that festival, its 42,000 new wishlists were ==far above the others==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Steam says: wait three days",
+   "at": "2026-06-30",
+   "gain": ["120,000", "wishlists in three weeks"],
+   "clip": [257354192, 26],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/4380490/view/1836506165563359" }
+   ],
+   "text": [
+    "The festival was over, but the number kept going up, to ==120,000==. The launch was planned for July 6. ==Steam suggested the 9th==, right after the Summer Sale. [[date]]",
+    "During a sale everybody looks at discounts. A few days later a new game is ==easier to see==. [[date]]",
+    "As a thank you, ==a small extra pack== was free in the first week. [[date]]"
+   ]
+  },
+  {
+   "title": "Creators get it early",
+   "at": "2026-07-02",
+   "when": "One week before launch",
+   "gain": ["1.88M", "views from creators"],
+   "clip": [257354192, 36],
+   "text": [
+    "An agency gave the full game to creators ==one week early==. Nobody told them what to say. They just played, and people saw how cute it is. [[jestr]]",
+    "121 creators made 165 videos with 1.88 million views. These numbers are ==from the agency itself==. [[jestr]]"
+   ]
+  },
+  {
+   "title": "Out, one month later",
+   "at": "2026-07-09",
+   "gain": ["1,500+", "reviews in days"],
+   "clip": [257354192, 41],
+   "text": [
+    "The game came out ==exactly one month after the announcement==. A few days later it had more than 1,500 reviews. [[htmag]]",
+    "==The demo stayed online== after launch. [[htmag]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Next Fest", "did": "Joined days after the announcement, with a demo for friends.", "brought": "About 42,000 wishlists", "source": "htmag" },
+  { "name": "Announcement", "did": "A page and a trailer, days before the festival.", "brought": "5,293 wishlists", "source": "htmag" },
+  { "name": "Creators", "did": "121 people with early access, through Jestr.", "brought": "1.88 million views. No wishlist numbers are public", "source": "jestr" }
+ ],
+ "misses": [
+  { "text": "The first launch date was inside the week of the Summer Sale. It had to be moved.", "source": "date" },
+  { "text": "The plan is a gamble: at least five games with a strong start got fewer than 1,000 wishlists from the same festival.", "source": "htmag" }
+ ],
+ "luck": [
+  "Steam itself told them about a better launch day."
+ ],
+ "copy": [
+  "Finish the demo before you announce anything.",
+  "Ask Steam about your launch date. They answer, and they know the calendar.",
+  "Give creators the full game a week early, and let them choose what to show.",
+  "Do this only if you can launch soon after."
+ ],
+ "quotes": [],
+ "lessons": ["store-page-and-wishlists", "finishing-a-game", "running-a-playtest"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "Games that used momentum for Steam Next Fest Success", "by": "Chris Zukowski, How To Market A Game", "year": 2026, "url": "https://howtomarketagame.com/2026/07/14/games-that-used-momentum-for-steam-next-fest-success/", "first": true, "why": "How this plan compares with other games in the same festival." },
+  { "id": "page", "kind": "article", "title": "Cat Mail Co. is coming soon!", "by": "Maracas Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/4380490/view/1834602721201898", "why": "The day of the announcement." },
+  { "id": "fest", "kind": "article", "title": "Steam Next Fest Debrief - 50K Wishlist", "by": "Maracas Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/4380490/view/1835871199313830", "why": "The numbers after Next Fest." },
+  { "id": "date", "kind": "article", "title": "120K Wishlists and a New Release Date", "by": "Maracas Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/4380490/view/1836506165563359", "why": "The 120,000 and the new date." },
+  { "id": "jestr", "kind": "article", "title": "Cat Mail Co. case study", "by": "Jestr", "year": 2026, "url": "https://www.jestr.gg/case-studies/cat-mail-co", "why": "The creator campaign, told by the agency that ran it." },
+  { "id": "store", "kind": "article", "title": "Cat Mail Co. on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/4380490/", "why": "The price today and the publisher." }
+ ]
+}

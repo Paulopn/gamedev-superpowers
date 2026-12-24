@@ -1,0 +1,131 @@
+{
+ "game": "Spirit City: Lofi Sessions",
+ "studio": "Mooncube Games",
+ "genre": "Cozy focus tool",
+ "steam": 2113850,
+ "released": "2024-04-08",
+ "title": "How Spirit City got almost 90,000 wishlists",
+ "strategy": "Cut the big game down to the one part people want, keep a demo up, and enter every festival that fits.",
+ "takeaway": "They threw away the adventure and kept the room. The room was the game.",
+ "tldr": {
+  "play": "Three people planned a big adventure, and saw it would take years. They kept only the cozy room with music, and ==made it help you work==.",
+  "payoff": "15,204 wishlists in one festival, almost 90,000 at launch and ==55,000 copies in a week==.",
+  "catch": "==The first seven months were slow==. It only moved once there was a demo.",
+  "steal": "Look at ==what people already watch for hours==, and ask if a game could do that job."
+ },
+ "wishlists": {
+  "total": "Almost 90,000",
+  "when": "at launch",
+  "points": [
+   ["2024-04-08", 90000, "htmag", "Launch day", true]
+  ]
+ },
+ "setup": [
+  ["Team", "3 people", "in Montreal, Canada.", "htmag"],
+  ["Publisher", "Self-published", "The studio is the publisher on Steam.", "store"],
+  ["Experience", "Their first game", "as a studio, which started in 2021. [[htmag]]", "reviews"],
+  ["Funding", null],
+  ["Time to make", null, "The marketing took about a year, and the old plan would have needed two to three.", "htmag"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$11.99", "on Steam today.", "store"],
+  ["Sold", "55,000 in a week", "40,000 of them in the first four days.", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "The game that was too big",
+   "at": "2023-04",
+   "when": "About a year before launch",
+   "clip": [257014203, 50],
+   "text": [
+    "The plan was a full adventure in a city of spirits. With three people it would have taken two or three years. So they looked for ==a smaller idea inside it==. [[htmag]]",
+    "One small feature was a room where you could relax to music. Somebody asked why that was ==not the whole game==. [[htmag]]",
+    "They read reviews and sales numbers, and looked at Lofi Girl and other music channels that people ==leave on while they work==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A slow start",
+   "at": "2023-08-21",
+   "clip": [257014203, 2],
+   "text": [
+    "The page was up and people tested the game over the summer. ==For the first seven months== the numbers stayed low. [[htmag]]",
+    "You pick a task, set a timer, and earn things for your room ==while you really work==. [[htmag]]",
+    "They were picky about how it felt, and ==could afford that because the game was small==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A demo that stays",
+   "at": "2023-11-03",
+   "clip": [257014203, 16],
+   "watch": [
+    { "where": "Steam", "what": "Read the demo post", "url": "https://store.steampowered.com/news/app/2113850/view/5288974951210144097" }
+   ],
+   "text": [
+    "The demo came out and ==stayed up until just before release==. Now they could join every festival that fit, one after another. [[htmag]]",
+    "It had the main features and ==four spirits to collect==. Decorating the room was kept for the full game. [[htmag]]",
+    "They joined a story festival, one for games from Quebec, and ==Game Devs of Color==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Two weeks of noise first",
+   "at": "2024-02-05",
+   "gain": ["15,204", "wishlists from Next Fest"],
+   "clip": [257014203, 28],
+   "text": [
+    "Next Fest was the last one before launch. In ==the two weeks before it== they showed the trailer and the date, and worked with cozy video makers. [[htmag]]",
+    "The festival brought ==15,204 wishlists==. In the last two days Steam's own suggestions sent more visitors than the event page. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Launch with a little help",
+   "at": "2024-04-08",
+   "gain": ["55,000", "copies in a week"],
+   "clip": [257014203, 36],
+   "watch": [
+    { "where": "Steam", "what": "Read the thank you post", "url": "https://store.steampowered.com/news/app/2113850/view/5762993398273603945" }
+   ],
+   "text": [
+    "They hired a PR firm ==for one month==, when the game was already doing well. It got enough reviews for a Metacritic score on day one. [[htmag]]",
+    "The firm was UberStrategist. Zukowski's advice is to see PR as something that makes a good thing bigger, ==not as a rescue==. [[htmag]]",
+    "After three days there were ==over 1,000 reviews==. [[reviews]]"
+   ]
+  },
+  {
+   "title": "The channel that inspired them",
+   "at": "2026-03",
+   "clip": [257342773, 12],
+   "text": [
+    "Two years later they made an update together with ==Lofi Girl==, the music channel they had studied at the start. Lofi Girl also paid for ads for the game. [[ads]]",
+    "We found more than 30 of these ads in Meta's public library, from March 10 to 25, 2026. They sell the game as ==a tool that helps you focus==. [[ads]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Next Fest", "did": "The last one before launch, with two busy weeks before it.", "brought": "15,204 wishlists", "source": "htmag" },
+  { "name": "Smaller festivals", "did": "A demo that stayed online, and every event that fit.", "brought": "The rise after seven slow months", "source": "htmag" },
+  { "name": "PR firm", "did": "One month around the launch.", "brought": "A Metacritic score on launch day", "source": "htmag" },
+  { "name": "Lofi Girl", "did": "A shared update, with ads paid by the music channel.", "brought": "No numbers are public", "source": "ads" }
+ ],
+ "misses": [
+  { "text": "Seven months with a page and no demo were slow.", "source": "htmag" },
+  { "text": "The first plan was a much bigger game, and had to be dropped.", "source": "htmag" }
+ ],
+ "luck": [
+  "Cozy rooms and focus timers were getting popular at the same time."
+ ],
+ "copy": [
+  "Write down the smallest part of your game that people would still want.",
+  "Keep the demo online between festivals.",
+  "Save your trailer and your date for the two weeks before Next Fest.",
+  "Hire PR only when the game is already growing."
+ ],
+ "quotes": [],
+ "lessons": ["scope-and-cutting", "store-page-and-wishlists", "creative-constraints"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "Spirit City: Lofi Sessions. How shrinking down lead to huge success", "by": "Chris Zukowski, How To Market A Game", "year": 2024, "url": "https://howtomarketagame.com/2024/04/15/spirit-city-lofi-sessions-how-shrinking-down-lead-to-huge-success/", "first": true, "why": "Written a week after launch, with the numbers and the team's own words." },
+  { "id": "reviews", "kind": "article", "title": "1000 Reviews and Thank You!", "by": "Mooncube Games", "year": 2024, "url": "https://store.steampowered.com/news/app/2113850/view/5762993398273603945", "why": "The first three days, and that it is their first game." },
+  { "id": "ads", "kind": "article", "title": "Meta Ad Library: Spirit City lofi", "by": "Meta", "year": 2026, "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&search_type=keyword_exact_phrase&q=%22Spirit%20City%22%20lofi", "why": "The ads by Lofi Girl, with their dates. No costs are shown." },
+  { "id": "store", "kind": "article", "title": "Spirit City: Lofi Sessions on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/2113850/", "why": "The price today and the publisher." }
+ ]
+}

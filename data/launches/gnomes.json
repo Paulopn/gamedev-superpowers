@@ -1,0 +1,136 @@
+{
+ "game": "Gnomes",
+ "studio": "Dystopian",
+ "genre": "Tower defense roguelike",
+ "steam": 3133060,
+ "released": "2025-04-04",
+ "title": "How two people sold Gnomes with 14,510 wishlists and $700",
+ "strategy": "Make a small, deep game for fans of one genre, and write to more than 1,000 video makers yourself.",
+ "takeaway": "You can earn $367,000 without ever going viral.",
+ "tldr": {
+  "play": "Two friends built a tower defense game in ten months. They posted on small forums, put out a demo early and sent ==more than 1,000 personal emails==.",
+  "payoff": "==14,510 wishlists==, 10,000 copies in the first days, and $367,484 in about four months.",
+  "catch": "It was their full effort for ==ten months, and the $700== does not count their own time.",
+  "steal": "Ask for playtesters in ==the forum of your genre==. If nobody wants to play it for free, change the game."
+ },
+ "wishlists": {
+  "total": "14,510",
+  "when": "on launch day",
+  "points": [
+   ["2024-11-28", 3000, "htmag", "Before the demo", true],
+   ["2025-04-04", 14510, "htmag", "Launch day"]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people", "Tommy does art, design, music and testing. Patrick does the code.", "htmag"],
+  ["Publisher", "Self-published", "Gamersky Games is also named on Steam today.", "store"],
+  ["Experience", "Tommy's second game", "The first was Sea of Survivors, in 2023. Both had made mods and small projects before.", "htmag"],
+  ["Funding", "About $700", "$100 for the Steam fee and $600 for the main picture. Their own time is not counted.", "htmag"],
+  ["Time to make", "10 months", "from June 2024 to April 2025.", "htmag"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", "Their own, in Rust", "Patrick wrote it for this game.", "htmag"],
+  ["Price", "$9.99", "on Steam today, without a discount.", "store"],
+  ["Sold", "$367,484", "before Steam's cut, in about four months.", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "A twist you can feel",
+   "at": "2024-06",
+   "clip": [257041272, 4],
+   "text": [
+    "It started as normal tower defense with one change: ==you can move your towers between waves==. The towers are gnomes, and you also plant crops. [[htmag]]",
+    "Tommy likes to find ==a small new rule first==, and then a theme that fits it. [[htmag]]",
+    "Strangers from Reddit tested it early. Some kept playing for ==two hours after the test was over==, and that was the sign to go on. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Small forums, one by one",
+   "at": "2024-08-05",
+   "gain": ["3,000", "wishlists before the demo"],
+   "clip": [257041272, 18],
+   "text": [
+    "The Steam page went up after two months of work. Tommy posted in ==small forums where the game really fit==. No post went viral. [[htmag]]",
+    "There was one for roguelites, one for pixel art, one for tower defense, one for the Rust language, and one for ==their home city of Brisbane==. The last was one of the best. [[htmag]]",
+    "Together they brought ==about 3,000 wishlists== before there was a demo. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The demo waits for its video",
+   "at": "2024-11-29",
+   "clip": [257041272, 28],
+   "watch": [
+    { "where": "Steam", "what": "Read the demo post", "url": "https://store.steampowered.com/news/app/3133060/view/1784506359047821" }
+   ],
+   "text": [
+    "The demo came out, and not much happened. A few weeks later ==the YouTuber Splattercat== played it. After that, others wanted to play it too. [[htmag]]",
+    "Tommy had sent an email and ==got no answer==. The video came anyway. [[htmag]]",
+    "In total more than 1,000 creators got a short, personal email ==from a normal address==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A quiet Next Fest",
+   "at": "2025-02-24",
+   "gain": ["2,000", "wishlists from Next Fest"],
+   "clip": [257041272, 46],
+   "text": [
+    "They waited for ==the last Next Fest before launch==. It brought 2,000 wishlists. With the videos, that got them past 7,000, and they felt ready. [[htmag]]",
+    "Around 7,000 is where Steam usually starts to show a game on ==its list of upcoming releases==. [[htmag]]",
+    "They had tried to get into other festivals too, and ==none of them said yes==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Out on a Friday",
+   "at": "2025-04-04",
+   "gain": ["11,000", "copies in days"],
+   "clip": [257041272, 52],
+   "watch": [
+    { "where": "Steam", "what": "Read their post", "url": "https://store.steampowered.com/news/app/3133060/view/1796551539179911" }
+   ],
+   "text": [
+    "They launched ==on a Friday afternoon== on purpose. Few games come out on a weekend, so a new game stays on the front page list longer. [[htmag]]",
+    "It needed to sell well fast, and earned ==$10,000 in 24 hours==. [[htmag]]",
+    "Four days later ==more than 11,000 people== had it. [[sales]]"
+   ]
+  },
+  {
+   "title": "Asking twice",
+   "at": "2025-08-05",
+   "gain": ["$35,000", "from a Daily Deal"],
+   "clip": [257041272, 54],
+   "text": [
+    "After launch they asked Steam for a Daily Deal, and Steam said not yet. ==Three months later they asked again==, this time with new languages and content to show. It worked. [[htmag]]",
+    "The day sold ==more copies than the launch did==, and brought in about $35,000. [[htmag]]",
+    "A bundle with Tiny Rogues, a game that inspired them, earned ==over $27,000==. [[htmag]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Small forums", "did": "Posts where the game fits, including one for their home city.", "brought": "About 3,000 wishlists before the demo", "source": "htmag" },
+  { "name": "YouTubers", "did": "More than 1,000 personal emails, sent one by one.", "brought": "Splattercat's video brought the others", "source": "htmag" },
+  { "name": "Next Fest", "did": "The last one before launch.", "brought": "2,000 wishlists", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "The demo launch did little until a known YouTuber played it.", "source": "htmag" },
+  { "text": "They applied to festivals and did not get into any.", "source": "htmag" },
+  { "text": "The game was only in English at launch. Other languages came four months later.", "source": "htmag" }
+ ],
+ "luck": [
+  "Splattercat found the game weeks after an email that got no answer."
+ ],
+ "copy": [
+  "Look for testers in the forum of your genre.",
+  "Post about your game where you live. Your city may care more than you think.",
+  "Write emails yourself, one by one, and keep them short.",
+  "If Steam says no to a deal, ask what to do and come back in three months with something new."
+ ],
+ "quotes": [
+  { "text": "If you have a hard time getting playtesters for a free game you will have a hard time when it is a paid game.", "by": "Tommy, Dystopian", "source": "htmag" }
+ ],
+ "lessons": ["store-page-and-wishlists", "running-a-playtest", "scope-and-cutting", "in-house-engines"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "Gnomes: Tower Defense with 10-month dev time hits $367,484", "by": "Chris Zukowski, How To Market A Game", "year": 2025, "url": "https://howtomarketagame.com/2025/08/13/gnomes-tower-defense-with-10-month-dev-time-hits-367484/", "first": true, "why": "The whole plan, with costs, dates and sales." },
+  { "id": "sales", "kind": "article", "title": "10,000 SALES IN 4 DAYS!", "by": "Dystopian", "year": 2025, "url": "https://store.steampowered.com/news/app/3133060/view/1796551539179911", "why": "The sales after four days." },
+  { "id": "store", "kind": "article", "title": "Gnomes on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/3133060/", "why": "The price today and the publisher." }
+ ]
+}

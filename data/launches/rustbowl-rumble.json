@@ -1,0 +1,126 @@
+{
+ "game": "Meteorfall: Rustbowl Rumble",
+ "studio": "Slothwerks",
+ "genre": "Roguelike deckbuilder",
+ "steam": 2372950,
+ "released": "2025-03-26",
+ "title": "Why Bramble Royale sold 703 copies in its first week",
+ "strategy": "Follow a loved mobile series with a new card game on Steam, with a demo, emails and Next Fest.",
+ "takeaway": "The reviews were good. Almost nobody stopped to look.",
+ "tldr": {
+  "play": "A developer with a series that had earned over $1.1 million did the usual steps for a new game. The game was good, but ==nobody could say in one sentence what was special==.",
+  "payoff": "4,117 wishlists the day before launch, and ==703 copies in the first week==.",
+  "catch": "The fans of the series were ==on phones, not on Steam==.",
+  "steal": "If your Next Fest is very weak, ==stop and ask why== before you set the launch date."
+ },
+ "wishlists": {
+  "total": "4,117",
+  "when": "the day before launch",
+  "points": [
+   ["2025-03-25", 4117, "gdco", "Day before launch"]
+  ]
+ },
+ "setup": [
+  ["Team", null, "Eric Farraro leads Slothwerks and told the story.", "gdco"],
+  ["Publisher", "Self-published", "under the name Slothwerks.", "store"],
+  ["Experience", "A series since 2017", "The Meteorfall games had earned over $1.1 million after costs.", "gdco"],
+  ["Funding", null],
+  ["Time to make", null],
+  ["Audience before", "Mobile players", "The series sold hundreds of thousands of copies, mostly to people who know it from phones.", "gdco"],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$14.99", "on Steam today.", "store"],
+  ["Sold", "703 in the first week", "for $8,049 before Steam's cut.", "gdco"]
+ ],
+ "story": [
+  {
+   "title": "A series people like",
+   "at": "2024-08-20",
+   "when": "August 2024",
+   "clip": [257044256, 6],
+   "text": [
+    "The Steam page opened for the third Meteorfall game, then called Bramble Royale. The one before it had earned ==$108,000 on Steam== in its first year. So hopes were not crazy. [[gdco]]",
+    "The post that opened it said ==almost everything was already playable==. [[first]]",
+    "At the start the wishlists ==came in slowly==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "One very good day",
+   "at": "2024-09-25",
+   "clip": [257044256, 14],
+   "text": [
+    "A demo came out. The YouTuber Retromation played it, and Rock Paper Shotgun wrote about it. It was ==the best day the page would ever have==. [[gdco]]",
+    "After that it went right back to ==a very low number each day==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "200 emails",
+   "at": "2025-01",
+   "when": "Winter 2025",
+   "clip": [257044256, 24],
+   "text": [
+    "Farraro wrote to ==around 200 creators==, several times. The list had people who played the old games, or games like them. [[gdco]]",
+    "Most of them make ==videos on YouTube==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Next Fest shows the problem",
+   "at": "2025-02-24",
+   "gain": ["800", "wishlists from Next Fest"],
+   "clip": [257044256, 33],
+   "text": [
+    "==About 700 people== played the demo in the festival, and it brought around 800 wishlists. Among the card games it was about number 50. [[gdco]]",
+    "There were so many games like it that players had to choose, and ==they chose others==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Launch",
+   "at": "2025-03-26",
+   "gain": ["703", "copies in a week"],
+   "clip": [257044256, 36],
+   "text": [
+    "It came out with a bit more than 4,000 wishlists, and sold ==703 copies== in a week. People who played it liked it. Farraro called the launch ==a colossal failure==. [[gdco]]",
+    "Farraro sees two reasons: the series is known on phones, and the game had ==nothing that makes you stop and look==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "A new name",
+   "at": "2025-05-16",
+   "clip": [257044256, 42],
+   "watch": [
+    { "where": "Steam", "what": "Read why", "url": "https://store.steampowered.com/news/app/2372950/view/1799817379505154" }
+   ],
+   "text": [
+    "Many people saw the word Royale and thought it was ==a battle royale==. So the game got a new name before it went to phones: Rustbowl Rumble. [[name]]",
+    "The game itself ==stayed the same==. [[name]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Demo, a video and an article", "did": "Retromation and Rock Paper Shotgun at almost the same time.", "brought": "The best day of the whole campaign", "source": "gdco" },
+  { "name": "Next Fest", "did": "One month before launch.", "brought": "About 800 wishlists", "source": "gdco" },
+  { "name": "Emails", "did": "About 200 creators, written to several times.", "brought": "Not enough to change the trend", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "The game had no clear hook that you could see in one picture.", "source": "gdco" },
+  { "text": "The name made people think of another genre.", "source": "name" },
+  { "text": "Fans of the series were on mobile, and did not follow it to Steam.", "source": "gdco" }
+ ],
+ "luck": [
+  "There were very many card roguelikes on Steam by then."
+ ],
+ "copy": [
+  "Show your name and main picture to strangers, and ask what kind of game it is.",
+  "Count where your fans really play.",
+  "Compare your Next Fest with games like yours. Do not explain a bad result away.",
+  "If one video gives you one good day and then nothing, look at the page and the idea."
+ ],
+ "quotes": [],
+ "lessons": ["learning-from-postmortems", "store-page-and-wishlists", "combinatorial-ideation"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "Why did this excellent roguelike deckbuilder fail to scale?", "by": "Simon Carless, GameDiscoverCo", "year": 2025, "url": "https://newsletter.gamediscover.co/p/why-did-this-excellent-roguelike", "first": true, "why": "The honest numbers, from the developer." },
+  { "id": "name", "kind": "article", "title": "Say hello to Rustbowl Rumble!", "by": "Slothwerks", "year": 2025, "url": "https://store.steampowered.com/news/app/2372950/view/1799817379505154", "why": "Why the name was changed." },
+  { "id": "first", "kind": "article", "title": "Bramble Royale - Status Update", "by": "Slothwerks", "year": 2024, "url": "https://store.steampowered.com/news/app/2372950/view/6909171012614101957", "why": "The state of the game when the page was new." },
+  { "id": "store", "kind": "article", "title": "Meteorfall: Rustbowl Rumble on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/2372950/", "why": "The price today and the publisher." }
+ ]
+}

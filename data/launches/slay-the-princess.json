@@ -1,0 +1,175 @@
+{
+ "game": "Slay the Princess",
+ "studio": "Black Tabby Games",
+ "genre": "Horror visual novel",
+ "steam": 1989270,
+ "released": "2023-10-23",
+ "title": "How Slay the Princess got 25,000 wishlists in two weeks",
+ "strategy": "Pick an idea that fits in one sentence, then have the trailer, the demo and the videos ready for the same day.",
+ "takeaway": "Their first game needed two paragraphs to explain. The second one needed its own name.",
+ "tldr": {
+  "play": "A married couple designed a small second game around ==one clear sentence==. On the day they showed it, two big YouTube videos and a mailing list were ready to go.",
+  "payoff": "==25,000 wishlists in two weeks==, 112,000 at launch and 70,000 copies sold in the two weeks after.",
+  "catch": "==They already had fans==, a mailing list of 8,300 people and an artist known for graphic novels.",
+  "steal": "Before you build it, try to ==say your game in one sentence==. If you need a paragraph, change the idea."
+ },
+ "wishlists": {
+  "total": "112,000",
+  "when": "on launch day",
+  "points": [
+   ["2022-07-25", 2600, "medium", "First day", true],
+   ["2022-08-01", 14000, "medium", "After a week", true],
+   ["2022-08-08", 25000, "medium", "After two weeks", true],
+   ["2023-10-20", 100000, "doc", "Before the launch weekend", true],
+   ["2023-10-23", 112000, "gdco", "Launch day"]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people", "Abby Howard draws everything. Tony Howard-Arias does the code, design and business. They write together, and hire help for music, sound and voices.", "doc"],
+  ["Publisher", "Self-published", "They talked to a few publishers and found the terms too aggressive. Serenity Forge did the console version later. [[wiki]]", "doc"],
+  ["Experience", "Their second game", "The first, Scarlet Hollow, was still in Early Access. Howard also had years of work as a graphic novelist. [[doc]]", "medium"],
+  ["Funding", "Their first game", "Money left from the Scarlet Hollow Kickstarter, and its sales of about $3,000 a month.", "doc"],
+  ["Time to make", "About 7 months of full-time work", "The idea is from May 2022, and the game came out 17 months later.", "doc"],
+  ["Audience before", "8,300 on a mailing list", "and 1,500 people on Discord. Howard had almost 40,000 followers on Twitter.", "medium"],
+  ["Ad spend", null],
+  ["Engine", "Ren'Py", "A free engine for visual novels.", "wiki"],
+  ["Price", "$17.99", "on Steam today.", "store"],
+  ["Sold", "70,000 in two weeks", "and over a million by February 2026. [[million]]", "gdco"]
+ ],
+ "story": [
+  {
+   "title": "One sentence",
+   "at": "2022-05",
+   "clip": [257065618, 2],
+   "text": [
+    "Their first game was loved but very hard to sell, and its income shrank every month. So they planned a second one with strict rules: one place, one character, and ==a hook that fits in a sentence==. [[doc]] [[medium]]",
+    "Howard-Arias had been spending months on marketing for Scarlet Hollow. Writing another game looked like ==a better use of that time==. [[medium]]",
+    "The first name idea was an ironic \"Save the Princess\". Then they thought of slay, looked it up, and ==nobody had used it==. [[doc]]"
+   ]
+  },
+  {
+   "title": "Everything on one day",
+   "at": "2022-07-25",
+   "gain": ["2,600", "wishlists on the first day"],
+   "clip": [257065618, 14],
+   "text": [
+    "They picked a quiet week, away from the big summer shows. ==The page, the trailer and two long YouTube videos== went up together, and an email went to 8,300 people. [[medium]]",
+    "Gab Smolders and Alpha Beta Gamer ==had played the demo early== and waited for the date. A PR team, Vicarious PR, helped to plan it and wrote to the press. [[medium]]",
+    "The day brought just over 2,600 wishlists, more than their first game got in its first week. After a week it was ==a little under 14,000==. [[medium]]"
+   ]
+  },
+  {
+   "title": "A week of waiting",
+   "at": "2022-08-01",
+   "gain": ["25,000", "wishlists in two weeks"],
+   "clip": [257065618, 40],
+   "watch": [
+    { "where": "Steam", "what": "Read the demo post", "url": "https://store.steampowered.com/news/app/1989270/view/4587497456695583999" }
+   ],
+   "text": [
+    "For seven days ==only their Patreon supporters and video makers== could play the demo. More big YouTubers wrote and asked for a key. Then it opened to everybody, on day one of a Steam event for tiny teams. [[medium]]",
+    "One of them was ManlyBadassHero. ==About one player in ten== later said that was where they had found the game. [[medium]] [[doc]]",
+    "The demo ends at the most exciting moment, and then shows their first game. Sales of that one ==went up five times==. [[medium]]"
+   ]
+  },
+  {
+   "title": "A festival that was just okay",
+   "at": "2022-10",
+   "gain": ["6,000", "wishlists from Next Fest"],
+   "clip": [256968188, 8],
+   "text": [
+    "They entered Next Fest early, because October suits a horror game. It brought ==around 6,000 wishlists==. The demo had ==nothing new== for people who had played it. [[doc]]",
+    "They were ==at the top of page two== in every list, which few people open. [[doc]]",
+    "A small event by IndieCade gave about 1,500 more. After that the numbers ==slowly went down for months==. [[doc]]"
+   ]
+  },
+  {
+   "title": "A crowd at PAX",
+   "at": "2023-03-21",
+   "gain": ["5,000", "wishlists in a week"],
+   "clip": [256968188, 18],
+   "watch": [
+    { "where": "Steam", "what": "Read the PAX post", "url": "https://store.steampowered.com/news/app/1989270/view/5059267908815580289" }
+   ],
+   "text": [
+    "The game won one of ==eleven free booths at PAX East==. They rented a huge screen and a loud speaker, and the crowd decided together what to do with the princess. [[doc]]",
+    "A bigger demo went up on Steam at the same time, with ==four new princesses==. [[pax]]",
+    "About ten people were usually watching, and ==around 1,000 cards== with a code for the Steam page were gone by the end. The week brought about 5,000 wishlists. [[doc]]"
+   ]
+  },
+  {
+   "title": "Small events, big results",
+   "at": "2023-08",
+   "when": "Spring and summer 2023",
+   "clip": [257065618, 20],
+   "text": [
+    "LudoNarraCon, a festival only for story games, ==did more for them than Next Fest did==. Then a German streamer played the demo, and Germany went from tenth to second on their list in a week. [[doc]]",
+    "LudoNarraCon shows ==only about 50 games==, and people choose them by hand. Howard-Arias wants more events like that. [[doc]]",
+    "The streamer was GronkH. The game was only in English, and German players ==did not seem to mind==. [[doc]]"
+   ]
+  },
+  {
+   "title": "Drawn by hand",
+   "at": "2023-09-06",
+   "clip": [256968188, 32],
+   "watch": [
+    { "where": "Steam", "what": "Read the announcement", "url": "https://store.steampowered.com/news/app/1989270/view/6079346804886837235" }
+   ],
+   "text": [
+    "The release date trailer was ==animated completely by hand==. It took about 3 percent of all the work on the game. IGN showed it at a horror event, and it went viral. [[doc]]",
+    "The show was ==Fear Fest==, and IGN also put the trailer on its own YouTube channel. [[fear]] [[doc]]",
+    "It lifted the number of wishlists they got ==on a normal day==, right up to the launch. [[doc]]"
+   ]
+  },
+  {
+   "title": "Three days late, by luck",
+   "at": "2023-10-23",
+   "gain": ["7,000+", "wishlists in one weekend"],
+   "clip": [256968188, 59],
+   "watch": [
+    { "where": "Steam", "what": "Read the million post", "url": "https://store.steampowered.com/news/app/1989270/view/1823191198611815" }
+   ],
+   "text": [
+    "So many games came out that week that Steam was slow to approve theirs. They moved from Friday to Monday, and got ==a whole weekend on the list of upcoming games==. [[doc]]",
+    "They had read that ==336 games launched that week==. The extra weekend brought more than 7,000 wishlists. [[doc]]",
+    "Two weeks later 70,000 people had bought it. In February 2026 ==it passed a million==. [[gdco]] [[million]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Announcement", "did": "Trailer, store page, demo videos and email on the same day, then a public demo a week later.", "brought": "25,000 wishlists in two weeks", "source": "medium" },
+  { "name": "Horror YouTubers", "did": "A few got the demo early, with a date to wait for. Others then asked for it.", "brought": "About 10 percent of players found the game through one channel", "source": "doc" },
+  { "name": "PAX East", "did": "A big screen with sound, where the crowd played together.", "brought": "About 5,000 wishlists", "source": "doc" },
+  { "name": "Next Fest", "did": "Entered a year before launch, with an old demo.", "brought": "About 6,000 wishlists", "source": "doc" }
+ ],
+ "misses": [
+  { "text": "Next Fest was only okay. The demo had nothing new in it.", "source": "doc" },
+  { "text": "The game was only in English at launch, and few people in China and Japan bought it.", "source": "doc" },
+  { "text": "Writing to the press for their first game took a lot of time and gave little back.", "source": "medium" }
+ ],
+ "luck": [
+  "Steam was flooded with games in the week they had picked, and the delay gave them a free weekend on the front lists.",
+  "The voice of the narrator, Jonathan Sims, already had a big audience from a horror podcast."
+ ],
+ "copy": [
+  "Test the idea by saying it in one sentence to somebody who does not play this kind of game.",
+  "Give two or three video makers the demo early, with the same date for all.",
+  "End the demo at its best moment, and ask for the wishlist right there.",
+  "Look for small festivals about your kind of game.",
+  "Translate the store page even if the game is in one language, and ask people which one they need."
+ ],
+ "quotes": [
+  { "text": "You wouldn’t market your book by saying ‘this is a book,’ so you shouldn’t market your visual novel by saying ‘this is a visual novel.’", "by": "Tony Howard-Arias, Black Tabby Games", "source": "doc" }
+ ],
+ "lessons": ["store-page-and-wishlists", "creative-constraints", "scope-and-cutting"],
+ "sources": [
+  { "id": "doc", "kind": "article", "title": "Slay the Princess: full interview", "by": "Tony Howard-Arias", "year": 2023, "url": "https://docs.google.com/document/d/10CGc26iR6gC9v50HEup2pOx1qWNCVfL7", "first": true, "why": "More than ten pages by the developer, with a number for almost every event." },
+  { "id": "medium", "kind": "article", "title": "How Slay the Princess earned 25,000 wishlists in two weeks", "by": "Tony Howard-Arias", "year": 2022, "url": "https://blacktabbygames.medium.com/how-slay-the-princess-earned-25-000-wishlists-in-two-weeks-3c69304312bc", "why": "Written two weeks after the announcement, with the whole plan." },
+  { "id": "gdco", "kind": "article", "title": "Slay The Princess: how did this horror game go viral?", "by": "Simon Carless, GameDiscoverCo", "year": 2023, "url": "https://newsletter.gamediscover.co/p/slay-the-princess-how-did-this-horror", "why": "The launch numbers." },
+  { "id": "pax", "kind": "article", "title": "Slay the Princess is coming to PAX East with a new demo!", "by": "Black Tabby Games", "year": 2023, "url": "https://store.steampowered.com/news/app/1989270/view/5059267908815580289", "why": "What the show gave them, and what was in the new demo." },
+  { "id": "fear", "kind": "article", "title": "Slay the Princess is coming to Fear Fest!", "by": "Black Tabby Games", "year": 2023, "url": "https://store.steampowered.com/news/app/1989270/view/6079346804886837235", "why": "The date and the place of the big trailer." },
+  { "id": "million", "kind": "article", "title": "Slay the Princess has officially surpassed one million units sold", "by": "Black Tabby Games", "year": 2026, "url": "https://store.steampowered.com/news/app/1989270/view/1823191198611815", "why": "The million, in their own words." },
+  { "id": "wiki", "kind": "article", "title": "Slay the Princess", "by": "Wikipedia", "year": 2026, "url": "https://en.wikipedia.org/wiki/Slay_the_Princess", "why": "The engine and the console publisher." },
+  { "id": "store", "kind": "article", "title": "Slay the Princess: The Pristine Cut on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/1989270/", "why": "The price." }
+ ]
+}

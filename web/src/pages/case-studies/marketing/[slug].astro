@@ -177,7 +177,7 @@ const schema = {
         ))}
       </ol>
       <p class="credit">
-        Footage from the trailers on the <a href={`https://store.steampowered.com/app/${launch.steam}/`} target="_blank" rel="noopener noreferrer">Steam page of {launch.game}</a>.
+        Footage from the trailers on the <a href={`https://store.steampowered.com/app/${launch.steam}/`} target="_blank" rel="noopener noreferrer">Steam page of {launch.game}</a>{launch.game.endsWith('.') ? '' : '.'}
       </p>
     </section>
 

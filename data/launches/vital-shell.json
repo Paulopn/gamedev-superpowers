@@ -1,0 +1,130 @@
+{
+ "game": "Vital Shell",
+ "studio": "MarvinWizard",
+ "genre": "Mech survivors-like",
+ "steam": 3741860,
+ "released": "2026-01-07",
+ "title": "How Vital Shell launched with 17,826 wishlists after a quiet year",
+ "strategy": "Take a genre people already know, and give it one look that nobody else has.",
+ "takeaway": "Nobody was excited before launch. Then they played it.",
+ "tldr": {
+  "play": "A developer with a day job spent about a year on a small game that looks and sounds ==exactly like a 1990s console==. The campaign was slow, and every step was done.",
+  "payoff": "17,826 wishlists on launch day, 6,652 of them from ==one week on Steam's upcoming list==.",
+  "catch": "Emails to streamers got ==almost no answers==. Many said later that they had missed them.",
+  "steal": "==Collect real covers==, menus and music from the time you want to copy, and compare your work with them."
+ },
+ "wishlists": {
+  "total": "17,826",
+  "when": "on launch day",
+  "points": [
+   ["2025-06-18", 240, "htmag", "First days of the page", true],
+   ["2025-10-12", 4573, "htmag", "Before Next Fest"],
+   ["2025-12-31", 8367, "htmag", "Before the upcoming list"],
+   ["2026-01-07", 17826, "htmag", "Launch day"]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "who paid musicians for their tracks.", "htmag"],
+  ["Publisher", "Self-published", "The developer is the publisher on Steam.", "store"],
+  ["Experience", "Their first real game", "made next to a full-time job, which they kept.", "htmag"],
+  ["Funding", null],
+  ["Time to make", "About 15 months", "with the time to learn the engine.", "htmag"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", "Godot", "learned for this game.", "htmag"],
+  ["Price", "$5.99", "on Steam today.", "store"],
+  ["Sold", null]
+ ],
+ "story": [
+  {
+   "title": "A game in a box",
+   "at": "2025-01",
+   "clip": [257168143, 4],
+   "text": [
+    "It was a first game, so the plan had to ==fit in a year==. No big maps and no quests, just one arena, waves of enemies and a mech. [[htmag]]",
+    "==Brotato was the model==, because it is small and easy to understand. The mechs and the 1990s look were still free to take. [[htmag]]",
+    "The developer watched films from the 1990s and long videos of old games, and collected ==real PlayStation covers==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The page opens quietly",
+   "at": "2025-06",
+   "when": "Seven months before launch",
+   "gain": ["9", "wishlists a day"],
+   "clip": [257168143, 10],
+   "text": [
+    "The Steam page brought 240 wishlists, and then ==about 9 a day==. That is normal for a small game, and did not look like a hit. [[htmag]]",
+    "The music came from artists on YouTube and Bandcamp. The developer made each one ==a small trailer with their own song==, and asked for a license. They all liked it, and gave a good price. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The demo disk",
+   "at": "2025-08",
+   "gain": ["2,264", "wishlists from the demo trailer"],
+   "clip": [257168143, 18],
+   "text": [
+    "The demo came two months before Next Fest. Its trailer called it ==a Demo Disk==, like the ones that used to come with magazines. [[htmag]]",
+    "That trailer alone brought ==2,264 wishlists==. [[htmag]]",
+    "==IGN noticed the trailers== and asked to show them on GameTrailers. [[htmag]]"
+   ]
+  },
+  {
+   "title": "An okay Next Fest",
+   "at": "2025-10-13",
+   "gain": ["2,187", "wishlists from Next Fest"],
+   "clip": [257168143, 16],
+   "watch": [
+    { "where": "Steam", "what": "Read the post after the festival", "url": "https://store.steampowered.com/news/app/3741860/view/1815580768298876" }
+   ],
+   "text": [
+    "They joined the last festival before launch with 4,573 wishlists and came out with ==2,187 more==. Good, not great. [[htmag]]",
+    "The developer was happiest about ==the feedback==, and then turned to finishing the full game. [[fest]] [[htmag]]"
+   ]
+  },
+  {
+   "title": "A week on the list",
+   "at": "2025-12-31",
+   "gain": ["6,652", "wishlists in a week"],
+   "clip": [257168143, 22],
+   "text": [
+    "The launch was set for just after New Year. The game stayed on ==Steam's list of upcoming games for seven days==, and that brought more than any festival. [[htmag]]",
+    "==6,652 wishlists== came in that week. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Then people played it",
+   "at": "2026-01-07",
+   "clip": [257261167, 20],
+   "text": [
+    "At launch it spread ==by word of mouth==. Reviewers said it was just a very good version of something they knew. [[htmag]]",
+    "Big streamers bought it themselves, and told the developer ==they had missed the email==. [[htmag]]",
+    "The makers of Vampire Survivors asked for a bundle. It has earned ==enough for a decent car==. [[htmag]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Upcoming list", "did": "A launch date in a quiet week.", "brought": "6,652 wishlists in seven days", "source": "htmag" },
+  { "name": "Trailers", "did": "Each one made like a real 1990s advert.", "brought": "2,264 wishlists from the one for the demo", "source": "htmag" },
+  { "name": "Next Fest", "did": "The last one before launch.", "brought": "2,187 wishlists", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "Writing to streamers before launch was hard, and almost nobody answered.", "source": "htmag" },
+  { "text": "Social media helped to start a small community, but did not bring many wishlists.", "source": "htmag" }
+ ],
+ "luck": [
+  "The makers of Vampire Survivors noticed the game and wrote first."
+ ],
+ "copy": [
+  "Set a limit of one year, and choose a design that fits in it.",
+  "Study real things from the time you want to copy, and keep a folder.",
+  "Show a musician their own song in your trailer before you ask for it.",
+  "Look for a launch week with few other games."
+ ],
+ "quotes": [],
+ "lessons": ["scope-and-cutting", "creative-constraints", "store-page-and-wishlists", "choosing-an-engine"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "2026 State of Bullet Heavens: How Vital Shell Succeeded", "by": "Chris Zukowski, How To Market A Game", "year": 2026, "url": "https://howtomarketagame.com/2026/05/19/2026-state-of-bullet-heavens-how-vital-shell-succeeded/", "first": true, "why": "A number for every step, and a long talk with the developer." },
+  { "id": "fest", "kind": "article", "title": "Post Next Fest Update", "by": "MarvinWizard", "year": 2025, "url": "https://store.steampowered.com/news/app/3741860/view/1815580768298876", "why": "What came after the festival." },
+  { "id": "store", "kind": "article", "title": "Vital Shell on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/3741860/", "why": "The price today and the publisher." }
+ ]
+}

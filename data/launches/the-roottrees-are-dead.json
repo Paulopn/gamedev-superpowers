@@ -1,0 +1,133 @@
+{
+ "game": "The Roottrees are Dead",
+ "studio": "Evil Trout",
+ "genre": "Detective puzzle",
+ "steam": 2754380,
+ "released": "2025-01-15",
+ "title": "How The Roottrees are Dead sold 100,000 copies with 13,000 wishlists",
+ "strategy": "Release a free version first, find out if people love it, and only then build the paid one.",
+ "takeaway": "The free version proved the game. The wishlists stayed small, and it did not matter.",
+ "tldr": {
+  "play": "A game jam idea became ==a free browser game that people told each other about==. A fan offered to rebuild it for Steam, and one good email did most of the marketing.",
+  "payoff": "13,000 wishlists at launch, over $1 million in about three months, and ==100,000 copies by July==.",
+  "catch": "There was no demo, no festival and almost no marketing for a year. It worked because ==the free game already had fans==.",
+  "steal": "When you write to somebody, ==name a game they already said they love==."
+ },
+ "wishlists": {
+  "total": "13,000",
+  "when": "on launch day",
+  "points": [
+   ["2024-12-31", 8000, "htmag", "Before the last push", true],
+   ["2025-01-15", 13000, "htmag", "Launch day", true]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people and an artist", "Jeremy Johnston made the first version. Robin Ward rebuilt it. Henning Ludvigsen drew the portraits. [[wiki]]", "htmag"],
+  ["Publisher", "Self-published", "through Evil Trout, Ward's company.", "store"],
+  ["Experience", "A designer and a programmer", "Johnston had designed levels for Monster Jam games. Ward had built the company behind Discourse, a forum tool.", "htmag"],
+  ["Funding", "Ward paid", "for the artist and the new version, and shares the income with Johnston.", "htmag"],
+  ["Time to make", "About 2 years", "from the game jam in January 2023 to Steam in January 2025.", "htmag"],
+  ["Audience before", "Fans of the free version", "It earned $3,000 in tips in its first month.", "htmag"],
+  ["Ad spend", null],
+  ["Engine", "Godot", "The free browser version was written from scratch again.", "htmag"],
+  ["Price", "$19.99", "on Steam today.", "store"],
+  ["Sold", "100,000 by July 2025", "on Steam alone.", "sold"]
+ ],
+ "story": [
+  {
+   "title": "One weekend",
+   "at": "2023-01",
+   "clip": [257061471, 12],
+   "text": [
+    "The theme of a game jam was \"roots\". Johnston thought of ==a family tree==, and made a game where you work out who everybody is. [[htmag]]",
+    "It was inspired by ==Return of the Obra Dinn== and Her Story. After 48 hours the core was there. [[htmag]]",
+    "Testers loved it, so Johnston kept going. The presenter ==Day9== played an early build on stream and was amazed. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Free, with AI pictures",
+   "at": "2023-11",
+   "gain": ["$3,000", "in tips in a month"],
+   "clip": [257061471, 62],
+   "text": [
+    "After months of testing it went online for free. The portraits were made with AI, so Johnston ==did not want to charge==. People left ==$3,000 in tips==. [[htmag]]",
+    "It took about eight hours to finish, with ==50 people to identify==. [[htmag]]",
+    "No video about it had more than 6,000 views. ==People simply told each other==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A fan with a broken arm",
+   "at": "2023-11",
+   "clip": [257061471, 20],
+   "text": [
+    "Robin Ward ==broke an arm on a dog walk==, and looked for slow games to play. Ward found this one, loved it, and offered to rebuild it for Steam. [[htmag]]",
+    "Ward would write all the code again and pay an artist to ==replace every AI picture==, for a share of the income. [[htmag]]",
+    "To show they meant it, Ward rebuilt the main room ==within days==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Ten months on its own",
+   "at": "2024-02",
+   "gain": ["8,000", "wishlists in ten months"],
+   "clip": [257061471, 30],
+   "text": [
+    "A marketing talk convinced them to open the Steam page at once. Then Ward just worked. ==No demo, no streamers, no festivals==. [[htmag]]",
+    "The page slowly ==got to 8,000 wishlists==, from people who knew the free game. [[htmag]]",
+    "Ward was ==the only programmer==, and did not want to split the time. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The right first sentence",
+   "at": "2025-01-08",
+   "when": "One week before launch",
+   "gain": ["13,000", "wishlists at launch"],
+   "clip": [257061471, 40],
+   "text": [
+    "Two weeks before launch they started to write to the press. ==One email went to the reporter Jason Schreier==. A week before launch, Schreier told everybody about the game. [[htmag]]",
+    "The subject said: \"==I know you loved Golden Idol== - I think you'd like my game!\" [[htmag]]",
+    "At the same time Steam put it on the list of upcoming games, and ==the count went past 13,000==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A game for people who read",
+   "at": "2025-01-15",
+   "gain": ["100,000", "copies by July"],
+   "clip": [257061471, 76],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/2754380/view/1803527891868362" }
+   ],
+   "text": [
+    "Reviewers loved it, which makes sense for ==a game about reading and searching==. It had 1,000 reviews in three weeks. [[htmag]]",
+    "By the end of April it had earned ==over $1 million==. Johnston came back to work on it full time. [[htmag]]",
+    "In July it ==passed 100,000 copies==. [[sold]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "The free version", "did": "A complete game in the browser, free, with a tip jar.", "brought": "The fans who filled the page for ten months", "source": "htmag" },
+  { "name": "Personal emails", "did": "Written two weeks before launch, to people who like this kind of game.", "brought": "One post by Jason Schreier, and reviews on launch day", "source": "htmag" },
+  { "name": "Upcoming list", "did": "Steam's own list, in the last days.", "brought": "Part of the last 5,000 wishlists", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "There was no demo, so they could not join Next Fest or give streamers something early.", "source": "htmag" },
+  { "text": "The AI portraits kept the first version from being sold, and probably from being better known.", "source": "htmag" }
+ ],
+ "luck": [
+  "Ward found the game only because of a broken arm.",
+  "A famous reporter happened to love this exact kind of puzzle."
+ ],
+ "copy": [
+  "Put a small, complete version online for free and watch if people talk about it.",
+  "Keep the free version up, and give the paid one more to do.",
+  "Open the store page as soon as you know you will make it.",
+  "Start your email with the game the reader loves, not with your own."
+ ],
+ "quotes": [],
+ "lessons": ["store-page-and-wishlists", "running-a-playtest", "finishing-a-game", "choosing-an-engine"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "How an itch.io game became a million-dollar hit: The Roottrees are Dead", "by": "Chris Zukowski, How To Market A Game", "year": 2025, "url": "https://howtomarketagame.com/2025/04/28/how-an-itch-io-game-became-a-million-dollar-hit-the-roottrees-are-dead/", "first": true, "why": "The full story of both versions, told with the two developers." },
+  { "id": "sold", "kind": "article", "title": "The Roottrees are Dead has sold 100k copies!", "by": "Evil Trout", "year": 2025, "url": "https://store.steampowered.com/news/app/2754380/view/1803527891868362", "why": "The sales by July 2025." },
+  { "id": "wiki", "kind": "article", "title": "The Roottrees Are Dead", "by": "Wikipedia", "year": 2026, "url": "https://en.wikipedia.org/wiki/The_Roottrees_Are_Dead", "why": "The right spelling of the names, and who owns what." },
+  { "id": "store", "kind": "article", "title": "The Roottrees are Dead on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/2754380/", "why": "The price today and the publisher." }
+ ]
+}

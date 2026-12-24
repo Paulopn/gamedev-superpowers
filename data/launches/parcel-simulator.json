@@ -1,0 +1,124 @@
+{
+ "game": "Parcel Simulator",
+ "studio": "Dansan Digital",
+ "genre": "Warehouse job simulator",
+ "steam": 2424010,
+ "released": "2025-06-20",
+ "title": "How a demo took Parcel Simulator from 7,000 to 42,000 wishlists",
+ "strategy": "Put out a demo of the first few levels, polished like a finished game, and mail it to every fitting video maker.",
+ "takeaway": "640 days with only a page brought 7,000 wishlists. 116 days with a demo brought 35,000.",
+ "tldr": {
+  "play": "One developer had a store page for almost two years, and ==it barely moved==. Then the demo came out a few days before a big festival, and everything sped up.",
+  "payoff": "From 11 wishlists a day to 362 a day, and ==50,000 copies sold in two weeks==.",
+  "catch": "The demo took far longer than planned, because ==the last bit of polish== always does.",
+  "steal": "Decide early ==which part of the game will be the demo==, and build that part first."
+ },
+ "wishlists": {
+  "total": "42,000",
+  "when": "on launch day",
+  "points": [
+   ["2025-02-23", 7000, "htmag", "Before the demo", true],
+   ["2025-04-04", 28000, "dev", "Six weeks with a demo", true],
+   ["2025-06-20", 42000, "htmag", "Launch day", true]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "Dan, who works in the UK as Dansan Digital.", "htmag"],
+  ["Publisher", "Self-published", "The studio is also named as the publisher on Steam.", "store"],
+  ["Experience", "Their first game", "Dan calls it a learning project that was meant to take three to six months.", "htmag"],
+  ["Funding", null],
+  ["Time to make", "Over 2 years", "The store page went up in May 2023, and the game came out in June 2025.", "htmag"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$17.99", "on Steam today.", "store"],
+  ["Sold", "50,000 in two weeks", "10,000 of them in the first 24 hours.", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "A page and nothing to play",
+   "at": "2023-05-22",
+   "clip": [256959751, 14],
+   "text": [
+    "A small learning project got a Steam page. A few hundred people wishlisted it, so Dan started to ==study how games are sold==, and made it bigger. [[htmag]]",
+    "You check parcels in a warehouse, ==a bit like Papers, Please==. Later you can build machines that do the boring part. [[htmag]]",
+    "The plan was three to six months of work, and ==no demo at all==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The slow part",
+   "at": "2024-07-15",
+   "when": "Summer 2024",
+   "gain": ["1,000", "wishlists from one event"],
+   "clip": [256959751, 30],
+   "text": [
+    "For 640 days the page brought ==about 11 wishlists a day==. Two small Steam events helped a little. There was still nothing to play. [[htmag]]",
+    "An event for automation games in July 2024 gave ==about 1,000 wishlists==. Another came in August. [[htmag]]",
+    "The demo had only the first 10 to 20 percent of the game, but that part ==had to feel finished==. That took a long time. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The demo, four days before the test",
+   "at": "2025-02-24",
+   "gain": ["10,000", "wishlists from Next Fest"],
+   "clip": [256959751, 38],
+   "text": [
+    "The demo went up just as Next Fest started, which is risky. ==About 15 people from Discord== had tested it for months, so it held. It brought ==10,000 wishlists== in a week. [[htmag]]",
+    "Dan ==had expected about 1,500==. Videos on YouTube had already started, and Steam then showed the demo to more people. [[htmag]]",
+    "At the busiest moment ==about 300 people== were playing at once. [[htmag]]"
+   ]
+  },
+  {
+   "title": "One email to the right channel",
+   "at": "2025-05-04",
+   "gain": ["7,000", "wishlists from one video"],
+   "clip": [256959751, 36],
+   "watch": [
+    { "where": "Steam", "what": "Read the April post", "url": "https://store.steampowered.com/news/app/2424010/view/1795917897360771" }
+   ],
+   "text": [
+    "Real Civil Engineer played the demo. Dan had just written ==an email==: short, a few points, and some nice screenshots. [[htmag]]",
+    "That one video brought ==about 7,000 wishlists==. [[htmag]]",
+    "By April the demo had ==30,000 players== and the game had 28,000 wishlists. [[dev]]"
+   ]
+  },
+  {
+   "title": "Launching into the Summer Sale",
+   "at": "2025-06-20",
+   "gain": ["50,000", "copies in two weeks"],
+   "clip": [256959751, 42],
+   "text": [
+    "The game came out ==six days before Steam's biggest sale==. Most small games avoid that week, so it stayed on the front page list for the whole sale. [[htmag]]",
+    "Dan asked Steam if a new game could join the sale, and they said yes. That meant ==20 days of discount in a row==. [[htmag]]",
+    "A video by Let's Game It Out got over 2.3 million views. It arrived weeks after the email, ==without any reply==. [[htmag]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Demo", "did": "The first 10 to 20 percent of the game, polished, up for 116 days.", "brought": "About 35,000 of the 42,000 wishlists came after it", "source": "htmag" },
+  { "name": "Next Fest", "did": "Joined with a demo that was only days old.", "brought": "10,000 wishlists", "source": "htmag" },
+  { "name": "YouTubers", "did": "Short emails to many channels, again and again.", "brought": "About 7,000 wishlists from one video", "source": "htmag" },
+  { "name": "Upcoming list", "did": "Steam showed the game on its list before launch.", "brought": "About 2,000 wishlists", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "Almost two years with a page and no demo brought only 7,000 wishlists.", "source": "htmag" },
+  { "text": "Putting out the demo right before the festival was a gamble. A bad bug would have ruined the week.", "source": "htmag" }
+ ],
+ "luck": [
+  "The game looks like a job simulator and plays like a factory game, and both were popular.",
+  "Let's Game It Out never answered, and then made the video anyway."
+ ],
+ "copy": [
+  "Pick the part for the demo at the start, and finish it before the rest.",
+  "Test the demo for a few weeks with 10 or 20 strangers.",
+  "Write short emails: what the game is, a few points, three good pictures.",
+  "If you launch near a big Steam sale, ask support whether you can join."
+ ],
+ "quotes": [],
+ "lessons": ["store-page-and-wishlists", "running-a-playtest", "finishing-a-game"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "The demo effect: From 7000 wishlists to 42,000", "by": "Chris Zukowski, How To Market A Game", "year": 2025, "url": "https://howtomarketagame.com/2025/08/26/the-demo-effect-from-7000-wishlists-to-42000/", "first": true, "why": "The dates, the numbers and Dan's own words, from page to launch." },
+  { "id": "dev", "kind": "article", "title": "Devlog #001 - April 2025", "by": "Dansan Digital", "year": 2025, "url": "https://store.steampowered.com/news/app/2424010/view/1795917897360771", "why": "The count six weeks after the demo." },
+  { "id": "store", "kind": "article", "title": "Parcel Simulator on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/2424010/", "why": "The price today and the publisher." }
+ ]
+}
