@@ -1,6 +1,7 @@
 ---
 // How one game found its players, from its file in data/launches/.
 import Button from '../../../components/Button.astro';
+import CampaignStep from '../../../components/CampaignStep.astro';
 import Cartridge from '../../../components/Cartridge.astro';
 import WishlistChart from '../../../components/WishlistChart.astro';
 import Base from '../../../layouts/Base.astro';
@@ -24,21 +25,17 @@ const text = (paragraph: string) =>
   renderInline(paragraph).replace(/(?: ?\[\[\w+\]\])+/g, (marks) =>
     [...marks.matchAll(/\w+/g)].map(([id]) => id).sort((a, b) => number(a) - number(b)).map(cite).join(''),
   );
-const anchor = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-
 const day = (date: string, options: Intl.DateTimeFormatOptions = { day: 'numeric' }) =>
   new Date(date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', ...options });
-const { points, total, when } = launch.wishlists;
+const { points } = launch.wishlists;
 const first = launch.sources.find((source) => source.first)!;
 
-const parts = [
-  ...launch.story.map(({ title }) => title),
-  'Where the wishlists came from',
-  'What did not work',
-  'What they had going for them',
-  'Worth copying',
-  ...(launch.posts ? ['The posts themselves'] : []),
-  'Sources',
+const made = (label: string) => launch.setup.find((row) => row[0] === label)?.[1] ?? `${label} not public`;
+const brief = [
+  ['The play', launch.tldr.play],
+  ['The payoff', launch.tldr.payoff],
+  ['The catch', launch.tldr.catch],
+  ['Steal this', launch.tldr.steal],
 ];
 
 const schema = {
@@ -65,119 +62,124 @@ const schema = {
 
     <header class="study-hero" style={`--art: url(${url(`covers/${launch.cartridge.cover}.webp`)})`}>
       <div class="study-hero-body">
-        <p class="kicker">How {launch.game} found its players</p>
         <h1 class="page-title">{launch.title}</h1>
-        <p class="lead">{launch.strategy}</p>
-        <ul class="byline-pills" aria-label="About the game">
-          <li>{launch.studio}</li>
+        <ul class="byline-pills" aria-label="At a glance">
+          <li>{made('Team')}</li>
+          <li>{made('Publisher') === 'None' ? 'No publisher' : `Publisher: ${made('Publisher')}`}</li>
+          <li>{made('Experience')}</li>
           <li>{launch.genre}</li>
-          <li>{launch.released ? `Released ${day(launch.released)}` : 'Not released yet'}</li>
+          <li>{launch.released ? day(launch.released) : 'Not out yet'}</li>
         </ul>
         <div class="hero-actions">
-          <Button href={first.url} target="_blank">{launch.video && first.kind === 'video' ? 'Watch' : 'Read'} the creator’s account ↗</Button>
+          <Button href="#story">The full story ↓</Button>
+          <Button href={first.url} target="_blank" variant="secondary">The creator’s own account ↗</Button>
           <Button href={`https://store.steampowered.com/app/${launch.steam}/`} target="_blank" variant="secondary">Steam page ↗</Button>
         </div>
       </div>
       <Cartridge study={launchStudy(launch)} eager />
     </header>
 
-    <section class="figures" aria-label="In numbers">
-      <p class="total"><strong>{total}</strong> wishlists {when}</p>
-      <dl>
-        <div><dt>Team</dt><dd>{launch.team}</dd></div>
-        {launch.facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+    <section class="block" aria-labelledby="tldr">
+      <h2 id="tldr">TL;DR</h2>
+      <dl class="tldr">{brief.map(([label, line]) => <div><dt>{label}</dt><dd set:html={renderInline(line)} /></div>)}</dl>
+    </section>
+
+    <section class="block" aria-labelledby="setup">
+      <h2 id="setup">Who made it, and with what</h2>
+      <dl class="setup">
+        {launch.setup.map(([label, value, detail, source]) => (
+          <div>
+            <dt>{label}</dt>
+            <dd>
+              {value ? <strong>{value} {!detail && source && <Fragment set:html={cite(source)} />}</strong> : 'Not public'}
+              {detail && <span set:html={text(`${detail} [[${source}]]`)} />}
+            </dd>
+          </div>
+        ))}
       </dl>
     </section>
 
     {points.length > 1 && (
-      <section class="section-block" aria-label="Wishlists over time">
+      <section class="block" aria-labelledby="wishlists">
+        <h2 id="wishlists">{launch.wishlists.total} wishlists {launch.wishlists.when}</h2>
         <WishlistChart points={points} game={launch.game} />
-        <details>
-          <summary>The numbers as a table</summary>
-          <table>
-            <thead><tr><th scope="col">Date</th><th scope="col">Wishlists</th><th scope="col">What happened</th></tr></thead>
-            <tbody>
-              {points.map(([date, count, source, event, about]) => (
-                <tr>
-                  <td>{about ? `About ${day(date, {})}` : day(date)}</td>
-                  <td>{count.toLocaleString('en-US')}</td>
-                  <td>{event} <Fragment set:html={cite(source)} /></td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </details>
       </section>
     )}
 
-    <div class="reading">
-      <nav class="contents" aria-labelledby="contents-title">
-        <h2 id="contents-title">On this page</h2>
-        <ol>{parts.map((title) => <li><a href={`#${anchor(title)}`}>{title}</a></li>)}</ol>
-      </nav>
+    <section class="story" aria-labelledby="story">
+      <h2 id="story">The full story</h2>
+      {launch.story.map((step, index) => (
+        <CampaignStep step={step} index={index + 1} slug={launch.slug} text={text} id={`step-${index + 1}`} />
+      ))}
+    </section>
 
-      <div class="prose">
-        <p class="takeaway">{launch.takeaway}</p>
-        {launch.story.map((part) => (
-          <>
-            <h2 id={anchor(part.title)}>{part.title}</h2>
-            {part.text.map((paragraph) => <p set:html={text(paragraph)} />)}
-          </>
+    {launch.quotes?.map((quote) => (
+      <figure class="said">
+        <blockquote>“{quote.text}”</blockquote>
+        <figcaption>{quote.by} <Fragment set:html={cite(quote.source)} /></figcaption>
+      </figure>
+    ))}
+
+    <section class="block" aria-labelledby="channels">
+      <h2 id="channels">Where the wishlists came from</h2>
+      <ul class="channels">
+        {launch.channels.map((channel) => (
+          <li>
+            <h3>{channel.name}</h3>
+            <p>{channel.did}</p>
+            <p class="brought">{channel.brought} <Fragment set:html={cite(channel.source)} /></p>
+          </li>
         ))}
-        {launch.quotes?.map((quote) => (
-          <figure class="said">
-            <blockquote>“{quote.text}”</blockquote>
-            <figcaption>{quote.by} <Fragment set:html={cite(quote.source)} /></figcaption>
-          </figure>
-        ))}
+      </ul>
+    </section>
 
-        <h2 id={anchor('Where the wishlists came from')}>Where the wishlists came from</h2>
-        <ul class="channels">
-          {launch.channels.map((channel) => (
-            <li>
-              <h3>{channel.name}</h3>
-              <p>{channel.did}</p>
-              <p class="brought">{channel.brought} <Fragment set:html={cite(channel.source)} /></p>
-            </li>
-          ))}
-        </ul>
-
-        <h2 id={anchor('What did not work')}>What did not work</h2>
-        <ul>{launch.misses.map((miss) => <li set:html={text(`${miss.text} [[${miss.source}]]`)} />)}</ul>
-
-        <h2 id={anchor('What they had going for them')}>What they had going for them</h2>
-        <ul>{launch.luck.map((item) => <li>{item}</li>)}</ul>
-
-        <h2 id={anchor('Worth copying')}>Worth copying</h2>
-        <ol>{launch.copy.map((item) => <li>{item}</li>)}</ol>
+    <div class="lists">
+      <section aria-labelledby="copy">
+        <h2 id="copy">Worth copying</h2>
+        <ol>{launch.copy.map((item) => <li set:html={renderInline(item)} />)}</ol>
         <p>
-          The lessons behind it:{' '}
-          {launch.lessons.map((slug, index) => <>{index > 0 && ', '}<a href={lessonPageUrl(slug)}>{getLesson(slug).name}</a></>)}.
+          Learn it:{' '}
+          {launch.lessons.map((slug, index) => <>{index > 0 && ', '}<a href={lessonPageUrl(slug)}>{getLesson(slug).name}</a></>)}
         </p>
-
-        {launch.posts && (
-          <>
-            <h2 id={anchor('The posts themselves')}>The posts themselves</h2>
-            <ul class="posts">
-              {launch.posts.map((post) => (
-                <li><a href={post.url} target="_blank" rel="noopener noreferrer"><small>{post.where}</small>{post.what} ↗</a></li>
-              ))}
-            </ul>
-          </>
-        )}
-
-        <h2 id={anchor('Sources')}>Sources</h2>
-        <ol class="origins">
-          {launch.sources.map((source, index) => (
-            <li id={`source-${index + 1}`}>
-              <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>
-              <span>{source.by}, {source.year}{source.first && ' · Start here'}</span>
-              <span>{source.why}</span>
-            </li>
-          ))}
-        </ol>
-      </div>
+      </section>
+      <section aria-labelledby="luck">
+        <h2 id="luck">What you may not have</h2>
+        <ul>{launch.luck.map((item) => <li>{item}</li>)}</ul>
+        <h2>What did not work</h2>
+        <ul>{launch.misses.map((miss) => <li set:html={text(`${miss.text} [[${miss.source}]]`)} />)}</ul>
+      </section>
     </div>
+
+    <section class="block" aria-labelledby="sources">
+      <h2 id="sources">Where this comes from</h2>
+      <details>
+        <summary>Every published wishlist number</summary>
+        <table>
+          <thead><tr><th scope="col">Date</th><th scope="col">Wishlists</th><th scope="col">What happened</th></tr></thead>
+          <tbody>
+            {points.map(([date, count, source, event, about]) => (
+              <tr>
+                <td>{about ? `About ${day(date, {})}` : day(date)}</td>
+                <td>{count.toLocaleString('en-US')}</td>
+                <td>{event} <Fragment set:html={cite(source)} /></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </details>
+      <ol class="origins">
+        {launch.sources.map((source, index) => (
+          <li id={`source-${index + 1}`}>
+            <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>
+            <span>{source.by}, {source.year}{source.first && ' · Start here'}</span>
+            <span>{source.why}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="credit">
+        Footage from the trailers on the <a href={`https://store.steampowered.com/app/${launch.steam}/`} target="_blank" rel="noopener noreferrer">Steam page of {launch.game}</a>.
+      </p>
+    </section>
 
     <nav class="pager" aria-label="More games">
       {previous && (
@@ -197,47 +199,148 @@ const schema = {
 </Base>
 
 <style>
-  .figures {
+  .study {
+    gap: var(--space-section);
+  }
+
+  .crumbs {
+    margin-bottom: calc(var(--space-6) - var(--space-section));
+  }
+
+  .block,
+  .lists section {
     display: grid;
+    align-content: start;
     gap: var(--space-5);
   }
 
-  .total {
-    color: var(--color-text-muted);
-    font-size: var(--text-lead);
+  .block > h2,
+  .story > h2,
+  .lists h2 {
+    font: var(--weight-strong) var(--text-heading) / var(--leading-heading) var(--font-serif);
+    letter-spacing: var(--tracking-heading);
   }
 
-  .total strong {
-    display: block;
-    color: var(--color-text);
-    font: var(--weight-medium) var(--text-display)/var(--leading-display) var(--font-serif);
-    letter-spacing: var(--tracking-display);
-  }
-
-  dl {
+  .tldr,
+  .setup {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--size-slot)), 1fr));
-    gap: var(--space-4) var(--space-5);
-  }
-
-  dl div {
-    padding-top: var(--space-3);
-    border-top: var(--size-hairline) solid var(--color-line-strong);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-6) var(--space-7);
   }
 
   dt {
     color: var(--color-text-muted);
-    font-size: var(--text-small);
+    font-size: var(--text-body);
   }
 
-  dd {
-    font-size: var(--text-body);
+  .tldr dd {
+    margin-top: var(--space-2);
+    font-size: var(--text-feature);
     line-height: var(--leading-snug);
   }
 
+  .setup {
+    gap: 0 var(--space-7);
+  }
+
+  .setup div {
+    display: grid;
+    grid-template-columns: var(--size-slot) minmax(0, 1fr);
+    gap: var(--space-4);
+    padding-block: var(--space-4);
+    border-top: var(--size-hairline) solid var(--color-line);
+  }
+
+  .setup dd {
+    color: var(--color-text-muted);
+    font-size: var(--text-body);
+    line-height: var(--leading-body);
+  }
+
+  .setup strong {
+    display: block;
+    color: var(--color-text);
+    font-size: var(--text-lead);
+    font-weight: var(--weight-strong);
+  }
+
+  .story {
+    display: grid;
+    gap: var(--space-section);
+  }
+
+  .story > h2 {
+    margin-bottom: calc(var(--space-6) - var(--space-section));
+    scroll-margin-top: var(--space-section);
+  }
+
+  .said {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .said blockquote {
+    font: italic var(--weight-regular) var(--text-display) / var(--leading-tight) var(--font-serif);
+    letter-spacing: var(--tracking-heading);
+    text-wrap: balance;
+  }
+
+  .said figcaption {
+    color: var(--color-text-muted);
+  }
+
+  .channels li {
+    display: grid;
+    grid-template-columns: var(--size-tile) repeat(2, minmax(0, 1fr));
+    gap: var(--space-2) var(--space-6);
+    padding-block: var(--space-4);
+    border-top: var(--size-hairline) solid var(--color-line);
+    line-height: var(--leading-body);
+  }
+
+  .channels h3 {
+    font-size: var(--text-title);
+    font-weight: var(--weight-strong);
+  }
+
+  .channels p:not(.brought) {
+    color: var(--color-text-muted);
+  }
+
+  .lists {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-7);
+  }
+
+  .lists :is(ul, ol) {
+    display: grid;
+    gap: var(--space-3);
+    padding-left: var(--space-5);
+    font-size: var(--text-lead);
+    line-height: var(--leading-body);
+    list-style: disc;
+  }
+
+  .lists ol {
+    list-style: decimal;
+  }
+
+  .lists li::marker {
+    color: var(--color-text-muted);
+  }
+
+  .lists h2:not(:first-child) {
+    margin-top: var(--space-5);
+  }
+
+  .origins span,
+  .credit,
   summary {
     color: var(--color-text-muted);
-    font-size: var(--text-small);
+  }
+
+  summary {
     cursor: pointer;
   }
 
@@ -245,7 +348,6 @@ const schema = {
     width: 100%;
     margin-top: var(--space-3);
     border-collapse: collapse;
-    font-size: var(--text-small);
   }
 
   :is(th, td) {
@@ -261,144 +363,14 @@ const schema = {
     text-align: right;
   }
 
-  .reading {
+  .origins {
     display: grid;
-    grid-template-columns: var(--size-tile) minmax(0, 1fr);
-    align-items: start;
-    gap: var(--space-7);
-  }
-
-  .contents {
-    position: sticky;
-    top: calc(var(--header-height) + var(--space-5));
-    display: grid;
-    gap: var(--space-3);
-    font-size: var(--text-small);
-    line-height: var(--leading-snug);
-  }
-
-  .contents h2 {
-    font-size: var(--text-small);
-    font-weight: var(--weight-strong);
-  }
-
-  .contents ol {
-    display: grid;
-    gap: var(--space-2);
-  }
-
-  .contents a {
-    color: var(--color-text-muted);
-    text-decoration: none;
-  }
-
-  .contents a:hover {
-    color: var(--color-text);
-  }
-
-  .takeaway {
-    font-family: var(--font-serif);
-    font-size: var(--text-h3);
-    line-height: var(--leading-snug);
-  }
-
-  .prose :global(.cite) {
-    margin-left: var(--space-1);
-    color: var(--color-text-muted);
-    font-family: var(--font-code);
-    font-size: var(--text-tiny);
-    text-decoration: none;
-    vertical-align: super;
-  }
-
-  table :global(.cite) {
-    color: var(--color-text-muted);
-  }
-
-  .prose :global(.cite:hover) {
-    color: var(--color-accent);
-  }
-
-  .said {
-    margin-top: var(--space-6);
-    padding-left: var(--space-5);
-    border-left: var(--size-focus) solid var(--color-accent);
-  }
-
-  .said blockquote {
-    margin: 0;
-    padding: 0;
-    border: none;
-    color: var(--color-text);
-    font-family: var(--font-serif);
-    font-size: var(--text-h3);
-    line-height: var(--leading-snug);
-  }
-
-  .said figcaption {
-    margin-top: var(--space-2);
-    color: var(--color-text-muted);
-    font-size: var(--text-small);
-  }
-
-  .prose :is(.channels, .posts) {
-    padding: 0;
-    list-style: none;
-  }
-
-  .prose .channels {
-    gap: 0;
-  }
-
-  .channels li {
-    display: grid;
-    grid-template-columns: var(--size-slot) minmax(0, 1fr);
-    gap: var(--space-1) var(--space-5);
-    padding-block: var(--space-4);
-    border-top: var(--size-hairline) solid var(--color-line);
-    font-size: var(--text-body);
-    line-height: var(--leading-body);
-  }
-
-  .prose .channels h3 {
-    grid-row: span 2;
-    margin: 0;
-    font-size: var(--text-title);
-  }
-
-  .prose .channels p {
-    margin: 0;
-  }
-
-  .channels p:not(.brought) {
-    color: var(--color-text-muted);
-  }
-
-  .brought {
-    font-weight: var(--weight-medium);
-  }
-
-  .posts a {
-    display: grid;
-    grid-template-columns: var(--space-8) minmax(0, 1fr);
-    align-items: baseline;
-    gap: var(--space-3);
-    font-size: var(--text-body);
-  }
-
-  .posts small {
-    color: var(--color-text-muted);
-    font-size: var(--text-small);
-  }
-
-  .prose .origins {
-    gap: var(--space-4);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4) var(--space-6);
+    padding-left: var(--space-4);
     font-size: var(--text-body);
     line-height: var(--leading-snug);
-  }
-
-  .origins li {
-    scroll-margin-top: calc(var(--header-height) + var(--space-5));
+    list-style: decimal;
   }
 
   .origins li:target {
@@ -407,23 +379,35 @@ const schema = {
 
   .origins span {
     display: block;
+  }
+
+  .study :global(.cite) {
+    margin-left: var(--space-1);
     color: var(--color-text-muted);
-    font-size: var(--text-small);
+    font-family: var(--font-code);
+    font-size: var(--text-tiny);
+    text-decoration: none;
+    vertical-align: super;
+  }
+
+  .study :global(.cite:hover) {
+    color: var(--color-accent);
   }
 
   @media (width < 56rem) {
-    .reading {
+    .tldr,
+    .setup,
+    .lists,
+    .channels li,
+    .origins {
       grid-template-columns: minmax(0, 1fr);
-    }
-
-    .contents {
-      position: static;
     }
   }
 
-  @media (width < 34rem) {
-    .channels li {
+  @media (width < 40rem) {
+    .setup div {
       grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-1);
     }
   }
 </style>

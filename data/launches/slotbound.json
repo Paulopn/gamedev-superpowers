@@ -1,13 +1,18 @@
 {
  "game": "Slotbound",
  "studio": "Optima Arch",
- "team": "Min Kim, alone, on a first game",
  "genre": "Slot machine auto battler",
  "steam": 4459590,
  "released": "2026-11-12",
  "title": "How Slotbound went from 591 wishlists to 40,000 in two weeks",
  "strategy": "Put a free demo on Steam, fix what players report the same day, and let the demo do the talking.",
  "takeaway": "Four months of posts and a store page brought 591 people. Two weeks of a playable demo brought 40,000.",
+ "tldr": {
+  "play": "Put a ==free demo== on Steam, fixed what players reported the same day, and let the demo do the talking.",
+  "payoff": "591 wishlists after four months with a page. ==40,000 after two weeks== with a demo.",
+  "catch": "Kim ==calls it luck==. CloverPit and Balatro had made this a genre streamers look for, and many players avoid games made with AI.",
+  "steal": "If a page brings nothing for months, give people ==something to play== instead of posting more."
+ },
  "wishlists": {
   "total": "100,000+",
   "when": "two months before launch",
@@ -17,53 +22,79 @@
    ["2026-09-17", 100000, "inven", "Eleven months into the project", true]
   ]
  },
- "facts": [
-  ["Peak players of the demo, day one", "447"],
-  ["Removed it from their wishlist again", "Almost 12,000"],
-  ["First week", "200,000 copies, $1.33 million gross"],
-  ["Tools", "About 30,000 won a month for each AI account"]
+ "setup": [
+  ["Team", "1 person", "Min Kim, 28. AI wrote nearly all of the code and some of the art.", "inven"],
+  ["Publisher", "None", "Offers came. Kim found a publisher's share high, now that most promotion runs through creators.", "inven"],
+  ["Experience", "First game", "No courses and no books. Kim learned by asking the AI, step by step.", "inven"],
+  ["Funding", "Own savings", "From military service. Kim also sold furniture and clothes to pay the rent.", "inven"],
+  ["Time to make", "13 months", "October 2025 to November 2026.", "inven"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", "LÖVE", "Programmed in Lua. The biggest cost was two AI accounts, at about 30,000 won a month each.", "inven"],
+  ["Price", "$9.99", "on Steam.", "steam"],
+  ["Sold", "200,000", "in a week, for $1.33 million before Steam's share.", "inven"]
  ],
  "story": [
   {
    "title": "Selling the furniture",
+   "at": "2025-09",
+   "when": "Before October 2025",
+   "clip": [257480887, 11.5],
    "text": [
-    "Min Kim was 28, had left a computer science course in the UK, and had no work history to show in Korea. An older brother pointed to AI tools that write code. Kim asked for a square that moves with the WASD keys, got one, and decided to make games. [[inven]]",
-    "The money was savings from military service. Kim sold furniture and clothes to make the rent, and applied for an indie program without getting in. A first game as practice was out of the question, so the longest search was for an idea worth finishing. [[inven]]"
+    "Min Kim was 28, had left a computer science course in the UK, and had no work history to show in Korea. An older brother pointed to AI tools that write code. Kim asked for ==a square that moves with the WASD keys==, got one, and decided to make games. [[inven]]",
+    "The money was savings from military service. Kim sold furniture and clothes to make the rent, and applied for an indie program without getting in. A first game as practice was out of the question, so the longest search was for ==an idea worth finishing==. [[inven]]"
    ]
   },
   {
    "title": "Three spears in a row",
+   "at": "2025-10",
+   "clip": [257480887, 2.5],
    "text": [
-    "While playing CloverPit, a slot machine horror game, Kim thought: what if three spears in a row gave you a spearman who fights for you? Kim searched for that game, sure that somebody had made it. Nobody had, and work started on October 17, 2025. [[inven]]",
-    "Kim says that virtually all of the code was written by AI. Some of the art was too, and the store page says so. Kim's part was deciding what to build, playing it, and catching what was wrong. [[inven]]"
+    "While playing CloverPit, a slot machine horror game, Kim thought: what if ==three spears in a row== gave you a spearman who fights for you? Kim searched for that game, sure that somebody had made it. Nobody had, and work started on October 17, 2025. [[inven]]",
+    "Kim says that ==virtually all of the code was written by AI==. Some of the art was too, and the store page says so. Kim's part was deciding what to build, playing it, and catching what was wrong. [[inven]]"
    ]
   },
   {
    "title": "Four months of nothing",
+   "at": "2026-03",
+   "when": "March to June 2026",
+   "gain": ["591", "wishlists in four months"],
+   "clip": [257480887, 19],
    "text": [
-    "The page went up in March 2026. Kim posted on Reddit and Threads now and then, and little came of it. After four months the count was 591, with days that added zero. [[inven]] [[seto]]"
+    "The page went up in March 2026. Kim posted on Reddit and Threads now and then, and little came of it. After four months ==the count was 591==, with days that added zero. [[inven]] [[seto]]"
    ]
   },
   {
    "title": "The demo",
+   "at": "2026-06",
+   "gain": ["40,000", "wishlists in two weeks"],
+   "watch": [
+    { "where": "YouTube", "what": "Another developer checks the story", "url": "https://www.youtube.com/watch?v=Z4ayMTXnkoQ" }
+   ],
    "text": [
-    "In June a free demo came out, first on itch.io, then on Steam. On the first day 447 people played at once, which was place 29 among Steam demos. It climbed to second. In two weeks more than 40,000 people added the game, while almost 12,000 took it off again. [[inven]] [[seto]]",
-    "Some streamers had played it and Steam began to recommend it. Kim says plainly that they do not know why it happened. YouTube and China were the largest sources. [[seto]] [[inven]]",
-    "Kim answered with updates, one after another, all summer. By month eleven the count was over 100,000. [[seto]] [[inven]]"
+    "In June a free demo came out, first on itch.io, then on Steam. On the first day ==447 people played at once==, which was place 29 among Steam demos. It climbed to second. In two weeks ==more than 40,000 people added the game==, while almost 12,000 took it off again. [[inven]] [[seto]]",
+    "Some streamers had played it and Steam began to recommend it. Kim says plainly that they do not know why it happened. ==YouTube and China== were the largest sources. [[seto]] [[inven]]",
+    "Kim answered with updates, one after another, all summer. By month eleven the count was ==over 100,000==. [[seto]] [[inven]]"
    ]
   },
   {
    "title": "Copied before it was out",
+   "at": "2026-09",
+   "when": "Fall 2026",
+   "clip": [257480887, 30.5],
    "text": [
-    "Twice a copy appeared in China, with the same screens. A Chinese player had reported the first one before Kim knew about it, and it was taken down. Kim made a short video about the copies, which became one more reason to look at the real one. [[inven]] [[seto]]"
+    "Twice a copy appeared in China, with the same screens. A Chinese player had reported the first one before Kim knew about it, and it was taken down. Kim made a short video about the copies, which became ==one more reason to look at the real one==. [[inven]] [[seto]]"
    ]
   },
   {
    "title": "Alone to the end",
+   "at": "2026-11-12",
+   "gain": ["200,000", "copies in a week"],
+   "clip": [257480887, 50],
    "text": [
-    "Publishers and investors wrote. Kim turned them down: most promotion now runs through creators and short videos, and a publisher's share seemed high for that. [[inven]]",
-    "It launched in November 2026 at 12,000 won, with 10 percent off. It sold 100,000 copies in three days and 200,000 within a week. China bought the most, and about half of the reviews are in Chinese. [[inven]] [[seto]]",
-    "Ten days brought more than ten updates, for crashes on certain processors, a leaderboard that did not open in China, and cheated scores. About 79 percent of the reviews were positive in the first week. [[inven]] [[seto]]"
+    "Publishers and investors wrote. ==Kim turned them down==: most promotion now runs through creators and short videos, and a publisher's share seemed high for that. [[inven]]",
+    "It launched in November 2026 at 12,000 won, with 10 percent off. It sold 100,000 copies in three days and ==200,000 within a week==. China bought the most, and about half of the reviews are in Chinese. [[inven]] [[seto]]",
+    "Ten days brought ==more than ten updates==, for crashes on certain processors, a leaderboard that did not open in China, and cheated scores. About 79 percent of the reviews were positive in the first week. [[inven]] [[seto]]"
    ]
   }
  ],
@@ -92,10 +123,10 @@
  "quotes": [
   { "text": "The game blew up suddenly after the demo released, so marketing had virtually no effect.", "by": "Min Kim", "source": "inven" }
  ],
- "video": "Z4ayMTXnkoQ",
  "lessons": ["store-page-and-wishlists"],
  "sources": [
   { "id": "inven", "kind": "article", "title": "Slotbound sold 200,000 copies, made solo by a first-time developer", "by": "Inven Global, interview with Min Kim", "year": 2026, "url": "https://www.invenglobal.com/articles/29038/slotbound-sold-200000-copies-made-solo-by-first-time-developer", "first": true, "why": "A long interview with the developer about money, tools and the demo." },
-  { "id": "seto", "kind": "video", "title": "Slotbound Sold 100K on Steam With 100% AI Code and AI Art. How?", "by": "Garry Seto", "year": 2026, "url": "https://www.youtube.com/watch?v=Z4ayMTXnkoQ", "why": "Another developer plays Kim's own videos, with the wishlist chart, and checks the story against public data." }
+  { "id": "seto", "kind": "video", "title": "Slotbound Sold 100K on Steam With 100% AI Code and AI Art. How?", "by": "Garry Seto", "year": 2026, "url": "https://www.youtube.com/watch?v=Z4ayMTXnkoQ", "why": "Another developer plays Kim's own videos, with the wishlist chart, and checks the story against public data." },
+  { "id": "steam", "kind": "article", "title": "Slotbound on Steam", "by": "Optima Arch", "year": 2026, "url": "https://store.steampowered.com/app/4459590/", "why": "The price in the United States, read in December 2026." }
  ]
 }

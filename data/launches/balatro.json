@@ -1,13 +1,18 @@
 {
  "game": "Balatro",
  "studio": "LocalThunk",
- "team": "One developer, with Playstack as publisher from July 2023",
  "genre": "Poker roguelike",
  "steam": 2379780,
  "released": "2024-02-20",
  "title": "How Balatro went from 48 wishlists to 208,401 in nine months",
  "strategy": "Put a free build in front of players early, let streamers pass it on, then plan everything around three Steam Next Fests.",
  "takeaway": "The store page did nothing on its own. A free build that streamers handed to each other did, and the publisher's plan turned that summer into a launch.",
+ "tldr": {
+  "play": "Put a ==free build== on Steam on the first day. Streamers passed it to each other, and a demo was live during ==three Next Fests in a row==.",
+  "payoff": "48 wishlists after the first days, 28,661 two months later, ==208,401== on launch day.",
+  "catch": "It explains itself on a stream, because ==everybody knows a poker hand==. And that year cost LocalThunk their health.",
+  "steal": "==Limit a demo by content==, not by time or rounds, so the keenest players can keep going."
+ },
  "wishlists": {
   "total": "208,401",
   "when": "on launch day",
@@ -25,63 +30,94 @@
    ["2024-02-20", 208401, "blog", "Next Fest, reviews, launch"]
   ]
  },
- "facts": [
-  ["Time to 100,000", "About eight months from the store page"],
-  ["Demos", "Three, for three Next Fests in a row"],
-  ["First day", "119,000 copies on Steam"],
-  ["Paid for before the publisher", "A soundtrack from Fiverr and the $100 Steam fee"]
+ "setup": [
+  ["Team", "1 person", "LocalThunk, who does not use a real name in public. Others helped with the music, the ports and the languages.", "blog"],
+  ["Publisher", "Playstack", "Signed in July 2023, two months after the store page opened.", "blog"],
+  ["Experience", "First release", "After ten years of making games for a couple of friends.", "blog"],
+  ["Funding", "Own savings", "Enough for three to six months without a job.", "blog"],
+  ["Time to make", "26 months", "December 2021 to February 2024. For the first year it was a hobby next to a job in IT.", "blog"],
+  ["Audience before", "None", "LocalThunk's own posts on Reddit and Twitter never gained traction.", "blog"],
+  ["Ad spend", null],
+  ["Engine", "LÖVE", "A free framework for 2D games, programmed in Lua.", "dan"],
+  ["Price", "$14.99", "on Steam.", "steam"],
+  ["Sold", "5 million+", "by January 2025. The first million took less than a month. [[gdco]]", "five"]
  ],
  "story": [
   {
    "title": "A hobby with no plan to sell",
+   "at": "2021-12",
+   "when": "2021 to 2023",
+   "clip": [257198110, 15.5],
    "text": [
-    "LocalThunk started the project in December 2021 to use up three weeks of vacation from an IT job. After ten years of making games for a couple of friends, releasing one was not the goal. In August 2022 a friend came back with news that had never happened before: they had played the test build for dozens of hours. [[blog]]",
-    "In January 2023 LocalThunk's partner got a job in another province. LocalThunk quit to move too, and gave the game three to six months of full-time work before looking for a job again. The hoped-for result was a Steam game on a resume. [[blog]]",
+    "LocalThunk started the project in December 2021 to use up three weeks of vacation from an IT job. After ten years of making games for a couple of friends, releasing one was not the goal. In August 2022 a friend came back with news that had never happened before: they had played the test build for ==dozens of hours==. [[blog]]",
+    "In January 2023 LocalThunk's partner got a job in another province. LocalThunk quit to move too, and gave the game ==three to six months of full-time work== before looking for a job again. The hoped-for result was a Steam game on a resume. [[blog]]",
     "The working title was Joker Poker, which was already the name of an app. LocalThunk sent friends about 20 new names. Nobody picked Balatro, and LocalThunk used it anyway. [[blog]]"
    ]
   },
   {
    "title": "The page went up and nothing happened",
+   "at": "2023-05",
+   "gain": ["48", "wishlists in the first days"],
+   "clip": [257198110, 9.5],
    "text": [
-    "The store page and a free public beta went live in late May 2023. In LocalThunk's words, what happened was exactly what they expected: nothing. By the end of the month 48 people had wishlisted the game. [[blog]]",
-    "In early June a few small YouTube channels that cover indie games found the beta. LocalThunk still saw no sign of a hit, put a release date two weeks away on the page, and started to think about going back to IT. Then a scout from the publisher Playstack sent a message on Twitter. On June 10 the count was 183. [[blog]]"
+    "The store page and a free public beta went live in late May 2023. In LocalThunk's words, what happened was exactly what they expected: nothing. By the end of the month ==48 people had wishlisted the game==. [[blog]]",
+    "In early June a few small YouTube channels that cover indie games found the beta. LocalThunk still saw no sign of a hit, put a release date two weeks away on the page, and started to think about going back to IT. Then ==a scout from the publisher Playstack== sent a message on Twitter. On June 10 the count was 183. [[blog]]"
    ]
   },
   {
    "title": "Streamers hand the game to each other",
+   "at": "2023-07",
+   "gain": ["28,661", "wishlists, up from 2,440 in a month"],
+   "watch": [
+    { "where": "YouTube", "what": "Dan Gheesling talks to LocalThunk", "url": "https://www.youtube.com/watch?v=iaIu0PT8n_o" }
+   ],
    "text": [
-    "In mid-June Dan Gheesling played it on stream, and the wishlist numbers started to jump. LocalThunk watched, went to a doctor's appointment an hour later, and was still so excited that the doctor suspected high blood pressure. [[dan]]",
-    "In mid-July Gheesling pitched the game to Northernlion live on stream, and Northernlion played it the same day. LocalThunk had watched that channel for over a decade, and its videos of Luck Be a Landlord had inspired the scoring. When Northernlion ran through all 50 rounds of the demo, LocalThunk stepped into the chat with a key for the full beta. Some viewers found that unfair. The month ended at 28,661 wishlists, up from 2,440. [[blog]]",
-    "LocalThunk's own posts on Reddit and Twitter never gained traction. The game spread by word of mouth, and the line for the beta went from about 400 people to about 30,000. [[blog]] [[noclip]]"
+    "In mid-June Dan Gheesling played it on stream, and ==the wishlist numbers started to jump==. LocalThunk watched, went to a doctor's appointment an hour later, and was still so excited that the doctor suspected high blood pressure. [[dan]]",
+    "In mid-July Gheesling pitched the game to Northernlion live on stream, and Northernlion played it the same day. LocalThunk had watched that channel for over a decade, and its videos of Luck Be a Landlord had inspired the scoring. When Northernlion ran through all 50 rounds of the demo, LocalThunk stepped into the chat with a key for the full beta. Some viewers found that unfair. The month ended at ==28,661 wishlists, up from 2,440==. [[blog]]",
+    "LocalThunk's own posts on Reddit and Twitter never gained traction. The game spread by ==word of mouth==, and the line for the beta went from about 400 people to about 30,000. [[blog]] [[noclip]]"
    ]
   },
   {
    "title": "Choosing a publisher for its plan",
+   "at": "2023-07",
+   "watch": [
+    { "where": "YouTube", "what": "LocalThunk on choosing a publisher", "url": "https://www.youtube.com/watch?v=hIlL7QomlOk" }
+   ],
    "text": [
-    "Several publishers called that June. LocalThunk hired a lawyer, talked to studios that had worked with Playstack, and signed in July. The split did not decide it. The plan did: LocalThunk says Playstack had the best one and understood the game. [[blog]] [[dan]]",
-    "The plan was drawn up in the summer and kept almost to the letter. Launch would be in mid-February, right after a Next Fest, with no huge releases nearby and a deckbuilder festival in March. Playstack added more languages and versions for every major console on day one. [[dan]] [[blog]]"
+    "Several publishers called that June. LocalThunk hired a lawyer, talked to studios that had worked with Playstack, and signed in July. The split did not decide it. ==The plan did==: LocalThunk says Playstack had the best one and understood the game. [[blog]] [[dan]]",
+    "The plan was drawn up in the summer and kept almost to the letter. Launch would be in mid-February, ==right after a Next Fest==, with no huge releases nearby and a deckbuilder festival in March. Playstack added more languages and versions for every major console on day one. [[dan]] [[blog]]"
    ]
   },
   {
    "title": "Fixing the demo",
+   "at": "2023-10",
+   "gain": ["+27,589", "wishlists in October"],
+   "clip": [257198110, 2.2],
    "text": [
-    "The first demo stopped after 50 rounds. LocalThunk now says it was not the best idea: the people who liked the game most ran into the end first. In July it came down, and LocalThunk built one that limits the content instead, so a player could keep going as long as they wanted. [[blog]]",
-    "It went up in late September, two weeks before the October Next Fest. Balatro was not an official entry, but having a demo out that week was enough to be noticed. October added more than 27,000 wishlists. The plan was to remove the demo a week later. So many people kept playing that it stayed up until the end of December. [[blog]]"
+    "The first demo stopped after 50 rounds. LocalThunk now says it was not the best idea: the people who liked the game most ==ran into the end first==. In July it came down, and LocalThunk built one that ==limits the content instead==, so a player could keep going as long as they wanted. [[blog]]",
+    "It went up in late September, two weeks before the October Next Fest. Balatro was not an official entry, but having a demo out that week was enough to be noticed. October added ==more than 27,000 wishlists==. The plan was to remove the demo a week later. So many people kept playing that it stayed up until the end of December. [[blog]]"
    ]
   },
   {
    "title": "Everything in the last month",
+   "at": "2024-02",
+   "when": "January and February 2024",
+   "gain": ["208,401", "wishlists on launch day"],
+   "clip": [257198110, 27.5],
    "text": [
-    "On January 19 six streamers played an early build of the next demo in an invitational tournament. Hafu won, and the launch date was announced the same day, one month ahead. [[blog]]",
-    "The February Next Fest was the official one, and Balatro was among its most played demos. LocalThunk calls the three festivals a triple dip. The press had already seen the demo everywhere, which made them want to cover the game. [[blog]] [[noclip]]",
+    "On January 19 six streamers played an early build of the next demo in ==an invitational tournament==. Hafu won, and the launch date was announced the same day, one month ahead. [[blog]]",
+    "The February Next Fest was the official one, and Balatro was among its most played demos. LocalThunk calls the three festivals ==a triple dip==. The press had already seen the demo everywhere, which made them want to cover the game. [[blog]] [[noclip]]",
     "Reviews opened on February 19. PC Gamer gave it 91, and the average ended the day above 90. A game that had 114,977 wishlists at the end of January launched with 208,401. [[blog]]"
    ]
   },
   {
    "title": "The bill",
+   "at": "2024-02-20",
+   "gain": ["50,000", "copies in the first hours"],
+   "clip": [257198110, 34.6],
    "text": [
-    "It sold 50,000 copies and made over $600,000 in the first couple of hours. The launch was 10 to 20 times bigger than anyone had planned for. [[blog]]",
-    "From August on LocalThunk slept badly and had heart trouble, from the stress of dealing with players and the public while finishing the game. In January it became an anxiety attack that felt like a heart attack. LocalThunk had put off seeing a doctor for months because there was too much to do. [[blog]]"
+    "It sold ==50,000 copies== and made over $600,000 in the first couple of hours. The launch was 10 to 20 times bigger than anyone had planned for. [[blog]]",
+    "From August on LocalThunk slept badly and had heart trouble, from the stress of dealing with players and the public while finishing the game. In January it became ==an anxiety attack== that felt like a heart attack. LocalThunk had put off seeing a doctor for months because there was too much to do. [[blog]]"
    ]
   }
  ],
@@ -113,11 +149,13 @@
  "quotes": [
   { "text": "I'm so certain that if I didn't sign with them that it wouldn't have led to any of this.", "by": "LocalThunk, on Playstack", "source": "noclip" }
  ],
- "video": "iaIu0PT8n_o",
  "lessons": ["store-page-and-wishlists", "early-access"],
  "sources": [
   { "id": "blog", "kind": "article", "title": "The Balatro Timeline", "by": "LocalThunk", "year": 2025, "url": "https://localthunk.com/blog/balatro-timeline-3aarh", "first": true, "why": "The creator's own diary of the project, with the wishlist count at the end of every month." },
   { "id": "dan", "kind": "video", "title": "localthunk, Creator of Balatro: Dan Gheesling Podcast 011", "by": "Dan Gheesling, LocalThunk", "year": 2024, "url": "https://www.youtube.com/watch?v=iaIu0PT8n_o", "why": "The first big streamer to play it interviews the person who made it, weeks after launch." },
-  { "id": "noclip", "kind": "video", "title": "The Making of Balatro (feat. LocalThunk): Dear Dwyery #01", "by": "Noclip, LocalThunk", "year": 2024, "url": "https://www.youtube.com/watch?v=hIlL7QomlOk", "why": "On the beta queue, choosing a publisher and the three demos." }
+  { "id": "noclip", "kind": "video", "title": "The Making of Balatro (feat. LocalThunk): Dear Dwyery #01", "by": "Noclip, LocalThunk", "year": 2024, "url": "https://www.youtube.com/watch?v=hIlL7QomlOk", "why": "On the beta queue, choosing a publisher and the three demos." },
+  { "id": "gdco", "kind": "article", "title": "How Balatro hit 1 million sales in less than a month!", "by": "Simon Carless", "year": 2024, "url": "https://newsletter.gamediscover.co/p/how-balatro-hit-1-million-sales-in", "why": "The publisher and the developer on the first million." },
+  { "id": "five", "kind": "article", "title": "Balatro sells 5 million copies after end-of-year spike", "by": "Game Developer", "year": 2025, "url": "https://gamedeveloper.com/business/balatro-sells-5-million-copies-after-end-of-year-spike", "why": "The sales LocalThunk announced a year after launch." },
+  { "id": "steam", "kind": "article", "title": "Balatro on Steam", "by": "Playstack", "year": 2026, "url": "https://store.steampowered.com/app/2379780/", "why": "The price in the United States, read in December 2026." }
  ]
 }

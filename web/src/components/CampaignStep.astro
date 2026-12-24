@@ -1,0 +1,192 @@
+---
+// One move of a campaign: its picture, then the whole story. A post plays where it stands, a trailer moment loops without sound.
+import type { LaunchStep } from '../lib/handbook';
+import { url } from '../lib/site';
+
+interface Props { step: LaunchStep; index: number; slug: string; text: (paragraph: string) => string; id: string }
+const { step, index, slug, text, id } = Astro.props;
+
+const month = (date: string) => new Date(date).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', year: 'numeric' });
+const tiktok = step.watch?.map((post) => post.url.match(/tiktok\.com\/.*\/video\/(\d+)/)?.[1]).find(Boolean);
+const youtube = step.watch?.map((post) => post.url.match(/youtube\.com\/watch\?v=([\w-]+)/)?.[1]).find(Boolean);
+const played = step.watch?.find((post) => post.url.includes(tiktok ?? youtube ?? ' '));
+const links = step.watch?.filter((post) => post !== played);
+const footage = (type: string) => url(`footage/${slug}/${index}.${type}`);
+---
+
+<section class:list={['step', { tall: tiktok }]} aria-labelledby={id}>
+  {tiktok ? (
+    <iframe
+      class="post"
+      src={`https://www.tiktok.com/player/v1/${tiktok}?rel=0&description=0&music_info=0`}
+      title={`${played!.what}, on TikTok`}
+      loading="lazy"
+      allow="encrypted-media; fullscreen; picture-in-picture"
+    />
+  ) : youtube ? (
+    <div class="wide">
+      <button type="button" data-video={youtube}>
+        <img src={step.clip ? footage('webp') : `https://i.ytimg.com/vi/${youtube}/maxresdefault.jpg`} alt="" loading="lazy" />
+        <span class="btn btn-primary">▶ {played!.what}</span>
+      </button>
+    </div>
+  ) : step.clip && (
+    <video class="wide" data-loop poster={footage('webp')} preload="none" muted loop playsinline aria-hidden="true">
+      <source src={footage('mp4')} type="video/mp4" />
+    </video>
+  )}
+
+  <div class="mark">
+    <p class="when">{step.when ?? month(step.at)}</p>
+    {step.gain && <p class="gain"><strong>{step.gain[0]}</strong> {step.gain[1]}</p>}
+  </div>
+
+  <div class="prose">
+    <h3 id={id}>{step.title}</h3>
+    {step.text.map((paragraph) => <p set:html={text(paragraph)} />)}
+    {links?.map((post) => (
+      <p><a href={post.url} target="_blank" rel="noopener noreferrer">{post.what}, on {post.where} ↗</a></p>
+    ))}
+  </div>
+</section>
+
+<script>
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const seen = new IntersectionObserver((entries) =>
+    entries.forEach(({ target, isIntersecting }) => {
+      const video = target as HTMLVideoElement;
+      if (isIntersecting && !calm.matches) video.play().catch(() => {});
+      else video.pause();
+    }),
+  );
+  document.querySelectorAll('[data-loop]').forEach((video) => seen.observe(video));
+
+  document.querySelectorAll<HTMLElement>('[data-video]').forEach((button) =>
+    button.addEventListener('click', () => {
+      const frame = Object.assign(document.createElement('iframe'), {
+        src: `https://www.youtube-nocookie.com/embed/${button.dataset.video}?autoplay=1&rel=0`,
+        title: button.textContent!.trim(),
+        allow: 'autoplay; encrypted-media; fullscreen; picture-in-picture',
+      });
+      button.replaceWith(frame);
+      frame.focus();
+    }),
+  );
+</script>
+
+<style>
+  .step {
+    display: grid;
+    grid-template-columns: var(--size-tile) minmax(0, 1fr);
+    gap: var(--space-6) var(--space-7);
+  }
+
+  .wide {
+    grid-column: 1 / -1;
+    overflow: hidden;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--radius-panel);
+    background: var(--color-stage);
+    object-fit: cover;
+  }
+
+  video.wide {
+    aspect-ratio: 2 / 1;
+  }
+
+  .wide :is(button, img),
+  .wide :global(iframe) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    object-fit: cover;
+  }
+
+  .wide button {
+    position: relative;
+    cursor: pointer;
+  }
+
+  .wide .btn {
+    position: absolute;
+    inset: 0;
+    width: max-content;
+    height: max-content;
+    margin: auto;
+  }
+
+  .post {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    border: 0;
+    border-radius: var(--radius-panel);
+    background: var(--color-stage);
+  }
+
+  .tall {
+    grid-template-columns: var(--size-post) minmax(0, 1fr);
+    grid-template-rows: 1fr auto auto 1fr;
+    gap: var(--space-5) var(--space-7);
+  }
+
+  .tall .post {
+    grid-row: 1 / -1;
+  }
+
+  .tall .prose {
+    grid-area: 2 / 2;
+  }
+
+  .tall .mark {
+    grid-area: 3 / 2;
+  }
+
+  .mark {
+    display: grid;
+    align-content: start;
+    gap: var(--space-4);
+    color: var(--color-text-muted);
+    font-size: var(--text-body);
+  }
+
+  .gain strong {
+    display: block;
+    color: var(--color-text);
+    font: var(--weight-medium) var(--text-display) / var(--leading-display) var(--font-serif);
+    letter-spacing: var(--tracking-display);
+  }
+
+  .prose h3 {
+    margin: 0;
+    font: var(--weight-strong) var(--text-heading) / var(--leading-heading) var(--font-serif);
+    letter-spacing: var(--tracking-heading);
+  }
+
+  @media (width < 48rem) {
+    .step,
+    .tall {
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-5);
+    }
+
+    .tall {
+      grid-template-rows: auto;
+    }
+
+    .tall :is(.post, .prose, .mark) {
+      grid-area: auto;
+    }
+
+    .post {
+      max-width: var(--size-post);
+      margin-inline: auto;
+    }
+
+    video.wide {
+      aspect-ratio: 16 / 9;
+    }
+  }
+</style>
