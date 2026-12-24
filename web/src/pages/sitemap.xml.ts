@@ -1,6 +1,6 @@
 import { builds } from '../lib/builds';
 import { READY_PATHS } from '../lib/paths';
-import { caseSlug, cases, chapterIds, consoles, lessons, peopleRecords, symptomFamilies } from '../lib/handbook';
+import { caseSlug, cases, chapterIds, consoles, launches, lessons, peopleRecords, symptomFamilies } from '../lib/handbook';
 
 const pages = [
   '',
@@ -10,6 +10,7 @@ const pages = [
   'symptoms/',
   'library/',
   'case-studies/',
+  'case-studies/marketing/',
   'daily/',
   'newsletter/',
   'roadmap/',
@@ -27,6 +28,7 @@ const pages = [
   ...builds.map(({ slug }) => `build/${slug}/`),
   ...symptomFamilies.map(({ slug }) => `symptoms/${slug}/`),
   ...cases.map((study) => `case-studies/${caseSlug(study)}/`),
+  ...launches.map(({ slug }) => `case-studies/marketing/${slug}/`),
   ...peopleRecords.map(({ slug }) => `people/${slug}/`),
   ...consoles.map(({ slug }) => `consoles/${slug}/`),
 ];

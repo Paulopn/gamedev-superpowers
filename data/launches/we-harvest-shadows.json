@@ -1,0 +1,123 @@
+{
+ "game": "We Harvest Shadows",
+ "studio": "David Wehle",
+ "team": "One developer at the announcement, a small team since the publishing deal",
+ "genre": "First-person farming horror",
+ "steam": 1559720,
+ "released": "",
+ "title": "How We Harvest Shadows got 100,000 wishlists in 22 days",
+ "strategy": "Hold the announcement for one big show, release the demo the same day, and never take the demo down.",
+ "takeaway": "The show gave it 11,010 wishlists. The demo gave it the other 290,000, because it kept bringing in players and streamers after everybody had forgotten the show.",
+ "wishlists": {
+  "total": "300,000",
+  "when": "a year after the announcement, before release",
+  "points": [
+   ["2024-08-20", 11010, "zukowski", "gamescom pre-show and demo"],
+   ["2024-08-21", 16332, "zukowski"],
+   ["2024-09-03", 60000, "era", "Streamers find the demo", true],
+   ["2024-09-11", 100000, "tweet", "Day 22"],
+   ["2024-11-18", 220000, "zukowski", "Tokyo Game Show and Scream Fest"],
+   ["2025-08-09", 300000, "ama", "Demo still up"]
+  ]
+ },
+ "facts": [
+  ["Goal", "100,000 in a year. It took 22 days"],
+  ["Median time in the demo", "1 hour 7 minutes"],
+  ["Store page views", "1.3 million in three months"],
+  ["A normal week", "4,200 wishlists with nothing going on"]
+ ],
+ "story": [
+  {
+   "title": "Reading the charts first",
+   "text": [
+    "David Wehle made The First Tree, a quiet story game, and wanted to make another story. But quiet story games sell less on Steam than simulation or horror. Wehle's habit is to check Steam's trending charts, and the indie games near the top kept being about work: mopping, washing, farming. [[zukowski]]",
+    "Two horror games showed how that could go with a story. In The Mortuary Assistant and The Convenience Store, a boring chore distracts the player, so the next scare lands harder. Wehle put the two together: a farming game where the farm is haunted. [[zukowski]]"
+   ]
+  },
+  {
+   "title": "Every publisher said no",
+   "text": [
+    "Wehle worked on it in secret for two to three years. The game went to publishers, and all of them passed. By the summer of 2024 the money was gone and the family was living on retirement savings. [[ama]]"
+   ]
+  },
+  {
+   "title": "Getting on the show for free",
+   "text": [
+    "The trailer sat finished for more than a year while Wehle waited for a stage big enough. The last big one that summer was gamescom's Opening Night Live, run by Geoff Keighley. [[zukowski]]",
+    "Page 4 of the brochure for the Indies of America booth said that exhibitors could be integrated into the main shows. So Wehle booked the booth, which cost three to four thousand dollars, and asked the booth manager about it. The manager passed on Keighley's email address. The pitch named what The First Tree had done, the YouTube channel, and why this game would excite that audience. It got a free slot in the pre-show. [[zukowski]] [[ama]]",
+    "IGN worked the same way. Wehle read recent IGN articles about indie games, found the writer's address in their Twitter bio, and mentioned the show. IGN got a longer cut of the trailer to itself for 24 hours, and it had 290,000 views three months later. [[zukowski]]"
+   ]
+  },
+  {
+   "title": "The demo came out the same day",
+   "text": [
+    "It was built to hold people for an hour: songs, cutscenes, animals, secrets and enemies, so that a player would know what the full game feels like. Wehle had seen games with 100,000 wishlists sell badly, and wanted people to find out early whether this one was for them. [[zukowski]]",
+    "Two details helped it travel. Professional translators put it into 12 or 13 languages, and many of the streamers who picked it up spoke no English. And Wehle, who licenses real songs, spent a day writing plain replacements and added a setting called replace copyrighted songs, so a streamer would not lose the income from the video. The biggest channels all switched it on. [[ama]]"
+   ]
+  },
+  {
+   "title": "Three days later Steam woke up",
+   "text": [
+    "The announcement brought 11,010 wishlists on August 20 and 5,322 the day after. On the third day Steam began to show the game in the Discovery Queue, and that became the biggest source of wishlists after creators. [[zukowski]]",
+    "The demo reached the New & Trending list for free games on Steam's front page. That is where SplatterCat, Insym and Jacksepticeye found it. Wehle had emailed creators and asked them later: none had read the email or watched the show. [[zukowski]]",
+    "A second horror game with better graphics was in the same show, without a demo. Three months later it had a fifth of the wishlists. [[zukowski]]"
+   ]
+  },
+  {
+   "title": "Keeping it going",
+   "text": [
+    "A few weeks later Wehle flew to Tokyo Game Show, mostly because its Steam page puts demos on the front page again. It brought a five-figure number of wishlists. PAX East brought about 3,000, at close to a dollar each. The free online festivals did better for the price: Steam Scream Fest, an Earth Day festival, Tiny Teams, and one about music in games. [[ama]]",
+    "There is no Discord server, and hardly any posts. The YouTube channel, with almost 200,000 subscribers, brought few wishlists. An email to the 4,000 people from The First Tree got clicks from about 5 percent. [[ama]]"
+   ]
+  },
+  {
+   "title": "What came with the attention",
+   "text": [
+    "Two weeks after the show Wehle asked players in public what to do: cut the game down and pay for it alone, or look for a publisher. By then the game had 60,000 wishlists, and the publishers who had said no came back. [[era]] [[ama]]",
+    "Choosing one took six months. It is not named yet. With a budget came three full-time people, a new version of the engine, and a job Wehle never wanted, managing. A year after the announcement the first of about six chapters was finished, and there was no release date. Players keep asking where the game is, because the demo made them think it was nearly done. [[ama]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Creators", "did": "Found the demo on Steam's front page and played it. Nobody was paid.", "brought": "The largest share", "source": "zukowski" },
+  { "name": "Discovery Queue", "did": "Steam showed the game to people who like the genre, from day three.", "brought": "The second largest share", "source": "zukowski" },
+  { "name": "gamescom", "did": "A free pre-show slot, plus a booth for three to four thousand dollars.", "brought": "11,010 on the day", "source": "ama" },
+  { "name": "Tokyo Game Show", "did": "Flew there to be on Steam's front page again. Expensive.", "brought": "Five figures", "source": "ama" },
+  { "name": "PAX East", "did": "A free booth in PAX Rising, a couple of thousand dollars in travel.", "brought": "About 3,000", "source": "ama" },
+  { "name": "Demo reminder", "did": "Steam lets you email everyone who wishlisted within two weeks of a demo. Sent on the last day.", "brought": "1.27 percent of store traffic", "source": "zukowski" },
+  { "name": "Social media", "did": "Barely any posts, no Discord.", "brought": "Very little", "source": "ama" }
+ ],
+ "misses": [
+  { "text": "The demo looked so finished that people believed the game was too. The questions about the date have not stopped.", "source": "ama" },
+  { "text": "Upgrading the engine in the middle of the project. Wehle's advice to others is still never to do it.", "source": "ama" },
+  { "text": "PAX East, counted in wishlists. It cost close to a dollar for each one.", "source": "ama" }
+ ],
+ "luck": [
+  "Geoff Keighley answered a cold email. Wehle calls that part lucky, and points out that games with better slots in the same show did worse.",
+  "The First Tree gave Wehle a name to put in the pitch.",
+  "Retirement savings paid for the last stretch. Wehle does not recommend it."
+ ],
+ "copy": [
+  "Release the demo on the day of the announcement, and leave it up.",
+  "Aim for an hour of play. Half of the players stayed that long here.",
+  "Add a setting that swaps licensed songs for your own.",
+  "Translate the demo, not only the store page.",
+  "Read the booth brochure to the end, and ask the organizer for the address you need."
+ ],
+ "quotes": [
+  { "text": "Basically, I have let Steam do all the work for me.", "by": "David Wehle", "source": "ama" }
+ ],
+ "video": "s3Yy30Jvxho",
+ "posts": [
+  { "where": "X", "what": "100,000 wishlists in 22 days", "url": "https://twitter.com/DavidWehle/status/1833879244440780803" },
+  { "where": "YouTube", "what": "The longer trailer IGN had for 24 hours", "url": "https://www.youtube.com/watch?v=87gO3tGhZnc" },
+  { "where": "X", "what": "A song written for the game", "url": "https://twitter.com/DavidWehle/status/1832121149347787073" }
+ ],
+ "lessons": ["store-page-and-wishlists", "early-access"],
+ "sources": [
+  { "id": "ama", "kind": "video", "title": "I just hit 300,000 wishlists, ask me anything!", "by": "David Wehle", "year": 2025, "url": "https://www.youtube.com/watch?v=s3Yy30Jvxho", "first": true, "why": "An hour and a quarter of straight answers from the creator, a year in." },
+  { "id": "zukowski", "kind": "article", "title": "How We Harvest Shadows earned 220,000 wishlists in 3 months", "by": "Chris Zukowski", "year": 2024, "url": "https://howtomarketagame.com/2024/11/18/how-we-harvest-shadows-220000-wishlists-in-3-months/", "why": "Day by day numbers and long answers from Wehle." },
+  { "id": "tweet", "kind": "article", "title": "Indie Game We Harvest Shadows Got 100k Steam Wishlists in 22 Days", "by": "80 Level", "year": 2024, "url": "https://80.lv/articles/indie-game-we-harvest-shadows-got-100k-steam-wishlists-in-22-days", "why": "Reports the post in which Wehle announced it." },
+  { "id": "era", "kind": "article", "title": "gamescom indie hit We Harvest Shadows running out of funds, approaches community for advice", "by": "ResetEra", "year": 2024, "url": "https://www.resetera.com/threads/gamescom-indie-hit-%E2%80%94-we-harvest-shadows-%E2%80%94-running-out-of-funds-approaches-community-for-advice.971229/", "why": "Quotes the question Wehle put to players on Steam." }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "game": "Tiny Glade",
+ "studio": "Pounce Light",
+ "team": "Anastasia Opara and Tomasz Stachowiak, with two part-time helpers. Self-published",
+ "genre": "Building toy",
+ "steam": 2198150,
+ "released": "2024-09-23",
+ "title": "How Tiny Glade gathered 1.3 million wishlists without buying an ad",
+ "strategy": "Post short clips before there is a name or a store page, learn from the comments how people read the game, and collect emails until there is something to wishlist.",
+ "takeaway": "The clips did two jobs. They found the audience, and they showed what that audience misunderstood, early enough to fix it.",
+ "wishlists": {
+  "total": "1,375,441",
+  "when": "at launch",
+  "points": [
+   ["2022-12-09", 10000, "htmag", "Name, page and trailer in one day", true],
+   ["2023-03-11", 257387, "thread", "Almost all from social media"],
+   ["2023-06-12", 420000, "htmag"],
+   ["2024-09-23", 1375441, "gdco", "Next Fest demo, then launch"]
+  ]
+ },
+ "facts": [
+  ["Spent on ads", "Nothing"],
+  ["Mailing list", "28 percent clicked on the announcement"],
+  ["Best day", "About 20,000 wishlists, during Next Fest"],
+  ["First month", "616,000 copies at $15"]
+ ],
+ "story": [
+  {
+   "title": "A wall at four in the morning",
+   "text": [
+    "In October 2021 Anastasia Opara posted a clip of a weekend project: a wall that builds itself, stone by stone, as you draw it. The point was to learn how graphics are drawn. Opara worked full-time at Embark Studios, and got up at 4 a.m. to have some hours before work. [[level]]",
+    "The clips did better than anybody expected. That raised a question the two of them took seriously: were other developers impressed by the technology, or did people want to play this? [[level]]"
+   ]
+  },
+  {
+   "title": "Asking people who do not make games",
+   "text": [
+    "Twitter could not answer that, because Opara's followers there made games. So they opened a TikTok account to show the clips to everybody else. Interest took off, and that is when they decided it could be a game. [[level]]",
+    "The comments also showed a problem. Castles and building made people think of tower defense or a management game. The fix was to say what it is not. The line ended up on the store page: there is no management, no combat and no wrong answers. One of the clips that explains it has 9.7 million views. [[teardown]]"
+   ]
+  },
+  {
+   "title": "No name, no page, so an email list",
+   "text": [
+    "For most of 2022 there was nothing to wishlist. Every clip pointed to a mailing list instead, and each viral post shows up as a step in its growth. When the announcement went out, 28 percent of the readers clicked. Social media is usually around 1 percent. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Everything on one day",
+   "text": [
+    "By then the clips were known well enough that Wholesome Games came to them, and offered a place in its December 2022 show. Name, trailer and store page all appeared there together. [[teardown]]",
+    "On the same day the email went out, the clips were posted, and Stray Fawn Studio and Frozen District, who make games for similar players, pointed theirs to it. They had written to the press as well, and PC Gamer, Rock Paper Shotgun and GameSpot covered it. The page got 10,000 wishlists in 24 hours. [[teardown]] [[htmag]]",
+    "It took months before a day brought fewer than 1,000. In March 2023 Opara wrote the story down in a thread: 257,387 wishlists, place 87 on Steam, almost all from social media, and not one festival yet. [[thread]] [[htmag]]"
+   ]
+  },
+  {
+   "title": "Letting people in slowly",
+   "text": [
+    "There were five outside playtests in two years, first with friends, then with a few people from the community. Some tools were rebuilt six or seven times. Bridges were never planned. So many testers tried to build one that they were added, and that changed how everything else stands on the ground. [[gdco]] [[level]]",
+    "Two of the tests were for the demo itself, right before it went public for Next Fest in 2024. [[teardown]]"
+   ]
+  },
+  {
+   "title": "A demo that players advertised",
+   "text": [
+    "During the festival the team posted a building theme every day, such as a tiny wizard tower. Players built it, used the photo mode, and shared the picture with the hashtag. The team reposted hundreds of them. [[teardown]]",
+    "The link to the Discord server was inside the demo, and appeared after ten minutes of play. Everybody who joined had played. [[teardown]]",
+    "Wishlists came in at about 20,000 a day that week, and the demo finished in the top ten. The game launched three months later with 1,375,441. [[gdco]]"
+   ]
+  },
+  {
+   "title": "After launch",
+   "text": [
+    "It sold 616,000 copies in under a month at $15, with 97 percent positive reviews. The median player spent 1 hour and 4 minutes with it, and did not mind. About a third of the buyers were in the United States, then Germany, France, the UK and China. [[gdco]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Twitter", "did": "Clips of the work, from October 2021, with no name and nothing to buy.", "brought": "The first proof of interest, mostly from developers", "source": "level" },
+  { "name": "TikTok", "did": "The same clips, for people outside games.", "brought": "9.7 million views on one clip, and the comments that fixed the message", "source": "teardown" },
+  { "name": "Mailing list", "did": "The only thing to sign up for until December 2022.", "brought": "28 percent clicked on announcement day", "source": "htmag" },
+  { "name": "Wholesome Snack", "did": "The show invited them. The reveal was exclusive to it.", "brought": "10,000 wishlists in 24 hours, with everything else that day", "source": "teardown" },
+  { "name": "Other studios", "did": "Two studios with similar players pointed to the page.", "brought": "Not measured", "source": "teardown" },
+  { "name": "Next Fest", "did": "A demo tested twice beforehand, and a building theme each day.", "brought": "About 20,000 wishlists a day", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "The first clips let people think of tower defense and management games. It took a rewrite of how they talked about it.", "source": "teardown" }
+ ],
+ "luck": [
+  "It is beautiful in five seconds with the sound off. Few games are, and Chris Zukowski, who teaches game marketing, says so plainly.",
+  "Townscaper had already shown that people buy a building toy without goals.",
+  "Opara warns about reading the story as a recipe: it was many tries, and things nobody controlled."
+ ],
+ "copy": [
+  "Show the game to people who do not make games before you believe the applause.",
+  "Read the comments for what people think it is, then write down what it is not.",
+  "Start a mailing list before the store page.",
+  "Put name, trailer, page and email on the same day.",
+  "Give players a small theme and a photo button, and repost what they make."
+ ],
+ "quotes": [
+  { "text": "When starting as indies, the scariest thought was that we'd pour thousands of hours of love & hard work into a game no one would know about.", "by": "Anastasia Opara", "source": "thread" }
+ ],
+ "posts": [
+  { "where": "X", "what": "The first wall, October 2021", "url": "https://twitter.com/anastasiaopara/status/1454793167530778628" },
+  { "where": "TikTok", "what": "An early clip for people outside games", "url": "https://www.tiktok.com/@anaopara/video/7117662769066839302" },
+  { "where": "TikTok", "what": "Teasing the store page", "url": "https://www.tiktok.com/@anaopara/video/7172563302336302341" },
+  { "where": "YouTube", "what": "The trailer from Wholesome Snack", "url": "https://www.youtube.com/watch?v=E0pNz9H6aRo" },
+  { "where": "X", "what": "Opara's own thread on how it went", "url": "https://twitter.com/anastasiaopara/status/1634569679384502272" }
+ ],
+ "lessons": ["store-page-and-wishlists"],
+ "sources": [
+  { "id": "thread", "kind": "article", "title": "How Tiny Glade gathered 257,387 wishlists in three months (thread)", "by": "Anastasia Opara", "year": 2023, "url": "https://threadreaderapp.com/thread/1634633463247560704.html", "first": true, "why": "The creator's own account, written three months after the reveal." },
+  { "id": "level", "kind": "article", "title": "Exclusive: Tiny Glade Developers Discuss Bevy, Proceduralism, Publishers & Cozy Games", "by": "Anastasia Opara, Tomasz Stachowiak", "year": 2024, "url": "https://80.lv/articles/exclusive-tiny-glade-developers-discuss-bevy-proceduralism-publishers-cozy-games", "why": "Both developers on the weekend project, TikTok and the playtests." },
+  { "id": "gdco", "kind": "article", "title": "How Tiny Glade 'built' its way to >600k sold in a month!", "by": "Simon Carless", "year": 2024, "url": "https://newsletter.gamediscover.co/p/how-tiny-glade-built-its-way-to-600k", "why": "Sales figures from the team, and a short interview." },
+  { "id": "htmag", "kind": "article", "title": "Marketing your Steam game before you have a Steam Page: The Tiny Glade story", "by": "Chris Zukowski", "year": 2023, "url": "https://howtomarketagame.com/2023/06/12/marketing-your-steam-game-before-you-have-a-steam-page-the-tiny-glade-story/", "why": "The mailing list and the announcement day, by the teacher whose course Opara took." },
+  { "id": "teardown", "kind": "article", "title": "Tiny Glade: how two indie devs achieved viral success without spending a dime on ads", "by": "OP Game Marketing", "year": 2024, "url": "https://opgamemarketing.substack.com/p/tiny-glade-an-indie-game-by-2-devs", "why": "Collects the posts, the demo challenge and the cross-promotion in one place." }
+ ]
+}

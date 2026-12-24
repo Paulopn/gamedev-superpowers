@@ -1,0 +1,145 @@
+---
+// How indie games found their players. Each game has a page of its own, and this one only leads there.
+import CaseKinds from '../../../components/CaseKinds.astro';
+import Cartridge from '../../../components/Cartridge.astro';
+import StudioCover from '../../../components/StudioCover.astro';
+import Base from '../../../layouts/Base.astro';
+import { launchStudy, launches } from '../../../lib/handbook';
+import { launchPageUrl } from '../../../lib/site';
+
+const names = launches.slice(0, 4).map(({ game }) => game).join(', ');
+---
+
+<Base
+  title="Indie game marketing case studies: 100,000 wishlists | GameDev Superpowers"
+  description={`How indie games like ${names} passed 100,000 Steam wishlists: every step, what it brought, what failed, and the creator's own account.`}
+>
+  <section class="container page">
+    <StudioCover art="cases">
+      <h1>How they <em>found players.</em></h1>
+      <p class="lead">
+        Indie games that passed 100,000 wishlists on Steam. What each one did, in order, what every step brought, and what did not
+        work, from the people who made them.
+      </p>
+    </StudioCover>
+
+    <CaseKinds />
+
+    <ul class="games">
+      {launches.map((launch, index) => (
+        <li>
+          <Cartridge study={launchStudy(launch)} eager={index < 4} />
+          <div>
+            <p class="number"><strong>{launch.wishlists.total}</strong> wishlists {launch.wishlists.when}</p>
+            <h2><a href={launchPageUrl(launch.slug)}>{launch.game}</a></h2>
+            <p>{launch.strategy}</p>
+            <small>{launch.studio} · {launch.genre}</small>
+          </div>
+        </li>
+      ))}
+    </ul>
+
+    <p class="note">
+      These are games it worked for. Many teams did the same things and got a few hundred wishlists, so each page also says what
+      the game had going for it that yours may not.
+    </p>
+  </section>
+</Base>
+
+<style>
+  .page {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-7);
+    max-width: var(--size-wide);
+    padding-block: var(--space-7) var(--space-8);
+  }
+
+  .games {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+
+  .games li {
+    position: relative;
+    display: grid;
+    grid-template-columns: var(--size-slot) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-5);
+    padding: var(--space-5);
+    border: var(--size-hairline) solid var(--glass-edge);
+    border-radius: var(--radius-panel);
+    background: var(--glass);
+    box-shadow: var(--glass-depth);
+    transition: border-color var(--duration-fast), background-color var(--duration-fast);
+  }
+
+  .games li:hover {
+    border-color: var(--color-control-line);
+    background: var(--glass-hover);
+  }
+
+  .games div {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .number {
+    color: var(--color-text-muted);
+    font-size: var(--text-small);
+  }
+
+  .number strong {
+    color: var(--color-accent);
+    font-variant-numeric: tabular-nums;
+  }
+
+  h2 {
+    font-size: var(--card-title);
+    line-height: var(--leading-tight);
+  }
+
+  h2 a {
+    text-decoration: none;
+  }
+
+  /* The whole card opens the page of the game. */
+  h2 a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius-panel);
+  }
+
+  .games div > p:not(.number) {
+    color: var(--color-text);
+    font-size: var(--text-small);
+    line-height: var(--leading-snug);
+  }
+
+  small,
+  .note {
+    color: var(--color-text-muted);
+    font-size: var(--text-small);
+  }
+
+  .note {
+    max-width: var(--size-measure);
+  }
+
+  @media (width < 64rem) {
+    .games {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  @media (width < 34rem) {
+    .games li {
+      grid-template-columns: var(--space-8) minmax(0, 1fr);
+      align-items: start;
+      gap: var(--space-4);
+      padding: var(--space-4);
+    }
+  }
+</style>

@@ -1,7 +1,7 @@
 // The picture a page shows when somebody shares its link: what it says and what it shows. card-image.ts draws it.
 import { builds, buildPreviewSlug } from './builds';
 import { releaseYear } from './consoles';
-import { caseSlug, cases, chapterTitle, consoles, courseChapters, firstSentences, getCase, lessons, symptomFamilies, type CaseStudy } from './handbook';
+import { caseSlug, cases, chapterTitle, consoles, courseChapters, firstSentences, getCase, launches, launchStudy, lessons, symptomFamilies, type CaseStudy } from './handbook';
 import { stripMarks } from './markdown';
 import { READY_PATHS } from './paths';
 import { peopleProfiles } from './people';
@@ -48,6 +48,11 @@ const sections: Record<string, Card> = {
   symptoms: { title: 'Fix a bug', line: 'Start from what feels wrong and find the cause.', art: object('bug') },
   library: { title: 'The library', line: 'Case studies, people, consoles and sources.', art: shelf },
   'case-studies': { title: 'Case studies', line: 'What shipped games did, told by the people who made them.', art: shelf },
+  'case-studies/marketing': {
+    title: 'How indie games found their players',
+    line: 'Post by post, with the wishlists each step brought.',
+    art: { kind: 'cartridges', studies: launches.slice(0, 3).map(launchStudy) },
+  },
   people: { title: 'People', line: 'The designers, artists and engineers behind the lessons, and their talks.', art: object('people') },
   sources: { title: 'Sources', line: 'The papers, talks, books and code to read first on each topic.', art: object('sources') },
   consoles: { title: 'Consoles', line: 'The machines games ran on, and what each one asked of their makers.', art: { kind: 'console', slug: 'snes' } },
@@ -73,6 +78,7 @@ export const cards = new Map<string, Card>([
     const line = readable(study.title) ? study.title : firstSentences(stripMarks(study.takeaway), 1);
     return entry(`case-studies/${caseSlug(study)}`, { title: study.game, line, art: { kind: 'cartridges', studies: [study] } });
   }),
+  ...launches.map((launch) => entry(`case-studies/marketing/${launch.slug}`, { title: launch.game, line: launch.title, art: { kind: 'cartridges', studies: [launchStudy(launch)] } })),
   ...consoles.map((item) => entry(`consoles/${item.slug}`, { title: item.name, line: `${item.maker}, ${releaseYear(item)}`, art: { kind: 'console', slug: item.slug } })),
   ...peopleProfiles.map((person) => entry(`people/${person.slug}`, { title: person.name, line: `Known for ${person.knownFor}`, art: object('people') })),
   ...symptomFamilies.map((family) => entry(`symptoms/${family.slug}`, { title: family.question, line: 'Find the cause, then the lesson that fixes it.', art: object('bug') })),

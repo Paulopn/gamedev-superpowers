@@ -89,6 +89,9 @@ def main():
     cp = ROOT / "data/cases.json"
     for k in (json.loads(cp.read_text(encoding="utf-8")) if cp.exists() else []):
         jobs.setdefault(k.get("doi") or k["url"], k)
+    for path in sorted((ROOT / "data/launches").glob("*.json")):
+        for r in json.loads(path.read_text(encoding="utf-8"))["sources"]:
+            jobs.setdefault(r["url"], r)
     for console in json.loads((ROOT / "data/consoles.json").read_text(encoding="utf-8")):
         sections = [console.get("controller"), console.get("limits")]
         refs = console["refs"] + [r for part in sections if part for r in part["refs"]]

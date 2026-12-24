@@ -1,4 +1,5 @@
 ---
+import CaseKinds from '../../components/CaseKinds.astro';
 import CaseShelf from '../../components/CaseShelf.astro';
 import StudioCover from '../../components/StudioCover.astro';
 import Base from '../../layouts/Base.astro';
@@ -60,6 +61,8 @@ const stageFilters = stages
       <h1>How they <em>shipped it.</em></h1>
       <p class="lead">Look inside a shipped game. See the problem its team faced, the solution they chose and what it cost.</p>
     </StudioCover>
+
+    <CaseKinds />
 
     <div class="cases-controls" role="region" aria-label="Filter case studies">
       <div class="controls-top">

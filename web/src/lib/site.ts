@@ -5,6 +5,7 @@ export const repositoryUrl = `https://github.com/${repository}`;
 
 export const url = (path = '') => `${base}/${path}`;
 export const casePageUrl = (slug: string) => url(`case-studies/${slug}/`);
+export const launchPageUrl = (slug: string) => url(`case-studies/marketing/${slug}/`);
 export const symptomPageUrl = (slug: string) => url(`symptoms/${slug}/`);
 export const lessonPageUrl = (slug: string) => url(`lessons/${slug}/`);
 export const lessonUrl = lessonPageUrl;

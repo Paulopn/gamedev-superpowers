@@ -22212,5 +22212,285 @@
   "final": "https://github.com/needle-mirror/com.unity.xr.interaction.toolkit/blob/master/Runtime/Interaction/Interactables/XRGrabInteractable.cs",
   "blocked": false,
   "page_title": "com.unity.xr.interaction.toolkit/Runtime/Interaction/Interactables/XRGrabInteractable.cs at master · needle-mirror/com.u"
+ },
+ "https://www.pcgamer.com/choo-choo-charles-interview/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pcgamer.com/choo-choo-charles-interview/",
+  "blocked": false,
+  "page_title": "How the 20-year-old developer behind Choo-Choo Charles is handling the attention | PC Gamer"
+ },
+ "https://automaton-media.com/en/news/it-still-feels-a-bit-random-honestly-solo-indie-dev-whose-breakout-hit-sold-200000-units-in-two-weeks-shares-detailed-breakdown-of-sales-and-what-boosted-wishli/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://automaton-media.com/en/news/it-still-feels-a-bit-random-honestly-solo-indie-dev-whose-breakout-hit-sold-200000-units-in-two-weeks-shares-detailed-breakdown-of-sales-and-what-boosted-wishli/",
+  "blocked": false,
+  "page_title": "“It still feels a bit random honestly.” Solo indie dev whose breakout hit sold 200,000 units in two weeks shares detaile"
+ },
+ "https://www.gamedeveloper.com/game-platforms/designing-for-virality-choo-choo-charles-edition": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/game-platforms/designing-for-virality-choo-choo-charles-edition",
+  "blocked": false,
+  "page_title": "Designing for virality: Choo-Choo Charles edition"
+ },
+ "https://www.youtube.com/watch?v=kaUupZTEZII": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.youtube.com/watch?v=kaUupZTEZII",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://www.youtube.com/watch?v=hIlL7QomlOk": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.youtube.com/watch?v=hIlL7QomlOk",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://www.youtube.com/watch?v=NDaZ8sqRnZM": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.youtube.com/watch?v=NDaZ8sqRnZM",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://www.youtube.com/watch?v=l8oJYgQHdGc": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.youtube.com/watch?v=l8oJYgQHdGc",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://www.youtube.com/watch?v=iaIu0PT8n_o": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.youtube.com/watch?v=iaIu0PT8n_o",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://www.escapistmagazine.com/choo-choo-charles-interview-gavin-eisenbeisz-two-star-games/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.escapistmagazine.com/choo-choo-charles-interview-gavin-eisenbeisz-two-star-games/",
+  "blocked": false,
+  "page_title": "Choo-Choo Charles Interview: The Story Behind the Terrifying Spider Train"
+ },
+ "https://www.gamedeveloper.com/business/the-wandering-village---kickstarter-success-without-a-playable-demo": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/the-wandering-village---kickstarter-success-without-a-playable-demo",
+  "blocked": false,
+  "page_title": "The Wandering Village - Kickstarter success without a playable demo"
+ },
+ "https://www.gamedeveloper.com/business/5-ways-to-boost-your-steam-wishlists-the-wandering-village-edition": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/5-ways-to-boost-your-steam-wishlists-the-wandering-village-edition",
+  "blocked": false,
+  "page_title": "5 ways to boost your Steam wishlists: The Wandering Village edition"
+ },
+ "https://www.youtube.com/watch?v=Z4ayMTXnkoQ": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.youtube.com/watch?v=Z4ayMTXnkoQ",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://howtomarketagame.com/2021/10/17/how-choo-choo-charles-earned-wishlists/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2021/10/17/how-choo-choo-charles-earned-wishlists/",
+  "blocked": false,
+  "page_title": "How Choo-Choo Charles earned 90,000 wishlists in 2 weeks &#8211; How To Market A Game"
+ },
+ "https://www.youtube.com/watch?v=uiBDyZ-Pf2M": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.youtube.com/watch?v=uiBDyZ-Pf2M",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://newsletter.gamediscover.co/p/deep-dive-how-thronefall-went-minimal": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/deep-dive-how-thronefall-went-minimal",
+  "blocked": false,
+  "page_title": "Deep dive: how Thronefall went &#x27;minimal&#x27; to hit 300k sales"
+ },
+ "https://newsletter.gamediscover.co/p/validate-hype-release-the-wandering": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/validate-hype-release-the-wandering",
+  "blocked": false,
+  "page_title": "Validate, &#x27;hype&#x27;, release: The Wandering Village&#x27;s successful discovery approach"
+ },
+ "https://localthunk.com/blog/balatro-timeline-3aarh": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://localthunk.com/blog/balatro-timeline-3aarh",
+  "blocked": false,
+  "page_title": "The Balatro Timeline &mdash; LocalThunk"
+ },
+ "https://threadreaderapp.com/thread/1634633463247560704.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://threadreaderapp.com/thread/1634633463247560704.html",
+  "blocked": false,
+  "page_title": "Thread by @anastasiaopara on Thread Reader App – Thread Reader App"
+ },
+ "https://newsletter.gamediscover.co/p/how-tiny-glade-built-its-way-to-600k": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/how-tiny-glade-built-its-way-to-600k",
+  "blocked": false,
+  "page_title": "How Tiny Glade &#x27;built&#x27; its way to &gt;600k sold in a month!"
+ },
+ "https://opgamemarketing.substack.com/p/tiny-glade-an-indie-game-by-2-devs": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://opgamemarketing.substack.com/p/tiny-glade-an-indie-game-by-2-devs",
+  "blocked": false,
+  "page_title": "Tiny Glade: An Indie Game By 2 Devs That Garnered Over 1 million Wishlists With Zero Paid Marketing"
+ },
+ "https://howtomarketagame.com/2024/10/07/what-jonas-tyrollers-games-reveal-about-the-steam-algorithm/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2024/10/07/what-jonas-tyrollers-games-reveal-about-the-steam-algorithm/",
+  "blocked": false,
+  "page_title": "What Jonas Tyroller&#8217;s Games reveal about the Steam Algorithm &#8211; How To Market A Game"
+ },
+ "https://80.lv/articles/exclusive-tiny-glade-developers-discuss-bevy-proceduralism-publishers-cozy-games": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://80.lv/articles/exclusive-tiny-glade-developers-discuss-bevy-proceduralism-publishers-cozy-games",
+  "blocked": false,
+  "page_title": "Tiny Glade Developers on Bevy, Proceduralism, Publishers &amp; Cozy Games"
+ },
+ "https://www.youtube.com/watch?v=s3Yy30Jvxho": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.youtube.com/watch?v=s3Yy30Jvxho",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://www.invenglobal.com/articles/29038/slotbound-sold-200000-copies-made-solo-by-first-time-developer": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.invenglobal.com/articles/29038/slotbound-sold-200000-copies-made-solo-by-first-time-developer",
+  "blocked": false,
+  "page_title": "&#039;Slotbound&#039; Sold 200,000 Copies — Made Solo by First-Time Developer - Inven Global"
+ },
+ "https://nichegamer.com/thronefall-ea-launch-august": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://nichegamer.com/thronefall-ea-launch-august/",
+  "blocked": false,
+  "page_title": "Thronefall launches via early access in August &#x2d; Niche Gamer"
+ },
+ "https://howtomarketagame.com/2023/06/12/marketing-your-steam-game-before-you-have-a-steam-page-the-tiny-glade-story/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2023/06/12/marketing-your-steam-game-before-you-have-a-steam-page-the-tiny-glade-story/",
+  "blocked": false,
+  "page_title": "Marketing your Steam game before you have a Steam Page: The Tiny Glade story &#8211; How To Market A Game"
+ },
+ "https://wnhub.io/news/stores-and-publishing/item-50914": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://wnhub.io/news/stores-and-publishing/item-50914",
+  "blocked": false,
+  "page_title": "Case Study: How DREADMOOR Reached 200,000 Wishlists (A Step-by-Step Story with Figures and Sources) | WN Hub"
+ },
+ "https://www.resetera.com/threads/gamescom-indie-hit-%E2%80%94-we-harvest-shadows-%E2%80%94-running-out-of-funds-approaches-community-for-advice.971229/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.resetera.com/threads/gamescom-indie-hit-%E2%80%94-we-harvest-shadows-%E2%80%94-running-out-of-funds-approaches-community-for-advice.971229/",
+  "blocked": false,
+  "page_title": "Gamescom indie hit — We Harvest Shadows — running out of funds, approaches community for advice | ResetEra"
+ },
+ "https://80.lv/articles/indie-game-we-harvest-shadows-got-100k-steam-wishlists-in-22-days": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://80.lv/articles/indie-game-we-harvest-shadows-got-100k-steam-wishlists-in-22-days",
+  "blocked": false,
+  "page_title": "Indie Dev David Wehle Achieved 100k Wishlists in 22 Days"
+ },
+ "https://howtomarketagame.com/2024/11/18/how-we-harvest-shadows-220000-wishlists-in-3-months/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2024/11/18/how-we-harvest-shadows-220000-wishlists-in-3-months/",
+  "blocked": false,
+  "page_title": "How We Harvest Shadows earned 220,000 wishlists in 3 months &#8211; How To Market A Game"
+ },
+ "https://int-magazine.com/interview/paul-schnepf-of-thronefall/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://int-magazine.com/interview/paul-schnepf-of-thronefall/",
+  "blocked": false,
+  "page_title": "Thronefall’s Paul Schnepf: “I Want to Take the Headache Out of Strategy Games” - I.N.T"
+ },
+ "https://www.mooneyestudios.com/news/games/lostember/lessons-learned-lost-ember-post-mortem-part-two/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.mooneyestudios.com/news/games/lostember/lessons-learned-lost-ember-post-mortem-part-two/",
+  "blocked": false,
+  "page_title": "Lessons Learned: Lost Ember Post Mortem – Part Two | Mooneye News"
+ },
+ "https://www.mooneyestudios.com/news/games/lostember/lessons-learned-lost-ember-post-mortem-part-four/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.mooneyestudios.com/news/games/lostember/lessons-learned-lost-ember-post-mortem-part-four/",
+  "blocked": false,
+  "page_title": "Lessons Learned: Lost Ember Post Mortem – Part Four | Mooneye News"
+ },
+ "https://www.mooneyestudios.com/news/games/lostember/lessons-learned-lost-ember-post-mortem-part-three/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.mooneyestudios.com/news/games/lostember/lessons-learned-lost-ember-post-mortem-part-three/",
+  "blocked": false,
+  "page_title": "Lessons Learned: Lost Ember Post Mortem – Part Three | Mooneye News"
+ },
+ "https://indiegames.wtf/interviews/thronefall/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://indiegames.wtf/interviews/thronefall/",
+  "blocked": false,
+  "page_title": "Thronefall | INDIEGAMES/WTF"
  }
 }

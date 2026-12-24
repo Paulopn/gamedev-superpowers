@@ -136,6 +136,7 @@
   --console-table: 62rem;
   --console-label: 8rem;
   --chart-height: 26rem;
+  --chart-height-small: 17rem;
   --chart-axis: 3.25rem;
   --chart-mark: .55rem;
   --pc-size: min(71vw, 99svh, 76rem);

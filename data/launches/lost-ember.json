@@ -1,0 +1,100 @@
+{
+ "game": "Lost Ember",
+ "studio": "Mooneye Studios",
+ "team": "A small first-time studio in Hamburg. Self-published",
+ "genre": "Exploration story",
+ "steam": 563840,
+ "released": "2019-11-22",
+ "title": "How Lost Ember built 100,000 wishlists over three years, and what every step cost",
+ "strategy": "Collect email addresses before anything else, and let the number of subscribers decide when the Kickstarter starts.",
+ "takeaway": "The slow way, with the receipts. No single week made it. A newsletter, a Kickstarter, conventions and €105,000 of marketing did, over three years.",
+ "wishlists": {
+  "total": "100,000",
+  "when": "at launch",
+  "points": [["2019-11-22", 100000, "four", "Launch"]]
+ },
+ "facts": [
+  ["Followers at the start", "About 500"],
+  ["Kickstarter", "Over €320,000. The goal was €100,000"],
+  ["Cost to make", "About €800,000"],
+  ["Copies sold", "250,000 after two years"]
+ ],
+ "story": [
+  {
+   "title": "Five thousand people at twenty euros",
+   "text": [
+    "Mooneye had never released a game. Publishers offered money tied to milestones, and the team was not sure enough of its own plan to sign that. A Kickstarter would show whether people wanted the game at all. [[three]]",
+    "They did the math. €100,000 at €20 each is 5,000 people, and they had about 500 followers. The campaign should not hang on one magazine or one streamer. [[three]]"
+   ]
+  },
+  {
+   "title": "A counter instead of a date",
+   "text": [
+    "They announced that there would be a Kickstarter, and that it would start when the newsletter had enough subscribers. The website showed a big counter. The sign-up form asked who sent you, and whoever sent the most future backers would win a box of things from the game. [[three]]",
+    "The list doubled within days, with nothing new to show. In three to four months it went from 500 to 5,000. The team's lesson: people who like a small studio want to help, and nobody tells them how. [[three]]"
+   ]
+  },
+  {
+   "title": "Aiming a trailer at gamescom",
+   "text": [
+    "Two months before the campaign, in August 2016, the trailer came out during gamescom. Big games fill the news that week, which is a risk. But every site also writes a list of everything that was announced, and those lists are read a lot. The team wrote to every address it could find and entered every side event. Overnight the trailer had over 100,000 views, with articles on Kotaku and Rock Paper Shotgun. [[three]]"
+   ]
+  },
+  {
+   "title": "A month in a camper van",
+   "text": [
+    "For the campaign they rented a camper van and drove through Europe, visiting developers, events and streamers, and filmed it. Few people watched the videos, but most articles about the campaign mentioned the trip, and fans still bring it up. [[three]]",
+    "Streamers got a demo and nobody else did, since the team could not answer support questions from the road. The campaign had €10,000 after four hours and €100,000 after two days. It ended above €320,000, the second most successful campaign for a German game. [[three]]"
+   ]
+  },
+  {
+   "title": "What Kickstarter costs afterwards",
+   "text": [
+    "The game came out more than a year and a half late. Each demo for a publisher or a convention took time from the game itself. There was crunch, which the team later answered with a 35-hour week. [[two]]",
+    "Two years after release some reward boxes had still not been sent, because of shipping limits during the pandemic. They had paid for storage the whole time. [[three]]"
+   ]
+  },
+  {
+   "title": "The receipts",
+   "text": [
+    "Few studios publish this. The game cost about €800,000, and €450,000 of that had to be paid back. Marketing was €105,000: €40,000 on Facebook, €30,000 on conventions, €13,000 on YouTube ads, €10,000 for a press agency, and €12,000 on Instagram, banners and Twitter. The team tried a little money everywhere and moved the rest to whatever worked best. [[four]]",
+    "With 100,000 wishlists it sold 17,000 copies on Steam in the first week, 74,000 in a year and 134,000 in two. On all platforms together the first week was 23,000. The budget was earned back after four months. [[four]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Newsletter", "did": "A public counter, and a prize for whoever brought the most people.", "brought": "500 to 5,000 subscribers in three to four months", "source": "three" },
+  { "name": "gamescom trailer", "did": "Timed for the week's roundup articles.", "brought": "Over 100,000 views overnight", "source": "three" },
+  { "name": "Kickstarter", "did": "One month, from a camper van.", "brought": "Over €320,000 and the core community", "source": "three" },
+  { "name": "Facebook ads", "did": "€40,000, half before launch and half around it.", "brought": "The best result of all the ads they tested", "source": "four" },
+  { "name": "Conventions", "did": "€30,000 over the years.", "brought": "Not measured", "source": "four" },
+  { "name": "Autumn Sale", "did": "Launched a week before it, and asked Valve to let the 10 percent launch discount run on.", "brought": "A place in a big sale in week two", "source": "four" }
+ ],
+ "misses": [
+  { "text": "Asking for €100,000 while needing about €350,000. The rest came from loans, an investor and public funding.", "source": "three" },
+  { "text": "Promising a date from a prototype. It slipped by more than a year and a half.", "source": "three" },
+  { "text": "Too many physical rewards. The last ones were still in storage two years after launch.", "source": "three" },
+  { "text": "The author hired for the story came from film, and it did not work out. The search for a story was the longest delay.", "source": "two" }
+ ],
+ "luck": [
+  "Public funding in Germany paid €130,000 of the budget.",
+  "You play as a wolf. One picture was enough."
+ ],
+ "copy": [
+  "Tell people what would help you, and show how far along it is.",
+  "Collect addresses you own before you need them.",
+  "Aim a trailer at the roundup articles of a big week.",
+  "Try every ad platform with a little money before you commit.",
+  "Ask the store. Valve said yes to a longer launch discount."
+ ],
+ "posts": [
+  { "where": "YouTube", "what": "The gamescom trailer", "url": "https://www.youtube.com/watch?v=QuLnfXsPYGk" },
+  { "where": "YouTube", "what": "Setting off in the camper van", "url": "https://www.youtube.com/watch?v=SW2BLtJGV98" }
+ ],
+ "lessons": ["store-page-and-wishlists"],
+ "sources": [
+  { "id": "three", "kind": "article", "title": "Lessons Learned: Lost Ember Post Mortem, part three", "by": "Mooneye Studios", "year": 2021, "url": "https://www.mooneyestudios.com/news/games/lostember/lessons-learned-lost-ember-post-mortem-part-three/", "first": true, "why": "The newsletter counter, the trailer and the Kickstarter, from the founder." },
+  { "id": "four", "kind": "article", "title": "Lessons Learned: Lost Ember Post Mortem, part four", "by": "Mooneye Studios", "year": 2021, "url": "https://www.mooneyestudios.com/news/games/lostember/lessons-learned-lost-ember-post-mortem-part-four/", "why": "Every number: budget, ads, wishlists and sales." },
+  { "id": "two", "kind": "article", "title": "Lessons Learned: Lost Ember Post Mortem, part two", "by": "Mooneye Studios", "year": 2021, "url": "https://www.mooneyestudios.com/news/games/lostember/lessons-learned-lost-ember-post-mortem-part-two/", "why": "What went wrong while making it." }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "game": "Choo-Choo Charles",
+ "studio": "Two Star Games",
+ "team": "Gavin Eisenbeisz, alone, 20 years old at the announcement",
+ "genre": "Horror with a train",
+ "steam": 1766740,
+ "released": "2022-12-09",
+ "title": "How Choo-Choo Charles turned one trailer into 85,000 wishlists in two weeks",
+ "strategy": "Look for an idea people will want to send to a friend, and announce it after a month of work with a trailer that shows the monster at second three.",
+ "takeaway": "The marketing was decided when the idea was picked. A month of work was enough to find out whether the idea travels, before a year went into the game.",
+ "wishlists": {
+  "total": "550,000",
+  "when": "at launch",
+  "points": [
+   ["2021-09-30", 500, "zukowski", "A week with only a page", true],
+   ["2021-10-01", 14500, "zukowski", "Trailer", true],
+   ["2021-10-16", 85000, "zukowski", "TikTok, press, Discovery Queue"],
+   ["2022-12-09", 550000, "brush5", "Launch"]
+  ]
+ },
+ "facts": [
+  ["From idea to trailer", "About a month"],
+  ["Best day", "14,000 wishlists"],
+  ["Emails to the press for the trailer", "None"],
+  ["Released before this", "About eight games"]
+ ],
+ "story": [
+  {
+   "title": "Four years on a game that did not pay",
+   "text": [
+    "Eisenbeisz started making games at 12. The one before this, My Beautiful Paper Smile, took four years and a publisher. Videos of it had around 20 million views, and it still barely made a profit. Eisenbeisz had no income left and wanted the next one to be different. [[brush5]]"
+   ]
+  },
+  {
+   "title": "Choosing an idea by how it travels",
+   "text": [
+    "Five Nights at Freddy's and Bendy had shown that people like to see something from childhood turned evil. Eisenbeisz noticed that hardly anybody had done it with a children's TV show, and thought of the first character that came to mind: a train with a face. The legs came from a series of viral animations by Tom Coben. [[escapist]] [[brush5]]",
+    "Asked whether it was planned, Eisenbeisz says it was designed for virality from the start, though not to blow up that fast. The jokes about Thomas that other people had been making for years helped too. Eisenbeisz had not known how big they were. [[gdco]]"
+   ]
+  },
+  {
+   "title": "A month, not a year",
+   "text": [
+    "Two weeks went into writing the design down, and the first month had one goal: a trailer, screenshots and a description, enough for a store page. If it had flopped, the loss would have been a month. [[brush5]]",
+    "In the environment shots the train is always in front. A dark forest is just a dark forest, and every game has one. For the store image Eisenbeisz paid an artist who specializes in horror: one face, a dark background, thick letters. [[brush5]] [[zukowski]]"
+   ]
+  },
+  {
+   "title": "October 1, 2021",
+   "text": [
+    "Two tweets in September did little, and a week with the page live brought about 500 wishlists. Then the trailer went up on YouTube, Twitter and two subreddits. The first second shows a first-person game, second three shows the monster, and by second eight you are driving the train. [[zukowski]]",
+    "On Twitter the video sat in the post itself and the Steam link in a reply, since posts with links are shown less. Airdorf, who makes horror games and had been a guest on Eisenbeisz's podcast, shared it early to 37,000 followers. That day brought 14,000 wishlists. [[zukowski]]",
+    "IGN and GameSpot copied the trailer to their channels. Kotaku, PC Gamer and Eurogamer wrote about it. None of them had been contacted. TikTok came five days late because the upload kept failing, and got 1.5 million views and an 11,000-wishlist day. [[zukowski]]"
+   ]
+  },
+  {
+   "title": "Then Steam took over",
+   "text": [
+    "On October 3 Steam answered the visitors from outside with visitors of its own. Over those two weeks the Discovery Queue sent more people to the page than Twitter, TikTok or YouTube. [[zukowski]]"
+   ]
+  },
+  {
+   "title": "A year of small clips",
+   "text": [
+    "The trailer was not the most watched thing Eisenbeisz made. Letting players paint their train took half a day to build, and a 20-second clip of the colors became the most watched video on the channel, with 5.5 million views. The trailer has 5 million. [[brush5]]"
+   ]
+  },
+  {
+   "title": "Launch with the game already finished",
+   "text": [
+    "Work on the game stopped a month before release, and that month went into trailers, videos, press releases and keys. The list of creators had about 300 names, collected over a year: anybody who had liked, shared or mentioned the game. Keys went out two weeks early, so there was time to record. One or two hundred more people asked and got one. [[brush5]]",
+    "Markiplier, CoryxKenshin, Jacksepticeye and FGTeeV all played it in the first days. Videos of the game had around 100 million views on launch day. [[brush5]]"
+   ]
+  },
+  {
+   "title": "The second time",
+   "text": [
+    "For the next game, Cuffbust, Eisenbeisz worked in private for a year, posted teasers, and got a free slot in the Summer Game Fest show. It reached 100,000 wishlists in a week, faster than Charles. The followers from the first game brought perhaps 10,000 to 20,000 of them, and the development videos fewer still. [[brush14]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Twitter", "did": "The trailer in the post, the link in the reply.", "brought": "Most of the 14,000 on the first day, with YouTube and Reddit", "source": "zukowski" },
+  { "name": "TikTok", "did": "The same trailer, five days later.", "brought": "1.5 million views, on an 11,000-wishlist day", "source": "zukowski" },
+  { "name": "Reddit", "did": "One post each in r/IndieGaming and r/indiegames.", "brought": "4,000 upvotes and 21,500 visits", "source": "gdco" },
+  { "name": "Press", "did": "Came by itself after the trailer spread.", "brought": "25,000 visits from Kotaku, 11,000 from PC Gamer", "source": "gdco" },
+  { "name": "Discovery Queue", "did": "Steam's own recommendation, from the third day.", "brought": "More page views than any other source", "source": "zukowski" },
+  { "name": "Creators at launch", "did": "Keys to a warm list of about 300, two weeks early.", "brought": "About 100 million views on day one", "source": "brush5" }
+ ],
+ "misses": [
+  { "text": "The September tweets. They described the game and did not show Charles.", "source": "zukowski" },
+  { "text": "The first announced date, early 2022. The game came out in December.", "source": "pcgamer" }
+ ],
+ "luck": [
+  "Years of Thomas the Tank Engine jokes had prepared the audience. Eisenbeisz says the game would not have spread nearly as much without them.",
+  "A friend with 37,000 followers in the same genre shared the trailer in its first hours. That friendship came from releasing games and inviting people to a podcast.",
+  "Eisenbeisz was 20, but had eight years of practice and several released games behind them."
+ ],
+ "copy": [
+  "Judge an idea by whether you would send it to a friend, before you build it.",
+  "Make the trailer and the page in the first month, and let the reaction decide.",
+  "Show the strangest thing in the first three seconds.",
+  "Keep a list of every creator who ever reacted, and send keys two weeks early.",
+  "Finish the game a month before launch and use the month to tell people."
+ ],
+ "quotes": [
+  { "text": "It was entirely designed for virality. I knew it would work well, but wasn't expecting it to blow up so soon.", "by": "Gavin Eisenbeisz", "source": "gdco" }
+ ],
+ "video": "kaUupZTEZII",
+ "posts": [
+  { "where": "X", "what": "The first look, before the trailer", "url": "https://twitter.com/TwoStarGames/status/1439117797137661961" },
+  { "where": "X", "what": "The trailer", "url": "https://twitter.com/TwoStarGames/status/1443996515458904068" },
+  { "where": "X", "what": "The reply with the Steam link", "url": "https://twitter.com/TwoStarGames/status/1443996522190831623" },
+  { "where": "YouTube", "what": "The trailer", "url": "https://www.youtube.com/watch?v=4jOvGjxM1xg" },
+  { "where": "TikTok", "what": "The trailer, five days later", "url": "https://www.tiktok.com/@twostargames/video/7015645269433847046" },
+  { "where": "Reddit", "what": "The post in r/IndieGaming", "url": "https://www.reddit.com/r/IndieGaming/comments/pzd43c/im_making_a_horror_game_where_you_navigate_an/" },
+  { "where": "Reddit", "what": "Eisenbeisz answers developers in r/gamedev", "url": "https://www.reddit.com/r/gamedev/comments/q8w1xm/i_got_85k_wishlists_for_my_upcoming_game_in_2/" },
+  { "where": "YouTube", "what": "Tom Coben's animation, where the legs came from", "url": "https://www.youtube.com/watch?v=5OJ5tt6ZAFc" }
+ ],
+ "lessons": ["store-page-and-wishlists"],
+ "sources": [
+  { "id": "brush5", "kind": "video", "title": "How This Game Dev Got 100 Million Views In 1 Day", "by": "Thomas Brush, Gavin Eisenbeisz", "year": 2023, "url": "https://www.youtube.com/watch?v=kaUupZTEZII", "first": true, "why": "Ninety minutes with the creator on the idea, the month before launch and the key list." },
+  { "id": "brush14", "kind": "video", "title": "How This Game Dev Got 100,000 Wishlists In A Week", "by": "Thomas Brush, Gavin Eisenbeisz", "year": 2024, "url": "https://www.youtube.com/watch?v=l8oJYgQHdGc", "why": "The same creator on doing it again with Cuffbust." },
+  { "id": "zukowski", "kind": "article", "title": "How Choo-Choo Charles earned 90,000 wishlists in 2 weeks", "by": "Chris Zukowski", "year": 2021, "url": "https://howtomarketagame.com/2021/10/17/how-choo-choo-charles-earned-wishlists/", "why": "Every post in order, with Eisenbeisz's own charts." },
+  { "id": "gdco", "kind": "article", "title": "Designing for virality: Choo-Choo Charles edition", "by": "Simon Carless", "year": 2021, "url": "https://www.gamedeveloper.com/game-platforms/designing-for-virality-choo-choo-charles-edition", "why": "Where the visitors came from, and whether it was on purpose." },
+  { "id": "escapist", "kind": "article", "title": "Choo-Choo Charles Interview: The Story Behind the Terrifying Spider Train", "by": "The Escapist", "year": 2021, "url": "https://www.escapistmagazine.com/choo-choo-charles-interview-gavin-eisenbeisz-two-star-games/", "why": "The idea, two weeks after the trailer." },
+  { "id": "pcgamer", "kind": "article", "title": "How the 20-year-old developer behind Choo-Choo Charles is handling the attention", "by": "PC Gamer", "year": 2021, "url": "https://www.pcgamer.com/choo-choo-charles-interview/", "why": "The week after, in the middle of it." }
+ ]
+}

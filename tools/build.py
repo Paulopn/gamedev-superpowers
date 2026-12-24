@@ -235,6 +235,27 @@ for k in cases:
         shells = cover["shells"]
         k["cartridge"] = {"cover": cover["slug"], "shell": shells[talk % len(shells)]}
 
+# How games found their players, one file per game, named after its slug
+launches = []
+for path in sorted((D / "launches").glob("*.json")):
+    launch = {"slug": path.stem, **load(path)}
+    where = f"data/launches/{path.name}"
+    cited = re.findall(r"\[\[(\w+)\]\]", " ".join(p for part in launch["story"] for p in part["text"]))
+    cited += [row["source"] for key in ("channels", "misses", "quotes") for row in launch.get(key, [])]
+    cited += [point[2] for point in launch["wishlists"]["points"]]
+    known = [source["id"] for source in launch["sources"]]
+    assert len(set(known)) == len(known), f"{where}: two sources share an id"
+    assert set(cited) == set(known), f"{where}: cited but not listed, or listed but never cited: {set(cited) ^ set(known)}"
+    assert set(launch["lessons"]) <= slugs, f"{where}: unknown lesson in {launch['lessons']}"
+    dates = [point[0] for point in launch["wishlists"]["points"]]
+    assert dates == sorted(dates), f"{where}: the wishlist points are not in order"
+    assert launch["game"] in covers, f"{where}: name the cover in data/covers.json"
+    cover = covers[launch["game"]]
+    launch["cartridge"] = {"cover": cover["slug"], "shell": cover["shells"][0]}
+    for source in launch["sources"]:
+        source["check"] = status(source["url"])
+    launches.append(launch)
+
 # Consoles, each with the credit its photo has to show
 consoles = load(D / "consoles.json")
 photos = load(D / "console-photos.json")
@@ -518,6 +539,7 @@ data = {
     "chapters": chapters,
     "concepts": concepts,
     "cases": cases,
+    "launches": launches,
     "library": sorted_library,
     "sources": canonical_sources,
     "books": canonical_books,
@@ -599,6 +621,7 @@ bad = [
     if r["check"] in ("broken", "unchecked")
 ]
 bad += [(k["game"], k["title"]) for k in cases if k["check"] in ("broken", "unchecked")]
+bad += [(k["game"], r["title"]) for k in launches for r in k["sources"] if r["check"] in ("broken", "unchecked")]
 bad += [(name, r["title"]) for name, r in console_sources if r["check"] in ("broken", "unchecked")]
 print(
     f"{len(concepts)} concepts, {n} references ({len(canonical_sources)} unique sources), "
