@@ -16,6 +16,7 @@ import {
   lessonLevel,
   lessonMinutes,
   lessons,
+  posterShape,
   posterUrl,
   searchDescription,
   questions,
@@ -41,6 +42,7 @@ const minutes = lessonMinutes(lesson);
 const { steps, isDeep, guide } = lessonContent(lesson);
 const { hint } = demoText(lesson.slug);
 const poster = posterUrl(lesson.slug);
+const still = poster && `--poster: url(${poster}); --poster-shape: ${await posterShape(lesson.slug)}`;
 const acts = (Object.keys(ACT_LABELS) as Act[])
   .map((act) => ({ act, steps: steps.filter((step) => step.act === act) }))
   .filter((group) => group.steps.length > 0);
@@ -74,6 +76,10 @@ const schema = {
     data-next-name={next?.name ?? chapter.title}
     aria-labelledby="lesson-title"
   >
+    <script is:inline>
+      // The browser lays out the first step before the lesson script runs, so nothing jumps when it does.
+      if (!location.hash) document.currentScript.parentElement.dataset.layout = 'watch';
+    </script>
     <div class="lesson-bar">
       <a class="bar-chapter" href={chapterUrl(chapter.id)} aria-label={`Back to ${chapter.title}`} data-bar-back>
         <span aria-hidden="true">←</span>
@@ -97,7 +103,7 @@ const schema = {
       </nav>
       <div class="bar-tools">
         <LessonModes slug={lesson.slug} mode="steps" />
-        <button type="button" class="bar-contents" data-contents-open aria-haspopup="dialog" hidden>Contents</button>
+        <button type="button" class="bar-contents" data-contents-open aria-haspopup="dialog">Contents</button>
       </div>
     </div>
 
@@ -160,7 +166,7 @@ const schema = {
 
       {demo && (
         <aside class="lesson-demo sim-stage" aria-label="Interactive demo">
-          <div class="demo" style={poster && `--poster: url(${poster})`} data-slug={lesson.slug} data-scripts={demo} data-told={hint && ''} />
+          <div class="demo" style={still} data-slug={lesson.slug} data-scripts={demo} data-told={hint && ''} />
         </aside>
       )}
     </div>

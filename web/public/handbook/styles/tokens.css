@@ -101,8 +101,8 @@
 
   /* Type: Host Grotesk for interface and headings, Source Serif 4 for long reading,
      JetBrains Mono for code, Departure Mono (pixel) for small labels only. */
-  --font-sans: 'Host Grotesk Variable', system-ui, sans-serif;
-  --font-serif: 'Source Serif 4 Variable', 'Iowan Old Style', Georgia, serif;
+  --font-sans: 'Host Grotesk Variable', 'Host Grotesk Fallback', 'Host Grotesk Fallback Android', system-ui, sans-serif;
+  --font-serif: 'Source Serif 4 Variable', 'Source Serif Fallback', 'Source Serif Fallback Android', 'Iowan Old Style', Georgia, serif;
   --font-code: 'JetBrains Mono Variable', ui-monospace, 'Cascadia Code', Menlo, monospace;
   --font-mono: 'Departure Mono', ui-monospace, monospace;
   --font-pixel: var(--font-mono);

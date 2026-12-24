@@ -14,7 +14,7 @@ const scripts = Object.fromEntries(cartridges.map(({ slug }) => [slug, getDemoSc
 const [first] = cartridges;
 ---
 
-<section class="studio" aria-label="Featured lessons" data-cartridges={JSON.stringify(scripts)} data-lessons={url('lessons/')}>
+<section class="studio" aria-label="Featured lessons" data-cartridges={JSON.stringify(scripts)} data-lessons={url('lessons/')} data-still={url('images/arcade.webp')}>
   <div class="stage">
     <canvas class="spill" width="16" height="12" aria-hidden="true"></canvas>
     <div class="copy">
@@ -25,9 +25,18 @@ const [first] = cartridges;
       <a class="agent-shortcut" href="#install">Skip to the agent plugin ↓</a>
     </div>
     <div class="machine" role="group" aria-label="Arcade controls">
-      <Image src={pc} width={1440} quality={88} loading="eager" fetchpriority="high" alt="A vintage arcade PC with a joystick and two red buttons" />
+      <Image
+        src={pc}
+        widths={[640, 840, 1080, 1440]}
+        width={1440}
+        sizes="(width <= 48rem) min(115vw, 61svh, 41rem), min(71vw, 99svh, 76rem)"
+        quality={88}
+        loading="eager"
+        fetchpriority="high"
+        alt="A vintage arcade PC with a joystick and two red buttons"
+      />
       {Object.entries({left, right, fire, next}).map(([pose, src]) =>
-        <Image class="pose" data-pose={pose} src={src} loading="eager" quality={88} alt="" />
+        <Image class="pose" data-pose={pose} src={src} loading="eager" fetchpriority="low" quality={88} alt="" />
       )}
       <canvas class="tube" width="1920" height="1440" aria-hidden="true"></canvas>
       <button class="screen" type="button" aria-label={first.action} title={first.action}></button>
@@ -322,6 +331,9 @@ const [first] = cartridges;
     .machine .stick { width: 11%; }
     .fire, .next { height: 8%; }
     .machine button { min-width: var(--space-5); min-height: var(--space-5); }
+    /* A finger needs these two a little further apart than the picture has them. */
+    .machine .lamp { top: 66.7%; }
+    .next { top: 74.6%; left: 70.8%; }
     .hint { font-size: var(--text-tiny); }
     .rack { width: 95%; padding-bottom: var(--space-4); }
     .controls {

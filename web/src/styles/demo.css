@@ -253,13 +253,27 @@ body.noscroll {
   animation: skeleton-pulse var(--duration-skeleton) ease-in-out infinite;
 }
 
-/* On a page that knows the still picture, it stands there from the start. */
+/* On a page that knows the still picture, it stands there from the start, above an empty row for the buttons. */
 .demo[style]:empty {
-  aspect-ratio: 16 / 10;
   min-height: 0;
-  border-radius: var(--radius-control);
-  background: var(--poster) center / contain no-repeat, var(--color-skeleton);
+  background: var(--color-surface);
   animation: none;
+}
+
+.demo[style]:empty::before {
+  content: '';
+  display: block;
+  aspect-ratio: var(--poster-shape);
+  border: var(--size-hairline) solid var(--color-line-strong);
+  border-radius: var(--radius-control);
+  background: var(--poster) center / contain no-repeat var(--color-stage);
+}
+
+.demo[style]:empty::after {
+  content: '';
+  display: block;
+  height: var(--size-control);
+  margin-top: var(--space-2);
 }
 
 /* The stage: the canvas plus what floats over it (your-turn hint, play button). */

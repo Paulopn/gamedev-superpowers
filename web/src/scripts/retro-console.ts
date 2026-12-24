@@ -14,6 +14,24 @@ const SECRET = cartridges.length - 1;
 const SPILL_MS = 60;
 /** A game that loads faster than this needs no loading screen. */
 const PATIENCE_MS = 120;
+/** A game that stays under 20 frames per second for this long stops, until somebody asks for it. */
+const SLOW_MS = 1200;
+const SLOW_FRAME_MS = 50;
+/** One long hiccup counts for this much, so it does not stop a game that runs well. */
+const HICCUP_MS = 250;
+const SOFTWARE_RENDERER = /swiftshader|llvmpipe|softpipe|software|basic render/i;
+
+/** Without a graphics card the processor draws the 3D itself, and the whole page stutters. */
+function canRunGames() {
+  const { connection } = navigator as Navigator & { connection?: { saveData?: boolean } };
+  if (connection?.saveData) return false;
+  const gl = document.createElement('canvas').getContext('webgl', { failIfMajorPerformanceCaveat: true });
+  if (!gl) return false;
+  const names = gl.getExtension('WEBGL_debug_renderer_info');
+  const renderer = String(gl.getParameter(names ? names.UNMASKED_RENDERER_WEBGL : gl.RENDERER));
+  gl.getExtension('WEBGL_lose_context')?.loseContext();
+  return !SOFTWARE_RENDERER.test(renderer);
+}
 
 async function insert(cartridge: Cartridge, scripts: string) {
   const buffer = document.createElement('canvas');
@@ -86,6 +104,8 @@ export function mountConsole(root: HTMLElement) {
   const hint = find('.hint');
   const spill = find<HTMLCanvasElement>('.spill').getContext('2d')!;
   const tube = find<HTMLCanvasElement>('.tube').getContext('2d')!;
+  const pixels = Math.round(tube.canvas.clientWidth * Math.max(devicePixelRatio, 2));
+  if (pixels < tube.canvas.width) Object.assign(tube.canvas, { width: pixels, height: pixels * 0.75 });
   const sharpness = tube.canvas.width / 960;
   tube.scale(sharpness, sharpness);
   // The glass corners come from the projection in media/retro/workstation.py.
@@ -118,9 +138,11 @@ export function mountConsole(root: HTMLElement) {
   let elapsed = 0;
   let visible = false;
   let paused = false;
+  let slow = 0;
+  let wanted = false;
   let touring = !matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function project(picture: HTMLCanvasElement, x0: number, y0: number, width: number, height: number) {
+  function project(picture: HTMLCanvasElement | HTMLImageElement, x0: number, y0: number, width: number, height: number) {
     // Project narrow strips to follow the perspective of the glass.
     const strips = 40;
     for (let i = 0; i < strips; i++) {
@@ -151,9 +173,8 @@ export function mountConsole(root: HTMLElement) {
     project(setup, 0, 0, setup.width, setup.height);
   }
 
-  function paint() {
-    const { buffer, frame } = current!;
-    project(buffer, ...frame());
+  function paint(...picture: Parameters<typeof project>) {
+    project(...picture);
     const { trick: name } = cartridges[index];
     tube.font = '13px "Departure Mono", ui-monospace, monospace';
     const words = `${name} ${trick.checked ? 'ON' : 'OFF'}`.toUpperCase();
@@ -167,10 +188,17 @@ export function mountConsole(root: HTMLElement) {
     if (!current || !root.isConnected) return;
     animation = requestAnimationFrame(tick);
     if (now - previous < FRAME_MS - TIMER_SLACK || document.documentElement.hasAttribute('data-zoom')) return;
-    const dt = Math.min((now - previous) / 1000, .1);
+    const gap = now - previous;
+    slow = gap > SLOW_FRAME_MS ? slow + Math.min(gap, HICCUP_MS) : 0;
+    if (slow > SLOW_MS && !wanted) {
+      paused = true;
+      sync();
+      return;
+    }
+    const dt = Math.min(gap / 1000, .1);
     previous = now;
     current.update(dt);
-    paint();
+    paint(current.buffer, ...current.frame());
     if (!touring || root.matches(':has(.controls:hover, .machine button:hover, :focus-visible)')) return;
     elapsed += dt;
     const act = TOUR.find(([until]) => elapsed < until);
@@ -184,16 +212,44 @@ export function mountConsole(root: HTMLElement) {
     playback.title = paused ? 'Resume demo' : 'Pause demo';
     playback.setAttribute('aria-label', playback.title);
     if (!visible || document.hidden || paused || !current) return;
+    slow = 0;
     previous = performance.now();
     animation = requestAnimationFrame(tick);
+  }
+
+  function resume() {
+    wanted = true;
+    paused = false;
+    if (request) sync();
+    else load(0);
   }
 
   /** Someone took over: the demo stays, and a paused one wakes up. */
   function take() {
     touring = false;
-    if (!paused) return;
-    paused = false;
+    wanted = true;
+    if (paused) resume();
+  }
+
+  function change(slot: number) {
+    touring = paused = false;
+    wanted = true;
+    load(slot);
+  }
+
+  /** The first game as a picture. The game itself loads when somebody touches the PC. */
+  async function showStill() {
+    const still = new Image();
+    still.src = root.dataset.still!;
+    await still.decode();
+    if (request) return;
+    cancelAnimationFrame(waiting);
+    paused = true;
     sync();
+    paint(still, 0, 0, still.naturalWidth, still.naturalHeight);
+    spill.globalAlpha = 1;
+    spill.drawImage(still, 0, 0, spill.canvas.width, spill.canvas.height);
+    tube.canvas.dataset.ready = '';
   }
 
   function setTrick(on: boolean) {
@@ -241,7 +297,8 @@ export function mountConsole(root: HTMLElement) {
       cancelAnimationFrame(waiting);
       cold = false;
       current = player;
-      paint();
+      current.set(trick.checked);
+      paint(current.buffer, ...current.frame());
       tube.canvas.dataset.ready = '';
       sync();
     } catch (error) {
@@ -254,8 +311,7 @@ export function mountConsole(root: HTMLElement) {
   }
 
   const step = (direction: number) => {
-    take();
-    load(index === SECRET ? 0 : (index + direction + SECRET) % SECRET);
+    change(index === SECRET ? 0 : (index + direction + SECRET) % SECRET);
   };
 
   // ---- hands on the machine ----
@@ -281,7 +337,8 @@ export function mountConsole(root: HTMLElement) {
   };
 
   playback.onclick = () => {
-    paused = !paused;
+    if (paused) return resume();
+    paused = true;
     sync();
   };
   document.addEventListener('visibilitychange', sync);
@@ -322,8 +379,9 @@ export function mountConsole(root: HTMLElement) {
   screen.addEventListener('pointermove', point);
 
   trick.addEventListener('change', () => {
+    const on = trick.checked;
     take();
-    setTrick(trick.checked);
+    setTrick(on);
   });
   lamp.onclick = () => {
     take();
@@ -382,8 +440,7 @@ export function mountConsole(root: HTMLElement) {
     history = code.startsWith(history + typed) ? history + typed : typed === '↑' ? typed : '';
     if (history === code) {
       history = '';
-      take();
-      load(index === SECRET ? 0 : SECRET);
+      change(index === SECRET ? 0 : SECRET);
     } else if (sideways) {
       held.add(e.key);
       steerByKeys();
@@ -404,6 +461,8 @@ export function mountConsole(root: HTMLElement) {
   // Opening the graphics card can hold up a cold browser, so the page appears first and the game loads after it.
   const boot = async () => {
     await greeted;
+    if (request) return;
+    if (!canRunGames()) return showStill();
     setTimeout(() => request || load(0), Math.max(0, asked + GREETING_MS - performance.now()));
   };
   if (document.readyState === 'complete') boot();

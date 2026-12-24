@@ -161,7 +161,9 @@ main .lesson .lesson-head {
 }
 
 .lesson:is([data-layout='read'], [data-layout='solo']) .lesson-demo,
-.lesson:not([data-ready]) :is([data-kind='recall'], [data-kind='check']) {
+.lesson:not([data-ready]) :is([data-kind='recall'], [data-kind='check']),
+.lesson[data-layout]:not([data-ready]) .lesson-step:not([data-kind='idea']),
+.lesson:not([data-layout]) .bar-contents {
   display: none;
 }
 
@@ -208,7 +210,7 @@ main .lesson .lesson-head {
     gap: var(--space-7);
   }
 
-  .lesson-stage:has(> .lesson-steps > :not([hidden]) .code-block) {
+  .lesson[data-ready] .lesson-stage:has(> .lesson-steps > :not([hidden]) .code-block) {
     grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
   }
 

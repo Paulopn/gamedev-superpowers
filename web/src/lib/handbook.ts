@@ -1,5 +1,6 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { parse, resolve } from 'node:path';
+import sharp from 'sharp';
 import { stripMarks } from './markdown';
 import { chapterIcons } from './chapter-icons';
 import { url } from './site';
@@ -466,6 +467,12 @@ export const posterUrl = (slug: string) => (posters.has(`${slug}.webp`) ? url(`p
 
 /** The same picture as a file, for the build. */
 export const posterFile = (slug: string) => (posters.has(`${slug}.webp`) ? resolve(`public/posters/${slug}.webp`) : undefined);
+
+/** Its width and height as a CSS ratio, so that the page can keep the place of the demo free. */
+export async function posterShape(slug: string) {
+  const { width, height } = await sharp(posterFile(slug)).metadata();
+  return `${width} / ${height}`;
+}
 
 export const findDemoScripts = (slug: string) => demoScripts.get(slug);
 

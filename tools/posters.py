@@ -1,7 +1,8 @@
 """Save a still picture of every demo, shown on the site until the demo itself runs.
 
 Usage: python tools/posters.py [--only SLUG[,SLUG...]] [--sheet OUT.png]
-Writes web/public/posters/SLUG.webp. Run it for a demo you added or changed the look of.
+Writes web/public/posters/SLUG.webp. Run it for a demo you added or changed the look of. The one on the arcade PC of the
+home page also gets web/public/images/arcade.webp, the picture for a device that cannot run it.
 --sheet also saves all of them on one picture, to look at. Needs Playwright, Pillow and Edge or Chromium.
 """
 import argparse
@@ -17,7 +18,9 @@ PAGE = (ROOT / "tools/demo-test.html").as_uri()
 OUT = ROOT / "web/public/posters"
 # Demos with nothing to see at the usual moment, and the second when there is.
 MOMENTS = {"path-tracing": 6, "gpu-particles": 8, "composition-and-focal-point": 5, "hardware-limits-as-creative-catalysts": 9}
-DRAW = """async ([slug, seconds, width, often]) => {
+# The first demo in web/src/scripts/arcade-cartridges.ts, set up and cropped as it is there.
+ARCADE = {"slug": "weather-effects", "state": {"held": True, "goal": 0.03}, "frame": [70, 34, 499, 366]}
+DRAW = """async ([slug, seconds, width, often, arcade]) => {
   const { defs, art } = Demo, def = defs[slug];
   const canvas = document.createElement('canvas'), context = canvas.getContext('2d');
   const params = Object.fromEntries(def.params.map(({ k, v }) => [k, v]));
@@ -26,6 +29,7 @@ DRAW = """async ([slug, seconds, width, often]) => {
   canvas.width = 640; canvas.height = def.h ?? 300;
   const state = def.init(params);
   const draw = () => def.draw(context, state, params, canvas.width, canvas.height, input);
+  Object.assign(state, arcade?.state);
   Demo._mouse = mouse;
   await art.first(draw); // some demos measure their own picture before the first step
   for (let step = 0; step < seconds * 60; step++) {
@@ -35,9 +39,10 @@ DRAW = """async ([slug, seconds, width, often]) => {
   await art.first(draw);
   def.dispose?.(state);
   const still = document.createElement('canvas'), pen = still.getContext('2d');
-  still.width = width; still.height = Math.round((canvas.height * width) / canvas.width);
+  const [x, y, w, h] = arcade?.frame ?? [0, 0, canvas.width, canvas.height];
+  still.width = arcade ? w : width; still.height = Math.round((h * still.width) / w);
   pen.imageSmoothingQuality = 'high';
-  pen.drawImage(canvas, 0, 0, still.width, still.height);
+  pen.drawImage(canvas, x, y, w, h, 0, 0, still.width, still.height);
   return still.toDataURL('image/webp', 0.78).split(',')[1];
 }"""
 
@@ -66,8 +71,11 @@ def main():
         slugs = options.only.split(",") if options.only else page.evaluate("Object.keys(Demo.defs).filter((slug) => slug !== 'one-scene')")
         for slug in slugs:
             try:
-                pictures[slug] = base64.b64decode(page.evaluate(DRAW, [slug, options.at or MOMENTS.get(slug, 3), options.width, slug in MOMENTS]))
+                pictures[slug] = base64.b64decode(page.evaluate(DRAW, [slug, options.at or MOMENTS.get(slug, 3), options.width, slug in MOMENTS, None]))
                 (OUT / f"{slug}.webp").write_bytes(pictures[slug])
+                if slug == ARCADE["slug"]:
+                    picture = page.evaluate(DRAW, [slug, 3, options.width, False, ARCADE])
+                    (ROOT / "web/public/images/arcade.webp").write_bytes(base64.b64decode(picture))
             except Exception as error:
                 failed.append(f"{slug}: {str(error).splitlines()[0]}")
         browser.close()
