@@ -1,0 +1,141 @@
+{
+ "game": "Wanderburg",
+ "studio": "Randwerk",
+ "genre": "Castle on wheels roguelike",
+ "steam": 3624140,
+ "released": "2026-09-08",
+ "title": "How two trailers brought Wanderburg about 150,000 wishlists",
+ "strategy": "Build several small prototypes, show them to people, and make the one they cannot stop talking about.",
+ "takeaway": "They had almost posted nothing. Two trailers did the work.",
+ "tldr": {
+  "play": "Three people in Berlin tested different ideas in public. ==A castle on wheels that eats other castles== won, and one great trailer showed it to the world.",
+  "payoff": "About 150,000 wishlists in five months, and ==150,000 copies in the first three days==.",
+  "catch": "==The idea is most of it==. A great trailer for a boring idea would not have done this.",
+  "steal": "==Test two prototypes at the same event==, and look where people line up."
+ },
+ "wishlists": {
+  "total": "About 150,000",
+  "when": "in November 2025",
+  "points": [
+   ["2025-07-25", 70000, "seventy", "Six weeks", true],
+   ["2025-11-06", 150000, "gdco", "Five months", true]
+  ]
+ },
+ "setup": [
+  ["Team", "3 people", "They sign a post as \"us three\". They are a cooperative in Berlin. [[gdco]]", "seventy"],
+  ["Publisher", "Sidekick Publishing", "as named on Steam.", "store"],
+  ["Experience", "Their second bigger game", "The first was ABRISS, in 2023.", "gdco"],
+  ["Funding", null],
+  ["Time to make", null],
+  ["Audience before", null],
+  ["Ad spend", "None at the start", "The first 150,000 wishlists came without paid ads.", "gdco"],
+  ["Engine", null],
+  ["Price", "$14.99", "on Steam today.", "store"],
+  ["Sold", "150,000 in three days", "The team counts people who picked it up.", "sales"]
+ ],
+ "story": [
+  {
+   "title": "The other game loses",
+   "at": "2024-10",
+   "when": "Before the announcement",
+   "clip": [257142833, 7],
+   "text": [
+    "They were working on a city builder with cards. At a local event they showed it next to an older idea: a castle that drives around. ==Everybody wanted the castle==. [[gdco]]",
+    "So they switched, and ==never went back==. [[gdco]]",
+    "They knew ==what people would dream of== when they saw it, and built the game toward that. [[gdco]]"
+   ]
+  },
+  {
+   "title": "One trailer",
+   "at": "2025-06",
+   "gain": ["460,000", "views on one trailer"],
+   "clip": [257142833, 12],
+   "text": [
+    "The trailer went up in June. A castle on wheels rolls over the fields and eats smaller ones. ==You understand it in seconds==, and want to try it. [[gdco]]",
+    "It was cut by ==Zwi Zausch==, who had worked on Dorfromantik. [[gdco]]",
+    "The two trailers had 460,000 and 220,000 views. Until November they posted ==only about three things in total==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Six weeks later",
+   "at": "2025-07-25",
+   "gain": ["70,000", "wishlists in six weeks"],
+   "clip": [257142833, 20],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/3624140/view/1806064758638367" }
+   ],
+   "text": [
+    "There were ==70,000 wishlists==. To say thank you they showed a longer trailer, made for a German showcase. [[seventy]]",
+    "They also joined ==other online events==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Everybody can test it",
+   "at": "2025-12-04",
+   "gain": ["126,000", "people in the test"],
+   "clip": [257142833, 26],
+   "watch": [
+    { "where": "Steam", "what": "Read the results", "url": "https://store.steampowered.com/news/app/3624140/view/1819386365090568" }
+   ],
+   "text": [
+    "In December anybody could join a two-week test. ==126,000 people== did. That is a lot of feedback for three developers. [[test]]",
+    "By then there were ==about 150,000 wishlists==. [[gdco]]",
+    "The numbers of the test ==are from the team==. [[test]]"
+   ]
+  },
+  {
+   "title": "A demo that stays",
+   "at": "2026-02-23",
+   "gain": ["200,000+", "people played the demo"],
+   "clip": [257142833, 30],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/3624140/view/1826362059924938" }
+   ],
+   "text": [
+    "The demo joined Next Fest and was ==number 7 of about 3,500==. More than 200,000 people played it, and it stayed online after the festival. [[fest]]",
+    "The team wrote that they were ==a bit overwhelmed==. [[fest]]"
+   ]
+  },
+  {
+   "title": "Early Access",
+   "at": "2026-09-08",
+   "gain": ["150,000", "copies in three days"],
+   "clip": [257142833, 32],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/3624140/view/1843481262695606" }
+   ],
+   "text": [
+    "150,000 people got the game in three days, and more than 800 streamers played it. The team said openly that ==it still ran too slowly on some computers==. [[sales]]",
+    "At the best moment ==9,900 people== played at once. [[sales]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Trailers", "did": "Two versions of the announcement trailer, 460,000 and 220,000 views.", "brought": "Most of the first 150,000 wishlists, with a few online events", "source": "gdco" },
+  { "name": "Open test", "did": "Two weeks in December, for everybody.", "brought": "126,000 players", "source": "test" },
+  { "name": "Next Fest", "did": "A demo that stayed online.", "brought": "More than 200,000 players", "source": "fest" }
+ ],
+ "misses": [
+  { "text": "The game was too slow on some computers at launch.", "source": "sales" },
+  { "text": "They worked on the wrong prototype for a while, until they showed both.", "source": "gdco" }
+ ],
+ "luck": [
+  "The trailers spread by themselves on YouTube."
+ ],
+ "copy": [
+  "Show more than one idea to strangers, early.",
+  "Find a trailer editor who has done it before.",
+  "Make sure the first three seconds show what is special.",
+  "Write down what people hope to do in your game, and let them do it."
+ ],
+ "quotes": [],
+ "lessons": ["combinatorial-ideation", "running-a-playtest", "store-page-and-wishlists", "early-access"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "Why did this game's trailer spawn ~150k Steam wishlists?", "by": "Simon Carless, GameDiscoverCo", "year": 2025, "url": "https://newsletter.gamediscover.co/p/why-did-this-games-trailer-spawn", "first": true, "why": "How they chose the idea, and what the trailers did." },
+  { "id": "seventy", "kind": "article", "title": "Big Thank You for 70k Wishlists! & Extended Wanderburg Trailer", "by": "Randwerk", "year": 2025, "url": "https://store.steampowered.com/news/app/3624140/view/1806064758638367", "why": "70,000 wishlists in a month and a half." },
+  { "id": "test", "kind": "article", "title": "Thank You for Playing the Wanderburg Playtest - Demo coming in February", "by": "Randwerk", "year": 2025, "url": "https://store.steampowered.com/news/app/3624140/view/1819386365090568", "why": "The open test." },
+  { "id": "fest", "kind": "article", "title": "Big thank you & Demo is staying online", "by": "Randwerk", "year": 2026, "url": "https://store.steampowered.com/news/app/3624140/view/1826362059924938", "why": "The demo and Next Fest." },
+  { "id": "sales", "kind": "article", "title": "A few days into Early Access: Recap and a big Thank you!", "by": "Randwerk", "year": 2026, "url": "https://store.steampowered.com/news/app/3624140/view/1843481262695606", "why": "The first days of Early Access." },
+  { "id": "store", "kind": "article", "title": "Wanderburg on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/3624140/", "why": "The price today and the publisher." }
+ ]
+}

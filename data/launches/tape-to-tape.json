@@ -1,0 +1,131 @@
+{
+ "game": "Tape to Tape",
+ "studio": "Excellent Rectangle",
+ "genre": "Hockey roguelite",
+ "steam": 1566200,
+ "released": "2023-05-03",
+ "title": "How Tape to Tape got 53,000 wishlists for a hockey game",
+ "strategy": "Bring back a loved old game that nobody makes anymore, and show it to the fans who miss it.",
+ "takeaway": "Hockey fans had waited almost 30 years for this.",
+ "tldr": {
+  "play": "Three people from Canada ==mixed the feel of NHL 94 with a roguelite==. They went step by step: social posts, a local festival, Kickstarter, then Next Fest.",
+  "payoff": "53,000 wishlists at launch, and ==34,020 copies in eight days==.",
+  "catch": "They paid a famous streamer who did not know hockey, and ==it was wasted money==.",
+  "steal": "If you pay a creator, first ==check that they like this kind of game==."
+ },
+ "wishlists": {
+  "total": "53,000",
+  "when": "at the start of Early Access",
+  "points": [
+   ["2023-05-03", 53000, "htmag", "Launch day", true],
+   ["2023-05-14", 111000, "htmag", "Eleven days later", true]
+  ]
+ },
+ "setup": [
+  ["Team", "3 people", "An artist, a programmer and a musician in Canada.", "htmag"],
+  ["Publisher", "Null Games", "They joined in February 2023, three months before launch. Today the studio publishes it alone. [[store]]", "null"],
+  ["Experience", "Their first game", "as a team.", "htmag"],
+  ["Funding", "Kickstarter", "C$46,711, more than twice the goal.", "htmag"],
+  ["Time to make", "2.5 years", "until Early Access. Version 1.0 came in October 2026. [[store]]", "htmag"],
+  ["Audience before", "Very small", "A little over 3,000 followers on Twitter.", "htmag"],
+  ["Ad spend", "Amount not public", "They ran ads around Next Fest and before launch, and were not happy with the second round.", "htmag"],
+  ["Engine", null],
+  ["Price", "$19.99", "on Steam today.", "store"],
+  ["Sold", "34,020 in eight days", "or $635,674 before Steam's cut.", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "Does anybody want this?",
+   "at": "2021-05",
+   "when": "Spring 2021",
+   "clip": [257461280, 28],
+   "text": [
+    "They posted ==short clips of real play, not jokes==. TikTok brought curious people, and many of them became testers. [[htmag]]",
+    "One of the better videos had ==almost 100,000 views==. [[htmag]]",
+    "NHL 94 was fast and simple, and people still love it. ==No big company makes hockey games like that now==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A page, and a home festival",
+   "at": "2022-02",
+   "clip": [257461280, 6],
+   "text": [
+    "The Steam page had been up since August, and hardly moved. Then the game joined ==a Steam festival only for games from Quebec==. [[htmag]]",
+    "Studios around Montreal organize it with Valve every year. You can only join ==if you are from there==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Kickstarter",
+   "at": "2022-05",
+   "gain": ["7,373", "wishlists from the campaign"],
+   "clip": [257461280, 8],
+   "text": [
+    "They asked for C$20,000 and got C$46,711. The campaign also brought ==7,373 wishlists==, and a first demo. [[htmag]]",
+    "The demo ran badly, and ==did not work with a keyboard==. Far more people wanted one than they had thought. [[htmag]]",
+    "Many people who liked it ==did not even follow hockey==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Next Fest and Northernlion",
+   "at": "2023-02",
+   "gain": ["27,000+", "wishlists from Next Fest"],
+   "clip": [257461280, 46],
+   "watch": [
+    { "where": "Steam", "what": "Read the demo post", "url": "https://store.steampowered.com/news/app/1566200/view/5035622743877661173" }
+   ],
+   "text": [
+    "A new demo had the roguelite part. Northernlion, ==a big streamer who is also Canadian==, played it. The festival brought ==over 27,000 wishlists==. [[htmag]]",
+    "A publisher, Null Games, ==had just joined==. [[null]]",
+    "They also paid another big streamer, who ==did not know hockey and did not enjoy the game==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Released between giants",
+   "at": "2023-05-03",
+   "gain": ["34,020", "copies in eight days"],
+   "clip": [257461280, 66],
+   "text": [
+    "It came out one week after a Star Wars game and one week before a Zelda. It did not matter. The number of players ==kept rising for four days==. [[htmag]]",
+    "Northernlion had ==played it six times== by then. Steam also showed it in the window that opens when you start Steam. [[htmag]]",
+    "Eleven days after launch there were ==111,000 wishlists==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Ads for the big day",
+   "at": "2026-10-23",
+   "clip": [257461280, 40],
+   "text": [
+    "Version 1.0 arrived on Steam and consoles. This time the team ran its own ads for weeks, with lines like ==\"What if Hades was a hockey game?\"== [[ads]]",
+    "We found ==at least 14 of them== in Meta's public library, from October 13 to November 16, 2026. The library does not show what they cost. [[ads]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Next Fest", "did": "A better demo, the last festival before launch, and ads to push it.", "brought": "Over 27,000 wishlists", "source": "htmag" },
+  { "name": "Kickstarter", "did": "C$46,711 from fans, with an early demo.", "brought": "7,373 wishlists", "source": "htmag" },
+  { "name": "Streamers", "did": "Northernlion came back again and again.", "brought": "Players kept rising after launch", "source": "htmag" },
+  { "name": "Ads", "did": "Two weeks before launch in 2023, and again for 1.0 in 2026.", "brought": "Not a great return in 2023", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "They paid a high-profile streamer who did not know hockey. It felt like a waste of money.", "source": "htmag" },
+  { "text": "The first demo had no keyboard support.", "source": "htmag" },
+  { "text": "The ads before launch did not give much back.", "source": "htmag" }
+ ],
+ "luck": [
+  "One of the biggest streamers for roguelites is Canadian and loves hockey."
+ ],
+ "copy": [
+  "Think of an old game people still talk about, and ask who makes that today.",
+  "Look for a festival for your region or country.",
+  "Open the Steam page before a Kickstarter, because many people will only wishlist.",
+  "Test the demo with every kind of controller, and with a keyboard."
+ ],
+ "quotes": [],
+ "lessons": ["combinatorial-ideation", "store-page-and-wishlists", "early-access"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "Tape To Tape: How an indie sports title generated amazing sales", "by": "Chris Zukowski, How To Market A Game", "year": 2023, "url": "https://howtomarketagame.com/2023/05/16/tape-to-tape-how-an-indie-sports-title-generated-amazing-sales/", "first": true, "why": "The campaign from the first post to the launch week, with numbers." },
+  { "id": "null", "kind": "article", "title": "Tape to Tape Demo Release, Publisher Announcement & Official Release Date!", "by": "Excellent Rectangle", "year": 2023, "url": "https://store.steampowered.com/news/app/1566200/view/5035622743877661173", "why": "The publisher and the new demo." },
+  { "id": "ads", "kind": "article", "title": "Meta Ad Library: Tape to Tape hockey roguelite", "by": "Meta", "year": 2026, "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&search_type=keyword_unordered&q=Tape%20to%20Tape%20hockey%20roguelite", "why": "The studio's own ads for version 1.0, with dates." },
+  { "id": "store", "kind": "article", "title": "Tape to Tape on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/1566200/", "why": "The price today and the publisher." }
+ ]
+}

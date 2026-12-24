@@ -1,0 +1,122 @@
+{
+ "game": "Cash Cleaner Simulator",
+ "studio": "Mind Control Games",
+ "genre": "Money washing simulator",
+ "steam": 2488370,
+ "released": "2025-05-08",
+ "title": "How Cash Cleaner Simulator sold 100,000 in a week with 42,000 wishlists",
+ "strategy": "Take a joke everybody gets in one second, and make a really good game out of it.",
+ "takeaway": "You launder money. In a washing machine. That was the whole pitch.",
+ "tldr": {
+  "play": "The team made ==one good joke== into a job simulator, tested three demos, and set a low price so that people would not think twice.",
+  "payoff": "Only 42,000 wishlists, but ==100,000 copies in the first week==.",
+  "catch": "==Wishlists were hard to get==, even though people loved the demos.",
+  "steal": "Watch ==how long people play your demo==. If they stay long after it ends, a low wishlist number matters less."
+ },
+ "wishlists": {
+  "total": "42,000",
+  "when": "at launch",
+  "points": [
+   ["2025-05-08", 42000, "gdco", "Launch day", true]
+  ]
+ },
+ "setup": [
+  ["Team", "About 5 people", "all with experience.", "gdco"],
+  ["Publisher", "Forklift Interactive", "Andrei Podoprigora and Tucker Dean. They planned the tests, the price and the marketing. Gamersky also publishes it. [[store]]", "gdco"],
+  ["Experience", "Experienced", "The newsletter calls them a team of about five experienced developers.", "gdco"],
+  ["Funding", null],
+  ["Time to make", null],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$19.99", "on Steam today. It cost $15 when it came out. [[gdco]]", "store"],
+  ["Sold", "100,000 in a week", "About $1 million after Steam's cut, by one estimate.", "gdco"]
+ ],
+ "story": [
+  {
+   "title": "Is this joke okay?",
+   "at": "2024-10",
+   "when": "More than six months before launch",
+   "clip": [257136341, 6],
+   "text": [
+    "You get ==bags of dirty money==. You wash it, dry it, count it and pack it. The publisher thought about a normal laundry game instead, and said no: it was clear, but not funny. [[gdco]]",
+    "There was a long talk about it, because the theme is ==a bit naughty==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Santa's money",
+   "at": "2024-12-19",
+   "gain": ["1 week", "the demo was online"],
+   "clip": [257136341, 24],
+   "watch": [
+    { "where": "Steam", "what": "Read the demo post", "url": "https://store.steampowered.com/news/app/2488370/view/1786409468881996" }
+   ],
+   "text": [
+    "A Christmas demo went up ==for only one week==, with snow and a tree. It was their first test with everybody, and wishlists started to come in every day. [[gdco]] [[xmas]]",
+    "A smaller test came first. It took about 90 minutes to see everything, and many people still played for ==more than five hours==. [[gdco]]",
+    "The post called it an update for the holidays, and ==asked people for feedback==. [[xmas]]"
+   ]
+  },
+  {
+   "title": "Next Fest, and still slow",
+   "at": "2025-02-24",
+   "clip": [257136341, 44],
+   "watch": [
+    { "where": "Steam", "what": "Read the demo post", "url": "https://store.steampowered.com/news/app/2488370/view/1792116353329557" }
+   ],
+   "text": [
+    "A better demo came out for Next Fest, together with a trailer at IGN. It was ==one of the 50 most played==. The wishlists still felt slow. [[gdco]]",
+    "TikTok videos got hundreds of thousands of views, but ==none reached a million==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Two decisions",
+   "at": "2025-04",
+   "when": "Spring 2025",
+   "clip": [257136341, 52],
+   "text": [
+    "They had fewer wishlists than they wanted, but ==players who did not stop playing==. So they lowered the price and skipped Early Access. [[gdco]]",
+    "A full release has a better chance to be on ==the front page list of new hits==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "The joke works",
+   "at": "2025-05-08",
+   "gain": ["100,000", "copies in a week"],
+   "clip": [257136341, 76],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/2488370/view/1799817379506564" }
+   ],
+   "text": [
+    "It came out with ==42,000 wishlists==. Streamers loved to play a criminal, and the game did the rest. ==100,000 copies== were gone in seven days. [[gdco]]",
+    "Half of the players stay for ==more than eight hours==, three times what the team had expected. [[gdco]]",
+    "After one week there were ==more than 1,500 reviews==. [[week]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Christmas demo", "did": "One week only, with a holiday theme.", "brought": "Wishlists began to come in every day", "source": "gdco" },
+  { "name": "Next Fest", "did": "A better demo and a trailer with IGN at the same time.", "brought": "One of the 50 most played demos", "source": "gdco" },
+  { "name": "Streamers", "did": "A theme that is fun to act out on camera.", "brought": "Most of the noise around launch", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "Wishlists stayed low for the whole campaign, and nobody knew if the launch would work.", "source": "gdco" }
+ ],
+ "luck": [
+  "People knew exactly what a job simulator is, so the twist was clear at once."
+ ],
+ "copy": [
+  "Say your idea in one sentence to a stranger. Look if they laugh.",
+  "Try a short demo around a holiday.",
+  "Watch the play time, not only the wishlists.",
+  "If you are not sure about the price, go lower."
+ ],
+ "quotes": [],
+ "lessons": ["running-a-playtest", "store-page-and-wishlists", "toys-and-goals"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "How Cash Cleaner Simulator hit 100k sales in just one week!", "by": "Simon Carless, GameDiscoverCo", "year": 2025, "url": "https://newsletter.gamediscover.co/p/how-cash-cleaner-simulator-hit-100k", "first": true, "why": "The tests, the doubts and the sales, from the publisher." },
+  { "id": "xmas", "kind": "article", "title": "Christmas Demo is Here!", "by": "Mind Control Games", "year": 2024, "url": "https://store.steampowered.com/news/app/2488370/view/1786409468881996", "why": "The Christmas demo." },
+  { "id": "week", "kind": "article", "title": "100,000 copies sold in the first week!", "by": "Mind Control Games", "year": 2025, "url": "https://store.steampowered.com/news/app/2488370/view/1799817379506564", "why": "The first week." },
+  { "id": "store", "kind": "article", "title": "Cash Cleaner Simulator on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/2488370/", "why": "The price today and the publisher." }
+ ]
+}

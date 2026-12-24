@@ -1,0 +1,132 @@
+{
+ "game": "Cosmoteer",
+ "studio": "Walternate Realities",
+ "genre": "Spaceship building and battles",
+ "steam": 799600,
+ "released": "2022-10-24",
+ "title": "How Cosmoteer waited 4.5 years with 144,000 wishlists",
+ "strategy": "Give the whole game away for years, grow a community, and start to sell only when it is really good.",
+ "takeaway": "People who wishlisted it years before were just as likely to buy it.",
+ "tldr": {
+  "play": "One developer ==gave away a spaceship game for free, for years==. The players told Destler what to fix, YouTubers found it, and everybody was still there when it finally cost money.",
+  "payoff": "==144,000 wishlists at launch==, 74,000 copies in the first week and 281,000 by February.",
+  "catch": "It took ==almost 12 years== from the first version, most of them part-time.",
+  "steal": "Have ==a Steam page up before anybody can make a video== about your game."
+ },
+ "wishlists": {
+  "total": "About 144,000",
+  "when": "on launch day",
+  "points": [
+   ["2018-02-22", 2000, "htmag", "Two weeks with a page", true],
+   ["2022-10-02", 108115, "htmag", "Before the last Next Fest"],
+   ["2022-10-24", 144000, "htmag", "Launch day", true]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "Walt Destler.", "gdco"],
+  ["Publisher", "Self-published", "Destler talked to a couple dozen publishers, and said no to several offers.", "gdco"],
+  ["Experience", "Mobile developer", "with a full-time job at Rumble Entertainment, a studio for free mobile games.", "htmag"],
+  ["Funding", null],
+  ["Time to make", "Almost 12 years", "since the first version in January 2011, most of it part-time.", "htmag"],
+  ["Audience before", "A big community", "Free builds, a Discord and an email list, before there was a Steam page.", "htmag"],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$19.99", "on Steam today. It started with 10% off. [[htmag]]", "store"],
+  ["Sold", "281,000 by February 2023", "74,000 of them in the first week.", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "A spaceship for free",
+   "at": "2011-01",
+   "clip": [256898088, 8],
+   "text": [
+    "Destler built a first version after work and put it on a website ==for free==. You design a ship, and a tiny crew runs around inside to keep it going. [[gdco]] [[htmag]]",
+    "The crew is the special part. If your cannon is far from the ammo, ==it shoots slower==. [[gdco]]",
+    "Destler says there would have been no reason to go on for so long ==without the players==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Seven million views, no page",
+   "at": "2017-06",
+   "when": "2017",
+   "gain": ["7M+", "views in 2017"],
+   "clip": [256898088, 16],
+   "text": [
+    "YouTubers found the free game, and their videos got ==over 7 million views==. There was ==no Steam page==, so nobody could wishlist it. [[htmag]]",
+    "Destler calls this ==the biggest regret== of the whole project. [[htmag]]",
+    "==Between 1,000 and 2,000 people== played every day. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The page, at last",
+   "at": "2018-02-08",
+   "gain": ["2,000", "wishlists in two weeks"],
+   "clip": [256898088, 26],
+   "text": [
+    "The Steam page went up. ==A message inside the free game== asked players to wishlist it. That gave 2,000 in two weeks, and then about 460 a week. [[htmag]]",
+    "Destler also wrote to the Discord and the email list. Social media had ==almost no followers==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The demo is the whole game",
+   "at": "2019-07-05",
+   "gain": ["11,155", "wishlists from one YouTuber"],
+   "clip": [256898088, 34],
+   "text": [
+    "Now the free game was on Steam too, called a demo. It had ==no limits at all==. One YouTuber, Splattercat, brought ==about 11,000 wishlists==. [[htmag]]",
+    "A post on Hacker News brought about 1,289, and ==an article in PC Gamer== about 455. [[htmag]]",
+    "Later Destler ==stopped adding to the free version==, and built a much bigger one to sell, with new graphics and co-op. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Two festivals, two results",
+   "at": "2022-10-03",
+   "gain": ["30,286", "wishlists from Next Fest"],
+   "clip": [256898088, 46],
+   "text": [
+    "The first Steam festival, in 2020, gave ==only 716 wishlists==. For the second one they arrived with 108,115, and got ==30,286 more==. [[htmag]]",
+    "Steam had a tab for the most wishlisted games, and Cosmoteer ==sat in it the whole week==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Nobody had lost interest",
+   "at": "2022-10-24",
+   "gain": ["74,000", "copies in a week"],
+   "clip": [256898088, 54],
+   "text": [
+    "Early Access started, and 74,000 copies sold in a week. Then Destler could finally check it: ==old wishlists turned into sales as often as new ones==. [[htmag]]",
+    "Every month's group bought at a rate ==between 15 and 21 percent==, even the ones from 2018. [[htmag]]",
+    "==A PR agency==, Vicarious PR, helped in the weeks before launch. [[gdco]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Splattercat", "did": "Videos about the free game.", "brought": "About 11,155 wishlists", "source": "htmag" },
+  { "name": "Next Fest", "did": "The last one before launch, with many wishlists already.", "brought": "30,286 wishlists", "source": "htmag" },
+  { "name": "Hacker News", "did": "One post on a forum for programmers.", "brought": "About 1,289 wishlists", "source": "htmag" },
+  { "name": "PC Gamer", "did": "One article.", "brought": "About 455 wishlists", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "There was no Steam page in 2017, when the videos had over 7 million views.", "source": "htmag" },
+  { "text": "The first Steam festival brought only 716 wishlists.", "source": "htmag" }
+ ],
+ "luck": [
+  "There were almost no games about building your own spaceship in 2011.",
+  "YouTubers found the game by themselves."
+ ],
+ "copy": [
+  "Put up the store page before you share a build.",
+  "Ask for the wishlist inside your free version.",
+  "Join Next Fest once, as late as you can.",
+  "Do this only with a game people can play for hundreds of hours."
+ ],
+ "quotes": [
+  { "text": "Not having the steam page up when that happened is probably my #1 regret", "by": "Walt Destler", "source": "htmag" }
+ ],
+ "lessons": ["store-page-and-wishlists", "early-access", "feedback-loops"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "How Cosmoteer’s 4.5 year marketing campaign shows that wishlists don’t get stale", "by": "Chris Zukowski, How To Market A Game", "year": 2023, "url": "https://howtomarketagame.com/2023/02/06/how-cosmoteers-4-5-year-marketing-campaign-shows-that-wishlists-dont-get-stale/", "first": true, "why": "Every step with its wishlists, and the proof that old ones still count." },
+  { "id": "gdco", "kind": "article", "title": "Deep dive: how Cosmoteer became a breakout Steam hit", "by": "Simon Carless, GameDiscoverCo", "year": 2023, "url": "https://newsletter.gamediscover.co/p/deep-dive-how-cosmoteer-became-a", "why": "The choice to stay without a publisher, and the sales." },
+  { "id": "store", "kind": "article", "title": "Cosmoteer on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/799600/", "why": "The price today and the publisher." }
+ ]
+}

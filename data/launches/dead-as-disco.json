@@ -1,0 +1,170 @@
+{
+ "game": "Dead as Disco",
+ "studio": "Brain Jar Games",
+ "genre": "Brawler where you fight to the beat",
+ "steam": 3404260,
+ "released": "2026-05-05",
+ "title": "How Dead as Disco got a million wishlists with players' songs",
+ "strategy": "Let players fight to their own favorite song, and let them post it.",
+ "takeaway": "Everybody has a song. The studio gave people a reason to make a video that was about their own taste, and strangers made the marketing.",
+ "tldr": {
+  "play": "The team let players ==load any song into the demo==, and dropped the rule that testers must keep it secret.",
+  "payoff": "From under 50,000 wishlists to ==over 250,000 in less than a month==, and a million before launch.",
+  "catch": "==Investors had put millions in==, and the founders came from large studios. The songs also raise questions about rights.",
+  "steal": "Ask which part of your game a player would want to ==show as their own==. Test that part first."
+ },
+ "wishlists": {
+  "total": "1,000,000",
+  "when": "five days before Early Access",
+  "points": [
+   ["2025-05-14", 50000, "gdco", "Before the open test", true],
+   ["2025-06-09", 250000, "fest", "First day of Next Fest"],
+   ["2025-06-30", 400000, "fund", "Three weeks after Next Fest", true],
+   ["2025-10-01", 600000, "fund", "October", true],
+   ["2026-04-01", 750000, "patterns", "April", true],
+   ["2026-04-30", 1000000, "million", "Five days before launch"]
+  ]
+ },
+ "setup": [
+  ["Team", null],
+  ["Publisher", "None", "They turned down more than one offer. Their investors checked those offers for them, and pushed them to let players share videos of the demo. [[fund]]", "million"],
+  ["Experience", "Veterans of large studios", "From BioWare, Super Evil Megacorp and Trion Worlds.", "press"],
+  ["Funding", "$6.7 million", "from the funds Transcend and Menlo Ventures. A second round closed in summer 2025. [[fund]]", "patterns"],
+  ["Time to make", "About two years", "The studio was founded in 2024.", "press"],
+  ["Audience before", null],
+  ["Ad spend", "No big campaign", "That is how the CEO puts it. Meta's Ad Library shows ads around the launch, run with the shop Green Man Gaming. Their cost is not public. [[ads]]", "million"],
+  ["Engine", null],
+  ["Price", "$24.99", "20 percent off in the first two weeks.", "price"],
+  ["Sold", "200,000+", "copies in less than a week.", "sold"]
+ ],
+ "story": [
+  {
+   "title": "Raw videos, and one question",
+   "at": "2025-01",
+   "when": "January 2025",
+   "gain": ["3 million+", "views in the first month"],
+   "watch": [
+    { "where": "TikTok", "what": "The first teaser", "url": "https://www.tiktok.com/@dead.as.disco/video/7445051152623832363" }
+   ],
+   "text": [
+    "They put rough gameplay on TikTok and YouTube, with nothing cut or cleaned up. The comments filled up with names of songs. People wanted to ==fight to their own music==. [[gdco]] [[fund]]",
+    "A first teaser had been on TikTok since December 2024. The idea of ==loading your own songs== was there from the start, but the flood of requests in January made the team believe in it. [[fund]] [[gdco]]"
+   ]
+  },
+  {
+   "title": "A page and a trailer",
+   "at": "2025-04-23",
+   "clip": [257316517, 13],
+   "watch": [
+    { "where": "Steam", "what": "Read the first post", "url": "https://store.steampowered.com/news/app/3404260/view/1797820624438739" }
+   ],
+   "text": [
+    "The trailer came out, and with it ==a call for testers==. Discord members who also read the newsletter got in first. [[reveal]]",
+    "The first test was small and secret. It started on May 16, and testers ==were not allowed to record or post anything==. [[reveal]] [[nda]]"
+   ]
+  },
+  {
+   "title": "Now you may post it",
+   "at": "2025-05-23",
+   "gain": ["2 million+", "plays from a tiny account"],
+   "watch": [
+    { "where": "TikTok", "what": "A fight to Barbie Girl", "url": "https://www.tiktok.com/@mcmdesigns/video/7509163733109968146" },
+    { "where": "Steam", "what": "Read the post that dropped the rule", "url": "https://store.steampowered.com/news/app/3404260/view/1800357164357538" }
+   ],
+   "text": [
+    "200 fans had tested in secret and loved it. One week later ==the secret was gone== and 3,000 more people got in. In two days a stranger's clip had ==two million plays==. [[nda]] [[gdco]] [[fund]]",
+    "The person who posted it had ==fewer than 1,000 followers==. Most of the big clips came from accounts nobody knew. [[gdco]]",
+    "==87 percent== of the people who tried the demo loaded their own music. The game also bends the timing of your punches to the beat, so even a beginner looks good on video. [[patterns]]",
+    "More than half of the visitors who added the game ==came from TikTok==. [[gdco]]",
+    "The video on this page is another one from that week, a fight to ==Barbie Girl==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Next Fest",
+   "at": "2025-06-09",
+   "gain": ["400,000", "wishlists within three weeks"],
+   "clip": [257316517, 38],
+   "watch": [
+    { "where": "Steam", "what": "Read about the two contests", "url": "https://store.steampowered.com/news/app/3404260/view/1801617199530759" }
+   ],
+   "text": [
+    "They entered Steam's demo festival with over 250,000 wishlists. The demo ended up among ==the five most played==. Three weeks later the number was ==400,000==. [[fest]] [[fund]]",
+    "There were two contests during the festival, ==one for the best clip and one for a song== made for the game. The prize was a sure place in the next test. [[fest]]",
+    "By October the demo had been played by ==almost a million people==. [[fund]]"
+   ]
+  },
+  {
+   "title": "The money comes last",
+   "at": "2025-07",
+   "when": "Summer 2025",
+   "clip": [257316517, 31],
+   "text": [
+    "They had asked ==more than 300 investors, partners and publishers==, and many never called back. After the festival people wanted to talk. The round closed that summer. [[fund]]",
+    "It was one of the hardest years to get money for a game. What changed was not the pitch but ==the numbers of the demo==. [[fund]]"
+   ]
+  },
+  {
+   "title": "One million",
+   "at": "2026-04-30",
+   "gain": ["1,000,000", "wishlists"],
+   "clip": [257316517, 58],
+   "watch": [
+    { "where": "Steam", "what": "Read what the team wrote", "url": "https://store.steampowered.com/news/app/3404260/view/1831432155569718" }
+   ],
+   "text": [
+    "Five days before launch the counter passed ==a million==. The CEO thanked the players. Somebody on the team said that a million people could now report bugs to them. [[million]]",
+    "The post gives the reason in one line: ==no big ad campaign and no publisher==, but people who played it, shared it and brought others. [[million]]"
+   ]
+  },
+  {
+   "title": "Early Access",
+   "at": "2026-05-05",
+   "gain": ["200,000+", "copies in under a week"],
+   "clip": [257316517, 43],
+   "text": [
+    "It came out with 20 percent off for two weeks. After 48 hours it had sold ==100,000 copies==, and in less than a week ==200,000==. [[price]] [[days]] [[sold]]",
+    "The studio promised that the price ==would not go lower== than that until long after the full version. [[price]]",
+    "In the first week they watched streams, read the reviews and ==fixed over 30 things== that players had reported. [[days]] [[sold]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "TikTok", "did": "Rough gameplay from the studio, then clips by players with their own songs.", "brought": "Over 35 million impressions by June 2025", "source": "gdco" },
+  { "name": "Open playtest", "did": "They dropped the secrecy after one test.", "brought": "The first clip with 2 million plays, in 48 hours", "source": "gdco" },
+  { "name": "Next Fest", "did": "Contests for clips and for songs.", "brought": "400,000 wishlists within three weeks", "source": "fund" },
+  { "name": "YouTube", "did": "The same rough gameplay.", "brought": "Second place, far behind TikTok", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "Before the festival, most investors did not answer. The search for money was long and hard.", "source": "fund" },
+  { "text": "Loading songs you do not own is a problem of rights that is not solved for good.", "source": "gdco" }
+ ],
+ "luck": [
+  "TikTok already pays for the rights to popular songs, so the clips could stay up.",
+  "Hardly any game had let people use their own songs for years."
+ ],
+ "copy": [
+  "Post rough gameplay early, and count what people ask for.",
+  "Test the feature people ask for with a small group first.",
+  "If testers love it, let them record.",
+  "Make a beginner look good on video.",
+  "Give a prize for clips during the festival. A place in the next test is enough."
+ ],
+ "quotes": [
+  { "text": "No big ad campaign. No publisher. We got here because you played it, shared it, and brought others in.", "by": "Will Cook, Brain Jar Games", "source": "million" }
+ ],
+ "lessons": ["store-page-and-wishlists", "running-a-playtest", "toys-and-goals", "early-access"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "How Dead as Disco surged wishlists with a demo twist", "by": "Simon Carless, GameDiscoverCo", "year": 2025, "url": "https://newsletter.gamediscover.co/p/how-dead-as-disco-surged-wishlists", "first": true, "why": "The CEO on the test, the clips and what TikTok did." },
+  { "id": "fund", "kind": "article", "title": "Long Live Disco: From Pitch Deck To A Million Wishlists", "by": "Shanti Bergel, Transcend", "year": 2026, "url": "https://www.transcend.fund/post/long-live-disco-from-pitch-deck-to-a-million-wishlists", "why": "An investor on the money and the months between the big moments." },
+  { "id": "patterns", "kind": "article", "title": "I Told Investors, Publishers and Pretty Much Everyone Else That This Game Would Print Money", "by": "Recognizing Patterns", "year": 2026, "url": "https://recognizingpatterns.substack.com/p/i-told-investors-this-game-would", "why": "Why the clips look good, and how much money was raised." },
+  { "id": "reveal", "kind": "article", "title": "Dead as Disco - Martial Arts Meets Music Video", "by": "Brain Jar Games", "year": 2025, "url": "https://store.steampowered.com/news/app/3404260/view/1797820624438739", "why": "The first post on Steam." },
+  { "id": "nda", "kind": "article", "title": "NDA Playtest Starting May 16th!", "by": "Brain Jar Games", "year": 2025, "url": "https://store.steampowered.com/news/app/3404260/view/1799722702476779", "why": "The rules of the secret test." },
+  { "id": "fest", "kind": "article", "title": "Play the Demo During Steam Next Fest", "by": "Brain Jar Games", "year": 2025, "url": "https://store.steampowered.com/news/app/3404260/view/1801617199530759", "why": "The number on the first day of the festival, and the contests." },
+  { "id": "million", "kind": "article", "title": "1 MILLION WISHLISTS", "by": "Brain Jar Games", "year": 2026, "url": "https://store.steampowered.com/news/app/3404260/view/1831432155569718", "why": "A line from each person on the team." },
+  { "id": "price", "kind": "article", "title": "Early Access Price, Soundtrack Release and More!", "by": "Brain Jar Games", "year": 2026, "url": "https://store.steampowered.com/news/app/3404260/view/1831432155572748", "why": "The price and the promise about it." },
+  { "id": "days", "kind": "article", "title": "100,000 copies sold in 48 hours!", "by": "Brain Jar Games", "year": 2026, "url": "https://store.steampowered.com/news/app/3404260/view/1832065502812856", "why": "The first two days." },
+  { "id": "sold", "kind": "article", "title": "200K Copies Sold, Hotfix #2 Incoming & June Patch Preview", "by": "Brain Jar Games", "year": 2026, "url": "https://store.steampowered.com/news/app/3404260/view/1832700592785177", "why": "The first week, and what they fixed." },
+  { "id": "press", "kind": "article", "title": "Viral Rhythm Brawler Dead as Disco Tops The Charts", "by": "Brain Jar Games", "year": 2026, "url": "https://press.piratepr.com/viral-rhythm-brawler-dead-as-disco-tops-the-charts-climbs-to-96-overwhelmingly-positive-sells-over-200k-copies-in-less-than-a-week", "why": "Who the studio is." },
+  { "id": "ads", "kind": "article", "title": "Ads that mention Dead as Disco", "by": "Meta Ad Library", "year": 2026, "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&search_type=keyword_exact_phrase&q=%22Dead%20as%20Disco%22", "why": "Which ads ran on Facebook and Instagram, and when." }
+ ]
+}

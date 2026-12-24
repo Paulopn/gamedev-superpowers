@@ -1,0 +1,168 @@
+{
+ "game": "Paralives",
+ "studio": "Paralives Studio",
+ "genre": "Life sim with free building",
+ "steam": 1118520,
+ "released": "2026-05-25",
+ "title": "How Paralives got a million wishlists over six years",
+ "strategy": "Show the work every week, for years, to people who pay a little each month to see it.",
+ "takeaway": "Fans of life sims had one big game and wanted another. Paralives gave them something to watch every week until it was ready.",
+ "tldr": {
+  "play": "One developer showed ==a four-day prototype==, opened a Patreon, hired a team with the money and ==posted from the project every week==.",
+  "payoff": "Almost $40,000 a month from fans, ==one million wishlists== and 250,000 copies in the first eight hours.",
+  "catch": "It took seven years. The team says that running the Patreon was ==like a second company==.",
+  "steal": "==Test an idea in days==, in public. If nobody cares, you have lost a week."
+ },
+ "wishlists": {
+  "total": "1,000,000",
+  "when": "eight months before Early Access",
+  "points": [
+   ["2025-09-25", 1000000, "million", "Announced by the studio"]
+  ]
+ },
+ "setup": [
+  ["Team", "15 people", "One until October 2019. Over the years it was about ten on average. [[history]] [[delay]]", "million"],
+  ["Publisher", "Self-published", "Publishers and studios made offers. The team wanted to decide for itself. [[talk]]", "wiki"],
+  ["Experience", "Games for other studios", "Massé had worked on PewDiePie's Tuber Simulator and on demos for Unity.", "informer"],
+  ["Funding", "Fans, on Patreon", "from $600 a month at first to about $40,000 a month.", "talk"],
+  ["Time to make", "Over 7 years", "From January 2019 to May 2026.", "wiki"],
+  ["Audience before", "None", "It began with a new account.", "history"],
+  ["Ad spend", "Not public", "The studio did pay for some. Meta's Ad Library shows its ads for the last trailer and the launch, in May and June 2026.", "ads"],
+  ["Engine", "Unity", "", "wiki"],
+  ["Price", "$39.99", "10 percent off in the first week. No paid extras are planned. [[out]]", "wiki"],
+  ["Sold", "1 million", "copies in 30 days.", "sold"]
+ ],
+ "story": [
+  {
+   "title": "Four days",
+   "at": "2019-06-30",
+   "clip": [257342317, 47],
+   "text": [
+    "Alex Massé had quit a job to make a life sim. The deal was simple: a prototype ==in four days==, then a video. If nobody cared, it would go in the bin. The video shows ==a window that you can stretch==, and a lot of people cared. [[talk]] [[roadmap]]",
+    "Massé did not want to work for three years in silence and learn at the end that ==nobody was interested==. [[pcgamer]]"
+   ]
+  },
+  {
+   "title": "Three dollars a month",
+   "at": "2019-07-03",
+   "gain": ["2", "artists hired in the first year"],
+   "clip": [257342317, 5],
+   "watch": [
+    { "where": "Steam", "what": "Read about the first two people", "url": "https://store.steampowered.com/news/app/1118520/view/2587811707184550614" }
+   ],
+   "text": [
+    "The Patreon opened. By December ==two artists had joined==, and Massé told Steam that this was no longer a solo project. [[solo]]",
+    "Massé had hoped to get one more artist out of it. Fans also voted on many things that year, even on ==what the people in the game are called==. [[pcgamer]] [[solo]] [[patreon]]"
+   ]
+  },
+  {
+   "title": "The first character",
+   "at": "2020-07",
+   "when": "May to July 2020",
+   "gain": ["$40,000", "a month, almost"],
+   "clip": [257342317, 21],
+   "text": [
+    "For almost a year they had shown houses. Then they ==showed a person==, and told press, creators and fans at the same time. In two months the money ==more than doubled==. [[ignition]] [[pcgamer]] [[roadmap]]",
+    "It was about $16,000 a month in May. Two months later almost 9,000 people paid ==nearly $40,000 a month==. [[pcgamer]] [[roadmap]] [[ignition]]",
+    "It stayed about there for years, and so did the team. ==They could plan with it==. [[ignition]] [[talk]]"
+   ]
+  },
+  {
+   "title": "Every single week",
+   "at": "2021-06-12",
+   "when": "2021 and after",
+   "clip": [257342317, 44],
+   "text": [
+    "There was a post each week, and a chat. So they built ==what looks good in a post==: walls, hair, clothes. The part where you live a life had to wait. Later that came back to them. [[talk]]",
+    "In June 2021 the game was in the Wholesome Direct show. For the rest of the time there were ==few big moments==. Patrons wanted news, and unfinished stick figures would not do. [[wiki]] [[talk]]",
+    "The gifts for patrons took ==much more time than they had thought==. In the end they hired somebody just to make characters of thousands of backers. [[talk]]"
+   ]
+  },
+  {
+   "title": "A date, and a million",
+   "at": "2025-09-25",
+   "gain": ["1,000,000", "wishlists"],
+   "clip": [257342317, 17],
+   "watch": [
+    { "where": "Steam", "what": "Read the short post", "url": "https://store.steampowered.com/news/app/1118520/view/1811772772253411" }
+   ],
+   "text": [
+    "In June they were in the PC Gaming Show and named a day in December. In September the counter reached ==a million==. They were 15 people, and said it was more than they had ever expected. [[trailer]] [[million]]",
+    "The trailer with the date had come out on ==June 8==. [[trailer]] [[million]]"
+   ]
+  },
+  {
+   "title": "Friends are too kind",
+   "at": "2025-11-14",
+   "clip": [257342317, 35],
+   "watch": [
+    { "where": "Steam", "what": "Read the message from Alex", "url": "https://store.steampowered.com/news/app/1118520/view/1816307528949522" }
+   ],
+   "text": [
+    "A month before launch they ==let strangers test it==. For two years friends had said it was good. The strangers said there was ==nothing to do in the town==. The team moved the launch by half a year. [[talk]] [[delay]]",
+    "Building and making people worked well. ==Living did not==, and it had bugs. A company that runs tests found all of it about a month before the date. [[talk]] [[delay]]",
+    "They tested ==three more times== in the next months, and each round went better. [[talk]]"
+   ]
+  },
+  {
+   "title": "Early Access",
+   "at": "2026-05-25",
+   "gain": ["250,000", "copies in eight hours"],
+   "clip": [257342317, 74.5],
+   "watch": [
+    { "where": "Steam", "what": "Read the first thank you", "url": "https://store.steampowered.com/news/app/1118520/view/1833334318578148" }
+   ],
+   "text": [
+    "Creators who love life sims had played it early, and nobody paid them. Then it was out. ==250,000 people== bought it in eight hours, and a month later it was ==a million==. [[talk]] [[eight]] [[sold]]",
+    "The team says that the creators and the last trailer brought far more attention ==than all the years before==. [[talk]]",
+    "On the first day it was sold with 10 percent off. On June 24 they had sold a million. Then they ==closed the paid Patreon== and made all the old posts free to read. [[eight]] [[out]] [[sold]] [[patreon]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Patreon", "did": "A post every week and a chat with the team.", "brought": "The money for the whole team, for years", "source": "talk" },
+  { "name": "Creators of life sims", "did": "A program that let them play early. Nobody was paid.", "brought": "Far more attention than before, together with the last trailer", "source": "talk" },
+  { "name": "PC Gaming Show", "did": "The trailer with the release date, in June 2025.", "brought": "Not measured", "source": "trailer" },
+  { "name": "Paid ads", "did": "The gameplay trailer and the launch, on Facebook and Instagram.", "brought": "Not public", "source": "ads" }
+ ],
+ "misses": [
+  { "text": "Friends who tested the game were too kind. The real problems showed up one month before launch.", "source": "talk" },
+  { "text": "Gifts for patrons cost far more time than planned.", "source": "talk" },
+  { "text": "They built it for two players on one screen, and later had to cut that.", "source": "talk" },
+  { "text": "Showing something every week pushed the important part of the game to the end.", "source": "talk" }
+ ],
+ "luck": [
+  "Other new life sims were canceled or late, and none took their place.",
+  "Players were annoyed with the price of extras for The Sims.",
+  "The team doubts that it would work the same way for another kind of game."
+ ],
+ "copy": [
+  "Look for a kind of game with many fans and only one big name.",
+  "Show the one thing the big name cannot do.",
+  "If you use Patreon, promise gifts that take no time.",
+  "Test with strangers a year before launch, not a month.",
+  "If you must delay, say what the testers told you."
+ ],
+ "quotes": [
+  { "text": "I didn't want to work on a game for three years and then, when I started to show it off, there would be no interest.", "by": "Alex Massé", "source": "pcgamer" }
+ ],
+ "lessons": ["store-page-and-wishlists", "running-a-playtest", "early-access", "scope-and-cutting"],
+ "sources": [
+  { "id": "talk", "kind": "article", "title": "'Paralives', From a Four-Day Gamble to Rivaling The Sims", "by": "Inven Global, on a talk by Jérémie Tessier", "year": 2026, "url": "https://www.invenglobal.com/articles/25130/paralives-from-a-four-day-gamble-to-rivaling-the-sims", "first": true, "why": "The team tells the seven years in order, mistakes included." },
+  { "id": "pcgamer", "kind": "article", "title": "How Paralives is using Patreon to compete with The Sims", "by": "PC Gamer", "year": 2020, "url": "https://www.pcgamer.com/uk/how-paralives-is-using-patreon-to-compete-with-the-sims/", "why": "Massé on why Patreon and not Kickstarter." },
+  { "id": "ignition", "kind": "article", "title": "Tomorrow's Surprise Hits: Paralives", "by": "Ignition Facility", "year": 2025, "url": "https://ignitionfacility.substack.com/p/tomorrows-surprise-hits-paralives", "why": "What happened in May 2020, from the Patreon data." },
+  { "id": "patreon", "kind": "article", "title": "Behind The Scenes: Exploring the Paralives Patreon Archive", "by": "Sims Community", "year": 2026, "url": "https://simscommunity.info/2026/08/31/paralives-patreon-archives/", "why": "What the posts were about, year by year." },
+  { "id": "roadmap", "kind": "article", "title": "Development", "by": "Paralives Studio", "year": 2026, "url": "https://www.paralives.com/development", "why": "The studio's own list of what it did each month." },
+  { "id": "history", "kind": "article", "title": "Development History", "by": "The Games Wiki", "year": 2026, "url": "https://thegameswiki.com/paralives/wiki/development-history", "why": "Who joined and when." },
+  { "id": "informer", "kind": "article", "title": "Why Paralives Is Looking To Be The Sims' New Rival", "by": "Game Informer", "year": 2019, "url": "https://www.gameinformer.com/2019/08/15/why-paralives-is-looking-to-be-the-sims-new-rival", "why": "An early interview." },
+  { "id": "wiki", "kind": "article", "title": "Paralives", "by": "Wikipedia", "year": 2026, "url": "https://en.wikipedia.org/wiki/Paralives", "why": "Dates, engine and price." },
+  { "id": "solo", "kind": "article", "title": "Paralives is no longer a solo project!", "by": "Alex Massé", "year": 2019, "url": "https://store.steampowered.com/news/app/1118520/view/2587811707184550614", "why": "The first two people who joined." },
+  { "id": "trailer", "kind": "article", "title": "PARALIVES EARLY ACCESS RELEASE DATE TRAILER IS OUT NOW", "by": "Paralives Studio", "year": 2025, "url": "https://store.steampowered.com/news/app/1118520/view/1801617199500757", "why": "The first date." },
+  { "id": "million", "kind": "article", "title": "One Million Wishlists!!", "by": "Paralives Studio", "year": 2025, "url": "https://store.steampowered.com/news/app/1118520/view/1811772772253411", "why": "The milestone." },
+  { "id": "delay", "kind": "article", "title": "A Message from the Paralives Team: Delay Announcement", "by": "Alex Massé", "year": 2025, "url": "https://store.steampowered.com/news/app/1118520/view/1816307528949522", "why": "A clear example of how to tell people about a delay." },
+  { "id": "out", "kind": "article", "title": "PARALIVES IS OUT NOW", "by": "Paralives Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/1118520/view/1833334318577242", "why": "Launch day." },
+  { "id": "eight", "kind": "article", "title": "Thank you for 250,000 copies sold in 8 hours!", "by": "Paralives Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/1118520/view/1833334318578148", "why": "The first eight hours." },
+  { "id": "sold", "kind": "article", "title": "1,000,000 COPIES SOLD", "by": "Paralives Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/1118520/view/1836506165545998", "why": "One month." },
+  { "id": "ads", "kind": "article", "title": "Ads that mention Paralives", "by": "Meta Ad Library", "year": 2026, "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&search_type=keyword_exact_phrase&q=%22Paralives%22", "why": "Which ads ran on Facebook and Instagram, and when." }
+ ]
+}

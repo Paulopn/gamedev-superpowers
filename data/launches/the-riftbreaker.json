@@ -1,0 +1,161 @@
+{
+ "game": "The Riftbreaker",
+ "studio": "EXOR Studios",
+ "genre": "Base building and action, with huge swarms",
+ "steam": 780310,
+ "released": "2021-10-14",
+ "title": "How The Riftbreaker got 235,000 wishlists before launch",
+ "strategy": "Do something small every week for two years, and turn the best demo into a free game of its own.",
+ "takeaway": "No single thing made this game big. Every step got them into the next one, and the free prologue was the largest.",
+ "tldr": {
+  "play": "A Polish team of 14 ==streamed the game twice a week==, went to shows to meet streamers, and polished its festival demo into ==a free prologue==.",
+  "payoff": "8,000 wishlists in the first month, 50,000 in the first year and ==about 235,000 a year before launch==.",
+  "catch": "They had ==older games on Steam to put on sale==, a full-time community manager, and agencies for press and for China.",
+  "steal": "When people beg you to bring the demo back, ==polish it for a few more weeks== and release it as its own free game."
+ },
+ "wishlists": {
+  "total": "250,000",
+  "when": "before release",
+  "points": [
+   ["2019-04-08", 8000, "gdco", "First month", true],
+   ["2019-12-31", 50000, "gdco", "End of the first year", true],
+   ["2020-06-15", 95000, "gdco", "Day before the Steam festival"],
+   ["2020-08-04", 146000, "gdco", "Day before the prologue"],
+   ["2020-09-21", 235000, "gdco", "After the big sale", true],
+   ["2021-10-14", 250000, "gwo", "Launch", true]
+  ]
+ },
+ "setup": [
+  ["Team", "14 people", "At least two of them worked on marketing all the time, next to the two brothers who run the studio.", "gdco"],
+  ["Publisher", "Self-published", "They paid for help. PR Outreach did press releases and talked to press and creators. Surefire Games did the same in China. [[gdco]]", "wiki"],
+  ["Experience", "Older games on Steam", "Among them Zombie Driver HD and X-Morph: Defense. The last one had 10,500 wishlists at launch.", "gdco"],
+  ["Funding", null],
+  ["Time to make", null],
+  ["Audience before", "Players of their older games", "Their size is not public. A sale of those games ran one day after the reveal.", "gdco"],
+  ["Ad spend", null],
+  ["Engine", "Schmetterling", "Their own. It can draw thousands of enemies at once.", "gdco"],
+  ["Price", "$29.99", "", "date"],
+  ["Sold", "383,000 on Steam", "by September 2022, and almost 500,000 on all platforms.", "gwo"]
+ ],
+ "story": [
+  {
+   "title": "Reveal, then a sale the next day",
+   "at": "2019-03-08",
+   "gain": ["8,000", "wishlists in about a month"],
+   "clip": [256778423, 88],
+   "text": [
+    "A trailer went out through PlayStation and Xbox. ==The next day== Steam put the studio's old games on sale, and ==the new one was on the same list==. [[gdco]]",
+    "That was on March 8, 2019. The Daily Deal led to a list ==with all games by the studio==, the new one included. [[gdco]]",
+    "They were happy with 8,000. Their last game had needed ==nine months to get to 10,500==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Trade shows, for the people you meet",
+   "at": "2019-11-14",
+   "gain": ["12,000", "wishlists in two weeks"],
+   "clip": [256778423, 28],
+   "text": [
+    "They stood at show after show, and hardly any wishlists came from it. But they ==met streamers there==. In November those few people got an early version to play. [[gdco]]",
+    "They went to PAX, GDC, E3 and Gamescom that year. The shows did not bring wishlists directly, but they brought contacts. The first build went only to ==creators they had met in person==. [[gdco]]",
+    "All the while they posted at least twice a week and streamed the unfinished game twice a week. By the end of 2019 they had ==50,000 wishlists==, which had been the goal for launch day. [[gdco]]"
+   ]
+  },
+  {
+   "title": "A trailer for one magazine",
+   "at": "2020-03",
+   "when": "March 2020",
+   "gain": ["95,000", "wishlists by June"],
+   "clip": [256778423, 57],
+   "text": [
+    "For a year there was no trailer that showed the game being played. When it was ready, ==PC Gamer got it alone for 24 hours==. Now the press finally helped. [[gdco]]",
+    "Articles had ==brought almost nothing== in 2019. This one brought many readers from the site itself and from others who wrote about it. A warm preview in Eurogamer came later. [[gdco]]",
+    "The same month the first members of their Discord got keys for ==a closed test==. [[status]]"
+   ]
+  },
+  {
+   "title": "The festival demo",
+   "at": "2020-06-16",
+   "gain": ["42,000", "wishlists from the festival"],
+   "clip": [256778423, 61],
+   "text": [
+    "Steam's summer festival showed ==the games with the most wishlists first==, and they already had 95,000. People downloaded the demo 50,000 times in a few days. [[gdco]]",
+    "They had spent about two months on that demo. All the small steps before now paid off, because the festival gave the ==best places to games that people already wanted==. [[gdco]]",
+    "Then the demo was taken down, as planned. Hundreds of people ==wrote to ask for it back==. [[status]]"
+   ]
+  },
+  {
+   "title": "The free prologue",
+   "at": "2020-08-05",
+   "gain": ["56,000", "wishlists during the sale"],
+   "clip": [256778423, 69],
+   "text": [
+    "They polished the demo for six more weeks, added story and ten languages, and released it as ==a free game==. The next day all their old games went on sale on ==Steam's front page==. [[gdco]]",
+    "The prologue came out on the evening of August 5 ==without any announcement==. The sale started the day after, as a Daily Deal. At the same time an agency began a campaign in China. [[gdco]]",
+    "By late September the prologue had been downloaded ==about 180,000 times==, and the game had about 235,000 wishlists. [[gdco]]",
+    "The quiet days changed too. Before the prologue about 80 people a day added the game. After it, ==about 400 did==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Not this year",
+   "at": "2020-10-26",
+   "clip": [256778423, 73],
+   "watch": [
+    { "where": "Steam", "what": "Read the status update", "url": "https://store.steampowered.com/news/app/780310/view/3895010671353051525" }
+   ],
+   "text": [
+    "The game could be played from start to finish, but it was ==not good enough yet==. They moved it to 2021, and said they would rather fix bugs now than after launch. [[status]]",
+    "They had ==never promised a firm date==. The closed test had made the game better, and had also made more work. [[status]]"
+   ]
+  },
+  {
+   "title": "Launch",
+   "at": "2021-10-14",
+   "gain": ["200,000", "copies in a week"],
+   "clip": [256778423, 78],
+   "watch": [
+    { "where": "Steam", "what": "Read the thank you", "url": "https://store.steampowered.com/news/app/780310/view/4103335143105977972" }
+   ],
+   "text": [
+    "It came out on PC and consoles. After one week it had sold ==200,000 copies== and sat in fourth place on Steam's weekly list of best sellers. [[week]] [[post]]",
+    "The studio was surprised by it. The number ==counts all platforms==. [[week]] [[post]]",
+    "The demo and the prologue had been downloaded ==415,000 times== before, for free. It sold well all the same. [[gwo]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Free prologue and sale", "did": "A free game made from the demo, one day before a front page sale of their older games.", "brought": "56,000 wishlists during the sale", "source": "gdco" },
+  { "name": "Steam festival", "did": "A demo they had worked on for two months.", "brought": "42,000 wishlists", "source": "gdco" },
+  { "name": "Creators", "did": "An early build for a small group they had met at shows.", "brought": "12,000 wishlists in two weeks", "source": "gdco" },
+  { "name": "Press", "did": "The first gameplay trailer went to PC Gamer alone for 24 hours.", "brought": "A lot of good traffic. No separate number", "source": "gdco" },
+  { "name": "Dev streams", "did": "They streamed the version they were working on that day.", "brought": "Not measured", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "Press coverage in the first year brought almost no wishlists.", "source": "gdco" },
+  { "text": "Trade shows did not bring wishlists directly.", "source": "gdco" },
+  { "text": "The closed test and the updates for it made more work, and helped push the game into 2021.", "source": "status" }
+ ],
+ "luck": [
+  "Steam gave the studio a front page sale exactly when it was needed. Not every studio can get one.",
+  "The festival of June 2020 put the most wished games first, and they were already among them."
+ ],
+ "copy": [
+  "If you have older games, plan their sale for the day after your reveal.",
+  "Go to shows to meet creators, and send them a build later.",
+  "Offer your first gameplay trailer to one large site for a day.",
+  "Watch how many people add the game on a quiet day. That number tells you if you are growing.",
+  "If the demo works, keep it available."
+ ],
+ "quotes": [
+  { "text": "Trade shows didn't translate directly to wishlists, but they helped us in establishing contacts with a number of influencers", "by": "Pawel Lekki, EXOR Studios", "source": "gdco" }
+ ],
+ "lessons": ["store-page-and-wishlists", "in-house-engines", "running-a-playtest"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "How to get nearly 250k Steam wishlists, The Riftbreaker way", "by": "Simon Carless, with Pawel Lekki", "year": 2020, "url": "https://newsletter.gamediscover.co/p/how-to-get-nearly-250k-steam-wishlists", "first": true, "why": "The studio head goes through every step, with the numbers." },
+  { "id": "status", "kind": "article", "title": "Release Date and Status Update", "by": "EXOR Studios", "year": 2020, "url": "https://store.steampowered.com/news/app/780310/view/3895010671353051525", "why": "Why the game moved to 2021." },
+  { "id": "date", "kind": "article", "title": "We're launching on October 14th!", "by": "EXOR Studios", "year": 2021, "url": "https://store.steampowered.com/news/app/780310/view/4020014731791184450", "why": "The date and the price." },
+  { "id": "gwo", "kind": "article", "title": "Massive success of The Riftbreaker's DLC proves importance of wishlists and post-launch support", "by": "Game World Observer", "year": 2022, "url": "https://gameworldobserver.com/2022/09/13/riftbreaker-metal-terror-dlc-sales-steam-wishlists", "why": "Sales a year later, and how many played for free before." },
+  { "id": "week", "kind": "article", "title": "The Riftbreaker With Impressive Sales Results and Roadmap", "by": "Gamepressure", "year": 2021, "url": "https://www.gamepressure.com/newsroom/the-riftbreaker-with-impressive-sales-results-and-roadmap/ze3b54", "why": "The first week." },
+  { "id": "post", "kind": "article", "title": "200 000 Riftbreakers and counting...", "by": "EXOR Studios", "year": 2021, "url": "https://store.steampowered.com/news/app/780310/view/4103335143105977972", "why": "The studio on the first week." },
+  { "id": "wiki", "kind": "article", "title": "The Riftbreaker", "by": "Wikipedia", "year": 2026, "url": "https://en.wikipedia.org/wiki/The_Riftbreaker", "why": "Who made and published it." }
+ ]
+}

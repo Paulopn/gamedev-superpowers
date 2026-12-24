@@ -1,0 +1,129 @@
+{
+ "game": "shapez 2",
+ "studio": "tobspr Games",
+ "genre": "Factory building",
+ "steam": 2162800,
+ "released": "2024-08-15",
+ "title": "How shapez 2 got 330,000 wishlists with its players in the room",
+ "strategy": "Let the fans of the first game play from the start, and ask them about everything.",
+ "takeaway": "They asked the players more than 100 times. Even the art style was a vote.",
+ "tldr": {
+  "play": "The team had a first game with many fans. They showed them the second one a few months in, ==asked questions all the time==, and used every sale of the old game to talk about the new one.",
+  "payoff": "==330,000 wishlists at launch== and 273,000 copies in the first month. They had expected 90,000.",
+  "catch": "You need ==a first game that people love==.",
+  "steal": "When your old game is on sale, put your new game ==where every buyer will see it==."
+ },
+ "wishlists": {
+  "total": "330,000",
+  "when": "at launch",
+  "points": [
+   ["2024-08-15", 330000, "gdco", "Launch day", true]
+  ]
+ },
+ "setup": [
+  ["Team", null],
+  ["Publisher", "Self-published", "with Gamirror Games for some regions.", "store"],
+  ["Experience", "Their second shapez game", "The first one was already a success.", "gdco"],
+  ["Funding", null],
+  ["Time to make", "2 years until Early Access", "from the announcement in August 2022. Version 1.0 came in April 2026. [[store]]", "gdco"],
+  ["Audience before", "The players of the first game", "on Discord, and later on Patreon.", "gdco"],
+  ["Ad spend", "Small, amount not public", "only near the launch in 2024. The studio ran ads again for version 1.0. [[ads]]", "gdco"],
+  ["Engine", null],
+  ["Price", "$29.99", "on Steam today. It started at $24.99, with 20% off. [[gdco]]", "store"],
+  ["Sold", "273,000 in the first month", "three times what the team had planned for.", "month"]
+ ],
+ "story": [
+  {
+   "title": "Play it when it is ugly",
+   "at": "2022-08",
+   "clip": [257312662, 6],
+   "text": [
+    "The second game was announced. Only a few months into the work, ==the first rough versions were on Discord==, for anybody who wanted to try. [[gdco]]",
+    "Later there was ==a Patreon with every new version==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "The players choose",
+   "at": "2023-08-16",
+   "gain": ["100+", "questions to the players"],
+   "clip": [257312662, 16],
+   "text": [
+    "A first big trailer came out. In the background the team asked the fans about everything, ==more than 100 times==. They even voted on the look of the game. [[gdco]]",
+    "They also ran ==25 tests==, with more than 400 people and 600 hours of play. Most of them were about the first minutes. [[gdco]]"
+   ]
+  },
+  {
+   "title": "The old game helps the new one",
+   "at": "2023-11",
+   "when": "2023 and 2024",
+   "clip": [257312662, 26],
+   "text": [
+    "==Every sale of the first game==, and every new video about the work, brought a jump in wishlists. Giving the first game away on the Epic store helped too. [[gdco]]",
+    "Tobias Springer looks at the chart and sees how ==the first game pushes the second one==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "The demo",
+   "at": "2024-01-25",
+   "gain": ["1,340", "players at once"],
+   "clip": [257312662, 44],
+   "watch": [
+    { "where": "Steam", "what": "Read why it stayed", "url": "https://store.steampowered.com/news/app/2162800/view/5728086065182192618" }
+   ],
+   "text": [
+    "A demo came out before Next Fest. It was in the ==top 15 of the festival==, with 1,340 people playing at once. The team kept it up longer than planned. [[gdco]]",
+    "Later that year it was ==number one in a Steam festival== for puzzle games, for almost the whole week. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Three times the plan",
+   "at": "2024-08-15",
+   "gain": ["273,000", "copies in a month"],
+   "clip": [257312662, 58],
+   "watch": [
+    { "where": "Steam", "what": "Read their numbers", "url": "https://store.steampowered.com/news/app/2162800/view/6250522009528114718" }
+   ],
+   "text": [
+    "Early Access started with 330,000 wishlists. The price was ==$5 lower than planned==, and fans could pay $10 more for a supporter version. [[gdco]]",
+    "In a month they sold 273,000 copies. ==The plan had said 90,000==. [[month]]",
+    "==98 percent== of the reviews were positive. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Ads for the finished game",
+   "at": "2026-04-23",
+   "clip": [257312662, 78],
+   "text": [
+    "Version 1.0 came out, and this time ==the studio paid for ads==. They told people that the game was finished and 20 percent off. [[ads]]",
+    "We found them in Meta's public library, from April 23 to May 7, 2026. The library ==does not show what they cost==. [[ads]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "The first game", "did": "Its sales and a free giveaway on Epic.", "brought": "A jump in wishlists almost every time", "source": "gdco" },
+  { "name": "Demo and Next Fest", "did": "A demo a few weeks before the festival.", "brought": "Top 15 by players", "source": "gdco" },
+  { "name": "Puzzle festival", "did": "A Steam event for the genre.", "brought": "Number one for almost the whole week", "source": "gdco" },
+  { "name": "Ads", "did": "Only a little, close to launch, and again for 1.0.", "brought": "Not an important part of the 330,000", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "The press brought very little. Many sites wrote about it only after it was a success.", "source": "gdco" },
+  { "text": "China bought less than they had hoped.", "source": "gdco" }
+ ],
+ "luck": [
+  "Fans of factory games had few new ones to play."
+ ],
+ "copy": [
+  "Put a link to the new game in the old one.",
+  "Ask short questions often, and show what you changed.",
+  "Test the first ten minutes again and again.",
+  "Offer a cheaper normal version, and a supporter version for the fans."
+ ],
+ "quotes": [],
+ "lessons": ["running-a-playtest", "feedback-loops", "store-page-and-wishlists", "early-access"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "How Shapez 2 surged to 250k copies sold in <a month!", "by": "Simon Carless, GameDiscoverCo", "year": 2024, "url": "https://newsletter.gamediscover.co/p/how-shapez-2-surged-to-250k-copies", "first": true, "why": "What worked and what did not, from Tobias Springer." },
+  { "id": "month", "kind": "article", "title": "shapez 2 - Launch Statistics & Future Plans", "by": "tobspr Games", "year": 2024, "url": "https://store.steampowered.com/news/app/2162800/view/6250522009528114718", "why": "The first month." },
+  { "id": "ads", "kind": "article", "title": "Meta Ad Library: shapez 2", "by": "Meta", "year": 2026, "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&search_type=keyword_exact_phrase&q=%22shapez%202%22", "why": "The studio's own ads for version 1.0, with dates." },
+  { "id": "store", "kind": "article", "title": "shapez 2 on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/2162800/", "why": "The price today and the publisher." }
+ ]
+}

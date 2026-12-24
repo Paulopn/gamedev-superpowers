@@ -1,0 +1,122 @@
+{
+ "game": "We Who Are About To Die",
+ "studio": "Jordy Lakiere",
+ "genre": "Gladiator roguelite",
+ "steam": 973230,
+ "released": "2022-11-14",
+ "title": "How one developer got 57,000 wishlists for a gladiator game",
+ "strategy": "Design the game so that it is fun to watch, and tell everybody that one person made it.",
+ "takeaway": "The camera sits where the audience would sit. That was on purpose.",
+ "tldr": {
+  "play": "An artist learned to program and worked on one game for seven years. It is about gladiators who can lose everything, so ==every fight is good to watch==.",
+  "payoff": "57,000 wishlists at launch, ==22,000 of them in the last week==. 10,000 copies in 24 hours.",
+  "catch": "Seven years, ==no marketing money==, and about 16 percent of buyers asked for their money back.",
+  "steal": "==Watch a video of your game without playing it==. If you cannot follow it, change the camera."
+ },
+ "wishlists": {
+  "total": "57,000",
+  "when": "at launch",
+  "points": [
+   ["2022-06-20", 21000, "gdco", "After Next Fest", true],
+   ["2022-08-09", 30000, "dev", "Summer", true],
+   ["2022-11-07", 35000, "gdco", "A week before launch", true],
+   ["2022-11-14", 57000, "gdco", "Launch day", true]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "Jordy Lakiere.", "gdco"],
+  ["Publisher", "Self-published", "The developer is the publisher on Steam.", "store"],
+  ["Experience", "An artist, new to programming", "This was the first big project. Lakiere does not recommend that.", "gdco"],
+  ["Funding", "Part-time teaching", "Lakiere taught concept art while making the game.", "gdco"],
+  ["Time to make", "7 years", "until Early Access.", "gdco"],
+  ["Audience before", null],
+  ["Ad spend", "None", "Lakiere wrote that there was no budget at all for marketing.", "dev"],
+  ["Engine", null],
+  ["Price", "$21.99", "on Steam today.", "store"],
+  ["Sold", "10,000 in 24 hours", "right after the start of Early Access.", "gdco"]
+ ],
+ "story": [
+  {
+   "title": "From many players to one",
+   "at": "2015-11",
+   "when": "About seven years before launch",
+   "clip": [257032391, 8],
+   "text": [
+    "It started as a test of sword fighting, for many players online. That was ==too much for one person==. It became a game about one gladiator. [[gdco]]",
+    "Fights happen in small arenas, so there is ==much less to build==. When your fighter dies, you start again with a new one. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Made to be watched",
+   "at": "2019-06",
+   "when": "During development",
+   "clip": [257032391, 20],
+   "text": [
+    "The camera looks down ==as if you sit in the crowd==. It does not swing around when you attack, so viewers can follow every hit. [[gdco]]",
+    "Lakiere wanted people to ==shout and laugh==, and hoped streamers would like the danger. [[gdco]]",
+    "Nearly everything is handmade. Only ==one pack of Roman scenery== was bought. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Next Fest",
+   "at": "2022-06-13",
+   "gain": ["21,000", "wishlists after the festival"],
+   "clip": [257032391, 28],
+   "watch": [
+    { "where": "Steam", "what": "Read the August post", "url": "https://store.steampowered.com/news/app/973230/view/4598757090468452366" }
+   ],
+   "text": [
+    "A demo joined the June festival, and the game got to ==21,000 wishlists==. After that about 100 more came every day. [[gdco]]",
+    "==Videos and word of mouth== kept it going. [[gdco]]",
+    "In August there were 30,000, and a thank you post from ==a developer without any budget==. [[dev]]"
+   ]
+  },
+  {
+   "title": "The last week",
+   "at": "2022-11-07",
+   "gain": ["22,000", "wishlists in a week"],
+   "clip": [257032391, 46],
+   "text": [
+    "A week before launch there were 35,000. Then some posts went viral, and Steam put the game on its list of upcoming games. It got ==4,000 to 6,000 a day==. [[gdco]]",
+    "Lakiere always said openly that ==one person had made it==, though many people said to hide that. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Into the arena",
+   "at": "2022-11-14",
+   "gain": ["10,000", "copies in a day"],
+   "clip": [257032391, 56],
+   "text": [
+    "It started with 57,000 wishlists and sold ==10,000 copies in a day==. Big YouTubers started whole series. By December there were 182,000 wishlists. [[gdco]]",
+    "==About 16 percent== of people gave it back, mostly because it is so hard. [[gdco]]",
+    "It was ==only in English==, and more than half of the money came from the United States. [[gdco]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Last week", "did": "Viral posts and Steam's list of upcoming games together.", "brought": "About 22,000 wishlists", "source": "gdco" },
+  { "name": "Next Fest", "did": "A demo in June, five months before launch.", "brought": "It got the game to 21,000 wishlists", "source": "gdco" },
+  { "name": "YouTubers", "did": "A game with real danger, easy to follow on video.", "brought": "Northernlion and others played it", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "Around 16 percent of buyers asked for a refund. The game is hard to learn.", "source": "gdco" },
+  { "text": "It launched in English only.", "source": "gdco" },
+  { "text": "After the summer it slowed down to about 15 wishlists a day, before the last push.", "source": "gdco" }
+ ],
+ "luck": [
+  "There were hardly any other games about gladiators."
+ ],
+ "copy": [
+  "Pick a theme people know from films and few games use.",
+  "Turn off the sound and watch your own trailer. Can you follow it?",
+  "Say it if you made the game alone. It also helps people to forgive small bugs.",
+  "Join Next Fest with enough time to fix things before launch."
+ ],
+ "quotes": [],
+ "lessons": ["risk-reward", "scope-and-cutting", "store-page-and-wishlists", "early-access"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "Analysis: how a solo dev 'gladiator sim' hit big on PC", "by": "Simon Carless, GameDiscoverCo", "year": 2023, "url": "https://newsletter.gamediscover.co/p/analysis-how-a-solo-dev-gladiator", "first": true, "why": "The design, the wishlists and the refunds, from the developer." },
+  { "id": "dev", "kind": "article", "title": "30k Wishlists + the future of We Who Are About To Die!", "by": "Jordy Lakiere", "year": 2022, "url": "https://store.steampowered.com/news/app/973230/view/4598757090468452366", "why": "30,000 wishlists without a budget." },
+  { "id": "store", "kind": "article", "title": "We Who Are About To Die on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/973230/", "why": "The price today and the publisher." }
+ ]
+}

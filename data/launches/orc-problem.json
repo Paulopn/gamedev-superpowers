@@ -1,0 +1,161 @@
+{
+ "game": "Sir, We Have an Orc Problem",
+ "studio": "Mumpitz Games",
+ "genre": "Tower defense against thousands of orcs",
+ "steam": 4594150,
+ "released": "2026-07-28",
+ "title": "How Orc Problem got 150,000 wishlists with $200 of marketing",
+ "strategy": "Take a small game people already like, and add far too many enemies.",
+ "takeaway": "They did less marketing than for the game before it, and got more than ten times the wishlists. The difference was the game.",
+ "tldr": {
+  "play": "After a slow first game, two developers gave themselves a few months, ==filmed the screen for ten minutes a day== and let everybody play early.",
+  "payoff": "==150,000 wishlists at launch== and 200,000 copies in 20 days, for ==$200 of paid marketing==.",
+  "catch": "It was ==not their first try==. The game before took a year and a half and earned them about $30,000.",
+  "steal": "==Make the next one small==. You find out sooner if people want it."
+ },
+ "wishlists": {
+  "total": "150,000",
+  "when": "at launch",
+  "points": [
+   ["2026-06-05", 50000, "fifty", "Three days after the demo"],
+   ["2026-07-03", 100000, "hundred", "After Next Fest"],
+   ["2026-07-28", 150000, "htmag", "Launch"]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people", "Laurin and Stephan, in Germany. [[wn]]", "htmag"],
+  ["Publisher", "Self-published", "Their game before this one had a publisher, who took a share. [[wn]]", "steam"],
+  ["Experience", "One game, and ports", "For several years they brought PC games to phones for other studios. Then came Tiny Auto Knights.", "htmag"],
+  ["Funding", null],
+  ["Time to make", "A bit over 4 months", "", "htmag"],
+  ["Audience before", null],
+  ["Ad spend", "$200", "It paid for a place in the Best Indie Games Summer Showcase. Later they thought they had not needed it. [[wn]]", "htmag"],
+  ["Engine", null],
+  ["Price", "$9.99", "10 percent off at launch.", "week"],
+  ["Sold", "200,000", "copies in the first 20 days.", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "A game that did not pay",
+   "at": "2025-11-07",
+   "clip": [257385953, 1],
+   "text": [
+    "Their first own game came out after a year and a half of work. It made $70,000 in nine months. After everybody took a share, two people kept ==about $30,000==. [[wn]] [[htmag]]",
+    "It was called Tiny Auto Knights, a game about small knights who fight by themselves. It had ==13,000 wishlists after ten months==. [[wn]] [[week]] [[htmag]]",
+    "They decided that a year and a half was ==too long to bet on one idea==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Ten thousand orcs",
+   "at": "2026-03",
+   "when": "Spring 2026",
+   "clip": [257385953, 5],
+   "text": [
+    "They liked Outhold, a small tower defense game. What if there were not a few enemies but ==10,000==? That should be different enough. [[htmag]]",
+    "They added ==physics of their own== for the crowd. They thought about 100,000 enemies too. [[htmag]]"
+   ]
+  },
+  {
+   "title": "People ask where to find it",
+   "at": "2026-04",
+   "when": "Spring 2026, a little later",
+   "gain": ["900", "wishlists on the first day"],
+   "watch": [
+    { "where": "TikTok", "what": "One of the clips", "url": "https://www.tiktok.com/@mumpitz.games/video/7638949022916496673" }
+   ],
+   "text": [
+    "Laurin filmed the screen and posted it, ==10 to 15 minutes of work a day==. The clips took off before there was a store page. ==People begged for one.== [[htmag]]",
+    "The clips went on TikTok, Instagram and YouTube, and the good ones ==got 100,000 views==. When the page came, 3,000 people added the game in two weeks. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A playtest, for a few hundred people",
+   "at": "2026-05-04",
+   "gain": ["56,254", "people in the playtest"],
+   "clip": [257385953, 11],
+   "watch": [
+    { "where": "Steam", "what": "Read the post after five days", "url": "https://store.steampowered.com/news/app/4594150/view/1831432155576924" }
+   ],
+   "text": [
+    "They hoped for a few hundred testers. After one day they ==opened it to all==. After five days 3,000 people had played. After a month it was ==56,254==. [[five]] [[demo]] [[htmag]]",
+    "They changed the game ==day by day== from what people wrote. [[five]] [[demo]]",
+    "The YouTuber ==Angry Tom== played it, and that video did better than the ones before it. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Demo in, playtest out",
+   "at": "2026-06-02",
+   "gain": ["50,000", "wishlists"],
+   "clip": [257385953, 19],
+   "watch": [
+    { "where": "Steam", "what": "Read about the switch", "url": "https://store.steampowered.com/news/app/4594150/view/1833968530900062" }
+   ],
+   "text": [
+    "The playtest closed and ==a cleaner demo== opened the same day, in 13 languages. Three days later ==50,000 people== had it on their wishlist. [[demo]] [[fifty]]",
+    "That was ==only weeks after the page went up==. [[demo]] [[fifty]]"
+   ]
+  },
+  {
+   "title": "Next Fest, with a date",
+   "at": "2026-06-15",
+   "gain": ["18,000", "wishlists from Next Fest"],
+   "clip": [257385953, 21],
+   "text": [
+    "On the day the festival started, they ==named the release day==, six weeks away. The festival brought ==18,000 more wishlists==. [[date]] [[htmag]]",
+    "It was number 41 of the most played demos. Half of the players stayed ==longer than 1 hour and 26 minutes==. [[date]] [[htmag]]",
+    "In early July they passed 100,000, said thank you, and ==went quiet to finish the game==. [[hundred]]"
+   ]
+  },
+  {
+   "title": "The same day as Halo",
+   "at": "2026-07-28",
+   "gain": ["$361,657", "in the first 24 hours"],
+   "clip": [257385953, 26.5],
+   "watch": [
+    { "where": "Steam", "what": "Read the launch post", "url": "https://store.steampowered.com/news/app/4594150/view/1839041357037970" }
+   ],
+   "text": [
+    "A new Halo came out that day. They chose it ==on purpose==. Two other small games that week worried them more than Halo did. [[htmag]]",
+    "The two were ==How Many Dudes?== and Bills Must Be Paid. They also did not want to take attention away from them. All three sold well. [[htmag]]",
+    "43,700 people bought the game on the first day. After one week it had made ==more than a million dollars== before Steam's share. [[wn]] [[week]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Short clips", "did": "The screen filmed as it is, 10 to 15 minutes a day.", "brought": "People who asked for a store page before there was one", "source": "htmag" },
+  { "name": "Playtest", "did": "Open to everybody after the first day.", "brought": "56,254 players in about a month", "source": "demo" },
+  { "name": "Next Fest", "did": "A demo that had already been tested for a month.", "brought": "18,000 wishlists", "source": "htmag" },
+  { "name": "Paid showcase", "did": "The Best Indie Games Summer Showcase.", "brought": "Not needed, they said later", "source": "wn" }
+ ],
+ "misses": [
+  { "text": "Their first game took a year and a half and left them about $30,000.", "source": "wn" },
+  { "text": "The one thing they paid for, the $200 showcase, was not needed.", "source": "wn" }
+ ],
+ "luck": [
+  "Laurin says there was luck in it.",
+  "Small games in which numbers grow were very popular in 2026.",
+  "Halo did not hurt them. It could have."
+ ],
+ "copy": [
+  "After a game that did not work, make a smaller one.",
+  "Take one thing in a game you love, and multiply it by a thousand.",
+  "Film your screen every day. Do not spend an hour on the edit.",
+  "Open the playtest to everybody once it runs well.",
+  "Use the festival for a demo that thousands have tested already."
+ ],
+ "quotes": [
+  { "text": "We \"just\" made a game that excited players.", "by": "Laurin, Mumpitz Games", "source": "htmag" }
+ ],
+ "lessons": ["store-page-and-wishlists", "scope-and-cutting", "running-a-playtest", "learning-from-postmortems"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "The week of the golden age", "by": "Chris Zukowski, How To Market A Game", "year": 2026, "url": "https://howtomarketagame.com/2026/08/18/the-week-of-the-golden-age/", "first": true, "why": "The numbers, and Laurin on what they did and did not do." },
+  { "id": "wn", "kind": "article", "title": "Sir, We Have an Orc Problem is the new indie hit. The game earned over 360 thousand dollars within 24 hours", "by": "WN Hub", "year": 2026, "url": "https://wnhub.io/news/indie/item-51607", "why": "What the first game earned, and the first day of this one." },
+  { "id": "week", "kind": "article", "title": "Sir, We Have an Orc Problem Made Over $1 Million in One Week", "by": "GameMinr", "year": 2026, "url": "https://gameminr.com/articles/309", "why": "The first week, and the price." },
+  { "id": "five", "kind": "article", "title": "3000 players in just 5 days", "by": "Mumpitz Games", "year": 2026, "url": "https://store.steampowered.com/news/app/4594150/view/1831432155576924", "why": "The start of the playtest." },
+  { "id": "demo", "kind": "article", "title": "Playtest comes to an end - Demo arrives today!", "by": "Mumpitz Games", "year": 2026, "url": "https://store.steampowered.com/news/app/4594150/view/1833968530900062", "why": "What they had hoped for, and what they got." },
+  { "id": "fifty", "kind": "article", "title": "50,000 wishlists!", "by": "Mumpitz Games", "year": 2026, "url": "https://store.steampowered.com/news/app/4594150/view/1834602721190340", "why": "The first milestone." },
+  { "id": "date", "kind": "article", "title": "Release Date Announcement", "by": "Mumpitz Games", "year": 2026, "url": "https://store.steampowered.com/news/app/4594150/view/1835236783571274", "why": "The date, on the first day of the festival." },
+  { "id": "hundred", "kind": "article", "title": "100,000 wishlists!", "by": "Mumpitz Games", "year": 2026, "url": "https://store.steampowered.com/news/app/4594150/view/1836506165570648", "why": "The second milestone." },
+  { "id": "steam", "kind": "article", "title": "Sir, We Have an Orc Problem", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/4594150/", "why": "Who made and published it." }
+ ]
+}

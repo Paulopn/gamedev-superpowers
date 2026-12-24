@@ -1,0 +1,121 @@
+{
+ "game": "Tactical Breach Wizards",
+ "studio": "Suspicious Developments",
+ "genre": "Turn-based tactics",
+ "steam": 1043810,
+ "released": "2024-08-22",
+ "title": "How Tactical Breach Wizards went from 108,000 to 284,000 wishlists",
+ "strategy": "Choose a name that is already a joke, then put the demo, the date and the festival into two weeks.",
+ "takeaway": "Five years brought 108,000 wishlists. The last three months brought 176,000.",
+ "tldr": {
+  "play": "A team known for two loved games took almost seven years for the third. Then they put ==all their news in June 2024==, with the demo one week early.",
+  "payoff": "==284,002 wishlists at launch== and 100,000 copies in about three weeks.",
+  "catch": "==The team already had fans==, and the page was up for more than five years.",
+  "steal": "Put the demo out ==a week before Next Fest==, so that people are already playing when it starts."
+ },
+ "wishlists": {
+  "total": "284,002",
+  "when": "at launch",
+  "points": [
+   ["2024-05-31", 108000, "gdco", "Before June", true],
+   ["2024-06-30", 216000, "gdco", "After Next Fest", true],
+   ["2024-08-22", 284002, "gdco", "Launch day"]
+  ]
+ },
+ "setup": [
+  ["Team", "3 people", "in the core team. Tom Francis writes and designs, and John Roberts draws.", "gdco"],
+  ["Publisher", "Self-published", "as Suspicious Developments.", "store"],
+  ["Experience", "Two earlier games", "Gunpoint and Heat Signature.", "out"],
+  ["Funding", null],
+  ["Time to make", "Almost 7 years", "since Heat Signature.", "gdco"],
+  ["Audience before", "Fans of the earlier games", "The new one doubled what Heat Signature had sold in its first month.", "gdco"],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$19.99", "on Steam today.", "store"],
+  ["Sold", "100,000 in about three weeks", "as Tom Francis told the newsletter.", "gdco"]
+ ],
+ "story": [
+  {
+   "title": "Wizards with bulletproof vests",
+   "at": "2019-03",
+   "clip": [257029830, 6],
+   "text": [
+    "A special police team, ==but they are wizards==. They kick in doors and push people out of windows. The name alone makes people smile. [[gdco]]",
+    "Francis says some people are ==sold by the name== before they see anything. [[gdco]]",
+    "At first it was more random. Then the drawings of the characters came in, and Francis wanted to know ==who they were==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "A long, slow climb",
+   "at": "2022-06",
+   "when": "2019 to 2024",
+   "gain": ["108,000", "wishlists in five years"],
+   "clip": [257029830, 20],
+   "text": [
+    "For five years wishlists came in ==without much noise==. Each new part of the story needed new enemies and new powers, so it all took long. [[gdco]]",
+    "By the end of May 2024 there were ==around 108,000==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "The demo is early on purpose",
+   "at": "2024-06-03",
+   "clip": [257029830, 30],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/1043810/view/5741605105623453687" }
+   ],
+   "text": [
+    "Next Fest started on June 10. The demo came ==a week before==. The team joked that a good attack must be a surprise. [[demo]]",
+    "It has the first three missions, and you ==keep your progress== in the full game. [[demo]]"
+   ]
+  },
+  {
+   "title": "Two shows in two days",
+   "at": "2024-06-09",
+   "gain": ["216,000", "wishlists after June"],
+   "clip": [257029830, 48],
+   "text": [
+    "The PC Gaming Show had a new trailer with the release date. The next day Next Fest started, and the demo was ==one of the five most popular==. [[gdco]]",
+    "In a few weeks the number ==doubled to 216,000==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Through the window",
+   "at": "2024-08-22",
+   "gain": ["100,000", "copies in three weeks"],
+   "clip": [257029830, 60],
+   "text": [
+    "It launched with 284,002 wishlists. ==About one in ten== bought it on the first day. In less than three weeks it had sold twice as much as their last game did in a month. [[gdco]]",
+    "At the best moment ==4,700 people== played at once. [[gdco]]",
+    "It is ==only in English==. Sales also fell faster after launch than with their last game, maybe because Steam is much busier now. [[gdco]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Demo and Next Fest", "did": "The demo came a week before the festival.", "brought": "With the show, 108,000 wishlists in a few weeks", "source": "gdco" },
+  { "name": "PC Gaming Show", "did": "A trailer with the date, one day before the festival.", "brought": "Part of the same jump", "source": "gdco" },
+  { "name": "The page", "did": "Up since 2019.", "brought": "About 108,000 wishlists in five years", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "The team always starts something new, so every game takes a long time.", "source": "gdco" },
+  { "text": "There was no translation, and few buyers in Asia.", "source": "gdco" }
+ ],
+ "luck": [
+  "Few games mix serious police tactics with jokes."
+ ],
+ "copy": [
+  "Say the name of your game to ten people. Look at their faces.",
+  "Start the demo a week before the festival.",
+  "Give the date in the same days, so people know when to come back.",
+  "Let people keep their progress from the demo."
+ ],
+ "quotes": [
+  { "text": "I think the name is 50% of it.", "by": "Tom Francis", "source": "gdco" }
+ ],
+ "lessons": ["store-page-and-wishlists", "combinatorial-ideation", "scope-and-cutting"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "Tactical Breach Wizards: how this tiny team sold >100k in weeks", "by": "Simon Carless, GameDiscoverCo", "year": 2024, "url": "https://newsletter.gamediscover.co/p/tactical-breach-wizards-how-this", "first": true, "why": "The wishlists, the sales and the reasons, from Tom Francis." },
+  { "id": "demo", "kind": "article", "title": "First playable demo launches June 3rd", "by": "Suspicious Developments", "year": 2024, "url": "https://store.steampowered.com/news/app/1043810/view/5741605105623453687", "why": "Why the demo came a week early." },
+  { "id": "out", "kind": "article", "title": "Tactical Breach Wizards is OUT! New trailer suggests you buy it", "by": "Suspicious Developments", "year": 2024, "url": "https://store.steampowered.com/news/app/1043810/view/5875595438688795682", "why": "The launch, and their earlier games." },
+  { "id": "store", "kind": "article", "title": "Tactical Breach Wizards on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/1043810/", "why": "The price today and the publisher." }
+ ]
+}

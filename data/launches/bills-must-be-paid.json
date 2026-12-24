@@ -1,0 +1,150 @@
+{
+ "game": "Bills Must Be Paid",
+ "studio": "Rike Games",
+ "genre": "Incremental game about smashing piggy banks",
+ "steam": 4421010,
+ "released": "2026-07-29",
+ "title": "How Bills Must Be Paid went from 528 to 61,000 wishlists",
+ "strategy": "Get the demo out early, then set the release date early so Steam can show it in its calendar.",
+ "takeaway": "Two months of a store page brought 528 wishlists. The demo and an early release date brought almost all the rest.",
+ "tldr": {
+  "play": "Two people made a small, good-looking game in seven months, put a demo out in April, and ==set the release date six weeks ahead==.",
+  "payoff": "==Over 61,000 wishlists at launch== and 330,000 copies in 20 days.",
+  "catch": "They had made games for seven years. Their first Steam game had the same plan and got ==only 1,100 wishlists== before its festival.",
+  "steal": "==Set your release date as early as you safely can==. Steam's Personal Calendar shows it to people for weeks."
+ },
+ "wishlists": {
+  "total": "61,000",
+  "when": "at launch",
+  "points": [
+   ["2026-02-14", 11, "htmag", "First day"],
+   ["2026-03-14", 250, "htmag", "After a month", true],
+   ["2026-04-20", 528, "htmag", "Before the demo"],
+   ["2026-05-19", 10000, "ten", "Four weeks of demo", true],
+   ["2026-06-15", 15623, "htmag", "Next Fest starts"],
+   ["2026-07-22", 40000, "seven", "A week before launch", true],
+   ["2026-07-28", 61000, "htmag", "Before launch", true]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people", "Roxy and Mike, from Frankfurt. [[rike]]", "htmag"],
+  ["Publisher", "Self-published", "", "store"],
+  ["Experience", "7 years", "Mostly mobile and web games. This was their second game on Steam.", "htmag"],
+  ["Funding", null],
+  ["Time to make", "7 months", "January to July 2026.", "htmag"],
+  ["Audience before", "20 million web plays", "and over 500,000 downloads, for all their games together. It did not show on Steam: the first day brought 11 wishlists. [[htmag]]", "rike"],
+  ["Ad spend", "$200", "for ads on Reddit. They could trace 19 wishlists to them.", "htmag"],
+  ["Engine", null],
+  ["Price", "$6.99", "with 30 percent off for the first two weeks.", "date"],
+  ["Sold", "330,000", "in the first 20 days.", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "Eleven wishlists",
+   "at": "2026-02-14",
+   "gain": ["528", "wishlists in 65 days"],
+   "clip": [257284805, 0.5],
+   "text": [
+    "The game was announced on Valentine's Day after a few weeks of work. ==Eleven people== added it on the first day. After two months it was ==528==. [[htmag]]",
+    "They had started in January. The idea was a small game with upgrades, like others that were doing well, but with 3D graphics and ==a hammer that feels good to use==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The demo",
+   "at": "2026-04-21",
+   "gain": ["10,000", "wishlists by May 19"],
+   "clip": [257284805, 11],
+   "watch": [
+    { "where": "Steam", "what": "Read the demo post", "url": "https://store.steampowered.com/news/app/4421010/view/1830797770229907" }
+   ],
+   "text": [
+    "They put out a demo, and ==340 people played it at the same time== right away. That was enough to get on Steam's list of popular free games, where more people saw it. [[htmag]]",
+    "Half of the players stayed for ==36 minutes or more==. [[htmag]]",
+    "Four weeks later they thanked players for ==10,000 wishlists==. [[ten]]"
+   ]
+  },
+  {
+   "title": "Say the date early",
+   "at": "2026-06-13",
+   "gain": ["9,147", "wishlists in 12 days"],
+   "clip": [257284805, 25],
+   "watch": [
+    { "where": "Steam", "what": "Read the date post", "url": "https://store.steampowered.com/news/app/4421010/view/1835236783571085" }
+   ],
+   "text": [
+    "They set the release date ==a month and a half ahead==. Steam has a calendar on its front page with games you may like that come out soon. Now they were in it. [[htmag]]",
+    "From June 13 to 24 the game got ==9,147 wishlists==. The festival is part of that. [[htmag]]",
+    "They told players ==the date and the price together==, with a list of what the full game would add to the demo. [[date]]"
+   ]
+  },
+  {
+   "title": "Next Fest",
+   "at": "2026-06-15",
+   "gain": ["7,000", "wishlists from the festival"],
+   "clip": [257284805, 52.5],
+   "text": [
+    "They went into Steam's festival with 15,623 wishlists, and it brought ==7,000 more==. Their last game had gone in with 1,100. [[htmag]]",
+    "No Pain No Gain, their first game on Steam, had the same plan: social media, demo, festival. ==Players just did not care as much==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The calendar goes away, and comes back",
+   "at": "2026-06-25",
+   "gain": ["30,975", "wishlists in 19 days"],
+   "clip": [257284805, 69],
+   "text": [
+    "During the Summer Sale Steam took the calendar off the front page, and ==wishlists dropped by half==. When it was back in July, they jumped to ==1,720 a day==. [[htmag]]",
+    "The sale days brought 424 a day. From July 10 to 28 the game got 30,975, ==about half of all it had at launch==. [[htmag]]",
+    "A week before launch they passed ==40,000==. [[seven]]"
+   ]
+  },
+  {
+   "title": "Launch, right after Halo",
+   "at": "2026-07-29",
+   "gain": ["100,000", "copies in 72 hours"],
+   "clip": [257284805, 75.5],
+   "watch": [
+    { "where": "Steam", "what": "Read the thank you", "url": "https://store.steampowered.com/news/app/4421010/view/1839676055891312" }
+   ],
+   "text": [
+    "A big Halo game had just come out. They were not worried, because somebody who pays $60 can still pay ==another $5==. The first day brought in ==$163,842==. [[htmag]]",
+    "The day after launch ==21,461 more people== put it on their wishlist. [[htmag]]",
+    "They passed ==100,000 copies== in less than 72 hours. [[sold]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Personal Calendar", "did": "They set the date on June 13, so the game could show up there for more than six weeks.", "brought": "30,975 wishlists from July 10 to 28", "source": "htmag" },
+  { "name": "Next Fest", "did": "A demo that had been out for two months.", "brought": "About 7,000 wishlists", "source": "htmag" },
+  { "name": "Demo", "did": "Out in April, long before the festival.", "brought": "10,000 wishlists in total after four weeks", "source": "ten" },
+  { "name": "Reddit ads", "did": "They spent $200.", "brought": "19 wishlists they could trace", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "The announcement brought 11 wishlists on the first day.", "source": "htmag" },
+  { "text": "The $200 for Reddit ads brought 19 wishlists they could trace.", "source": "htmag" },
+  { "text": "The same plan had not worked for their first Steam game.", "source": "htmag" }
+ ],
+ "luck": [
+  "Small upgrade games were very popular on Steam that summer.",
+  "The calendar was on the front page again for the last weeks before launch."
+ ],
+ "copy": [
+  "Do not judge your game by the first weeks of the store page. Wait for the demo.",
+  "Put the demo out weeks before Next Fest.",
+  "Announce the release date at least six weeks ahead.",
+  "Take a genre you know, and add one rule that creates risk. Here it is a bill you have to pay in time."
+ ],
+ "quotes": [
+  { "text": "The biggest lesson is that the idea matters more than anything else.", "by": "Mike, Rike Games", "source": "htmag" }
+ ],
+ "lessons": ["store-page-and-wishlists", "risk-reward", "feedback-loops"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "Part 2: The Week of the Golden Age", "by": "Chris Zukowski, How To Market A Game", "year": 2026, "url": "https://howtomarketagame.com/2026/08/20/part-2-the-week-of-the-golden-age/", "first": true, "why": "All the numbers, with answers from Mike." },
+  { "id": "ten", "kind": "article", "title": "Thanks for 10,000 Wishlists!", "by": "Rike Games", "year": 2026, "url": "https://store.steampowered.com/news/app/4421010/view/1832700592800834", "why": "Four weeks after the demo." },
+  { "id": "date", "kind": "article", "title": "Release date & Price - Bills Must Be Paid launches July 29", "by": "Rike Games", "year": 2026, "url": "https://store.steampowered.com/news/app/4421010/view/1835236783571085", "why": "How they told players the date and the price." },
+  { "id": "seven", "kind": "article", "title": "7 days left & 40,000+ Wishlists", "by": "Rike Games", "year": 2026, "url": "https://store.steampowered.com/news/app/4421010/view/1839041357024675", "why": "The number a week before launch." },
+  { "id": "sold", "kind": "article", "title": "100k+ copies sold in less than 72h - THANKS", "by": "Rike Games", "year": 2026, "url": "https://store.steampowered.com/news/app/4421010/view/1839676055891312", "why": "The first three days." },
+  { "id": "rike", "kind": "article", "title": "Rike Games: Indie Games on Steam, Mobile & Web", "by": "Rike Games", "year": 2026, "url": "https://rikegames.com/", "why": "Who they are and what they made before." },
+  { "id": "store", "kind": "article", "title": "Bills Must Be Paid on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/4421010/", "why": "Who published it." }
+ ]
+}

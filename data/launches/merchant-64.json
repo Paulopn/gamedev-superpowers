@@ -1,0 +1,113 @@
+{
+ "game": "Merchant 64",
+ "studio": "SuitNtie",
+ "genre": "Small trading game",
+ "steam": 3440000,
+ "released": "2025-03-31",
+ "title": "How one trailer gave Merchant 64 most of its 7,500 wishlists",
+ "strategy": "Make something small with a look people cannot ignore, show it early and ship it in months.",
+ "takeaway": "It earned about $20,000. For four months of work, that is fine.",
+ "tldr": {
+  "play": "One artist made ==a tiny game that looks like it came from a 1996 console==. The first trailer was picked up by GameSpot, without anybody asking.",
+  "payoff": "==5,000 wishlists from one trailer==, 7,500 at launch and about $20,000 in sales.",
+  "catch": "Players said it was ==pretty but short==, and Steam stopped showing it after two days.",
+  "steal": "If your game looks great and plays short, ==spend your time on trailers==, not on a demo."
+ },
+ "wishlists": {
+  "total": "7,500",
+  "when": "on launch day",
+  "points": [
+   ["2025-01-01", 5000, "htmag", "After the first trailer", true],
+   ["2025-03-31", 7500, "htmag", "Launch day", true]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "who goes by SuitNtie.", "htmag"],
+  ["Publisher", "Self-published", "The developer is the publisher on Steam.", "store"],
+  ["Experience", "3D artist", "known for videos in the style of old consoles.", "htmag"],
+  ["Funding", null],
+  ["Time to make", "4 months", "from the first idea to release.", "htmag"],
+  ["Audience before", "Fans of the videos", "Some posts had over 80,000 views.", "htmag"],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$3.99", "on Steam today.", "store"],
+  ["Sold", "About $20,000", "2,500 copies and $13,000 at the start.", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "Small jokes that people notice",
+   "at": "2024-08",
+   "when": "Summer and fall 2024",
+   "clip": [257120201, 2],
+   "text": [
+    "SuitNtie made short videos that look like ==old Nintendo 64 games==. They went viral. Film people saw them, and asked for help with the credits of a Sonic film. [[htmag]]",
+    "The low-poly figures ==at the end of Sonic 3== are by SuitNtie. [[htmag]]",
+    "The work was found ==because it was public==, long before the game. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Buy low, sell high",
+   "at": "2024-12",
+   "clip": [257120201, 16],
+   "text": [
+    "The idea came from ==the turnips in Animal Crossing==. You buy goods in one town, carry them to the next, and hope the price is better. [[htmag]]",
+    "There are ==only three goods==, and the prices change every day. [[htmag]]",
+    "Even the people in the game were chosen to ==look good in a trailer==. An old shopkeeper became a cheerful one with red hair. [[htmag]]"
+   ]
+  },
+  {
+   "title": "GameSpot takes the trailer",
+   "at": "2025-01",
+   "when": "About three months before launch",
+   "gain": ["5,000", "wishlists from one trailer"],
+   "clip": [257120201, 8],
+   "text": [
+    "The first trailer went on SuitNtie's own channel. A day later ==GameSpot had it too==. Nobody had sent it to them. [[htmag]]",
+    "The two videos had ==42,600 views together==, and brought 5,000 wishlists. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Do the same thing again",
+   "at": "2025-02",
+   "clip": [257120201, 26],
+   "text": [
+    "Trailers were what worked, so ==two more followed==. There was no demo. [[htmag]]",
+    "Zukowski thinks that was right for this game. A demo would have shown ==almost all of it==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Out, because of the rent",
+   "at": "2025-03-31",
+   "gain": ["2,500", "copies at the start"],
+   "clip": [257120201, 33],
+   "text": [
+    "After four months of work the game came out with 7,500 wishlists. SuitNtie said plainly that ==the rent was due==. [[htmag]]",
+    "It sold 2,500 copies at first, ==for about $13,000==. [[htmag]]",
+    "On the third day Steam showed it to fewer people, and ==it did not come back==. Most reviews liked the look and missed more to do. [[htmag]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "First trailer", "did": "On a personal channel, then picked up by GameSpot.", "brought": "5,000 wishlists", "source": "htmag" },
+  { "name": "Two more trailers", "did": "The same idea again, later in the campaign.", "brought": "Part of the last 2,500 wishlists", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "The game had little to do, and many reviews said so.", "source": "htmag" },
+  { "text": "It probably never spent real time on Steam's list of upcoming games.", "source": "htmag" }
+ ],
+ "luck": [
+  "GameSpot found the trailer within a day, without an email."
+ ],
+ "copy": [
+  "Give yourself four months, and choose a game that fits.",
+  "Show the work while you make it. You do not know who is watching.",
+  "Look at each character and place, and ask if it would stop somebody who scrolls past.",
+  "Treat a small game as practice that pays a little."
+ ],
+ "quotes": [],
+ "lessons": ["scope-and-cutting", "finishing-a-game", "creative-constraints"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "Merchant 64: The importance of rapid release and sharing your work", "by": "Chris Zukowski, How To Market A Game", "year": 2025, "url": "https://howtomarketagame.com/2025/07/08/merchant-64/", "first": true, "why": "The numbers, and why a small game can be a good step." },
+  { "id": "store", "kind": "article", "title": "Merchant 64 on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/3440000/", "why": "The price today and the publisher." }
+ ]
+}

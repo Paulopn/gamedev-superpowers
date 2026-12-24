@@ -1,0 +1,165 @@
+{
+ "game": "Roadside Research",
+ "studio": "Cybernetic Walrus",
+ "genre": "Co-op gas station, run by aliens in disguise",
+ "steam": 3643170,
+ "released": "2026-02-12",
+ "title": "How Roadside Research got 100,000 wishlists from one trailer",
+ "strategy": "Build only the part you show in the trailer, and see if people want the rest.",
+ "takeaway": "A gas station game was nothing new. Aliens with paper masks behind the counter were, and one picture was enough to tell the joke.",
+ "tldr": {
+  "play": "Five people took a gas station they had bought as a ready-made pack, added ==aliens with badly drawn paper masks==, and showed it early.",
+  "payoff": "100,000 wishlists within the month of the reveal and ==475,000 before Early Access==.",
+  "catch": "==A publisher worked closely with them==, one that knows how to make games for streamers.",
+  "steal": "==Do not build what you can buy==. Spend your days on the one thing nobody else has."
+ },
+ "wishlists": {
+  "total": "475,000+",
+  "when": "a week before Early Access",
+  "points": [
+   ["2025-06-18", 100000, "hundred", "The month of the reveal"],
+   ["2025-09-22", 250000, "demo", "A week of the demo"],
+   ["2025-12-15", 430000, "year", "End of the year"],
+   ["2026-02-04", 475000, "press", "Release date"]
+  ]
+ },
+ "setup": [
+  ["Team", "5 people", "", "gdco"],
+  ["Publisher", "Oro Interactive", "The developers worked closely with it. It is known for games that streamers like. What exactly it did is not public. [[gdco]]", "press"],
+  ["Experience", "7 years as a studio", "The game before, Order 13, was a small hit with the same publisher. [[gdco]]", "press"],
+  ["Funding", null],
+  ["Time to make", "About 7 months planned", "until Early Access, and then a year or so in it.", "gdco"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$12.99", "10 percent off at launch. It costs $14.99 today. [[steam]]", "price"],
+  ["Sold", "150,000+ players", "on Steam in the first four days. The number of copies is not in a source we could open.", "launch"]
+ ],
+ "story": [
+  {
+   "title": "An alien fills a shelf",
+   "at": "2025-06",
+   "when": "June 2025",
+   "clip": [257284406, 11.5],
+   "text": [
+    "The trailer showed aliens who run a gas station and ==hope nobody notices==. One of them fills a shelf. That part really worked. Buying the goods for it ==did not exist yet==. [[gdco]]",
+    "They had found a good gas station in ==an asset store==. But games about gas stations existed already, so they looked for something new. Vampires and zombies were on the list too. [[gdco]]",
+    "They finish the parts they want to show, and ==only those==. So the trailer promises nothing they cannot build. [[gdco]]"
+   ]
+  },
+  {
+   "title": "100,000, from a trailer",
+   "at": "2025-06-18",
+   "gain": ["100,000", "wishlists"],
+   "watch": [
+    { "where": "TikTok", "what": "JustRae retells the trailer", "url": "https://www.tiktok.com/@rae.varietygames/video/7512184398163332395" },
+    { "where": "Steam", "what": "Read the alien's thank you", "url": "https://store.steampowered.com/news/app/3643170/view/1802893906697227" }
+   ],
+   "text": [
+    "Other people cut the trailer into their own TikToks and explained the joke again. One of those got ==621,000 likes==. The studio thanked everybody ==in the voice of an alien==. [[gdco]] [[hundred]]",
+    "There was no demo yet. ==The trailer did it alone==. The TikTok with all the likes was by JustRae. [[gdco]]",
+    "In the same post they opened ==a list for testers== on Discord. [[hundred]]"
+   ]
+  },
+  {
+   "title": "Draw your own face",
+   "at": "2025-08-14",
+   "clip": [257284406, 26],
+   "watch": [
+    { "where": "Steam", "what": "Read the plan", "url": "https://store.steampowered.com/news/app/3643170/view/1808061939337728" }
+   ],
+   "text": [
+    "On Discord, people ==drew paper masks== for the aliens, and some of the masks would be in the game. The studio promised a demo and Early Access that year. [[plan]]",
+    "==Drawing your own mask== is part of the game too, which is good for people who make videos. The idea came from one of the founders. [[plan]] [[gdco]]",
+    "They already had a setting for ==how many toes an alien should have==, because fans had asked. [[plan]]"
+   ]
+  },
+  {
+   "title": "The demo",
+   "at": "2025-09-15",
+   "gain": ["31,000", "wishlists from the demo so far"],
+   "clip": [257284406, 19],
+   "watch": [
+    { "where": "Steam", "what": "Read their fun facts", "url": "https://store.steampowered.com/news/app/3643170/view/1811138915521130" }
+   ],
+   "text": [
+    "In a week ==over 100,000 people== played. More than half of them stayed for ==over an hour==. The number of wishlists passed 250,000. [[demo]] [[gdco]]",
+    "Then they ==stopped working on the demo== and went back to the real game. [[demo]] [[gdco]]",
+    "Some players missed the aliens. The demo was mostly a normal gas station, and they wanted ==more strange things to do==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "It keeps growing",
+   "at": "2025-12-15",
+   "gain": ["430,000", "wishlists"],
+   "clip": [257284406, 51],
+   "text": [
+    "Early Access did not come that year after all. But ==6,000 people played the demo every day==, 700,000 so far, and the wishlists climbed to ==430,000==. [[year]]",
+    "The post shows what is new, and it is ==more about being an alien==. Goop can be recycled now. There was also a new playtest for people on Discord. [[year]]"
+   ]
+  },
+  {
+   "title": "Goodbye, demo",
+   "at": "2026-02-04",
+   "gain": ["475,000+", "wishlists"],
+   "clip": [257284406, 45],
+   "watch": [
+    { "where": "Steam", "what": "Read the date post", "url": "https://store.steampowered.com/news/app/3643170/view/1823825466494262" }
+   ],
+   "text": [
+    "The date was eight days away. They ==took the demo down==, because the game had changed so much since. They could not fix two versions at the same time. [[date]]",
+    "==More than 800,000 people== had played the demo. [[date]] [[press]]"
+   ]
+  },
+  {
+   "title": "Open for business",
+   "at": "2026-02-12",
+   "gain": ["150,000+", "players in four days"],
+   "clip": [257284406, 41],
+   "text": [
+    "Early Access started at $12.99. After the first weekend ==over 150,000 people== had played, and the list of things to fix was long. [[price]] [[launch]]",
+    "Two fixes came before the weekend. ==Playing alone was too much work==, so they made the shop less dirty. [[launch]]",
+    "Two weeks later ==there were hats==, and what players asked for most was moved up on the plan. [[hats]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Reveal trailer", "did": "One clear joke, and only parts that they were really building.", "brought": "100,000 wishlists before there was a demo", "source": "gdco" },
+  { "name": "TikToks by others", "did": "People cut up the trailer and explained the idea again.", "brought": "Not measured separately", "source": "gdco" },
+  { "name": "Demo", "did": "Online for more than four months.", "brought": "Over 800,000 players", "source": "press" },
+  { "name": "Mask drawing", "did": "Fans drew masks on Discord, and some went into the game.", "brought": "Not measured", "source": "plan" }
+ ],
+ "misses": [
+  { "text": "The demo had too little alien in it for some players.", "source": "gdco" },
+  { "text": "They promised Early Access for 2025. It came in February 2026.", "source": "plan" },
+  { "text": "The game was too much work for one person at launch.", "source": "launch" }
+ ],
+ "luck": [
+  "Games about running a shop, and silly games to play with friends, were both popular that year.",
+  "Strangers with many followers liked the joke enough to retell it."
+ ],
+ "copy": [
+  "Take a kind of game people know, and change who you play.",
+  "Buy the parts that players will not notice.",
+  "Show only what you are really building.",
+  "Let fans draw something that goes into the game.",
+  "Write your posts in the voice of the game."
+ ],
+ "quotes": [
+  { "text": "Running a gas station was something that had been done well before, so we needed something unique.", "by": "Mike Coeck, Cybernetic Walrus", "source": "gdco" }
+ ],
+ "lessons": ["store-page-and-wishlists", "combinatorial-ideation", "early-access", "scope-and-cutting"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "The rise of the first-person sim: how Roadside Research hit 250k wishlists, fast", "by": "Simon Carless, GameDiscoverCo", "year": 2025, "url": "https://newsletter.gamediscover.co/p/the-rise-of-the-first-person-sim", "first": true, "why": "A developer on the trailer, the bought parts and the demo." },
+  { "id": "hundred", "kind": "article", "title": "Roadside Research has reached 100.000 wishlists!!", "by": "Cybernetic Walrus", "year": 2025, "url": "https://store.steampowered.com/news/app/3643170/view/1802893906697227", "why": "The first milestone, written by an alien." },
+  { "id": "plan", "kind": "article", "title": "Roadside Research will launch in Early Access this year! Beta test coming soon", "by": "Cybernetic Walrus", "year": 2025, "url": "https://store.steampowered.com/news/app/3643170/view/1808061939337728", "why": "The plan, and the masks." },
+  { "id": "demo", "kind": "article", "title": "100,000 Demo Players! Thank you!", "by": "Cybernetic Walrus", "year": 2025, "url": "https://store.steampowered.com/news/app/3643170/view/1811138915521130", "why": "Who played the demo and for how long." },
+  { "id": "year", "kind": "article", "title": "Thank you for 400,000 wishlists! End of year recap and what is next", "by": "Cybernetic Walrus", "year": 2025, "url": "https://store.steampowered.com/news/app/3643170/view/1818752592132688", "why": "Three months of the demo in numbers." },
+  { "id": "date", "kind": "article", "title": "Roadside Research launches in Early Access on February 12th!", "by": "Cybernetic Walrus", "year": 2026, "url": "https://store.steampowered.com/news/app/3643170/view/1823825466494262", "why": "Why the demo had to go." },
+  { "id": "press", "kind": "article", "title": "Roadside Research launches into Early Access on February 12th", "by": "Saving Content, press release", "year": 2026, "url": "https://www.savingcontent.com/2026/02/05/aliens-in-disguise-co-op-gas-station-sim-roadside-research-launches-into-early-access-on-february-12th/", "why": "The last numbers before launch, and who the studio and the publisher are." },
+  { "id": "price", "kind": "article", "title": "FAQ & Price Announcement!", "by": "Cybernetic Walrus", "year": 2026, "url": "https://store.steampowered.com/news/app/3643170/view/1823825466505142", "why": "The price." },
+  { "id": "launch", "kind": "article", "title": "Updates: What is next for Roadside Research?", "by": "Cybernetic Walrus", "year": 2026, "url": "https://store.steampowered.com/news/app/3643170/view/1824644522845474", "why": "The first weekend and the first fixes." },
+  { "id": "hats", "kind": "article", "title": "Roadside Research Mini Content Update + HUGE News for Automation!", "by": "Cybernetic Walrus", "year": 2026, "url": "https://store.steampowered.com/news/app/3643170/view/1825727806708219", "why": "How players changed the plan." },
+  { "id": "steam", "kind": "article", "title": "Roadside Research", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/3643170/", "why": "The price today." }
+ ]
+}

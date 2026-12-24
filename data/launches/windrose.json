@@ -1,0 +1,145 @@
+{
+ "game": "Windrose",
+ "studio": "Kraken Express",
+ "genre": "Pirate survival",
+ "steam": 3041230,
+ "released": "2026-04-14",
+ "title": "How Windrose got 1.5 million wishlists before launch",
+ "strategy": "Build a community first, give everybody a big demo, and launch while people are still talking about it.",
+ "takeaway": "The demo was so good that half a million more people came after the festival was over.",
+ "tldr": {
+  "play": "A studio in Uzbekistan made the pirate game many people had been waiting for. They had ==a full Discord before the big festival==, and left the demo online after it.",
+  "payoff": "==1.5 million wishlists==, and 1 million copies in six days.",
+  "catch": "This is ==a team of about 60==, not two friends in a bedroom.",
+  "steal": "==Keep the demo up until launch==, and add a short survey to it."
+ },
+ "wishlists": {
+  "total": "1,500,000",
+  "when": "three weeks before launch",
+  "points": [
+   ["2026-02-22", 1000000, "million", "At Next Fest", true],
+   ["2026-03-23", 1500000, "more", "A month later", true]
+  ]
+ },
+ "setup": [
+  ["Team", "About 60 people", "in Uzbekistan.", "pattern"],
+  ["Publisher", "Self-published", "Pocketpair, the studio behind Palworld, publishes it in Japan.", "store"],
+  ["Experience", null],
+  ["Funding", null],
+  ["Time to make", null],
+  ["Audience before", "40,000 people on Discord", "before the festival started.", "pattern"],
+  ["Ad spend", "Paid creators, amount not public", "The agency Jestr ran a campaign in the first days. We found no ads by the studio in Meta's library.", "jestr"],
+  ["Engine", null],
+  ["Price", "$29.99", "It was the price at launch, too. [[date]]", "store"],
+  ["Sold", "1 million in six days", "and 2 million by May 14. [[two]]", "six"]
+ ],
+ "story": [
+  {
+   "title": "Too big, then smaller",
+   "at": "2024-06",
+   "when": "Early in development",
+   "clip": [257288135, 6],
+   "text": [
+    "At first it was going to be a huge online game with thousands of players. The studio changed it to ==a survival game you play with a few friends==. [[wiki]]",
+    "The model was Assassin's Creed IV: ==Black Flag==, the pirate game many people still miss. [[wiki]]"
+   ]
+  },
+  {
+   "title": "Friends before the festival",
+   "at": "2025-12-04",
+   "gain": ["40,000", "people on Discord"],
+   "clip": [257288135, 18],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/3041230/view/1818118366174541" }
+   ],
+   "text": [
+    "The game was in the PC Gaming Show. ==Small creators who love survival games== had been playing it since July. Before the next festival, ==40,000 people== were on the Discord. [[pattern]]",
+    "Many of them already knew games like Valheim. ==They did not need to be convinced==. [[pattern]]"
+   ]
+  },
+  {
+   "title": "The demo",
+   "at": "2026-02-22",
+   "gain": ["1,000,000", "wishlists"],
+   "clip": [257288135, 30],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/3041230/view/1825093633191876" }
+   ],
+   "text": [
+    "In Next Fest the demo was one of the most played. The game passed ==one million wishlists==. The team wrote that this was great, and a bit scary. [[million]]",
+    "They promised to do their best, and ==asked for time==. [[million]]"
+   ]
+  },
+  {
+   "title": "It does not stop",
+   "at": "2026-03-23",
+   "gain": ["1,500,000", "wishlists"],
+   "clip": [257288135, 42],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/3041230/view/1827626365763884" }
+   ],
+   "text": [
+    "==The demo stayed online==, and a month later there were 1.5 million wishlists. 800,000 people had played it, and ==12,000 had filled in a survey==. [[more]]",
+    "The team used the answers to choose ==what to fix before launch==. [[more]]"
+   ]
+  },
+  {
+   "title": "Only five days of warning",
+   "at": "2026-04-09",
+   "gain": ["5 days", "from the date to launch"],
+   "clip": [257288135, 50],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/3041230/view/1829528821307403" }
+   ],
+   "text": [
+    "They said the date ==just five days before==. The price was $29.99, and there was a $39.99 bundle for people who wanted to give a bit more. [[date]]",
+    "The bundle adds the music, with ==sea songs recorded for the game==. [[date]]"
+   ]
+  },
+  {
+   "title": "A million pirates",
+   "at": "2026-04-14",
+   "gain": ["1,000,000", "copies in six days"],
+   "clip": [257288135, 58],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/3041230/view/1830163047264252" }
+   ],
+   "text": [
+    "500,000 copies sold in two days and ==a million in six==. During that first weekend an agency brought in ==142 creators==, almost without any time to plan. [[half]] [[six]] [[jestr]]",
+    "Their videos had ==12.4 million views in 72 hours==, by the agency's own count. [[jestr]]",
+    "==More than 200,000 people== played at once. [[six]] [[half]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Demo", "did": "In Next Fest, and then online until launch.", "brought": "From 1 million to 1.5 million wishlists in the month after the festival", "source": "more" },
+  { "name": "Creators", "did": "142 people in the first weekend, through Jestr.", "brought": "12.4 million views in 72 hours", "source": "jestr" },
+  { "name": "Discord", "did": "Fans of survival games, gathered early.", "brought": "40,000 people before the festival", "source": "pattern" }
+ ],
+ "misses": [
+  { "text": "The first plan was an online game for thousands of players, and had to be changed.", "source": "wiki" }
+ ],
+ "luck": [
+  "Players had waited years for a good new pirate game."
+ ],
+ "copy": [
+  "Ask which old game people still miss, and why.",
+  "Show an early version to creators who love your genre.",
+  "Put a survey at the end of the demo, and tell people what you changed.",
+  "Leave the demo online if people still play it."
+ ],
+ "quotes": [],
+ "lessons": ["running-a-playtest", "store-page-and-wishlists", "early-access", "scope-and-cutting"],
+ "sources": [
+  { "id": "more", "kind": "article", "title": "1,500,000 wishlists and post-demo QoL improvements", "by": "Kraken Express", "year": 2026, "url": "https://store.steampowered.com/news/app/3041230/view/1827626365763884", "first": true, "why": "The biggest number, and how the demo was used." },
+  { "id": "million", "kind": "article", "title": "1,000,000+ wishlists, a message of love from us & remastered Drunken Sailor", "by": "Kraken Express", "year": 2026, "url": "https://store.steampowered.com/news/app/3041230/view/1825093633191876", "why": "The first million." },
+  { "id": "date", "kind": "article", "title": "Windrose Early Access is setting sail on April 14!", "by": "Kraken Express", "year": 2026, "url": "https://store.steampowered.com/news/app/3041230/view/1829528821307403", "why": "The date and the price." },
+  { "id": "half", "kind": "article", "title": "500,000 copies sold in 48 hours!", "by": "Kraken Express", "year": 2026, "url": "https://store.steampowered.com/news/app/3041230/view/1830163047256945", "why": "500,000 copies in two days." },
+  { "id": "six", "kind": "article", "title": "1,000,000 copies sold in 6 days and over 200,000 concurrent players!", "by": "Kraken Express", "year": 2026, "url": "https://store.steampowered.com/news/app/3041230/view/1830163047264252", "why": "One million copies." },
+  { "id": "two", "kind": "article", "title": "2,000,000 copies sold: huge milestone for our game, thanks to you!", "by": "Kraken Express", "year": 2026, "url": "https://store.steampowered.com/news/app/3041230/view/1832700592789857", "why": "Two million copies." },
+  { "id": "pattern", "kind": "article", "title": "I Told Investors, Publishers and Pretty Much Everyone Else That This Game Would Print Money", "by": "Recognizing Patterns", "year": 2026, "url": "https://recognizingpatterns.substack.com/p/i-told-investors-this-game-would", "why": "The team size and the Discord before the festival." },
+  { "id": "wiki", "kind": "article", "title": "Windrose (video game)", "by": "Wikipedia", "year": 2026, "url": "https://en.wikipedia.org/wiki/Windrose_(video_game)", "why": "Where the idea came from." },
+  { "id": "jestr", "kind": "article", "title": "Windrose case study", "by": "Jestr", "year": 2026, "url": "https://www.jestr.gg/case-studies/windrose", "why": "The creator campaign, told by the agency that ran it." },
+  { "id": "store", "kind": "article", "title": "Windrose on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/3041230/", "why": "The price today and the publisher." }
+ ]
+}

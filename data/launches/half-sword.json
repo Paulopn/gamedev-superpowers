@@ -1,0 +1,158 @@
+{
+ "game": "Half Sword",
+ "studio": "Half Sword Games",
+ "genre": "Physics sword fighting",
+ "steam": 2397300,
+ "released": "2026-01-30",
+ "title": "How Half Sword got 400,000 wishlists in half a year",
+ "strategy": "Give the game away early, and make every fight end in a way worth filming.",
+ "takeaway": "The free version was so good at going viral that the paid one had to compete with it.",
+ "tldr": {
+  "play": "The team kept ==free versions online for more than a year==. The fights run on physics, so each one goes wrong in a new way, and video makers did the rest.",
+  "payoff": "==Almost 600,000 wishlists== by December 2024. About 400,000 of them came in the six months before.",
+  "catch": "==Players got used to the free version==. When the paid one felt different, the reviews were mixed.",
+  "steal": "Look for ==a system that surprises you every time==. People film what they did not expect."
+ },
+ "wishlists": {
+  "total": "Almost 600,000",
+  "when": "13 months before release",
+  "points": [
+   ["2024-07-16", 199000, "gdco", "When the playtest opened", true],
+   ["2024-12-10", 600000, "gdco", "Five months later", true]
+  ]
+ },
+ "setup": [
+  ["Team", "10 people", "from countries such as Georgia, Argentina, India, Sweden and the UK.", "wiki"],
+  ["Publisher", "Game Seer", "It pays for the game and publishes it.", "gdco"],
+  ["Experience", "Their first game", "It began as a student project at a game school in Japan.", "wnhub"],
+  ["Funding", "The publisher", "Game Seer funds it. The amount is not public.", "gdco"],
+  ["Time to make", "About 6 years", "The first prototypes are from 2019 and 2020. The studio is from 2024.", "wiki"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", "Unreal Engine 5", "The bodies and weapons move by physics.", "gdco"],
+  ["Price", "$24.99", "in Early Access.", "store"],
+  ["Sold", null]
+ ],
+ "story": [
+  {
+   "title": "A shoebox in Japan",
+   "at": "2024-01",
+   "when": "2019 to 2024",
+   "clip": [257059436, 28],
+   "text": [
+    "Franchesko Togonidze studied game making in Japan and practiced old European sword fighting. In a tiny flat, a school project started to grow: ==a fighter who walks and falls by real physics==. [[gdco]] [[wiki]]",
+    "Togonidze loved The Elder Scrolls, but never its fights. Seeing the character keep its balance for the first time ==felt like a miracle==. [[gdco]]",
+    "The project was ==restarted several times==. Back home in Georgia in 2024, Togonidze founded a studio. [[wiki]]"
+   ]
+  },
+  {
+   "title": "Come in and fight",
+   "at": "2024-07-16",
+   "clip": [257271294, 10],
+   "watch": [
+    { "where": "Steam", "what": "Read the invitation", "url": "https://store.steampowered.com/news/app/2397300/view/6000566704283336428" }
+   ],
+   "text": [
+    "The team opened a playtest on Steam. ==The old free demo stayed up== next to it. Blood was switched off, because they needed a clean version for the Tokyo Game Show. [[playtest]]",
+    "They said it would probably be the only version ==without gore== they would ever make. [[playtest]]",
+    "Some 199,000 people had the game on their wishlist by then. That is ==our own sum==, from the two numbers the publisher gave later. [[gdco]]"
+   ]
+  },
+  {
+   "title": "The blood update",
+   "at": "2024-11-22",
+   "clip": [257271294, 34],
+   "watch": [
+    { "where": "Steam", "what": "Read the update", "url": "https://store.steampowered.com/news/app/2397300/view/1783872412026800" }
+   ],
+   "text": [
+    "After a few days of teasing, ==blood arrived==, with kicks and a practice dummy. Video makers came back to film it all again. [[gdco]]",
+    "Every new weapon also changes ==how you have to fight==, so there was always something new to show. [[gdco]]",
+    "The videos are full of jokes, fake bets and role-play. People were not just playing, they were ==putting on a show==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "10,000 videos",
+   "at": "2024-12-10",
+   "gain": ["401,000", "wishlists since July"],
+   "clip": [257271294, 52],
+   "text": [
+    "The publisher counted what had happened since July: ==over 10,000 videos on 3,000 channels==, with more than 100 million views. ==Almost 600,000 people== now had the game on their wishlist. [[gdco]]",
+    "The demo had been downloaded ==1.7 million times==, the playtest 840,000 times, and the version on Itch 369,000 times. [[gdco]]",
+    "==Between 250 and 1,000 new people== joined the Discord every day. [[gdco]]"
+   ]
+  },
+  {
+   "title": "One free version",
+   "at": "2025-04-02",
+   "clip": [257059436, 36],
+   "watch": [
+    { "where": "Steam", "what": "Read why", "url": "https://store.steampowered.com/news/app/2397300/view/1795917897291110" }
+   ],
+   "text": [
+    "Two test versions on Steam confused people, so the team joined them into ==one demo==. It got a new mode where you climb the ranks. [[demo]]",
+    "The team was open about it: having both was ==more confusing than helpful==. [[demo]]"
+   ]
+  },
+  {
+   "title": "The most played demo",
+   "at": "2025-10-13",
+   "clip": [257059436, 44],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/2397300/view/1813041031343507" }
+   ],
+   "text": [
+    "There was no time for a new demo before Next Fest, and the team said so. They showed ==a small preview every day== instead. PC Gamer still called it the most popular demo of the event. [[nextfest]] [[pcgamer]]",
+    "They did not want to rush out ==something that was not ready==. [[nextfest]]",
+    "The demo was already well known by then. PC Gamer remembered fights where your own weapon was ==as dangerous as the enemy==. [[pcgamer]]"
+   ]
+  },
+  {
+   "title": "Not the game they knew",
+   "at": "2026-01-30",
+   "clip": [257271294, 40],
+   "watch": [
+    { "where": "Steam", "what": "Read about the delay", "url": "https://store.steampowered.com/news/app/2397300/view/1818118366177390" }
+   ],
+   "text": [
+    "Early Access started a month later than promised. More than 20,000 people played at the same time, but ==the reviews were mixed==. The fights did not feel like the ones in the demo. [[pcgamer]] [[wiki]]",
+    "The demo came from ==a much older version==, and the team had changed how people move and fight since then. [[pcgamer]]",
+    "Some things in the trailer were also not in the game yet. The team answered in public, and said that it would ==not go back to the old version==. [[pcgamer]] [[wiki]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Free versions", "did": "A demo, a playtest and a version on Itch, all open at the same time.", "brought": "Almost 3 million downloads by December 2024", "source": "gdco" },
+  { "name": "Video makers", "did": "No script. The physics gave them something new in every fight.", "brought": "10,000 videos and over 100 million views", "source": "gdco" },
+  { "name": "Discord", "did": "A place for the players of the free versions.", "brought": "250 to 1,000 new people a day", "source": "gdco" },
+  { "name": "Next Fest", "did": "The old demo, with a new preview every day.", "brought": "The most popular demo of October 2025, says PC Gamer", "source": "pcgamer" }
+ ],
+ "misses": [
+  { "text": "The Early Access version felt different from the demo, and reviews were mixed.", "source": "pcgamer" },
+  { "text": "The launch trailer showed things that were not in the game yet.", "source": "pcgamer" },
+  { "text": "Two test versions at once confused players.", "source": "demo" },
+  { "text": "Early Access was planned for 2025 and came at the end of January.", "source": "delay" }
+ ],
+ "luck": [
+  "Very few big studios make fights that run only on physics, so there was little to compare it with."
+ ],
+ "copy": [
+  "Keep a free version online for months, and give it something new now and then.",
+  "Pick one system that can go wrong in funny ways, and put it in the middle of the game.",
+  "If you change how the game feels, update the demo as well, before you ask for money.",
+  "Only show things in the trailer that are in the version you sell."
+ ],
+ "quotes": [],
+ "lessons": ["store-page-and-wishlists", "early-access", "toys-and-goals"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "How Half Sword slashed its way to ~600k Steam wishlists!", "by": "Simon Carless, GameDiscoverCo", "year": 2024, "url": "https://newsletter.gamediscover.co/p/how-half-sword-slashed-its-way-to", "first": true, "why": "The developers and the publisher explain the numbers." },
+  { "id": "wnhub", "kind": "article", "title": "The medieval combat simulator Half Sword has garnered 600,000 wishlists on Steam", "by": "WN Hub", "year": 2024, "url": "https://wnhub.io/news/stores-and-publishing/item-46495", "why": "A short summary of the same numbers." },
+  { "id": "wiki", "kind": "article", "title": "Half Sword", "by": "Wikipedia", "year": 2026, "url": "https://en.wikipedia.org/wiki/Half_Sword", "why": "The history of the studio and the launch." },
+  { "id": "pcgamer", "kind": "article", "title": "The developer of Half Sword addresses differences between the early access game and its hugely popular tech demo", "by": "Rick Lane, PC Gamer", "year": 2026, "url": "https://www.pcgamer.com/games/action/with-steam-reviews-at-mixed-the-developer-of-half-sword-addresses-differences-between-the-early-access-game-and-its-hugely-popular-tech-demo-the-final-version-of-the-game-will-differ-from-what-has-been-shown-previously/", "why": "Why the reviews were mixed, and what the team answered." },
+  { "id": "playtest", "kind": "article", "title": "Join the first Half Sword Playtests!", "by": "Half Sword Games", "year": 2024, "url": "https://store.steampowered.com/news/app/2397300/view/6000566704283336428", "why": "The start of the big half year." },
+  { "id": "demo", "kind": "article", "title": "End of Playtests & Demo Major Update", "by": "Half Sword Games", "year": 2025, "url": "https://store.steampowered.com/news/app/2397300/view/1795917897291110", "why": "Why two free versions became one." },
+  { "id": "nextfest", "kind": "article", "title": "New Map preview & Steam Next Fest Announcement", "by": "Half Sword Games", "year": 2025, "url": "https://store.steampowered.com/news/app/2397300/view/1813041031343507", "why": "An honest post about not having a new demo." },
+  { "id": "delay", "kind": "article", "title": "Important Announcement", "by": "Half Sword Games", "year": 2025, "url": "https://store.steampowered.com/news/app/2397300/view/1818118366177390", "why": "The delay to 2026." },
+  { "id": "store", "kind": "article", "title": "Half Sword on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/2397300/", "why": "The price and the date." }
+ ]
+}

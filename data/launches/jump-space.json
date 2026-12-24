@@ -1,0 +1,180 @@
+{
+ "game": "Jump Space",
+ "studio": "Keepsake Games",
+ "genre": "Co-op space shooter",
+ "steam": 1757300,
+ "released": "2025-09-19",
+ "title": "How Jump Space got 100,000 wishlists in its first week",
+ "strategy": "Say it in five words, show real gameplay, and let a big site play it before anybody has heard of it.",
+ "takeaway": "Their goal for the whole time before launch was 100,000. They had it after a week.",
+ "tldr": {
+  "play": "The studio invited IGN to ==play in secret at a trade show==. Weeks later the trailer and IGN's own first look came out, for a game people could understand at once.",
+  "payoff": "40,000 wishlists on the first day, ==100,000 in a week== and over a million before launch.",
+  "catch": "The founders had ==worked on Minecraft and It Takes Two==. That opens doors.",
+  "steal": "Find the line that makes people say \"finally\". Theirs was ==Sea of Thieves in space==."
+ },
+ "wishlists": {
+  "total": "1 million+",
+  "when": "six weeks before Early Access",
+  "points": [
+   ["2024-04-10", 100000, "week", "After the first week"],
+   ["2024-05-31", 300000, "gdco", "After two months", true],
+   ["2025-06-23", 950000, "demo", "After Next Fest"],
+   ["2025-08-05", 1000000, "rename", "With the new name"]
+  ]
+ },
+ "setup": [
+  ["Team", "16 people", "in 2025. It started with five. [[gdco]]", "rename"],
+  ["Publisher", "Self-published", "The studio is listed as its own publisher on Steam.", "store"],
+  ["Experience", "Veterans", "The founders come from Mojang, Hazelight and Coffee Stain.", "rename"],
+  ["Funding", null],
+  ["Time to make", "About 4 years", "The studio is from 2021, and Early Access began in September 2025.", "markt"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$19.99", "in Early Access.", "price"],
+  ["Sold", null]
+ ],
+ "story": [
+  {
+   "title": "A quiet visit",
+   "at": "2024-03",
+   "when": "2021 to March 2024",
+   "clip": [257177927, 8],
+   "text": [
+    "At the GDC trade show ==nobody in public had heard of the game== yet. The studio talked to PCGamesN, and got IGN to come by and play it with the team. [[gdco]]",
+    "The five founders had ==started the studio in Stockholm== in 2021. [[markt]]",
+    "They gave the sites ==extra footage== to work with, so each one could make its own video. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Sea of Thieves in space",
+   "at": "2024-04",
+   "when": "Early April 2024",
+   "gain": ["40,000", "wishlists on the first day"],
+   "clip": [257427343, 2],
+   "text": [
+    "The trailer came out, and so did a four-minute video by IGN that said the game was great. In one day ==40,000 people== put it on their wishlist. It was still called Jump Ship. [[gdco]]",
+    "You fly a ship with friends, walk outside while it moves, and land on another one, ==with no loading==. [[pcg]]",
+    "The trailer is a little rough in places, but it is all real play. It also says that ==you can play alone==, which many people want to know. [[gdco]]"
+   ]
+  },
+  {
+   "title": "A goal that lasted a week",
+   "at": "2024-04-10",
+   "gain": ["100,000", "wishlists in a week"],
+   "clip": [257427343, 16],
+   "watch": [
+    { "where": "Steam", "what": "Read the thank you", "url": "https://store.steampowered.com/news/app/1757300/view/5762993398268456523" }
+   ],
+   "text": [
+    "The team wrote to say thank you. They had hoped for ==100,000 wishlists by the time they launched==. It took a week. [[week]]",
+    "They celebrated in the office, and then answered the questions people had been asking. Can I play alone? ==Are there only robots?== [[week]]",
+    "They also said Early Access would come in late 2024. That turned out to be ==far too soon==. [[week]]"
+   ]
+  },
+  {
+   "title": "A festival that said no",
+   "at": "2024-04-15",
+   "gain": ["35,000+", "wishlists in a day"],
+   "clip": [257427343, 26],
+   "text": [
+    "Steam held an event for shooters. The game could not join, because ==it had no demo==. But the event sent everybody to the page for shooters, and there the game was already near the top. [[gdco]]",
+    "Interest had dropped below 5,000 wishlists a day. Then came a day with ==more than 35,000==. [[gdco]]",
+    "The studio was ==as surprised as anybody==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Small tests first",
+   "at": "2025-01-30",
+   "clip": [257427343, 74],
+   "watch": [
+    { "where": "Steam", "what": "Read what they learned", "url": "https://store.steampowered.com/news/app/1757300/view/6242640076593222511" }
+   ],
+   "text": [
+    "The team watched players in its own office, then opened a small closed beta. New people got in by email, ==500 at a time==, and each could bring three friends. [[office]] [[beta]]",
+    "In the office people laughed all the time, but it was ==too chaotic== and some did not know what to do. [[office]] [[beta]]",
+    "That gave the team ==a list of things to fix== before anyone else saw it. [[office]]"
+   ]
+  },
+  {
+   "title": "The demo opens",
+   "at": "2025-06-09",
+   "gain": ["950,000", "wishlists after the demo"],
+   "clip": [257177927, 38],
+   "watch": [
+    { "where": "Steam", "what": "Read the look back", "url": "https://store.steampowered.com/news/app/1757300/view/1802893906854376" }
+   ],
+   "text": [
+    "Next Fest was the first time everybody could play. ==Over 500,000 people== played the demo, and it was the third most played of the event. The team kept it open for another week. [[rename]] [[demo]]",
+    "It closed on June 23, at ==over 950,000 wishlists==. The team did not want players to get tired of a few missions. [[demo]]",
+    "On the same day they published ==what people had complained about==, and what they would do. [[demo]]"
+   ]
+  },
+  {
+   "title": "A new name",
+   "at": "2025-08-05",
+   "gain": ["1 million", "wishlists"],
+   "clip": [257427343, 6],
+   "watch": [
+    { "where": "Steam", "what": "Read about the name", "url": "https://store.steampowered.com/news/app/1757300/view/1806698490845414" }
+   ],
+   "text": [
+    "Six weeks before launch, Jump Ship became Jump Space. ==Changing a name that late is risky==. They used the news to say that a million people were waiting. [[rename]]",
+    "The studio said the new name fits ==the size of the adventure== better. Fans had wanted to keep the feeling of the old one. [[rename]]"
+   ]
+  },
+  {
+   "title": "Off we go",
+   "at": "2025-09-19",
+   "gain": ["250,000", "players in a weekend"],
+   "clip": [257177927, 49],
+   "watch": [
+    { "where": "Steam", "what": "Read the launch post", "url": "https://store.steampowered.com/news/app/1757300/view/1811138915559445" }
+   ],
+   "text": [
+    "Early Access started at $19.99. In the first weekend ==250,000 people== played, and 90 percent of the reviews were good. [[launch]]",
+    "The most at the same time was ==over 21,000==. It was among the five best-selling games of the weekend. [[launch]]",
+    "Some players hit bugs that kept them from going on, so the team ==fixed those first==. [[hotfix]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "First look by IGN", "did": "The studio let IGN play at GDC and gave it footage.", "brought": "414,000 views, and 40,000 wishlists on the day", "source": "gdco" },
+  { "name": "Steam's shooter page", "did": "No demo, so no place in the festival. The page showed the game anyway.", "brought": "A day with over 35,000 wishlists", "source": "gdco" },
+  { "name": "Next Fest", "did": "A first open demo, 14 months after the reveal.", "brought": "Over 500,000 players and third place", "source": "rename" },
+  { "name": "Steam posts", "did": "Honest updates about tests, problems and plans.", "brought": "No separate number", "source": "office" }
+ ],
+ "misses": [
+  { "text": "Early Access was planned for late 2024. It came nine months after that.", "source": "week" },
+  { "text": "The first office test was so chaotic that players got lost.", "source": "office" },
+  { "text": "The game changed its name six weeks before launch.", "source": "rename" }
+ ],
+ "luck": [
+  "Helldivers 2 had just made co-op shooters very popular. Of the people who wanted Jump Space, 64 percent had played it.",
+  "The game was high on Steam's shooter page in the very week Steam sent people there."
+ ],
+ "copy": [
+  "Describe your game with one that people know, plus one change.",
+  "Invite the press to play before you announce, and agree on a date.",
+  "Say in the trailer if people can play alone.",
+  "Give journalists loose footage, so they can make their own video.",
+  "Close the demo while people still want more."
+ ],
+ "quotes": [],
+ "lessons": ["store-page-and-wishlists", "running-a-playtest", "early-access"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "How Jump Ship added nearly 300k wishlists in just 2 months", "by": "Simon Carless, GameDiscoverCo", "year": 2024, "url": "https://newsletter.gamediscover.co/p/how-jump-ship-added-nearly-300k-wishlists", "first": true, "why": "One of the founders explains both big days." },
+  { "id": "week", "kind": "article", "title": "100 000 x THANK YOU!", "by": "Keepsake Games", "year": 2024, "url": "https://store.steampowered.com/news/app/1757300/view/5762993398268456523", "why": "The first week, and the goal they had." },
+  { "id": "pcg", "kind": "article", "title": "Stunning new space co-op game gets wishlisted 30,000 times in one day", "by": "PCGamesN", "year": 2024, "url": "https://www.pcgamesn.com/jump-ship/steam-wishlists", "why": "What the game looked like to a writer who had seen it at GDC." },
+  { "id": "office", "kind": "article", "title": "Chaos in Space: Jump Ship Playtest Insights", "by": "Keepsake Games", "year": 2024, "url": "https://store.steampowered.com/news/app/1757300/view/6242640076593222511", "why": "What they learned in a small test." },
+  { "id": "beta", "kind": "article", "title": "Closed Beta Expands: 500 New Invites", "by": "Keepsake Games", "year": 2025, "url": "https://store.steampowered.com/news/app/1757300/view/1790214123087929", "why": "How the beta grew." },
+  { "id": "demo", "kind": "article", "title": "Demo Retrospective + Addressing the Most Common Feedback!", "by": "Keepsake Games", "year": 2025, "url": "https://store.steampowered.com/news/app/1757300/view/1802893906854376", "why": "Numbers and complaints after Next Fest." },
+  { "id": "rename", "kind": "article", "title": "Jump Ship announces new official name: Jump Space", "by": "Swipe Right PR", "year": 2025, "url": "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/highly-anticipated-co-op-adventure-jump-ship-announces-new-official-name-jump-space-3398322", "why": "The million, the new name and the team." },
+  { "id": "launch", "kind": "article", "title": "Jump Space hits 250,000 players in its debut weekend", "by": "Swipe Right PR", "year": 2025, "url": "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/indie-spacefaring-adventure-jump-space-hits-250000-players-in-its-debut-weekend-among-top-5-best-sellers-globally-on-steam-3406320", "why": "The launch numbers." },
+  { "id": "hotfix", "kind": "article", "title": "250,000 Atirans joined the resistance!", "by": "Keepsake Games", "year": 2025, "url": "https://store.steampowered.com/news/app/1757300/view/1811138915559445", "why": "What went wrong at launch, and what they fixed first." },
+  { "id": "price", "kind": "article", "title": "Early Access Price and Roadmap", "by": "Keepsake Games", "year": 2025, "url": "https://store.steampowered.com/news/app/1757300/view/1809869180196422", "why": "The price." },
+  { "id": "markt", "kind": "article", "title": "All Co-op Systems Go: Jump Space", "by": "GamesMarkt", "year": 2025, "url": "https://www.gamesmarket.global/all-co-op-systems-go-jump-space-aaaaf2a91b840ce851387cf3af059993/", "why": "Who founded the studio, and when." },
+  { "id": "store", "kind": "article", "title": "Jump Space on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/1757300/", "why": "The publisher." }
+ ]
+}

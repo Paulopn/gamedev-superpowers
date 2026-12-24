@@ -1,0 +1,120 @@
+{
+ "game": "Minami Lane",
+ "studio": "Doot and Blibloop",
+ "genre": "Tiny street management",
+ "steam": 2678990,
+ "released": "2024-02-28",
+ "title": "How Minami Lane got 48,000 wishlists in under four months",
+ "strategy": "Make a very small game for a group you already belong to, and take part in that group every day.",
+ "takeaway": "A kind reply about a VR headset led to a deal with the biggest name in cozy games.",
+ "tldr": {
+  "play": "A couple made a $5 game in six months, for people who love cozy games like they do. They were ==part of that scene==, so the scene helped them.",
+  "payoff": "48,000 wishlists, ==27 percent of them turned into sales==, and over $750,000 before the year was over.",
+  "catch": "Both had worked in ==market research at Ubisoft==, and knew exactly what was missing.",
+  "steal": "Follow the people who like your kind of game because you like them too, and ==be useful==."
+ },
+ "wishlists": {
+  "total": "48,000",
+  "when": "on launch day",
+  "points": [
+   ["2024-02-28", 48000, "htmag", "Launch day"]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people", "Doot and Blibloop, a couple. Zakku made the music and sounds.", "htmag"],
+  ["Publisher", "Wholesome Games Presents", "They helped with marketing and video makers, for a share of the income. [[htmag]]", "store"],
+  ["Experience", "Doot's second small game", "The first was Froggy's Battle. Both had worked at Ubisoft with player data.", "htmag"],
+  ["Funding", null],
+  ["Time to make", "6 months", "of work, with a store page up for the last three or so.", "htmag"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$4.99", "on Steam. They saw few good management games under $5. [[htmag]]", "store"],
+  ["Sold", "$750,000", "before Steam's cut, by December 2024.", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "A gap under five dollars",
+   "at": "2023-09",
+   "when": "About six months before launch",
+   "clip": [256992498, 8],
+   "text": [
+    "Before they started, they looked at the numbers. There were lots of cozy management games, but ==hardly any good ones that cost less than $5==. [[htmag]]",
+    "You look after one street, build shops and make people happy. They added litter to pick up, because cozy players ==love finding small things==. [[htmag]]",
+    "==Anything slow was cut==, so at first there was no controller support and only one language. [[htmag]] [[langs]]"
+   ]
+  },
+  {
+   "title": "A page without a trailer",
+   "at": "2023-11-06",
+   "clip": [256992498, 14],
+   "text": [
+    "The Steam page went up very early, ==with no trailer==. News sites in Japan, China and Thailand wrote about it anyway. [[htmag]]",
+    "Doot knows you are supposed to wait, and prefers to show things ==as soon as possible==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Advice about a headset",
+   "at": "2023-12",
+   "when": "Winter 2023",
+   "clip": [256992498, 34],
+   "text": [
+    "A video maker called Gamer Girl Gale asked ==which VR headset to buy==. Doot answered, just to help. She looked at the profile and found the game. [[htmag]]",
+    "A week later she made a video about it, ==from the clips Doot had posted==. [[htmag]]",
+    "Soon after that Wholesome Games wrote to them. ==They signed a deal== for help with marketing. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A demo and a festival",
+   "at": "2024-02-01",
+   "clip": [256992498, 26],
+   "watch": [
+    { "where": "Steam", "what": "Read the demo post", "url": "https://store.steampowered.com/news/app/2678990/view/5582843074941160041" }
+   ],
+   "text": [
+    "A few days before Next Fest the demo came out. The start and the end of the festival were ==the two biggest peaks before launch==. [[htmag]]",
+    "They had tested the game with strangers for months, ==in a browser version==, because nobody likes to download a test. [[htmag]]",
+    "When testers said it was too short, they did not add levels. They gave it ==a proper ending==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Small game, real money",
+   "at": "2024-02-28",
+   "gain": ["27%", "of wishlists became sales"],
+   "clip": [256992498, 40],
+   "text": [
+    "It launched at $4.99 with 48,000 wishlists. ==More than a quarter== of them turned into sales, which is a lot. [[htmag]]",
+    "Steam offered a spot on ==the front page of the Summer Sale==. A showcase by Wholesome Games brought about 3,000 more wishlists. [[htmag]]",
+    "Six new languages came in May. The first game, Froggy's Battle, also ==sold better than on its own launch day==. [[langs]] [[htmag]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Being part of the scene", "did": "Real talks with cozy players and video makers, for a long time.", "brought": "A video, and then the deal with Wholesome Games", "source": "htmag" },
+  { "name": "Next Fest", "did": "A demo that came out just before.", "brought": "The two biggest peaks before launch", "source": "htmag" },
+  { "name": "Wholesome Direct", "did": "The showcase, after launch.", "brought": "About 3,000 wishlists", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "The game had one language and no controller support at launch. Players asked for both.", "source": "langs" },
+  { "text": "Selling it on itch.io too brought only $160.", "source": "htmag" },
+  { "text": "On Nintendo Switch it was very hard to be seen without help from Nintendo.", "source": "htmag" }
+ ],
+ "luck": [
+  "The question about the headset came from a person with an audience for exactly this game."
+ ],
+ "copy": [
+  "Check prices in your genre, and look for an empty spot.",
+  "Put a test version in the browser with a short form.",
+  "If the game feels too short, try a better ending before you add content.",
+  "Talk to people in your scene without asking for anything."
+ ],
+ "quotes": [
+  { "text": "You don’t have to go fast, you have to go small.", "by": "Doot", "source": "htmag" }
+ ],
+ "lessons": ["scope-and-cutting", "store-page-and-wishlists", "running-a-playtest", "finishing-a-game"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "Minami Lane: 6 months of development, $750K revenue", "by": "Chris Zukowski, How To Market A Game", "year": 2024, "url": "https://howtomarketagame.com/2024/12/18/minami-lane-6-months-of-development-750k-revenue/", "first": true, "why": "The numbers, the team and how the deal happened." },
+  { "id": "langs", "kind": "article", "title": "6 new languages + full gamepad support 1.1 out now", "by": "Doot and Blibloop", "year": 2024, "url": "https://store.steampowered.com/news/app/2678990/view/5741605105625768632", "why": "The new languages and controller support." },
+  { "id": "store", "kind": "article", "title": "Minami Lane on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/2678990/", "why": "The price today and the publisher." }
+ ]
+}

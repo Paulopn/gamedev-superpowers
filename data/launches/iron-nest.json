@@ -1,0 +1,170 @@
+{
+ "game": "IRON NEST: Heavy Turret Simulator",
+ "studio": "Nick Talmers Nieuwoudt and Dominik Latos",
+ "genre": "Simulator where you run one giant gun by hand",
+ "steam": 2950790,
+ "released": "2026-08-06",
+ "title": "How IRON NEST got 10,000 wishlists in a single day",
+ "strategy": "Find the few seconds that explain the game, then open the doors and let players film the rest.",
+ "takeaway": "For ten years people said the idea was too small. A big shell sliding into a big gun, with a march playing, was enough to prove them wrong.",
+ "tldr": {
+  "play": "Two people posted short clips of ==an unpainted gun machine==, then let anybody on their Discord play an early version for eight days.",
+  "payoff": "==10,000 wishlists in one day==, ==over 400,000 before the demo== and more than 250,000 copies in under three days.",
+  "catch": "Both had ==worked in games for years==, and another game about running a big cannon had already shown that people like this.",
+  "steal": "==Practice your launch==. Open the game to thousands of strangers for a week, months before it counts."
+ },
+ "wishlists": {
+  "total": "400,000+",
+  "when": "before the demo",
+  "points": [
+   ["2025-09-16", 100, "first", "First days of the store page"],
+   ["2025-11-03", 6846, "devlog", "After the first clips"],
+   ["2026-06-14", 400000, "gdco", "Before the demo", true]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people", "Nieuwoudt made the game. Latos did the marketing, and is listed on Steam as the one for propaganda.", "former"],
+  ["Publisher", "None", "The two had met at a publisher. Nieuwoudt felt that Latos was the best part of it, and asked them to do it together.", "former"],
+  ["Experience", "About 20 years", "Nieuwoudt made indie games and worked at Wargaming.", "former"],
+  ["Funding", null],
+  ["Time to make", "About a year", "They call it a mad rush of a year.", "launch"],
+  ["Audience before", "None", "Their channels had zero followers when the first clips went up.", "devlog"],
+  ["Ad spend", "About $750 before launch", "and they say it was not really worth it. Later they ran ads on Facebook and Instagram, and paid 79 creators for short videos. What that cost is not public. [[ads]] [[jestr]]", "former"],
+  ["Engine", null],
+  ["Price", "$19.99", "25 percent off at launch. [[launch]]", "price"],
+  ["Sold", "500,000+", "copies in two weeks, says Jestr. It was over 365,000 after five days, and only 4 percent were given back. [[jestr]]", "gdco"]
+ ],
+ "story": [
+  {
+   "title": "The work dries up",
+   "at": "2025-07",
+   "when": "Summer 2025",
+   "clip": [257299409, 6],
+   "text": [
+    "Nieuwoudt had wanted to make a game about the inside of a giant gun ==for ten years==. Everybody said it was ==too niche==. Then the jobs were gone, and there was no reason left to wait. [[former]]",
+    "The studio Nieuwoudt worked at had been sold, and the freelance jobs ended at the same time. ==Resting lasted two days==. [[former]]"
+   ]
+  },
+  {
+   "title": "100 wishlists",
+   "at": "2025-09-16",
+   "gain": ["100", "wishlists"],
+   "clip": [257299409, 1],
+   "watch": [
+    { "where": "Steam", "what": "Read the first post", "url": "https://store.steampowered.com/news/app/2950790/view/1810503566577775" }
+   ],
+   "text": [
+    "The store page went up ==with no noise at all==. They celebrated the first hundred people and asked if the page made sense to them. [[first]]",
+    "They did not promote it ==on purpose==. They wanted to see if the page showed what they had in mind. [[first]]"
+   ]
+  },
+  {
+   "title": "Gears, and a march",
+   "at": "2025-11-03",
+   "gain": ["1,500", "wishlists a day"],
+   "watch": [
+    { "where": "TikTok", "what": "One of the first clips", "url": "https://www.tiktok.com/@ironnestgame/video/7560481645401345302" },
+    { "where": "Steam", "what": "Read their first devlog", "url": "https://store.steampowered.com/news/app/2950790/view/1815034433006519" }
+   ],
+   "text": [
+    "They posted ==clips of the machine moving==, with no colors and no textures yet. The first went nowhere. The second got 20,000 views, and people understood the game. [[former]] [[devlog]]",
+    "By early November they had 6,846 wishlists and ==288 people on Discord==. [[devlog]]",
+    "Latos put ==old war marches== under the clips. You see a big shell, you hear a march, and nobody has to explain anything. If you cannot sell a game in ==three words==, Latos says, you cannot sell it. [[former]]",
+    "They posted on every platform. If a clip fails on five of them at once, ==it was the clip==. [[former]]"
+   ]
+  },
+  {
+   "title": "NEST FEST",
+   "at": "2026-02-17",
+   "gain": ["10,000+", "wishlists in one day"],
+   "clip": [257299409, 24],
+   "watch": [
+    { "where": "Steam", "what": "Read the invitation", "url": "https://store.steampowered.com/news/app/2950790/view/1825093633192347" }
+   ],
+   "text": [
+    "Anybody who joined the Discord could ==play for a while==. Thousands came, crashed the bot and broke the game in new ways. One player's clip got ==a million views==. [[former]] [[thanks]]",
+    "The big day was February 17. The open test itself had its own name, ==NEST FEST==, and ran from February 23 to March 2. They held it at the same time as Steam's festival, because a game can enter that one only once and they were saving it for June. [[thanks]] [[nestfest]]",
+    "8,000 to 9,000 people came in about eight days. Nieuwoudt calls it ==a practice launch==. The game broke if you had a joystick plugged in, and the texts broke on Turkish computers. [[former]]"
+   ]
+  },
+  {
+   "title": "No, no multiplayer",
+   "at": "2026-05-05",
+   "clip": [257299409, 30],
+   "text": [
+    "Everybody asked for the same thing: ==can I play with friends?== They said no every time, and told people not to buy the game if that was what they wanted. [[former]]",
+    "Saying yes would sell more copies, and then the game would never be done. Players started to praise them ==for saying no==. [[former]]",
+    "In a live talk they went through what the open test had taught them, and answered questions. [[recap]]"
+   ]
+  },
+  {
+   "title": "The demo in Next Fest",
+   "at": "2026-06-15",
+   "gain": ["700,000+", "people played the demo"],
+   "clip": [257299409, 9],
+   "watch": [
+    { "where": "Steam", "what": "Read their report", "url": "https://store.steampowered.com/news/app/2950790/view/1836506165580327" }
+   ],
+   "text": [
+    "The demo came out in the minute the festival opened. ==Over 700,000 people== played it. Only one other demo was played by more. [[report]] [[gdco]]",
+    "It was ==the most wished for game== of that festival. So many people sent feedback that their form was full, twice. [[report]]",
+    "Half of the players stayed for ==2 hours and 19 minutes== or longer. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Launch",
+   "at": "2026-08-06",
+   "gain": ["250,000+", "copies in under three days"],
+   "clip": [257299409, 33.5],
+   "text": [
+    "A week before launch ==79 creators== got new footage and a date to wait for. They were paid for their views. Sixty videos went up in the first 24 hours, and all 91 together got ==12.1 million views==. [[jestr]]",
+    "They raised the discount from 20 to 25 percent as a thank you. In less than three days ==more than 250,000 people== had bought it. [[launch]] [[gdco]]",
+    "Their Discord had ==70,000 members== by then. [[launch]]",
+    "Five days after launch the count was ==over 365,000 copies== and $4.7 million before Steam's share. [[gdco]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Short clips", "did": "Mechanical parts in motion, with old marches, on every platform.", "brought": "The first push, and many copies made by strangers", "source": "gdco" },
+  { "name": "Open test on Discord", "did": "Anybody could join and get a key for about eight days.", "brought": "A clip with a million views, and a day with 10,000 wishlists", "source": "former" },
+  { "name": "Next Fest", "did": "Saved for June, with the demo out in the first minute.", "brought": "Over 700,000 players", "source": "gdco" },
+  { "name": "Open chats", "did": "Fans could read the two developers talk about the game, and answer with emoji only.", "brought": "People who already cared when the test opened", "source": "former" },
+  { "name": "Paid short videos", "did": "Creators got footage a week before launch, and one date for all.", "brought": "12.1 million views on 91 videos", "source": "jestr" }
+ ],
+ "misses": [
+  { "text": "The $750 they spent before launch was not really worth it, they say.", "source": "former" },
+  { "text": "The first short clip did nothing.", "source": "former" },
+  { "text": "They had planned the demo for February. It took until June.", "source": "devlog" }
+ ],
+ "luck": [
+  "PVKK, a game about a planet's defense cannon, had shown the idea two years earlier and was not out yet. The two say openly that it inspired them.",
+  "The clips caught on at a time when they had almost no followers."
+ ],
+ "copy": [
+  "Say what your game is in three words. If you cannot, work on that first.",
+  "Show it before it is pretty, if the main thing already works.",
+  "Pick music that tells people the setting.",
+  "Hold an open test months before launch, and treat it as a rehearsal.",
+  "You can enter Next Fest only once. Wait until the demo is ready.",
+  "If you pay creators, give them footage a week early and one date for all.",
+  "Say no in public. People trust it."
+ ],
+ "quotes": [
+  { "text": "If you're unable to sell your game in three words, you will be unable to sell your game.", "by": "Dominik Latos", "source": "former" }
+ ],
+ "lessons": ["store-page-and-wishlists", "running-a-playtest", "scope-and-cutting", "core-loop-and-verbs"],
+ "sources": [
+  { "id": "former", "kind": "article", "title": "Too niche, said everyone", "by": "Indieformer, with Nick Talmers Nieuwoudt and Dominik Latos", "year": 2026, "url": "https://indieformer.com/notes/iron-nest-frontline/", "first": true, "why": "The two on clips, the open test and saying no, before the launch." },
+  { "id": "gdco", "kind": "article", "title": "How Iron Nest sold >250k copies in less than 3 days", "by": "Simon Carless, GameDiscoverCo", "year": 2026, "url": "https://newsletter.gamediscover.co/p/how-iron-nest-sold-250k-copies-in", "why": "The numbers from the developers, for the demo and the first five days." },
+  { "id": "jestr", "kind": "article", "title": "IRON NEST: case study", "by": "Jestr", "year": 2026, "url": "https://www.jestr.gg/case-studies/iron-nest", "why": "The paid creator campaign at launch, by the company that ran it." },
+  { "id": "first", "kind": "article", "title": "A small step for mankind, but a giant one for us!", "by": "Nick and Dominik", "year": 2025, "url": "https://store.steampowered.com/news/app/2950790/view/1810503566577775", "why": "The first hundred." },
+  { "id": "devlog", "kind": "article", "title": "DEVLOG #1", "by": "Nick and Dominik", "year": 2025, "url": "https://store.steampowered.com/news/app/2950790/view/1815034433006519", "why": "Written while the first clips were taking off." },
+  { "id": "nestfest", "kind": "article", "title": "NEST FEST on Discord", "by": "Nick and Dominik", "year": 2026, "url": "https://store.steampowered.com/news/app/2950790/view/1825093633192347", "why": "How the open test worked." },
+  { "id": "thanks", "kind": "article", "title": "THANK YOU", "by": "Nick and Dominik", "year": 2026, "url": "https://store.steampowered.com/news/app/2950790/view/1828894815562094", "why": "The day with 10,000 wishlists." },
+  { "id": "recap", "kind": "article", "title": "Playtest Recap + Community Q&A", "by": "Nick and Dominik", "year": 2026, "url": "https://store.steampowered.com/news/app/2950790/view/1831432155581130", "why": "What the test taught them." },
+  { "id": "report", "kind": "article", "title": "High Command Report: Demo & Steam Next Fest", "by": "Nick and Dominik", "year": 2026, "url": "https://store.steampowered.com/news/app/2950790/view/1836506165580327", "why": "The festival, in their own words." },
+  { "id": "launch", "kind": "article", "title": "IRON NEST IS NOW FULLY OPERATIONAL", "by": "Nick and Dominik", "year": 2026, "url": "https://store.steampowered.com/news/app/2950790/view/1840310314342153", "why": "Launch day and the discount." },
+  { "id": "price", "kind": "article", "title": "IRON NEST: Heavy Turret Simulator", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/2950790/", "why": "The price." },
+  { "id": "ads", "kind": "article", "title": "Ads that mention Iron Nest", "by": "Meta Ad Library", "year": 2026, "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&search_type=keyword_exact_phrase&q=%22Iron%20Nest%22", "why": "Which ads ran on Facebook and Instagram, and when." }
+ ]
+}

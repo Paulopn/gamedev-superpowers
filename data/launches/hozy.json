@@ -1,0 +1,167 @@
+{
+ "game": "Hozy",
+ "studio": "Come On Studio",
+ "genre": "Cozy renovation game",
+ "steam": 3326230,
+ "released": "2026-03-30",
+ "title": "How Hozy got 500,000 wishlists with one new room at a time",
+ "strategy": "Make one new room every month, and give it to people who make short videos.",
+ "takeaway": "One finished room is enough for a TikTok. So every month, the game had something new to show.",
+ "tldr": {
+  "play": "The playtest opened on the day the game was announced. ==Every month the team added a room== or new decorations, and the publisher paid creators for short videos about it.",
+  "payoff": "==500,000 wishlists at launch== and 100,000 copies sold in four days.",
+  "catch": "==A publisher with a budget== paid for it, month after month. How much is not public.",
+  "steal": "Plan small ==updates that look good in 30 seconds==. They work as both a better game and a new video."
+ },
+ "wishlists": {
+  "total": "500,000",
+  "when": "on launch day",
+  "points": [
+   ["2025-09-05", 100000, "w100", "After the August push"],
+   ["2026-02-18", 300000, "w300", "Before Next Fest"],
+   ["2026-03-05", 400000, "w400", "After Next Fest"],
+   ["2026-03-19", 450000, "w450", "Eleven days before launch"],
+   ["2026-03-30", 500000, "gdco", "Launch day", true]
+  ]
+ },
+ "setup": [
+  ["Team", "8 people", "at Come On Studio.", "gdco"],
+  ["Publisher", "tinyBuild", "It found the game at a conference, signed it in February 2025 and ran the campaigns. [[gdco]]", "lv"],
+  ["Experience", null],
+  ["Funding", null],
+  ["Time to make", "At least 16 months", "tinyBuild saw a prototype in 2024, and the game came out in March 2026.", "lv"],
+  ["Audience before", null],
+  ["Ad spend", "Paid every month", "Paid short videos on TikTok and Instagram. The amount is not public. Meta's Ad Library shows ads by tinyBuild in November 2026, after the launch. [[ads]]", "gdco"],
+  ["Engine", null],
+  ["Price", "$14.99", "on Steam.", "store"],
+  ["Sold", "200,000 in three weeks", "for $2.2 million. By November 2026 the studio counted 500,000 players. [[half]]", "lv"]
+ ],
+ "story": [
+  {
+   "title": "A room without color",
+   "at": "2025-02",
+   "when": "2024 to February 2025",
+   "clip": [257310101, 10],
+   "text": [
+    "Scouts from tinyBuild saw a prototype at the DevGAMM conference. It was black and white, and ==already felt cozy==. They signed it, and helped the team to add color and depth. [[lv]] [[gdco]]",
+    "The conference was in 2024. The contract came in ==late February 2025==. [[lv]] [[gdco]]"
+   ]
+  },
+  {
+   "title": "Play it today",
+   "at": "2025-05-27",
+   "gain": ["24,000", "wishlists after the reveal"],
+   "clip": [257275209, 14],
+   "watch": [
+    { "where": "Steam", "what": "Read the first post", "url": "https://store.steampowered.com/news/app/3326230/view/1800357164573804" }
+   ],
+   "text": [
+    "The first trailer came out, and ==the playtest opened on the same day==. There was no waiting. The game got ==24,000 wishlists== very quickly, and then about 260 a day. [[gdco]]",
+    "A dirty room gets ==cleaned, painted and filled== with furniture. You see at once what you do and how it feels. [[gdco]]",
+    "The studio asked for ==screenshots and opinions== from the first day. [[intro]]"
+   ]
+  },
+  {
+   "title": "Everything in August",
+   "at": "2025-08",
+   "clip": [257310101, 20],
+   "watch": [
+    { "where": "Steam", "what": "Read about the room", "url": "https://store.steampowered.com/news/app/3326230/view/1808061939473523" }
+   ],
+   "text": [
+    "The publisher put many things ==in the same weeks==: a cozy games show, a Steam event for small teams, a new room in the playtest and paid short videos. [[gdco]]",
+    "The new room was the tiny flat of ==an odd scientist==. [[room]]",
+    "The videos were made for women, who the publisher thought would like the game most. Other creators saw them and ==made their own, without pay==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "100,000",
+   "at": "2025-09-05",
+   "gain": ["1,300", "wishlists a day"],
+   "clip": [257275209, 30],
+   "watch": [
+    { "where": "Steam", "what": "Read the thank you", "url": "https://store.steampowered.com/news/app/3326230/view/1809869180059759" }
+   ],
+   "text": [
+    "Five days into September, the game had ==100,000 wishlists==. From here on it got about ==1,300 a day==. [[gdco]]",
+    "Before the summer it had been ==250 to 270 a day==. [[gdco]]",
+    "The studio also saw that ==short videos work slowly==. The app has to find the right people first, and that takes time. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Pumpkins, then snow",
+   "at": "2025-10",
+   "when": "Autumn and winter 2025",
+   "clip": [257310101, 42],
+   "text": [
+    "The team decorated the levels for ==Halloween and Christmas==. Each time creators got something new to film, and the publisher started another round of videos. [[gdco]]",
+    "It went on like that ==every month until launch==. [[gdco]]",
+    "The head of tinyBuild says that making the game and marketing it were ==one and the same job==. [[lv]]"
+   ]
+  },
+  {
+   "title": "The lights go out",
+   "at": "2026-02-23",
+   "gain": ["74,000", "wishlists from Next Fest"],
+   "clip": [257275209, 12],
+   "watch": [
+    { "where": "Steam", "what": "Read about the demo", "url": "https://store.steampowered.com/news/app/3326230/view/1825093633194732" }
+   ],
+   "text": [
+    "For Next Fest there was a new demo with ==a level in the dark==. You clean up with a flashlight and a glow stick. It was one of the ten most played demos of the event. [[gdco]]",
+    "The event brought ==74,000 wishlists==, and the days after it stayed high. On March 5 the game passed 400,000. [[gdco]] [[w400]]"
+   ]
+  },
+  {
+   "title": "Moving in",
+   "at": "2026-03-30",
+   "gain": ["100,000", "copies in four days"],
+   "clip": [257310101, 88],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/3326230/view/1828894815561320" }
+   ],
+   "text": [
+    "Hozy came out for $14.99 with 500,000 people waiting. In four days, ==100,000 had bought it==. [[gdco]]",
+    "It was also sold in bundles with ==House Flipper and Tiny Glade==. [[lv]]",
+    "==Not everybody was happy==. The game takes three or four hours, and 81 percent of the reviews were good. The studio added a sandbox mode later. [[gdco]] [[sold]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Short videos", "did": "Paid videos on TikTok and Instagram every month, each with new content.", "brought": "From about 260 to 1,300 wishlists a day, together with the other August work", "source": "gdco" },
+  { "name": "Next Fest", "did": "A new demo with a level made for it.", "brought": "74,000 wishlists", "source": "gdco" },
+  { "name": "Playtest", "did": "Open from the first day and updated all the time.", "brought": "Feedback, and new things to film", "source": "gdco" },
+  { "name": "Shows and events", "did": "Wholesome Games and Tiny Teams, both in August.", "brought": "Part of the August jump. No separate number", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "Between the reveal and August, wishlists stayed at 250 to 270 a day.", "source": "gdco" },
+  { "text": "Players said the game was a bit short.", "source": "gdco" },
+  { "text": "Short videos took longer to bring wishlists than long ones.", "source": "gdco" }
+ ],
+ "luck": [
+  "Cozy games about tidying up already had a big audience, from games like Unpacking."
+ ],
+ "copy": [
+  "Open a playtest on the day you announce the game.",
+  "Plan one small new thing a month that looks good in a short video.",
+  "Put your show, your update and your paid videos in the same weeks.",
+  "Wait a few weeks before you decide that a short video failed.",
+  "Know who your players are before you pay to reach them."
+ ],
+ "quotes": [],
+ "lessons": ["store-page-and-wishlists", "running-a-playtest", "feedback-loops"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "How Hozy went cozy to sell 100k on Steam in 4 days", "by": "Simon Carless, GameDiscoverCo", "year": 2026, "url": "https://newsletter.gamediscover.co/p/how-hozy-went-cozy-to-sell-100k-on", "first": true, "why": "The publisher explains the plan, with the numbers." },
+  { "id": "lv", "kind": "article", "title": "tinyBuild CEO Explains Success of Cozy Room Restoration Game Hozy", "by": "80 Level", "year": 2026, "url": "https://80.lv/articles/tinybuild-ceo-discusses-success-of-cozy-room-restoration-game-hozy", "why": "How the game was found, and what it earned." },
+  { "id": "intro", "kind": "article", "title": "Introducing Hozy", "by": "Come On Studio", "year": 2025, "url": "https://store.steampowered.com/news/app/3326230/view/1800357164573804", "why": "The announcement, with the playtest." },
+  { "id": "room", "kind": "article", "title": "Playtest update with a brand new room", "by": "Come On Studio", "year": 2025, "url": "https://store.steampowered.com/news/app/3326230/view/1808061939473523", "why": "The August update." },
+  { "id": "w100", "kind": "article", "title": "Hozy Just Hit 100k Wishlists!", "by": "Come On Studio", "year": 2025, "url": "https://store.steampowered.com/news/app/3326230/view/1809869180059759", "why": "The first big number." },
+  { "id": "w300", "kind": "article", "title": "300,000! Thank you!", "by": "Come On Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3326230/view/1825093633182223", "why": "The number just before Next Fest." },
+  { "id": "w400", "kind": "article", "title": "400,000 Wishlists!", "by": "Come On Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3326230/view/1826362059921117", "why": "The number just after Next Fest." },
+  { "id": "w450", "kind": "article", "title": "Celebrating 450,000 Wishlists!", "by": "Come On Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3326230/view/1827626365754699", "why": "The last number before launch." },
+  { "id": "sold", "kind": "article", "title": "100,000 copies sold!", "by": "Come On Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3326230/view/1828894815561320", "why": "The first four days." },
+  { "id": "half", "kind": "article", "title": "Thank you for 500K renovators!", "by": "Come On Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/3326230/view/1848664643356249", "why": "The number of players in November." },
+  { "id": "ads", "kind": "article", "title": "Ads that mention Hozy", "by": "Meta Ad Library", "year": 2026, "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&search_type=keyword_unordered&q=Hozy%20Steam%20game", "why": "The publisher's own ads from November 2026. It shows no costs." },
+  { "id": "store", "kind": "article", "title": "Hozy on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/3326230/", "why": "The price." }
+ ]
+}

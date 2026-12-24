@@ -1,0 +1,129 @@
+{
+ "game": "Void Miner",
+ "studio": "Gearfall Studios",
+ "genre": "Incremental space mining",
+ "steam": 4091470,
+ "released": "2026-08-09",
+ "title": "How Void Miner sold 10,000 copies with 8,449 wishlists",
+ "strategy": "Pick a small genre with hungry fans, do every basic marketing step once, and launch soon.",
+ "takeaway": "Nothing went viral. It sold 10,000 copies in 12 days anyway.",
+ "tldr": {
+  "play": "One developer made a short game in a genre people buy a lot of, with free art and a good main picture. ==The marketing was the usual list==, done without mistakes.",
+  "payoff": "8,449 wishlists, 22 percent of them turned into sales, and ==10,000 copies in 12 days==.",
+  "catch": "It did not last. Seven months later the developer stopped, because ==the audience had not grown as hoped==.",
+  "steal": "For a small game, ==do the basic steps in order== and do not wait for a miracle."
+ },
+ "wishlists": {
+  "total": "8,449",
+  "when": "on launch day",
+  "points": [
+   ["2026-01-06", 6000, "htmag", "Before the upcoming list", true],
+   ["2026-01-09", 8449, "htmag", "Launch day", true]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "who also paid for music and for the main picture.", "htmag"],
+  ["Publisher", "Self-published", "under the name Gearfall Studios.", "store"],
+  ["Experience", "Software developer", "with a general background in programming.", "htmag"],
+  ["Funding", null],
+  ["Time to make", "About 7 months", "and six of them with a Steam page up.", "htmag"],
+  ["Audience before", null],
+  ["Ad spend", "None", "The article calls it a campaign without any cost.", "htmag"],
+  ["Engine", null],
+  ["Price", "$4.99", "on Steam today.", "store"],
+  ["Sold", "10,000 in 12 days", "from the first day of Early Access.", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "A game that looked easy to build",
+   "at": "2025-06",
+   "when": "About seven months before launch",
+   "clip": [257249241, 8],
+   "text": [
+    "The developer played Nodebuster and thought: I could build something like this, and people would get it at once. The idea is ==Asteroids where you get stronger after every run==. [[htmag]]",
+    "You fly ==until your fuel is gone==, spend what you earned, and get a bit further next time. [[htmag]]",
+    "The pixel art is free art from itch.io. Money went only to the music and the main picture, by the artist who ==also drew it for Megabonk==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Every basic step",
+   "at": "2025-07",
+   "when": "About six months before launch",
+   "clip": [257249241, 16],
+   "text": [
+    "The page opened six months before launch, and the demo followed soon. ==A YouTuber who likes idle games== played it early. A trailer went up on IGN's second channel. [[htmag]]",
+    "That channel, GameTrailers, takes ==far more small games== than the main one. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Reddit says no",
+   "at": "2025-09",
+   "when": "Fall 2025",
+   "gain": ["100", "wishlists from Reddit"],
+   "clip": [257249241, 10],
+   "text": [
+    "Posts in the big gaming forums were ==deleted or voted down==, again and again. All of Reddit together gave ==about 100 wishlists==. [[htmag]]",
+    "Browser versions on game portals ==gave about 30==, though they did bring useful feedback. [[htmag]]",
+    "Video makers and festivals brought most of the peaks. ==The biggest name was ImCade==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "One festival",
+   "at": "2025-10",
+   "gain": ["1,400", "wishlists from Next Fest"],
+   "clip": [257249241, 14],
+   "text": [
+    "They joined only ==the last Next Fest before launch==. It gave about 1,400 wishlists, which is normal for a game this size. [[htmag]]",
+    "Right before launch they had ==around 6,000==. Two days on Steam's list of upcoming games did the rest. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Small and quick",
+   "at": "2026-01",
+   "gain": ["10,000", "copies in 12 days"],
+   "clip": [257249241, 18],
+   "text": [
+    "Early Access started in January 2026 with 8,449 wishlists. ==More than one in five== people on the list bought it, which is very good. [[htmag]]",
+    "Zukowski's idea is that fans of this genre play many games like it, so they ==do not think long about $5==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "An honest end",
+   "at": "2026-08-09",
+   "clip": [257249241, 26],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/4091470/view/1840310314349173" }
+   ],
+   "text": [
+    "After new weapons, characters and events, the game left Early Access, and ==the developer stopped there==. The post says it did not find the audience they had hoped for. [[end]]",
+    "They ==call the game finished== and thank everybody who bought it. [[end]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Video makers", "did": "Early emails to channels that play small idle games.", "brought": "Most of the peaks, together with festivals", "source": "htmag" },
+  { "name": "Next Fest", "did": "Only the last one before launch.", "brought": "About 1,400 wishlists", "source": "htmag" },
+  { "name": "Reddit", "did": "Many posts in general gaming forums. Several were deleted.", "brought": "About 100 wishlists", "source": "htmag" },
+  { "name": "Browser portals", "did": "A web version of the demo on other sites.", "brought": "About 30 wishlists, and feedback", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "Reddit cost a lot of time and nerves for about 100 wishlists.", "source": "htmag" },
+  { "text": "Players wanted more variety. Months of updates did not bring in a bigger audience.", "source": "end" }
+ ],
+ "luck": [
+  "Incremental games were popular that year, and people were looking for the next one."
+ ],
+ "copy": [
+  "Choose a genre where fans buy many games a year.",
+  "Spend the little money you have on the main picture.",
+  "Send the trailer to GameTrailers, not only to IGN.",
+  "Post in big forums two or three times at most. If it does not work, move on."
+ ],
+ "quotes": [],
+ "lessons": ["scope-and-cutting", "store-page-and-wishlists", "finishing-a-game"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "Void Miner", "by": "Chris Zukowski, How To Market A Game", "year": 2026, "url": "https://howtomarketagame.com/2026/04/28/void-miner/", "first": true, "why": "A plain list of what was done, with what each step brought." },
+  { "id": "end", "kind": "article", "title": "Void Miner is Now Fully Released", "by": "Gearfall Studios", "year": 2026, "url": "https://store.steampowered.com/news/app/4091470/view/1840310314349173", "why": "The end of development, in the developer's own words." },
+  { "id": "store", "kind": "article", "title": "Void Miner on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/4091470/", "why": "The price today and the publisher." }
+ ]
+}

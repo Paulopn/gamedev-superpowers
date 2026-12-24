@@ -1,0 +1,182 @@
+{
+ "game": "Solarpunk",
+ "studio": "Cyberwave",
+ "genre": "Cozy survival on floating islands",
+ "steam": 1805110,
+ "released": "2026-06-08",
+ "title": "How two people got 1.2 million wishlists, and then asked players to expect less",
+ "strategy": "Give the game a name and a look that people already dream about, and post it everywhere.",
+ "takeaway": "In the last week before launch, they wrote a post about who should not buy the game.",
+ "tldr": {
+  "play": "==A teaser with a dreamy look== went viral. The publisher followed with a Kickstarter, short videos, ads and demos, for more than three years.",
+  "payoff": "==Almost 1.2 million wishlists== and 250,000 copies sold.",
+  "catch": "Two people ==could not build what a million imagine==. The game was delayed more than once, and one in four reviews was bad.",
+  "steal": "Before launch, say plainly ==what your game is not==."
+ },
+ "wishlists": {
+  "total": "Almost 1.2 million",
+  "when": "three days before launch",
+  "points": [
+   ["2023-06-29", 250000, "gdco", "End of the Kickstarter", true],
+   ["2023-12-22", 350000, "xmas", "End of the first year"],
+   ["2024-05-17", 400000, "w400", "A new devlog"],
+   ["2024-06-06", 500000, "w500", "After the OTK show"],
+   ["2025-11-13", 900000, "plan", "With the last delay"],
+   ["2026-06-05", 1200000, "honest", "Three days before launch", true]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people", "at Cyberwave in Essen, Germany. Another studio made the console versions.", "date"],
+  ["Publisher", "rokaplay", "It joined for the Kickstarter and the marketing, and ran the ads and the TikTok. [[gdco]]", "kick"],
+  ["Experience", null],
+  ["Funding", "€305,266 on Kickstarter", "from 6,312 people. The goal was €30,000.", "ks"],
+  ["Time to make", "4 years", "It was delayed more than once.", "date"],
+  ["Audience before", "400 followers on Steam", "in December 2022, before the teaser.", "gdco"],
+  ["Ad spend", "Almost €20,000", "on Facebook ads for the Kickstarter. In May 2026, rokaplay ran ads for the launch too, at a cost that is not public. [[ads]]", "gdco"],
+  ["Engine", null],
+  ["Price", "$22.99", "on Steam.", "store"],
+  ["Sold", "250,000", "by September 2026.", "markt"]
+ ],
+ "story": [
+  {
+   "title": "One post at the end of the year",
+   "at": "2022-12",
+   "gain": ["1,000 to 3,000", "wishlists a day"],
+   "clip": [257351223, 24],
+   "text": [
+    "The game had 400 followers on Steam. Then the publisher made a teaser: ==green islands in the sky, wind turbines, an airship==. Wholesome Games shared it, and it took off. [[gdco]]",
+    "That post got ==5,000 likes at once==, and TikTok liked it as well. [[gdco]]",
+    "A tweet with ==the Game Pass tag== did the same again. For a few days, 1,000 to 3,000 people a day put the game on their wishlist. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Ten times the goal",
+   "at": "2023-05-30",
+   "gain": ["250,000", "wishlists by the end"],
+   "clip": [257351223, 42],
+   "watch": [
+    { "where": "Steam", "what": "Read the plan", "url": "https://store.steampowered.com/news/app/1805110/view/5125698536854176236" }
+   ],
+   "text": [
+    "They asked for €30,000 on Kickstarter and got ==over ten times as much==. The publisher put almost €20,000 into Facebook ads. The ads brought €40,000 to €45,000 in pledges. [[ks]] [[gdco]]",
+    "The ads had a second effect. During that time, ==1,000 to 2,000 extra people a day== put the game on their Steam wishlist. [[gdco]]",
+    "The campaign ended on June 29 with ==6,312 backers==. [[ks]]"
+   ]
+  },
+  {
+   "title": "Making their own festival",
+   "at": "2023-12-22",
+   "gain": ["350,000", "wishlists"],
+   "clip": [257295406, 34],
+   "text": [
+    "The publisher kept going on TikTok and Reddit, where one post got 40,000 votes. It even started ==its own Steam festival for cozy games==, with Solarpunk in it. The year ended at 350,000 wishlists. [[gdco]] [[xmas]]",
+    "The publisher said there was no secret trick, but you have to know ==which switches to flip==. [[gdco]]",
+    "In the same year the two were on a stage with ==Germany's vice-chancellor== and the head of Xbox. [[xmas]]"
+   ]
+  },
+  {
+   "title": "Who wants this on Game Pass?",
+   "at": "2024-06-06",
+   "gain": ["500,000", "wishlists"],
+   "clip": [257295406, 48],
+   "watch": [
+    { "where": "Steam", "what": "Read the update", "url": "https://store.steampowered.com/news/app/1805110/view/5746109972548942010" }
+   ],
+   "text": [
+    "The team asked that on Twitter, and it went viral. In the same days the game won ==the audience award at a big streamer show==, with $10,000. The count passed half a million. [[w500]]",
+    "The show was the OTK Expo. ==Hundreds of thousands of people== watched it. [[w500]]"
+   ]
+  },
+  {
+   "title": "A demo in the top five",
+   "at": "2025-02-24",
+   "gain": ["100,000+", "demo downloads"],
+   "clip": [257295406, 4],
+   "watch": [
+    { "where": "Steam", "what": "Read the thank you", "url": "https://store.steampowered.com/news/app/1805110/view/1797820624494427" }
+   ],
+   "text": [
+    "At Next Fest everybody could play for the first time. The demo was ==one of the five most downloaded==, with over 100,000 in total. [[demo]]",
+    "For ==two people next to big studios==, that meant the world to them. [[demo]]"
+   ]
+  },
+  {
+   "title": "Not this year",
+   "at": "2025-11-13",
+   "clip": [257295406, 64],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/1805110/view/1816307528915108" }
+   ],
+   "text": [
+    "With 900,000 people waiting, they ==moved the game to 2026==. Playing together is much harder to build than playing alone, and they said so. [[plan]]",
+    "In a test of the solo game, ==93 percent would recommend it==. [[plan]]",
+    "They promised that this was ==the last delay==, and it was. [[plan]] [[date]]"
+   ]
+  },
+  {
+   "title": "Is this game for you?",
+   "at": "2026-06-05",
+   "gain": ["1.2 million", "wishlists, almost"],
+   "clip": [257295406, 74],
+   "watch": [
+    { "where": "Steam", "what": "Read the honest note", "url": "https://store.steampowered.com/news/app/1805110/view/1834602721189851" }
+   ],
+   "text": [
+    "Three days before launch they wrote that all this attention was scary. Then came a list: who will like the game, and ==who should not buy it==. [[honest]]",
+    "==No fighting other players, no story, no huge world==. After about 20 hours you have seen most of it. [[honest]]",
+    "They told people directly that it was ==made by two==, and not by hundreds. [[honest]]"
+   ]
+  },
+  {
+   "title": "Out in the open",
+   "at": "2026-06-08",
+   "gain": ["250,000", "copies by September"],
+   "clip": [257351223, 84],
+   "text": [
+    "Solarpunk came out on PC and consoles on the same day, and on Game Pass. ==About 75 percent of the reviews== were good. By September, 250,000 copies were sold. [[markt]] [[review]]",
+    "The first week was hard. The team said it still had ==16 serious bugs== to fix. Some players had expected a much bigger game. [[week]] [[review]]",
+    "In an interview they later called managing what people expect ==one of their biggest successes==. [[markt]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Social media", "did": "A teaser, TikTok, Reddit, and a question on Twitter.", "brought": "1,000 to 3,000 wishlists a day at the start", "source": "gdco" },
+  { "name": "Facebook ads", "did": "Paid ads for the Kickstarter, for almost €20,000.", "brought": "€40,000 to €45,000 in pledges, and 1,000 to 2,000 wishlists a day", "source": "gdco" },
+  { "name": "Kickstarter", "did": "A month in 2023, with a low goal.", "brought": "€305,266 from 6,312 people", "source": "ks" },
+  { "name": "Next Fest", "did": "A first demo, two years after the teaser.", "brought": "Over 100,000 downloads", "source": "demo" }
+ ],
+ "misses": [
+  { "text": "The release was delayed more than once.", "source": "date" },
+  { "text": "At launch, many bugs were still open.", "source": "week" },
+  { "text": "Some players expected a big survival game, and one in four reviews was bad.", "source": "review" }
+ ],
+ "luck": [
+  "The word solarpunk was already known, with a style and fans of its own."
+ ],
+ "copy": [
+  "If your game fits a style people already love, say so in the name.",
+  "Set a low goal on Kickstarter, and use ads only while it runs.",
+  "Look at what the ads do on Steam as well, not only on Kickstarter.",
+  "Write a list of who your game is not for, and post it before launch.",
+  "Do not promise co-op until you know how hard it is."
+ ],
+ "quotes": [],
+ "lessons": ["store-page-and-wishlists", "scope-and-cutting", "finishing-a-game"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "How Solarpunk racked up 250k Steam wishlists", "by": "Simon Carless, GameDiscoverCo", "year": 2023, "url": "https://newsletter.gamediscover.co/p/how-solarpunk-racked-up-250k-steam", "first": true, "why": "The publisher explains the first half year, with the ad money." },
+  { "id": "ks", "kind": "article", "title": "Solarpunk on Kickstarter", "by": "Cyberwave", "year": 2023, "url": "https://www.kickstarter.com/projects/cyberwave/solarpunk-survival-craft-game-in-world-of-floating-island", "why": "The goal, the total and the dates." },
+  { "id": "kick", "kind": "article", "title": "Solarpunk meets Kickstarter", "by": "Cyberwave", "year": 2023, "url": "https://store.steampowered.com/news/app/1805110/view/5125698536854176236", "why": "Why they needed money, and what the publisher does." },
+  { "id": "xmas", "kind": "article", "title": "After Kickstarter shop available NOW + Merry Xmas!", "by": "Cyberwave", "year": 2023, "url": "https://store.steampowered.com/news/app/1805110/view/5410576585133676477", "why": "The first year in four lines." },
+  { "id": "w400", "kind": "article", "title": "New Devlog, reached over 400.000 Wishlist on Steam", "by": "Cyberwave", "year": 2024, "url": "https://store.steampowered.com/news/app/1805110/view/5747233970421497129", "why": "The number in May 2024." },
+  { "id": "w500", "kind": "article", "title": "500,000 Wishlists, OTK Expo Success, Xbox Offer, and More!", "by": "Cyberwave", "year": 2024, "url": "https://store.steampowered.com/news/app/1805110/view/5746109972548942010", "why": "The award and the viral tweet." },
+  { "id": "demo", "kind": "article", "title": "Thank You for 100k+ Demo Downloads!", "by": "Cyberwave", "year": 2025, "url": "https://store.steampowered.com/news/app/1805110/view/1797820624494427", "why": "How the demo did." },
+  { "id": "plan", "kind": "article", "title": "An Important Update About Our New Release Plan", "by": "Cyberwave", "year": 2025, "url": "https://store.steampowered.com/news/app/1805110/view/1816307528915108", "why": "The last delay, and the reason." },
+  { "id": "date", "kind": "article", "title": "Solarpunk Finally Has a Release Date", "by": "Cyberwave", "year": 2026, "url": "https://store.steampowered.com/news/app/1805110/view/1829528821307539", "why": "The date, the team and the console versions." },
+  { "id": "honest", "kind": "article", "title": "Is Solarpunk for you? A very honest note from us", "by": "Cyberwave", "year": 2026, "url": "https://store.steampowered.com/news/app/1805110/view/1834602721189851", "why": "The post every small team should read." },
+  { "id": "week", "kind": "article", "title": "Weekend Update", "by": "Cyberwave", "year": 2026, "url": "https://store.steampowered.com/news/app/1805110/view/1835236783563281", "why": "The first week after launch." },
+  { "id": "review", "kind": "article", "title": "Solarpunk Review: A Two-Person German Studio's Sky Island Survival Game", "by": "indiegame.com", "year": 2026, "url": "https://indiegame.com/en/archives/29298", "why": "The reviews, and why players disagreed." },
+  { "id": "markt", "kind": "article", "title": "Solarpunk: One of the Biggest Successes Was Our Expectation Management", "by": "GamesMarkt", "year": 2026, "url": "https://www.gamesmarket.global/solarpunk-one-of-the-biggest-successes-was-our-expectation-management/", "why": "The copies sold. Only the start is free to read." },
+  { "id": "ads", "kind": "article", "title": "Ads that mention rokaplay", "by": "Meta Ad Library", "year": 2026, "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&search_type=keyword_unordered&q=rokaplay", "why": "The publisher's ads from May 2026. It shows no costs." },
+  { "id": "store", "kind": "article", "title": "Solarpunk on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/1805110/", "why": "The price." }
+ ]
+}

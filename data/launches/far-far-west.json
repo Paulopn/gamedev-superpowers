@@ -1,0 +1,163 @@
+{
+ "game": "Far Far West",
+ "studio": "Evil Raptor",
+ "genre": "Co-op shooter with robot cowboys",
+ "steam": 3124540,
+ "released": "2026-04-28",
+ "title": "How Far Far West sold 250,000 copies in 48 hours",
+ "strategy": "Let people play again and again before launch, and let the fans in first.",
+ "takeaway": "Next Fest looked like the big break. By then 435,000 people were already waiting.",
+ "tldr": {
+  "play": "The studio opened its Discord before anybody knew the game. Then it held two open tests and a demo, and each time ==the most loyal fans could play a few days early==.",
+  "payoff": "536,000 wishlists after Next Fest, and ==a million copies sold in 20 days==.",
+  "catch": "It was ==their third game==, and the publisher could get them into a big show.",
+  "steal": "==Give early access in steps==: first a few hundred fans, then the newsletter, then Discord, then everybody."
+ },
+ "wishlists": {
+  "total": "About 650,000",
+  "when": "at launch, by GameDiscoverCo's estimate",
+  "points": [
+   ["2026-02-23", 435000, "patterns", "Before Next Fest", true],
+   ["2026-03-02", 536000, "patterns", "After Next Fest", true],
+   ["2026-04-28", 650000, "gdco", "Launch day, an estimate", true],
+   ["2026-05-27", 1000000, "devlog", "A month after launch"]
+  ]
+ },
+ "setup": [
+  ["Team", "8 people", "in Lyon, France. [[patterns]]", "pcgamer"],
+  ["Publisher", "Fireshine Games", "It ran the tests and the marketing, and also publishes Core Keeper. [[gdco]]", "patterns"],
+  ["Experience", "Their third game", "Pumpkin Jack from 2020, which Nicolas Meyssonnier made alone, and Akimbot from 2024.", "patterns"],
+  ["Funding", null],
+  ["Time to make", null],
+  ["Audience before", null],
+  ["Ad spend", "Some paid ads", "and a few creators, around the open tests. Meta's Ad Library shows an ad by the publisher from launch day on. The cost is not public. [[ads]]", "gdco"],
+  ["Engine", null],
+  ["Price", "$19.99", "in Early Access.", "store"],
+  ["Sold", "1 million in 20 days", "after 250,000 in 48 hours. [[two]]", "million"]
+ ],
+ "story": [
+  {
+   "title": "The empty shelf",
+   "at": "2025-05-28",
+   "when": "Until May 2025",
+   "clip": [257328124, 38],
+   "text": [
+    "The team wanted a co-op shooter to play together and could not find the right one. They looked at Steam, theme by theme. Space was full, pirates were taken, and ==the Western was empty==. The Discord opened ==ten days before anybody knew the game==. [[pcgamer]] [[gdco]]",
+    "The cowboys are robots because ==robots are easier to animate==. They became wizards later, because testers felt that shooting alone was not enough. [[pcgamer]]"
+   ]
+  },
+  {
+   "title": "Ready for the crowd",
+   "at": "2025-06-08",
+   "clip": [257328124, 0],
+   "text": [
+    "The first trailer was in the ==PC Gaming Show==. On the same day the Steam page went up. People who liked it could put it on their wishlist, and then talk to the team. [[patterns]]",
+    "The publisher ==helped to get that place== in the show. [[patterns]]"
+   ]
+  },
+  {
+   "title": "Friends first",
+   "at": "2025-10-23",
+   "gain": ["130,000", "players in the first test"],
+   "clip": [257328124, 20],
+   "watch": [
+    { "where": "Steam", "what": "Read the invitation", "url": "https://store.steampowered.com/news/app/3124540/view/1814309641450220" }
+   ],
+   "text": [
+    "The first open test started. ==A few hundred fans== played a week early, then the newsletter, then the Discord. Only after that could everybody press play. In the end, ==130,000 people== did. [[gdco]] [[ended]]",
+    "Each group found bugs before the next one came in, and ==felt special for being early==. [[gdco]]",
+    "==No keys and no codes== were needed. The test ran until November 11, and a little over 2,500 people played at once at the peak. [[open]] [[ended]]"
+   ]
+  },
+  {
+   "title": "Again, and bigger",
+   "at": "2026-01-08",
+   "gain": ["9,400", "players at once"],
+   "clip": [257328124, 46],
+   "text": [
+    "The second test had ==almost four times as many people== playing at once. A day later IGN showed a calm video of a full mission, for people who had only heard the name. [[gdco]]",
+    "The peak was ==9,400 players== at the same time. [[gdco]]",
+    "Players had asked for more weapons and more spells after the first test. The studio head says that ==listening like this was new for them==. [[patterns]] [[gdco]]"
+   ]
+  },
+  {
+   "title": "The demo",
+   "at": "2026-02-19",
+   "gain": ["101,000", "wishlists from Next Fest"],
+   "clip": [257328124, 54],
+   "watch": [
+    { "where": "Steam", "what": "Read the numbers", "url": "https://store.steampowered.com/news/app/3124540/view/1826362059921210" }
+   ],
+   "text": [
+    "The demo opened ==a few days before Next Fest==. More than 300,000 people tried it, and it was number five of the whole event. The event added ==101,000 wishlists==. [[thanks]] [[patterns]]",
+    "More than half of them ==had never played it before==. Nearly one in five of the people already waiting also came to play. [[thanks]] [[patterns]]",
+    "It also got more than 6,000 reviews, and ==98 percent were good==. [[thanks]]"
+   ]
+  },
+  {
+   "title": "Way above",
+   "at": "2026-04-28",
+   "gain": ["250,000", "copies in 48 hours"],
+   "clip": [257328124, 34],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/3124540/view/1831432155571340" }
+   ],
+   "text": [
+    "Early Access began at $19.99. The studio head had hoped for 100,000 copies in a week. They sold ==250,000 in two days==. [[two]] [[gdco]]",
+    "In one week it was ==over 500,000==. At the best moment 47,000 people were playing. [[two]] [[devlog]]",
+    "Players sent ==more than 2,000 bug reports== in that week. Two programmers fixed the worst ones in a few days. [[devlog]]"
+   ]
+  },
+  {
+   "title": "A million cowboys",
+   "at": "2026-05-18",
+   "gain": ["1 million", "copies"],
+   "clip": [257328124, 58],
+   "watch": [
+    { "where": "Steam", "what": "Read the look back", "url": "https://store.steampowered.com/news/app/3124540/view/1833968530885317" }
+   ],
+   "text": [
+    "Twenty days after launch, the game had sold ==a million copies==. Wishlists kept growing too, to a million by the end of the month. [[million]]",
+    "The Discord had ==120,000 people== by then. The studio joked that the moderators were in a panic. [[devlog]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Open tests", "did": "Two tests, with fans let in step by step.", "brought": "130,000 players in the first one", "source": "ended" },
+  { "name": "Next Fest", "did": "A demo in February 2026, after nine months of preparation.", "brought": "101,000 wishlists", "source": "patterns" },
+  { "name": "Discord", "did": "Open before the reveal, with keys for its members.", "brought": "10,000 new members from the first test alone", "source": "patterns" },
+  { "name": "Ads and creators", "did": "Some paid ads and short videos around the tests.", "brought": "No separate number", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "The two earlier games were a niche, and never brought a crowd like this one.", "source": "pcgamer" },
+  { "text": "There were crashes and lost progress in the first week.", "source": "screen" }
+ ],
+ "luck": [
+  "Games to play with friends were selling better than ever on Steam."
+ ],
+ "copy": [
+  "Open your Discord before you announce the game.",
+  "Look through Steam for a theme that nobody is using.",
+  "Let people in by steps, and fix the game between each step.",
+  "Do not count on Next Fest to find your players. Bring them with you.",
+  "Save a calm gameplay video for later, when people already know the name."
+ ],
+ "quotes": [
+  { "text": "this was the best idea we’ve ever had for the game", "by": "Nicolas Meyssonnier, Evil Raptor, on open development", "source": "gdco" }
+ ],
+ "lessons": ["running-a-playtest", "store-page-and-wishlists", "early-access"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "How Far, Far West sold >500k in less than 2 weeks", "by": "Simon Carless, GameDiscoverCo", "year": 2026, "url": "https://newsletter.gamediscover.co/p/how-far-far-west-sold-500k-in-less", "first": true, "why": "The studio and the publisher explain the tests." },
+  { "id": "patterns", "kind": "article", "title": "Far Far West didn't win Steam Next Fest. It harvested what it had already grown.", "by": "Recognizing Patterns", "year": 2026, "url": "https://recognizingpatterns.substack.com/p/far-far-west-didnt-win-steam-next", "why": "The nine months before the festival, step by step." },
+  { "id": "pcgamer", "kind": "article", "title": "Developers of Steam Next Fest's wildly popular robot wizard cowboy shooter", "by": "Lincoln Carpenter, PC Gamer", "year": 2026, "url": "https://www.pcgamer.com/games/fps/developers-of-steam-next-fests-wildly-popular-robot-wizard-cowboy-shooter-say-its-cowboy-robots-are-also-wizards-because-magic-is-always-cool/", "why": "How they found the theme." },
+  { "id": "screen", "kind": "article", "title": "How Far Far West Is Reinventing The Extraction Genre", "by": "ScreenRant", "year": 2026, "url": "https://screenrant.com/far-far-west-developer-interview/", "why": "The first week, from the head of the studio." },
+  { "id": "open", "kind": "article", "title": "FREE Far Far West Open Playtest LIVE NOW", "by": "Evil Raptor", "year": 2025, "url": "https://store.steampowered.com/news/app/3124540/view/1814309641450220", "why": "The start of the first test." },
+  { "id": "ended", "kind": "article", "title": "The Far Far West Playtest Has Ended (For Now!)", "by": "Evil Raptor", "year": 2025, "url": "https://store.steampowered.com/news/app/3124540/view/1815580768428360", "why": "The first test in numbers." },
+  { "id": "thanks", "kind": "article", "title": "THANKS FOR PLAYING THE DEMO!!", "by": "Evil Raptor", "year": 2026, "url": "https://store.steampowered.com/news/app/3124540/view/1826362059921210", "why": "The demo in numbers." },
+  { "id": "two", "kind": "article", "title": "250,000 copies sold in 48 hours!", "by": "Evil Raptor", "year": 2026, "url": "https://store.steampowered.com/news/app/3124540/view/1831432155571340", "why": "The first two days." },
+  { "id": "million", "kind": "article", "title": "1 MILLION COWBOYS", "by": "Evil Raptor", "year": 2026, "url": "https://store.steampowered.com/news/app/3124540/view/1832700592798258", "why": "The million." },
+  { "id": "devlog", "kind": "article", "title": "Devlog: May", "by": "Evil Raptor", "year": 2026, "url": "https://store.steampowered.com/news/app/3124540/view/1833968530885317", "why": "What they expected, next to what happened." },
+  { "id": "ads", "kind": "article", "title": "Ads that mention Far Far West", "by": "Meta Ad Library", "year": 2026, "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&search_type=keyword_exact_phrase&q=%22Far%20Far%20West%22", "why": "The publisher's ad from launch week. It shows no costs." },
+  { "id": "store", "kind": "article", "title": "Far Far West on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/3124540/", "why": "The price." }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "game": "ZERO Sievert",
+ "studio": "CABO Studio",
+ "genre": "Top-down extraction shooter",
+ "steam": 1782120,
+ "released": "2022-11-15",
+ "title": "How ZERO Sievert got 277,966 wishlists with a free early version",
+ "strategy": "Let everybody play a rough version for free, then use a publisher to make the good moments bigger.",
+ "takeaway": "It began with 625 wishlists and an honest email.",
+ "tldr": {
+  "play": "One developer in Italy ==gave away an early build during a small Kickstarter==. YouTubers found it, a publisher played it too, and the last Next Fest was prepared like a launch.",
+  "payoff": "==277,966 wishlists==, and $1.38 million in the first week.",
+  "catch": "Half a year in the middle was very quiet, with ==about 35 wishlists a day==.",
+  "steal": "Describe your game with ==one or two games people know==, and leave the story out of the email."
+ },
+ "wishlists": {
+  "total": "277,966",
+  "when": "the day before launch",
+  "points": [
+   ["2021-10-31", 625, "htmag", "First two weeks", true],
+   ["2022-11-14", 277966, "htmag", "Day before launch"]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "Luca Carbonera, in Italy.", "htmag"],
+  ["Publisher", "Modern Wolf", "from August 2022. They did the trailer, the social posts and the festivals.", "htmag"],
+  ["Experience", null],
+  ["Funding", "Kickstarter", "€19,488 in 31 days, then a publisher.", "htmag"],
+  ["Time to make", "Not public", "The page went up 13 months before launch.", "htmag"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$19.99", "on Steam today, without a discount.", "store"],
+  ["Sold", "184,862 by January 2023", "and over 600,000 today. [[store]]", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "A normal start",
+   "at": "2021-10",
+   "gain": ["625", "wishlists in two weeks"],
+   "clip": [256917504, 2],
+   "text": [
+    "The Steam page went up for a coming Kickstarter. In two weeks it got ==625 wishlists==, from Reddit posts and a video diary. [[htmag]]",
+    "It is ==Escape from Tarkov seen from above==, and only for one player. You search a dangerous area and try to get out alive. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Play it for free",
+   "at": "2021-11-03",
+   "gain": ["7,277", "wishlists from three YouTubers"],
+   "clip": [256917504, 8],
+   "text": [
+    "The Kickstarter came with ==a full early build that anybody could download==. The page raised €19,488. The free build was worth much more. [[htmag]]",
+    "Carbonera wrote to Splattercat that a video could ==make the dream of being a full-time developer come true==, and added a link to the game. [[htmag]]",
+    "Splattercat and two others played it, and that brought ==over 7,277 wishlists== in a few weeks. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The quiet months",
+   "at": "2022-01",
+   "when": "First half of 2022",
+   "gain": ["35", "wishlists a day"],
+   "clip": [256917504, 20],
+   "text": [
+    "From January to July ==almost nothing was planned==. Old videos still brought about 35 wishlists a day. [[htmag]]",
+    "In June Splattercat came back to the game, with an early look at a new version. ==Over 22 percent== of the people who wishlisted it then bought it. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A publisher who had played it",
+   "at": "2022-08-02",
+   "gain": ["70,000", "wishlists in a month"],
+   "clip": [256917504, 24],
+   "text": [
+    "Somebody at Modern Wolf had tried the free build and ==could not stop==. They signed the game, and announced it with a new trailer and two events. [[htmag]]",
+    "The events were Gamescom and a survival festival on Steam. August alone ==brought 70,000 wishlists==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Pushing before the festival",
+   "at": "2022-10-03",
+   "gain": ["68,564", "wishlists from Next Fest"],
+   "clip": [256917504, 32],
+   "text": [
+    "They wanted to reach the front page of Next Fest, so they put everything into ==the month before it==. It worked, and the week brought ==68,564 wishlists==. [[fuse]]",
+    "The month before gave 20,683. The game was in ==the top 10 of the festival==. [[fuse]]",
+    "Chris Zukowski, who wrote both articles, ==consulted for the publisher on this launch==, and thinks the festival led to about $177,619 in sales. [[fuse]]"
+   ]
+  },
+  {
+   "title": "Out in Early Access",
+   "at": "2022-11-15",
+   "gain": ["$1.38M", "in the first week"],
+   "clip": [256917504, 38],
+   "text": [
+    "277,966 people got an email from Steam. In the first week the game earned ==$1,380,963==. [[htmag]]",
+    "So many games came out that week that it never got onto the list of upcoming games. It went straight to ==the list of new hits==. [[htmag]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Next Fest", "did": "The last one before launch, with a strong month before it.", "brought": "68,564 wishlists", "source": "fuse" },
+  { "name": "Publisher announcement", "did": "New trailer, Gamescom and a Steam festival in one month.", "brought": "70,000 wishlists", "source": "htmag" },
+  { "name": "YouTubers", "did": "A free build and a short, honest email. Then new versions every few months.", "brought": "Over 7,277 wishlists in the first weeks", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "The free build probably cost some Kickstarter money, because people did not need to pay to play.", "source": "htmag" },
+  { "text": "Wishlists from the quiet months turned into sales least often.", "source": "htmag" }
+ ],
+ "luck": [
+  "Extraction shooters were very popular, and most of them needed other players and a lot of time."
+ ],
+ "copy": [
+  "Find a big genre, and remove the thing that keeps some fans away.",
+  "Give early players a real build, not only pictures.",
+  "Send your best YouTubers a new version every few months.",
+  "Plan the month before your last Next Fest like a launch."
+ ],
+ "quotes": [],
+ "lessons": ["store-page-and-wishlists", "early-access", "risk-reward"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "How a pixel art shooter achieved a million dollar launch (the ZERO Sievert story)", "by": "Chris Zukowski, How To Market A Game", "year": 2023, "url": "https://howtomarketagame.com/2023/01/18/how-a-pixel-art-shooter-achieved-a-million-dollar-launch-the-zero-sievert-story/", "first": true, "why": "The full campaign, the email and the sales by source." },
+  { "id": "fuse", "kind": "article", "title": "Lighting the ZERO Sievert fuse: what a Steam Strategist actually does", "by": "Chris Zukowski, How To Market A Game", "year": 2023, "url": "https://howtomarketagame.com/2023/01/30/lighting-the-zero-sievert-fuse-what-a-steam-strategist-actually-does/", "why": "What was done in the month before Next Fest." },
+  { "id": "store", "kind": "article", "title": "ZERO Sievert on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/1782120/", "why": "The price today and the 600,000 copies." }
+ ]
+}

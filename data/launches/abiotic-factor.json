@@ -1,0 +1,168 @@
+{
+ "game": "Abiotic Factor",
+ "studio": "Deep Field Games",
+ "genre": "Co-op survival in a science lab",
+ "steam": 427410,
+ "released": "2024-05-02",
+ "title": "How Abiotic Factor sold 250,000 copies from 200,000 wishlists",
+ "strategy": "When trailers do not work, let people play for hours, and make sure they play with friends.",
+ "takeaway": "You had to play it, or watch somebody play it. So they stopped explaining and gave it away in parts.",
+ "tldr": {
+  "play": "The trailers did little and the press was not interested. So the publisher opened ==three free tests, each about an hour longer== than the last, and gave keys to groups of friends who stream.",
+  "payoff": "==200,000 wishlists at launch==, and 250,000 copies sold in eleven days.",
+  "catch": "A free test with hours of good content is ==a lot of work==, and they made three.",
+  "steal": "If your trailer does not explain the fun, ==make the demo longer==."
+ },
+ "wishlists": {
+  "total": "200,000",
+  "when": "on launch day",
+  "points": [
+   ["2024-05-02", 200000, "gdco", "Launch day", true]
+  ]
+ },
+ "setup": [
+  ["Team", "About 10 people", "all working from home, in different time zones. The studio is in New Zealand.", "wiki"],
+  ["Publisher", "Playstack", "It also published Balatro. It paid some streamers and had an agency put streamers into groups. [[gdco]]", "wiki"],
+  ["Experience", "One earlier game", "The creators had made Unfortunate Spacemen, a party game from 2016.", "gdco"],
+  ["Funding", "A fund and a grant", "Money from a New Zealand games fund, and NZ$150,000 from a government program in June 2022. The publisher came later.", "wiki"],
+  ["Time to make", "About 2 years to Early Access", "from early 2022. Version 1.0 took another 14 months.", "wiki"],
+  ["Audience before", null],
+  ["Ad spend", "A few paid streams", "at launch, chosen because they fit the game. The amount is not public.", "gdco"],
+  ["Engine", "Unreal Engine", "The version is not in the source.", "wiki"],
+  ["Price", "$25", "in Early Access, and $35 since shortly before version 1.0. [[wnhub]]", "gdco"],
+  ["Sold", "600,000 in three months", "and 1.4 million by August 2025. [[wnhub]]", "six"]
+ ],
+ "story": [
+  {
+   "title": "Scientists, not soldiers",
+   "at": "2022-06",
+   "clip": [257172169, 8],
+   "text": [
+    "A small team that works from home wanted to make a game to play with friends. You are ==a scientist stuck in a huge lab==, and brains matter more than muscles. A state program gave them NZ$150,000. [[wiki]]",
+    "==Games like Valheim== had kept the team sane during the pandemic. [[wiki]]",
+    "It looks ==a lot like Half-Life==, and the team never hid that. [[gdco]]"
+   ]
+  },
+  {
+   "title": "A trip to a fair",
+   "at": "2022-10",
+   "clip": [257172169, 22],
+   "text": [
+    "The grant also paid for a trip to PAX Australia, with an early demo. By the end of the year the team had ==offers from publishers==. It chose Playstack. [[wiki]]",
+    "The offers came ==because of that one show==. [[wiki]]"
+   ]
+  },
+  {
+   "title": "Trailers that do nothing",
+   "at": "2023-08-23",
+   "clip": [257172169, 48],
+   "watch": [
+    { "where": "Steam", "what": "Read the announcement", "url": "https://store.steampowered.com/news/app/427410/view/5141475722324342552" }
+   ],
+   "text": [
+    "The new trailer was in the Future Games Show, and the studio told everybody it had a publisher. But trailers at big shows ==hardly brought any wishlists==. Most of the press did not want to write about it. [[gdco]]",
+    "Playstack had even offered the press ==first looks and early versions==. [[gdco]]",
+    "So it looked for ways to put the game ==straight into the hands of players==. On that same day, people could sign up to test it. [[gdco]] [[signup]]"
+   ]
+  },
+  {
+   "title": "Three hours, for free",
+   "at": "2023-11",
+   "gain": ["7,000", "players in the first test"],
+   "clip": [257172169, 54],
+   "text": [
+    "The first test had ==two to three hours of game== in it, which is a lot. More than 7,000 people played. Big streamers went on for hours, even after they had seen everything. [[gdco]]",
+    "Long streams had another good effect. The more big streamers were on at the same time, ==the higher the game was on Twitch==. [[gdco]]",
+    "The team asked for opinions with ==a simple form==, and changed the game with the answers. [[gdco]] [[test1]]"
+   ]
+  },
+  {
+   "title": "Open for Christmas",
+   "at": "2023-12-12",
+   "gain": ["60,000", "players in the second test"],
+   "clip": [257172169, 64],
+   "watch": [
+    { "where": "Steam", "what": "Read the thank you", "url": "https://store.steampowered.com/news/app/427410/view/5410576585171135896" }
+   ],
+   "text": [
+    "The second test started in December and stayed open ==until New Year's Day==. It was about an hour longer than the first one. This time ==60,000 people== came. [[gdco]]",
+    "It ran ==over the holidays==, when friends have time to play together. The studio thanked everybody on January 1. [[test2]]"
+   ]
+  },
+  {
+   "title": "One more, for Next Fest",
+   "at": "2024-02-05",
+   "gain": ["52,000", "players in the demo"],
+   "clip": [257172169, 76],
+   "watch": [
+    { "where": "Steam", "what": "Read about the choice", "url": "https://store.steampowered.com/news/app/427410/view/5679673637671437114" }
+   ],
+   "text": [
+    "The demo opened for the festival with a release date and ==another hour of game==. Some 52,000 people played. After that the team chose Early Access. [[demo]] [[early]]",
+    "It was ==the 20th most played demo== of the festival. [[gdco]] [[demo]]",
+    "In all, almost 100,000 people had played by then. The team decided it would rather ==finish the game together with them==. [[early]]"
+   ]
+  },
+  {
+   "title": "Friends bring friends",
+   "at": "2024-05-02",
+   "gain": ["250,000", "copies in eleven days"],
+   "clip": [257172169, 28],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/427410/view/5768625435409781954" }
+   ],
+   "text": [
+    "Playstack was generous with keys, because the game is best with friends. An agency put together ==groups of streamers who get along==. In eleven days ==250,000 copies== were sold. [[gdco]]",
+    "They looked for people who had played the demo, or ==who liked Lethal Company==. [[gdco]]",
+    "GameDiscoverCo says the start was ==more than eight times what it would expect==. [[gdco]] [[quarter]]"
+   ]
+  },
+  {
+   "title": "The second launch",
+   "at": "2025-07-22",
+   "gain": ["1.4 million", "copies by August 2025"],
+   "clip": [257172169, 101],
+   "text": [
+    "Version 1.0 came out, also on consoles. It sold ==less than half as many copies== on Steam in a month as the first launch did. But the price was higher, so the money was about the same. [[wnhub]]",
+    "The price had gone ==from $25 to $35== two months before. A bundle with similar games sold 80,000 copies. [[wnhub]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Free tests", "did": "Two tests and a demo, each with more in it than the last.", "brought": "Almost 100,000 players before launch", "source": "early" },
+  { "name": "Streamers in groups", "did": "Many free keys, a few paid streams, and groups made by an agency.", "brought": "No separate number. It carried the launch", "source": "gdco" },
+  { "name": "Trailers at big shows", "did": "The Future Games Show and others.", "brought": "Very little, says the publisher", "source": "gdco" },
+  { "name": "Press", "did": "Offers of first looks and early versions.", "brought": "Most were not interested", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "Trailers at big shows did not do much.", "source": "gdco" },
+  { "text": "Most of the press did not want to cover the game, even with exclusives.", "source": "gdco" },
+  { "text": "They pulled out of the June 2023 Next Fest in the same month.", "source": "notice" },
+  { "text": "Version 1.0 sold less than half as many copies on Steam in its first month as Early Access did.", "source": "wnhub" }
+ ],
+ "luck": [
+  "Lethal Company had just made friends screaming together very popular with streamers."
+ ],
+ "copy": [
+  "Ask yourself if your game needs to be played to be understood. If yes, spend on the demo, not on the trailer.",
+  "Give the demo enough for a long stream.",
+  "Send keys to groups of friends, not to one person.",
+  "Run a test over the holidays.",
+  "Make it very easy to send an opinion, and show people what you changed."
+ ],
+ "quotes": [],
+ "lessons": ["running-a-playtest", "early-access", "store-page-and-wishlists"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "How Abiotic Factor sold 600k copies in just 3 months!", "by": "Simon Carless, GameDiscoverCo", "year": 2024, "url": "https://newsletter.gamediscover.co/p/how-abiotic-factor-sold-600k-copies", "first": true, "why": "The publisher says what worked and what did not." },
+  { "id": "wiki", "kind": "article", "title": "Abiotic Factor", "by": "Wikipedia", "year": 2026, "url": "https://en.wikipedia.org/wiki/Abiotic_Factor", "why": "The team, the money and the early years." },
+  { "id": "signup", "kind": "article", "title": "New Playtest Sign-Ups Open", "by": "Deep Field Games", "year": 2023, "url": "https://store.steampowered.com/news/app/427410/view/5141475722324342552", "why": "The publisher and the sign-up, on the same day." },
+  { "id": "notice", "kind": "article", "title": "Demo Notice", "by": "Deep Field Games", "year": 2023, "url": "https://store.steampowered.com/news/app/427410/view/5129083846353532545", "why": "Why they skipped the June festival." },
+  { "id": "test1", "kind": "article", "title": "Playtest Has Ended", "by": "Deep Field Games", "year": 2023, "url": "https://store.steampowered.com/news/app/427410/view/6560117310262795172", "why": "The first test in numbers." },
+  { "id": "test2", "kind": "article", "title": "Playtest 2 Has Ended", "by": "Deep Field Games", "year": 2024, "url": "https://store.steampowered.com/news/app/427410/view/5410576585171135896", "why": "The second test in numbers." },
+  { "id": "demo", "kind": "article", "title": "Thanks for Playing the Demo!", "by": "Deep Field Games", "year": 2024, "url": "https://store.steampowered.com/news/app/427410/view/5728086065176475460", "why": "The demo in numbers." },
+  { "id": "early", "kind": "article", "title": "Early Access & Pricing", "by": "Deep Field Games", "year": 2024, "url": "https://store.steampowered.com/news/app/427410/view/5679673637671437114", "why": "Why they chose Early Access." },
+  { "id": "quarter", "kind": "article", "title": "250,000 Scientists and Counting!", "by": "Deep Field Games", "year": 2024, "url": "https://store.steampowered.com/news/app/427410/view/5768625435409781954", "why": "The first eleven days." },
+  { "id": "six", "kind": "article", "title": "600,000 Scientists Strong!", "by": "Deep Field Games", "year": 2024, "url": "https://store.steampowered.com/news/app/427410/view/5963414363385402536", "why": "The first three months." },
+  { "id": "wnhub", "kind": "article", "title": "The authors of Abiotic Factor shared their experience of the game's release", "by": "WN Hub", "year": 2025, "url": "https://wnhub.io/news/stores-and-publishing/item-48704", "why": "How version 1.0 did, next to Early Access." }
+ ]
+}

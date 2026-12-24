@@ -1,0 +1,122 @@
+{
+ "game": "Horses of Hoofprint Bay",
+ "studio": "Thogli Studios",
+ "genre": "Horse stable simulator",
+ "steam": 3727090,
+ "released": "2026-11-04",
+ "title": "How Horses of Hoofprint Bay got 74,000 wishlists from horse fans",
+ "strategy": "Make the game a small group has wanted for 20 years, together with the person that group already trusts.",
+ "takeaway": "The community was eight years old before the game was announced.",
+ "tldr": {
+  "play": "Two developers who know horses made the game they missed from their childhood. Their publisher had been running ==a big horse game community for years==.",
+  "payoff": "==74,000 wishlists at launch== and about 50,000 copies in the first month, at $27.",
+  "catch": "You cannot build ==that kind of trust== in a few months.",
+  "steal": "Find the person ==who already writes about your niche==, and show them the game early."
+ },
+ "wishlists": {
+  "total": "74,000",
+  "when": "at launch",
+  "points": [
+   ["2026-03-20", 36000, "demo", "A month with a demo", true],
+   ["2026-11-04", 74000, "gdco", "Launch day", true]
+  ]
+ },
+ "setup": [
+  ["Team", "2 people", "Anna Glinsmann and Theresa Thoma, in Germany.", "gdco"],
+  ["Publisher", "The Mane Quest", "Alice Ruppert helped to produce and market it. FinPlay publishes it in China and Japan. [[store]]", "gdco"],
+  ["Experience", "Their first game together", "as they say in the announcement.", "page"],
+  ["Funding", null],
+  ["Time to make", null],
+  ["Audience before", "Ruppert's horse game community", "a Facebook group and a subreddit that started around 2018.", "gdco"],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$26.99", "on Steam today.", "store"],
+  ["Sold", "About 50,000 in a month", "and 2,300 people also bought the $7 supporter pack.", "gdco"]
+ ],
+ "story": [
+  {
+   "title": "A page for horse game fans",
+   "at": "2018-01",
+   "when": "2018",
+   "clip": [257350839, 4],
+   "text": [
+    "Alice Ruppert started to write about horse games, because ==almost nobody did it seriously==. A Facebook group and a subreddit grew around it. [[gdco]]",
+    "The groups keep growing on their own, ==even in weeks when Ruppert posts nothing==. [[gdco]]"
+   ]
+  },
+  {
+   "title": "Two people who know horses",
+   "at": "2025-10-29",
+   "clip": [257350839, 14],
+   "watch": [
+    { "where": "Steam", "what": "Read the announcement", "url": "https://store.steampowered.com/news/app/3727090/view/1814942955103543" }
+   ],
+   "text": [
+    "The game was announced. It is drawn by hand and inspired by ==a loved German game from 2003==. Ruppert helped with marketing and production. [[gdco]] [[page]]",
+    "==The horses move like real ones==, because both developers know them well. Fans see at once when somebody took a shortcut. [[gdco]]"
+   ]
+  },
+  {
+   "title": "A demo that stops at 25 days",
+   "at": "2026-02-16",
+   "gain": ["36,000", "wishlists after a month"],
+   "clip": [257350839, 28],
+   "watch": [
+    { "where": "Steam", "what": "Read their numbers", "url": "https://store.steampowered.com/news/app/3727090/view/1827626365758339" }
+   ],
+   "text": [
+    "The demo let you try everything for 25 days in the game. You could not do ==what you want most==: raise a whole family of horses over many years. [[gdco]] [[demo]]",
+    "In a month 32,000 people played it. Half of them played for ==more than three hours==, and 99 percent of the reviews were positive. [[demo]]",
+    "The wishlists ==tripled to 36,000==. [[demo]]"
+   ]
+  },
+  {
+   "title": "New fans on TikTok",
+   "at": "2026-06-03",
+   "when": "Spring and summer 2026",
+   "gain": ["37%", "of players under 18"],
+   "clip": [257350839, 42],
+   "text": [
+    "The game was made for people in their 30s. Then short videos spread, and children came too: ==37 percent of the demo players== were under 18. [[gdco]]",
+    "The team also took part in a showcase for ==games led by women==. [[show]]"
+   ]
+  },
+  {
+   "title": "50,000 copies, not cheap",
+   "at": "2026-11-04",
+   "gain": ["50,000", "copies in a month"],
+   "clip": [257350839, 50],
+   "text": [
+    "It launched with ==74,000 wishlists== and cost $27. At the best moment 5,700 people played at once. That is a lot for two developers. [[gdco]]",
+    "Half of the players stay for ==20 hours or more==. [[gdco]]",
+    "==Germany buys the most== after the United States. [[gdco]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Demo", "did": "All of the game, but only for 25 days of game time.", "brought": "From about 12,000 to 36,000 wishlists in a month", "source": "demo" },
+  { "name": "The community", "did": "A Facebook group and a subreddit, since 2018.", "brought": "Ruppert thinks this mattered more than the website", "source": "gdco" },
+  { "name": "Short videos", "did": "Clips on TikTok and Instagram.", "brought": "Several spread widely, and brought younger fans", "source": "gdco" }
+ ],
+ "misses": [
+  { "text": "The game was planned for a narrower group. Ruppert had expected mostly women in their 30s.", "source": "gdco" }
+ ],
+ "luck": [
+  "There was little competition. Of six horse games Ruppert listed in 2022, only one is out and liked."
+ ],
+ "copy": [
+  "Look for a hobby with many fans and few good games.",
+  "End the demo right before the thing people want most.",
+  "Add a small, honest supporter pack.",
+  "Get the details right. Fans will check them."
+ ],
+ "quotes": [],
+ "lessons": ["store-page-and-wishlists", "creative-constraints", "running-a-playtest"],
+ "sources": [
+  { "id": "gdco", "kind": "article", "title": "How Horses Of Hoofprint Bay rode a niche to 50k sales, quickly", "by": "Simon Carless, GameDiscoverCo", "year": 2026, "url": "https://newsletter.gamediscover.co/p/how-horses-of-hoofprint-bay-rode", "first": true, "why": "The sales, the players and what Alice Ruppert learned." },
+  { "id": "page", "kind": "article", "title": "Announcing: Horses of Hoofprint Bay", "by": "Thogli Studios", "year": 2025, "url": "https://store.steampowered.com/news/app/3727090/view/1814942955103543", "why": "Who makes the game." },
+  { "id": "demo", "kind": "article", "title": "Insights, Release Timeline, Playtesting Plans and More!", "by": "Thogli Studios", "year": 2026, "url": "https://store.steampowered.com/news/app/3727090/view/1827626365758339", "why": "The first month of the demo, in numbers." },
+  { "id": "show", "kind": "article", "title": "We’re in the Women-Led Games Showcase: Watch our Brand New Gameplay Trailer!", "by": "Thogli Studios", "year": 2026, "url": "https://store.steampowered.com/news/app/3727090/view/1834602721185388", "why": "The showcase in June." },
+  { "id": "store", "kind": "article", "title": "Horses of Hoofprint Bay on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/3727090/", "why": "The price today and the publisher." }
+ ]
+}
