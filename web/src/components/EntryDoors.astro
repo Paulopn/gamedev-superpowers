@@ -11,13 +11,15 @@ import StudioObject from './StudioObject.astro';
 
 const READ = 'mode-7';
 const BUILD = 'raycast-rendering';
+/** How wide the picture of a door is drawn. */
+const DOOR = '(width < 40rem) 9rem, 15rem';
 ---
 
 <section class="container section" aria-labelledby="ways">
   <h2 id="ways">What are you <em>here for?</em></h2>
   <ul>
     <li>
-      <div class="art" inert><StudioObject art="learn" /></div>
+      <div class="art" inert><StudioObject art="learn" sizes={DOOR} /></div>
       <h3><a href={url('learn/')}>Learn step by step</a></h3>
       <p>Pick a path. Play with an idea, then answer a question about it.</p>
     </li>
@@ -29,7 +31,7 @@ const BUILD = 'raycast-rendering';
     <li>
       <div class="art" inert>
         <span class="blank-cartridge" style={`--shell: url(${shell.src})`}>
-          <Image src={shell} alt="" loading="lazy" />
+          <Image src={shell} widths={[160, 320, shell.width]} width={shell.width} sizes={DOOR} alt="" loading="lazy" />
           <DemoPreview slug={BUILD} />
         </span>
       </div>
@@ -37,7 +39,7 @@ const BUILD = 'raycast-rendering';
       <p>Make a raycaster, a physics engine or netcode from an empty file.</p>
     </li>
     <li>
-      <div class="art" inert><Image src={bug} alt="" loading="lazy" width={480} quality={86} /></div>
+      <div class="art" inert><Image src={bug} widths={[240, 480]} width={480} sizes={DOOR} alt="" loading="lazy" quality={86} /></div>
       <h3><a href={url('symptoms/')}>Fix a bug</a></h3>
       <p>Say what looks wrong in your game and get the cause.</p>
     </li>

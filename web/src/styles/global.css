@@ -3,6 +3,7 @@
 @import '@fontsource-variable/source-serif-4/wght-italic.css';
 @import '@fontsource-variable/jetbrains-mono/wght.css';
 @import '@fontsource/departure-mono';
+@import './fonts.css';
 @import './tokens.css';
 @import './prose.css';
 @import './ui.css';

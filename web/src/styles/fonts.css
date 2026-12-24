@@ -1,0 +1,62 @@
+/* The system fonts shown until ours arrive, stretched to the same width and height so that no line breaks elsewhere. */
+@font-face {
+  font-family: 'Host Grotesk Fallback';
+  src: local('Arial');
+  font-weight: 200 900;
+  size-adjust: 104%;
+  ascent-override: 98%;
+  descent-override: 31%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Host Grotesk Fallback Android';
+  src: local('Roboto');
+  font-weight: 200 900;
+  size-adjust: 104.6%;
+  ascent-override: 97.5%;
+  descent-override: 30.6%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Source Serif Fallback';
+  src: local('Georgia');
+  font-weight: 200 900;
+  size-adjust: 107.6%;
+  ascent-override: 96.6%;
+  descent-override: 31.6%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Source Serif Fallback';
+  src: local('Georgia Italic');
+  font-style: italic;
+  font-weight: 200 900;
+  size-adjust: 97.7%;
+  ascent-override: 106.5%;
+  descent-override: 34.8%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Source Serif Fallback Android';
+  src: local('Noto Serif');
+  font-weight: 200 900;
+  size-adjust: 99.4%;
+  ascent-override: 104.6%;
+  descent-override: 34.2%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Source Serif Fallback Android';
+  src: local('Noto Serif Italic');
+  font-style: italic;
+  font-weight: 200 900;
+  size-adjust: 95%;
+  ascent-override: 109.5%;
+  descent-override: 35.8%;
+  line-gap-override: 0%;
+}

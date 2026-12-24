@@ -8,11 +8,11 @@ import { url } from '../lib/site';
 
 const posters = {learn, people, sources, daily};
 const names = {learn:'controller', people:'microphone', sources:'manuals', daily:'counter'};
-interface Props { art: keyof typeof posters; eager?: boolean }
-const { art, eager } = Astro.props;
+interface Props { art: keyof typeof posters; eager?: boolean; sizes?: string }
+const { art, eager, sizes = '30rem' } = Astro.props;
 ---
 <div class="studio-object" data-object={art} data-model={url('models/' + art + '.glb')}>
-  <Image src={posters[art]} alt="" loading={eager ? 'eager' : 'lazy'} quality={86} width={480} />
+  <Image src={posters[art]} alt="" loading={eager ? 'eager' : 'lazy'} quality={86} widths={[240, 480]} width={480} sizes={sizes} />
   <button type="button" hidden aria-label={'Rotate ' + names[art]} title="Drag to turn or tap to spin">
     <canvas width="640" height="480" aria-hidden="true"></canvas>
   </button>

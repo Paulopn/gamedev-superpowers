@@ -282,7 +282,7 @@ export function mountLesson(root: HTMLElement) {
     if (target === contents) contents.close();
   });
   root.dataset.ready = '';
-  contentsOpen.hidden = dock.hidden = false;
+  dock.hidden = false;
   const { index, target } = stepFor(location.hash);
   if (index > 0 || (index === 0 && target !== steps[0])) {
     show(index, target);
