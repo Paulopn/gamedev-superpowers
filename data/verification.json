@@ -24763,5 +24763,125 @@
   "final": "https://gameworldobserver.com/2022/09/13/riftbreaker-metal-terror-dlc-sales-steam-wishlists",
   "blocked": false,
   "page_title": "Massive success of The Riftbreaker’s DLC proves importance of wishlists and post-launch support | Game World Observer"
+ },
+ "https://store.steampowered.com/news/app/4421010/view/1832700592800834": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4421010/view/1832700592800834",
+  "blocked": false,
+  "page_title": "Bills Must Be Paid - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4421010/view/1839041357024675": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4421010/view/1839041357024675",
+  "blocked": false,
+  "page_title": "Bills Must Be Paid - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4421010/view/1839676055891312": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4421010/view/1839676055891312",
+  "blocked": false,
+  "page_title": "Bills Must Be Paid - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1296610/view/3887130640406461602": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1296610/view/3887130640406461602",
+  "blocked": false,
+  "page_title": "Peglin - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1296610/view/5875595438707003181": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1296610/view/5875595438707003181",
+  "blocked": false,
+  "page_title": "Peglin - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1296610/view/4032392655106279161": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1296610/view/4032392655106279161",
+  "blocked": false,
+  "page_title": "Peglin - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4421010/view/1835236783571085": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4421010/view/1835236783571085",
+  "blocked": false,
+  "page_title": "Bills Must Be Paid - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1296610/view/4032396530949697243": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1296610/view/4032396530949697243",
+  "blocked": false,
+  "page_title": "Peglin - Steam News Hub"
+ },
+ "https://en.wikipedia.org/wiki/Peglin": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Peglin",
+  "blocked": false,
+  "page_title": "Peglin - Wikipedia"
+ },
+ "https://store.steampowered.com/app/4421010/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/4421010/",
+  "blocked": false,
+  "page_title": "Save 30% on Bills Must Be Paid on Steam"
+ },
+ "https://howtomarketagame.com/2026/08/20/part-2-the-week-of-the-golden-age/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2026/08/20/part-2-the-week-of-the-golden-age/",
+  "blocked": false,
+  "page_title": "Part 2: The Week of the Golden Age &#8211; How To Market A Game"
+ },
+ "https://howtomarketagame.com/2022/05/04/how-peglin-made-1049413-in-1-week/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2022/05/04/how-peglin-made-1049413-in-1-week/",
+  "blocked": false,
+  "page_title": "How Peglin Made $1,049,413 in 1 week. &#8211; How To Market A Game"
+ },
+ "https://rikegames.com/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://rikegames.com/",
+  "blocked": false,
+  "page_title": "Rike Games: Indie Games on Steam, Mobile &amp; Web"
+ },
+ "https://www.jestr.gg/case-studies/iron-nest": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.jestr.gg/case-studies/iron-nest",
+  "blocked": false,
+  "page_title": "IRON NEST: Heavy Turret Simulator"
+ },
+ "https://www.jestr.gg/case-studies/gambonanza": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.jestr.gg/case-studies/gambonanza",
+  "blocked": false,
+  "page_title": "Gambonanza"
  }
 }

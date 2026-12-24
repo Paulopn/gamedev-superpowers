@@ -29,10 +29,10 @@
   ["Funding", null],
   ["Time to make", "About a year", "They call it a mad rush of a year.", "launch"],
   ["Audience before", "None", "Their channels had zero followers when the first clips went up.", "devlog"],
-  ["Ad spend", "About $750 on all marketing", "at the time of the interview, before launch. They say it was not really worth it. Meta's Ad Library shows ads by the game from the June demo on. Their cost is not public. [[ads]]", "former"],
+  ["Ad spend", "About $750 before launch", "and they say it was not really worth it. Later they ran ads on Facebook and Instagram, and paid 79 creators for short videos. What that cost is not public. [[ads]] [[jestr]]", "former"],
   ["Engine", null],
   ["Price", "$19.99", "25 percent off at launch. [[launch]]", "price"],
-  ["Sold", "365,000+", "copies by August 11, five days after launch. Only 4 percent were given back.", "gdco"]
+  ["Sold", "500,000+", "copies in two weeks, says Jestr. It was over 365,000 after five days, and only 4 percent were given back. [[jestr]]", "gdco"]
  ],
  "story": [
   {
@@ -117,6 +117,7 @@
    "gain": ["250,000+", "copies in under three days"],
    "clip": [257299409, 33.5],
    "text": [
+    "A week before launch ==79 creators== got new footage and a date to wait for. They were paid for their views. Sixty videos went up in the first 24 hours, and all 91 together got ==12.1 million views==. [[jestr]]",
     "They raised the discount from 20 to 25 percent as a thank you. In less than three days ==more than 250,000 people== had bought it. [[launch]] [[gdco]]",
     "Their Discord had ==70,000 members== by then. [[launch]]",
     "Five days after launch the count was ==over 365,000 copies== and $4.7 million before Steam's share. [[gdco]]"
@@ -127,10 +128,11 @@
   { "name": "Short clips", "did": "Mechanical parts in motion, with old marches, on every platform.", "brought": "The first push, and many copies made by strangers", "source": "gdco" },
   { "name": "Open test on Discord", "did": "Anybody could join and get a key for about eight days.", "brought": "A clip with a million views, and a day with 10,000 wishlists", "source": "former" },
   { "name": "Next Fest", "did": "Saved for June, with the demo out in the first minute.", "brought": "Over 700,000 players", "source": "gdco" },
-  { "name": "Open chats", "did": "Fans could read the two developers talk about the game, and answer with emoji only.", "brought": "People who already cared when the test opened", "source": "former" }
+  { "name": "Open chats", "did": "Fans could read the two developers talk about the game, and answer with emoji only.", "brought": "People who already cared when the test opened", "source": "former" },
+  { "name": "Paid short videos", "did": "Creators got footage a week before launch, and one date for all.", "brought": "12.1 million views on 91 videos", "source": "jestr" }
  ],
  "misses": [
-  { "text": "The $750 spent on marketing was not really worth it, they say.", "source": "former" },
+  { "text": "The $750 they spent before launch was not really worth it, they say.", "source": "former" },
   { "text": "The first short clip did nothing.", "source": "former" },
   { "text": "They had planned the demo for February. It took until June.", "source": "devlog" }
  ],
@@ -144,6 +146,7 @@
   "Pick music that tells people the setting.",
   "Hold an open test months before launch, and treat it as a rehearsal.",
   "You can enter Next Fest only once. Wait until the demo is ready.",
+  "If you pay creators, give them footage a week early and one date for all.",
   "Say no in public. People trust it."
  ],
  "quotes": [
@@ -153,6 +156,7 @@
  "sources": [
   { "id": "former", "kind": "article", "title": "Too niche, said everyone", "by": "Indieformer, with Nick Talmers Nieuwoudt and Dominik Latos", "year": 2026, "url": "https://indieformer.com/notes/iron-nest-frontline/", "first": true, "why": "The two on clips, the open test and saying no, before the launch." },
   { "id": "gdco", "kind": "article", "title": "How Iron Nest sold >250k copies in less than 3 days", "by": "Simon Carless, GameDiscoverCo", "year": 2026, "url": "https://newsletter.gamediscover.co/p/how-iron-nest-sold-250k-copies-in", "why": "The numbers from the developers, for the demo and the first five days." },
+  { "id": "jestr", "kind": "article", "title": "IRON NEST: case study", "by": "Jestr", "year": 2026, "url": "https://www.jestr.gg/case-studies/iron-nest", "why": "The paid creator campaign at launch, by the company that ran it." },
   { "id": "first", "kind": "article", "title": "A small step for mankind, but a giant one for us!", "by": "Nick and Dominik", "year": 2025, "url": "https://store.steampowered.com/news/app/2950790/view/1810503566577775", "why": "The first hundred." },
   { "id": "devlog", "kind": "article", "title": "DEVLOG #1", "by": "Nick and Dominik", "year": 2025, "url": "https://store.steampowered.com/news/app/2950790/view/1815034433006519", "why": "Written while the first clips were taking off." },
   { "id": "nestfest", "kind": "article", "title": "NEST FEST on Discord", "by": "Nick and Dominik", "year": 2026, "url": "https://store.steampowered.com/news/app/2950790/view/1825093633192347", "why": "How the open test worked." },

@@ -31,7 +31,7 @@
   ["Funding", null],
   ["Time to make", null],
   ["Audience before", "12 subscribers", "on YouTube, on the day the trailer went up.", "automaton"],
-  ["Ad spend", null],
+  ["Ad spend", "Paid short videos", "The publisher Sidekick paid 69 creators through Jestr for the launch. What it cost is not public.", "jestr"],
   ["Engine", null],
   ["Price", "$14.99", "on Steam.", "steam"],
   ["Sold", "200,000", "in two weeks, 70,000 of them on phones. The developer kept about $220,000 after taxes and fees.", "automaton"]
@@ -88,6 +88,7 @@
    "text": [
     "On May 1 it had about 200,000 wishlists and came out on Steam, iOS and Android ==on the same day==. It sold 20,000 copies in 24 hours, 50,000 in four days and ==100,000 in eight==. After two weeks Steam stood at about 130,000 and phones at another 70,000. [[automaton]]",
     "One of the two publishers, Stray Fawn, had tried the same thing with its own Dungeon Clawler: when a game is all over YouTube, ==viewers look for it on their phone== as well. [[tyroller]]",
+    "Many people saw a chessboard and moved on. So 69 paid creators said in the first seconds that ==you do not have to be good at chess==. Their 106 videos got ==3.5 million views==. [[jestr]]",
     "Wishlists went on growing after release, past 300,000, from clips and streams. [[automaton]]"
    ]
   }
@@ -96,6 +97,7 @@
   { "name": "YouTube", "did": "One reveal trailer, on a channel with 12 subscribers.", "brought": "580,000 views and most of the early wishlists, with X", "source": "automaton" },
   { "name": "TactiCon", "did": "An early, buggy demo in a strategy festival on Steam.", "brought": "6,240 in a week", "source": "automaton" },
   { "name": "Steam Next Fest", "did": "The February 2026 edition, two months before release.", "brought": "About 38,000", "source": "automaton" },
+  { "name": "Paid short videos", "did": "Creators explained the game with chess and Balatro, in the first seconds.", "brought": "3.5 million views on 106 videos", "source": "jestr" },
   { "name": "Clips and streams", "did": "Players and streamers posted after launch.", "brought": "More than 100,000 after release", "source": "automaton" }
  ],
  "misses": [
@@ -110,6 +112,7 @@
   "If a trailer gets a few thousand views and stops, take that as an answer about the idea.",
   "Enter a festival for your genre before the big one, and let it find the bugs.",
   "Keep Next Fest for the last months before release.",
+  "Find out what scares people away from your game, and answer that in the first seconds of the video.",
   "If the game fits a phone, release it there on the same day."
  ],
  "quotes": [
@@ -118,6 +121,7 @@
  "lessons": ["store-page-and-wishlists"],
  "sources": [
   { "id": "automaton", "kind": "article", "title": "Solo indie dev whose breakout hit sold 200,000 units in two weeks shares detailed breakdown of sales and what boosted Wishlists", "by": "Automaton, quoting Blukulélé", "year": 2026, "url": "https://automaton-media.com/en/news/it-still-feels-a-bit-random-honestly-solo-indie-dev-whose-breakout-hit-sold-200000-units-in-two-weeks-shares-detailed-breakdown-of-sales-and-what-boosted-wishli/", "first": true, "why": "Goes through the thread in which the developer published every number." },
+  { "id": "jestr", "kind": "article", "title": "Gambonanza: case study", "by": "Jestr", "year": 2026, "url": "https://www.jestr.gg/case-studies/gambonanza", "why": "The paid creator campaign at launch, by the company that ran it." },
   { "id": "tyroller", "kind": "video", "title": "Marketing Indie Games as a Developer vs. Publisher", "by": "Jonas Tyroller, Philomena Schwab", "year": 2025, "url": "https://www.youtube.com/watch?v=NDaZ8sqRnZM", "why": "The publisher's co-founder on releasing for PC and phones on one day." },
   { "id": "pocket", "kind": "article", "title": "Gambonanza developer: \"I'm no chess expert\"", "by": "Pocket Gamer", "year": 2026, "url": "https://www.pocketgamer.com/gambonanza/developer-interview", "why": "Where the idea came from, and why it went to phones." },
   { "id": "steam", "kind": "article", "title": "Gambonanza on Steam", "by": "Blukulélé", "year": 2026, "url": "https://store.steampowered.com/app/3509230/", "why": "The price in the United States, read in December 2026." }

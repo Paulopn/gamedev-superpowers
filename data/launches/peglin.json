@@ -1,0 +1,158 @@
+{
+ "game": "Peglin",
+ "studio": "Red Nexus Games",
+ "genre": "Pachinko roguelike",
+ "steam": 1296610,
+ "released": "2022-04-25",
+ "title": "How Peglin went from 485 wishlists to 76,000",
+ "strategy": "Keep the demo up for good, improve it all the time, and enter every online festival.",
+ "takeaway": "For a year almost nobody noticed. The demo stayed up, and the people who found it kept coming back.",
+ "tldr": {
+  "play": "A game jam idea became ==a Steam demo that stayed online==. The team fixed what players tripped over and took the demo to every online festival.",
+  "payoff": "==76,000 wishlists on launch day== and 80,204 copies sold in the first week.",
+  "catch": "It took two years. The first five months on Steam ==brought 485 wishlists==, and about a dozen publishers were not interested.",
+  "steal": "==Leave your demo up== after the festival ends. Small streamers may find it months later."
+ },
+ "wishlists": {
+  "total": "76,000",
+  "when": "on launch day",
+  "points": [
+   ["2020-10-07", 485, "htmag", "Before the first Steam festival"],
+   ["2020-10-14", 869, "htmag", "After the festival", true],
+   ["2022-04-18", 66000, "htmag", "A week before launch"],
+   ["2022-04-25", 76000, "htmag", "Launch day"]
+  ]
+ },
+ "setup": [
+  ["Team", "4 people", "Two programmers, an artist and a musician. Only one worked on it full time.", "htmag"],
+  ["Publisher", "Self-published in the West", "IndieArk did publishing and translation for Japan, Korea and China.", "htmag"],
+  ["Experience", "Almost 10 years", "Dylan Gedig had been an engineer at free-to-play companies, and had made 10 small games and one on Steam.", "htmag"],
+  ["Funding", "Day jobs", "Gedig left a full-time job in August 2021, when the demo took off.", "thanks"],
+  ["Time to make", "About 2 years", "From the store page in May 2020 to Early Access. The jam version is from 2019.", "htmag"],
+  ["Audience before", "Almost none", "Their earlier Steam game had 7 reviews.", "htmag"],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$19.99", "with 10 percent off at launch.", "htmag"],
+  ["Sold", "80,204 in a week", "and 400,000 in the first year of Early Access. [[wiki]]", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "Goblin Drop",
+   "at": "2019-06",
+   "when": "2019",
+   "clip": [257052541, 3],
+   "text": [
+    "A goblin game was made in ==48 hours== at a game jam. The team had another project going, but testers found it gloomy. They kept asking for more levels of this one. [[htmag]]",
+    "The theme of the jam was \"Fall\", so Gedig and the artist thought of ==pinball and pachinko==. [[wiki]]",
+    "The game was put aside for a few months. What changed that was people ==asking, again and again==, if more was coming. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A page nobody visits",
+   "at": "2020-05-01",
+   "gain": ["485", "wishlists in five months"],
+   "clip": [257052541, 9],
+   "text": [
+    "The pandemic kept everyone at home, so they decided to make it a real game. The Steam page went up on May 1. In five months it got ==485 wishlists==. [[htmag]]",
+    "The team wanted ==something light to work on== while they were stuck inside. [[thanks]]",
+    "They also wrote to ==about a dozen publishers== that year. Some said no, and most never answered. [[htmag]]"
+   ]
+  },
+  {
+   "title": "The first festival",
+   "at": "2020-10-07",
+   "gain": ["384", "wishlists in a week"],
+   "clip": [257052541, 27.5],
+   "watch": [
+    { "where": "Steam", "what": "Read why it moved", "url": "https://store.steampowered.com/news/app/1296610/view/3887130640406461602" }
+   ],
+   "text": [
+    "The demo was in Steam's autumn festival. It brought ==384 wishlists== in a week, which nearly doubled the total. Then they did the thing that mattered most: ==they left the demo up==. [[htmag]]",
+    "==Small streamers== began to find it, very slowly. One of them said on stream that the cute picture on the store page was the reason to click. [[htmag]]",
+    "In November the team moved Early Access to 2021, because the balance was not good enough to ask money for it. They watched streams to see ==where players got stuck==. [[delay]]"
+   ]
+  },
+  {
+   "title": "PAX, then Tiny Teams",
+   "at": "2021-07-07",
+   "clip": [257052541, 25],
+   "watch": [
+    { "where": "Steam", "what": "Read the thank you", "url": "https://store.steampowered.com/news/app/1296610/view/4032396530949697243" }
+   ],
+   "text": [
+    "Peglin was one of ==20 games in the PAX online showcase==, and the wishlists started to climb. In August it was in Tiny Teams, a festival by Yogscast. [[pax]] [[thanks]] [[htmag]]",
+    "The team had spent the months before that on the demo, with things like ==saving a run==. [[pax]]",
+    "Streamers now came back every time there was an update. Gedig wrote that the past weeks had been crazy, and ==left a full-time job== that same week. [[htmag]] [[thanks]]"
+   ]
+  },
+  {
+   "title": "Publishers write back",
+   "at": "2021-08-24",
+   "clip": [257052541, 45],
+   "text": [
+    "Publishers who never answered in 2020 now had time for a call. The team decided ==not to have a publisher in the West==. [[htmag]]",
+    "One wrote on August 24 that ==a broken form on its website== had been the problem. [[htmag]]",
+    "IndieArk took care of ==Japan, Korea and China==, with the translation. Gedig was happy with how that went. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Every week, somebody plays",
+   "at": "2022-04-18",
+   "when": "Winter and spring",
+   "gain": ["66,000", "wishlists a week before launch"],
+   "clip": [257052541, 40],
+   "text": [
+    "They entered ==a lot of online festivals==, and each one brought thousands of wishlists. One small streamer played the demo again and again. Fans even made mods for it. [[htmag]]",
+    "Half of the demo players stayed for ==67 minutes or more==. In a survey of 80 games the middle was 25 minutes. [[htmag]]",
+    "None of the videos by that streamer, Sifd, passed 10,000 views. Together they sent ==a steady flow of people==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A million dollars in a week",
+   "at": "2022-04-25",
+   "gain": ["80,204", "copies in a week"],
+   "clip": [257052541, 56.5],
+   "watch": [
+    { "where": "Steam", "what": "Read the launch post", "url": "https://store.steampowered.com/news/app/1296610/view/4348797798083940551" }
+   ],
+   "text": [
+    "Early Access started at $19.99, which is a lot for a game with three areas. ==The free demo stayed up==. In a week ==80,204 people== bought it. [[htmag]]",
+    "That is $1,049,413 before Steam takes its part. Of those buyers, ==51,205 had never put it on their wishlist==. [[htmag]]",
+    "Some reviews complained about ==the price and the few areas==. Version 1.0 came more than two years later. [[htmag]] [[one]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Online festivals", "did": "They entered as many as they could find, always with the demo.", "brought": "Thousands of wishlists each", "source": "htmag" },
+  { "name": "Demo", "did": "It stayed online from the first festival until after launch.", "brought": "Over 75,000 players before launch", "source": "htmag" },
+  { "name": "Small streamers", "did": "They played it week after week, often without being asked.", "brought": "A steady flow. No separate number", "source": "htmag" },
+  { "name": "Press", "did": "A Kotaku writer asked for tips on Twitter and then named the game in an article.", "brought": "About 200 wishlists", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "The store page alone brought 485 wishlists in five months.", "source": "htmag" },
+  { "text": "Social media did very little. The studio had 1,126 followers on Twitter at launch.", "source": "htmag" },
+  { "text": "Early Access was planned for 2020 and came in 2022.", "source": "delay" }
+ ],
+ "luck": [
+  "Physical shows were closed, so online festivals had everybody's attention.",
+  "Streamers like roguelikes, because they can play them for months."
+ ],
+ "copy": [
+  "Work on the idea people keep asking about, even if it is not your main project.",
+  "Leave the demo up, and keep fixing it.",
+  "Look up how long people play your demo. An hour is a very good sign.",
+  "Say plainly what your game is a mix of. PC Gamer used their line word for word."
+ ],
+ "quotes": [
+  { "text": "it was all just kind of adding, adding stuff to this very small fire and then eventually it all just took off.", "by": "Dylan Gedig, Red Nexus Games", "source": "htmag" }
+ ],
+ "lessons": ["store-page-and-wishlists", "early-access", "combinatorial-ideation"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "How Peglin Made $1,049,413 in 1 week.", "by": "Chris Zukowski, How To Market A Game", "year": 2022, "url": "https://howtomarketagame.com/2022/05/04/how-peglin-made-1049413-in-1-week/", "first": true, "why": "The whole story with the numbers, told with the developer." },
+  { "id": "delay", "kind": "article", "title": "Peglin Early Access in 2021", "by": "Red Nexus Games", "year": 2020, "url": "https://store.steampowered.com/news/app/1296610/view/3887130640406461602", "why": "Why the first date was not kept." },
+  { "id": "pax", "kind": "article", "title": "Peglin is in the PAX Indie Showcase!", "by": "Red Nexus Games", "year": 2021, "url": "https://store.steampowered.com/news/app/1296610/view/4032392655106279161", "why": "What was new in the demo for the show." },
+  { "id": "thanks", "kind": "article", "title": "An Update & A Thank You!", "by": "Red Nexus Games", "year": 2021, "url": "https://store.steampowered.com/news/app/1296610/view/4032396530949697243", "why": "The week it took off, and the day job." },
+  { "id": "one", "kind": "article", "title": "Peglin 1.0 and Switch release", "by": "Red Nexus Games", "year": 2024, "url": "https://store.steampowered.com/news/app/1296610/view/5875595438707003181", "why": "The date of version 1.0." },
+  { "id": "wiki", "kind": "article", "title": "Peglin", "by": "Wikipedia", "year": 2026, "url": "https://en.wikipedia.org/wiki/Peglin", "why": "The game jam, and sales in the first year." }
+ ]
+}
