@@ -140,7 +140,10 @@ const isCurrent = (matches?: string[]) => Boolean(matches?.some((m) => pathname.
     color: var(--color-text);
   }
   .brand :global(.logo) { height: var(--size-logo); }
-  @media (width < 40rem) { .brand :global(.logo) { height: var(--size-logo-small); } }
+  @media (width < 40rem) {
+    .brand { min-width: 0; }
+    .brand :global(.logo) { width: 100%; height: auto; max-height: var(--size-logo-small); }
+  }
   .retro .bar { gap: var(--space-7); }
   .retro .desktop-nav { gap: var(--space-6); }
   .retro .desktop-nav a, .search {

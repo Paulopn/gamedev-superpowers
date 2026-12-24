@@ -1,13 +1,18 @@
 {
  "game": "Gambonanza",
  "studio": "Blukulélé",
- "team": "One developer, with Stray Fawn Studio and Sidekick Interactive as publishers",
  "genre": "Chess roguelike",
  "steam": 3509230,
  "released": "2026-05-01",
  "title": "How Gambonanza got to 200,000 wishlists from a channel with 12 subscribers",
  "strategy": "Open the store page with a trailer that explains the joke at once, then enter Steam events, even with a demo that still breaks.",
  "takeaway": "The two games before it had 115 and about 2,000 wishlists at launch. The developer was the same. The idea was different.",
+ "tldr": {
+  "play": "Opened the store page with a trailer that ==explains the joke at once==, then entered Steam events, even with a demo that still broke.",
+  "payoff": "3,500 wishlists in five days from a channel with ==12 subscribers==, ==200,000== at launch.",
+  "catch": "YouTube chose to recommend that trailer. The developer has looked for the reason and ==calls it random==.",
+  "steal": "Post the trailer even if nobody follows you. If it stops at a few thousand views, that is ==an answer about the idea==."
+ },
  "wishlists": {
   "total": "200,000",
   "when": "at launch",
@@ -19,45 +24,70 @@
    ["2026-05-01", 200000, "automaton", "Launch"]
   ]
  },
- "facts": [
-  ["Subscribers when the trailer went up", "12"],
-  ["Views on that trailer", "About 580,000"],
-  ["Wishlists that became sales", "12.1 percent after two weeks"],
-  ["Kept by the developer", "About $220,000 after taxes and fees"]
+ "setup": [
+  ["Team", "1 person", "Blukulélé, working alone.", "automaton"],
+  ["Publisher", "Stray Fawn and Sidekick", "Stray Fawn had released Dungeon Clawler on phones, and saw the same chance here.", "pocket"],
+  ["Experience", "Third release", "After three years of making mobile games for a living.", "pocket"],
+  ["Funding", null],
+  ["Time to make", null],
+  ["Audience before", "12 subscribers", "on YouTube, on the day the trailer went up.", "automaton"],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$14.99", "on Steam.", "steam"],
+  ["Sold", "200,000", "in two weeks, 70,000 of them on phones. The developer kept about $220,000 after taxes and fees.", "automaton"]
  ],
  "story": [
   {
    "title": "Two games nobody bought",
+   "at": "2024-06",
+   "when": "Before 2025",
+   "gain": ["115", "wishlists for the first game at launch"],
+   "clip": [257295599, 5],
    "text": [
-    "Before this, Blukulélé released a twin-stick shooter and a tower defense game. They launched with about 115 and 2,000 wishlists, and together sold fewer than 700 copies. Their trailers had a few thousand views each. [[automaton]]"
+    "Before this, Blukulélé released a twin-stick shooter and a tower defense game. They launched with about 115 and 2,000 wishlists, and together ==sold fewer than 700 copies==. Their trailers had a few thousand views each. [[automaton]]"
    ]
   },
   {
    "title": "Then a trailer on an empty channel",
+   "at": "2025-03",
+   "gain": ["10,000", "wishlists in three weeks"],
+   "clip": [257295599, 10.8],
    "text": [
-    "Gambonanza is chess as a roguelike: the pieces are familiar, the rules get bent. The store page opened in the spring of 2025 together with a reveal trailer, on a YouTube channel with 12 subscribers. YouTube started to recommend it, and X picked it up as well. [[automaton]]",
-    "The page had 3,500 wishlists after five days and 10,000 within three weeks, at more than 1,000 a day in the best stretch. The trailer has since passed half a million views. [[automaton]]",
-    "Blukulélé has looked for the reason and not found one. Asked about it a year later, the answer was that it still feels a bit random. [[automaton]]"
+    "Gambonanza is chess as a roguelike: ==the pieces are familiar, the rules get bent==. The store page opened in the spring of 2025 together with a reveal trailer, on a YouTube channel with ==12 subscribers==. YouTube started to recommend it, and X picked it up as well. [[automaton]]",
+    "The page had 3,500 wishlists after five days and ==10,000 within three weeks==, at more than 1,000 a day in the best stretch. The trailer has since passed half a million views. [[automaton]]",
+    "Blukulélé has looked for the reason and not found one. Asked about it a year later, the answer was that it still feels ==a bit random==. [[automaton]]"
    ]
   },
   {
    "title": "A buggy demo in a small festival",
+   "at": "2025-07",
+   "gain": ["+6,240", "wishlists in a week"],
+   "clip": [257295599, 24],
    "text": [
-    "In July 2025 the strategy festival TactiCon ran on Steam. The demo was early and had bugs, and Blukulélé was nervous about sending it. The week brought 6,240 wishlists. [[automaton]]",
+    "In July 2025 the strategy festival TactiCon ran on Steam. The demo was early and ==had bugs==, and Blukulélé was nervous about sending it. The week brought ==6,240 wishlists==. [[automaton]]",
     "A festival like that is small, but everybody who opens it already likes strategy games. [[automaton]]"
    ]
   },
   {
    "title": "Next Fest, late",
+   "at": "2026-02",
+   "gain": ["+38,000", "wishlists during Next Fest"],
+   "clip": [257295599, 43.5],
    "text": [
-    "The game waited for Steam Next Fest until February 2026, about two months before release. It went in with around 100,000 wishlists and came out with 138,000. Blukulélé counts Steam events among the most effective things they did. [[automaton]]"
+    "The game waited for Steam Next Fest until February 2026, ==about two months before release==. It went in with around 100,000 wishlists and ==came out with 138,000==. Blukulélé counts Steam events among the most effective things they did. [[automaton]]"
    ]
   },
   {
    "title": "Launch, on the phone too",
+   "at": "2026-05-01",
+   "gain": ["20,000", "copies in 24 hours"],
+   "clip": [257295599, 50.5],
+   "watch": [
+    { "where": "X", "what": "Blukulélé's thread with the real numbers", "url": "https://twitter.com/Blukulele/status/2056661597817352439" }
+   ],
    "text": [
-    "On May 1 it had about 200,000 wishlists and came out on Steam, iOS and Android on the same day. It sold 20,000 copies in 24 hours, 50,000 in four days and 100,000 in eight. After two weeks Steam stood at about 130,000 and phones at another 70,000. [[automaton]]",
-    "One of the two publishers, Stray Fawn, had tried the same thing with its own Dungeon Clawer: when a game is all over YouTube, viewers look for it on their phone as well. [[tyroller]]",
+    "On May 1 it had about 200,000 wishlists and came out on Steam, iOS and Android ==on the same day==. It sold 20,000 copies in 24 hours, 50,000 in four days and ==100,000 in eight==. After two weeks Steam stood at about 130,000 and phones at another 70,000. [[automaton]]",
+    "One of the two publishers, Stray Fawn, had tried the same thing with its own Dungeon Clawler: when a game is all over YouTube, ==viewers look for it on their phone== as well. [[tyroller]]",
     "Wishlists went on growing after release, past 300,000, from clips and streams. [[automaton]]"
    ]
   }
@@ -85,12 +115,11 @@
  "quotes": [
   { "text": "It still feels a bit random to me honestly.", "by": "Blukulélé, on why the trailer spread", "source": "automaton" }
  ],
- "posts": [
-  { "where": "X", "what": "Blukulélé's thread with the real numbers", "url": "https://twitter.com/Blukulele/status/2056661597817352439" }
- ],
  "lessons": ["store-page-and-wishlists"],
  "sources": [
   { "id": "automaton", "kind": "article", "title": "Solo indie dev whose breakout hit sold 200,000 units in two weeks shares detailed breakdown of sales and what boosted Wishlists", "by": "Automaton, quoting Blukulélé", "year": 2026, "url": "https://automaton-media.com/en/news/it-still-feels-a-bit-random-honestly-solo-indie-dev-whose-breakout-hit-sold-200000-units-in-two-weeks-shares-detailed-breakdown-of-sales-and-what-boosted-wishli/", "first": true, "why": "Goes through the thread in which the developer published every number." },
-  { "id": "tyroller", "kind": "video", "title": "Marketing Indie Games as a Developer vs. Publisher", "by": "Jonas Tyroller, Philomena Schwab", "year": 2025, "url": "https://www.youtube.com/watch?v=NDaZ8sqRnZM", "why": "The publisher's co-founder on releasing for PC and phones on one day." }
+  { "id": "tyroller", "kind": "video", "title": "Marketing Indie Games as a Developer vs. Publisher", "by": "Jonas Tyroller, Philomena Schwab", "year": 2025, "url": "https://www.youtube.com/watch?v=NDaZ8sqRnZM", "why": "The publisher's co-founder on releasing for PC and phones on one day." },
+  { "id": "pocket", "kind": "article", "title": "Gambonanza developer: \"I'm no chess expert\"", "by": "Pocket Gamer", "year": 2026, "url": "https://www.pocketgamer.com/gambonanza/developer-interview", "why": "Where the idea came from, and why it went to phones." },
+  { "id": "steam", "kind": "article", "title": "Gambonanza on Steam", "by": "Blukulélé", "year": 2026, "url": "https://store.steampowered.com/app/3509230/", "why": "The price in the United States, read in December 2026." }
  ]
 }

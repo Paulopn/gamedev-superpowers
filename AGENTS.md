@@ -109,6 +109,7 @@ Run the checks for what you changed, once, at the end. Do not run a passing chec
 | A demo | `python tools/demo_shot.py <slug> out.png` and look at the PNG. Then `python tools/posters.py --only <slug>` saves the still picture the site shows until the demo runs |
 | The look of a page | `python tools/page_shots.py <folder> --pages home,lessons/coyote-time` for desktop and phone, dark and light |
 | A game in `data/cases.json` or `data/launches/` | Name its cover in `data/covers.json`, then `python tools/covers.py --only "<game>"`. A game without a cover gets a printed label |
+| A `clip` in `data/launches/` | `python tools/footage.py --only <slug>` cuts the silent loop from the trailer on Steam. Look at it, because the second in the data can fall on a fade |
 | A console in `data/consoles.json` | Name its Wikimedia Commons photo in `data/console-photos.json`, run `python tools/consoles.py --only <slug>` and look at the picture |
 | A source | `python tools/check_refs.py --new` checks the sources `data/verification.json` does not hold yet. Without `--new` it fetches every source again and rewrites the file |
 | Ready for a pull request | `python tools/test.py`. It runs every demo and tries the plugin's search and hook |

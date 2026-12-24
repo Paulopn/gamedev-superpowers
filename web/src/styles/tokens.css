@@ -178,6 +178,9 @@
   --duration-step: 260ms;
   --duration-point: 900ms;
 
+  /* A vertical post in the story of a campaign */
+  --size-post: 21rem;
+
   /* Case-study cartridges */
   --size-cartridge: 12rem;
   --size-cartridge-hero: clamp(15rem, 27vw, 20rem);

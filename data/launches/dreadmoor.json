@@ -1,69 +1,117 @@
 {
  "game": "DREADMOOR",
  "studio": "Dream Dock",
- "team": "A small studio, with Digital Vortex as publisher since the fall of 2025",
  "genre": "First-person fishing horror",
  "steam": 3629430,
  "released": "2026-11-09",
  "title": "How DREADMOOR tripled its wishlists in half a year without a demo",
  "strategy": "Post short vertical videos every week whether or not there is news, and tie each event to a push on every channel at once.",
  "takeaway": "Five spikes, each from a different place. The two biggest weeks after the show came from other people's channels, and each spike made the next one easier.",
+ "tldr": {
+  "play": "Posted short vertical videos ==every week, news or not==, and tied every event to a push on all channels at once.",
+  "payoff": "70,000 wishlists became 200,000 in half a year, and more than ==750,000== at launch.",
+  "catch": "DREDGE had already taught players to want this, and ==a publisher's marketing team== worked on it full-time.",
+  "steal": "Write to the ==one person whose audience is yours==. One unpaid post brought 10,000 wishlists in a day."
+ },
  "wishlists": {
-  "total": "200,000",
-  "when": "in May 2026, half a year before Early Access",
+  "total": "750,000+",
+  "when": "at launch",
   "points": [
    ["2025-10-01", 70000, "wn", "Concept and atmosphere alone", true],
    ["2026-02-20", 88000, "wn", "IGN Fan Fest begins", true],
    ["2026-03-20", 132000, "wn", "A month later", true],
-   ["2026-05-31", 200000, "wn", "Indie Game Joe, Indie Games Hub", true]
+   ["2026-05-31", 200000, "wn", "Indie Game Joe, Indie Games Hub", true],
+   ["2026-11-09", 750000, "kg", "Early Access", true]
   ]
  },
- "facts": [
-  ["Public demo", "None"],
-  ["Best day", "10,000, from one creator's posts"],
-  ["A normal day by May", "1,500 to 2,000 wishlists"],
-  ["Paid for that creator's posts", "Nothing"]
+ "setup": [
+  ["Team", "Remote studio", "Dream Dock's people live in different countries and came from studios like Saber, Owlcat and Playrix. How many there are is not public.", "eneba"],
+  ["Publisher", "Digital Vortex", "Signed in the fall of 2025. The announcement had brought many offers.", "eneba"],
+  ["Experience", "First game", "Before it, two years of contract work on games by others.", "cars"],
+  ["Funding", "Savings, then a publisher", "The founders sold two cars. They expected to need at least $700,000.", "cars"],
+  ["Time to make", "19 months", "from the announcement to Early Access.", "wn"],
+  ["Audience before", "None", "A new studio that nobody had heard of.", "eneba"],
+  ["Ad spend", "A little", "A few ads around IGN Fan Fest. The amount is not public.", "wn"],
+  ["Engine", null],
+  ["Price", "$19.99", "in Early Access.", "steam"],
+  ["Sold", "100,000+", "players in just over a week.", "news"]
  ],
  "story": [
   {
    "title": "One sentence did the first 70,000",
+   "at": "2025-04",
+   "when": "April to October 2025",
+   "gain": ["70,000", "wishlists from the idea and the mood"],
+   "clip": [257498485, 88],
    "text": [
-    "DREADMOOR was announced in April 2025: a horror game about fishing in a flooded world, seen in first person. The team sums up the hook as DREDGE from another perspective. When the publisher Digital Vortex joined in the fall, the page already had around 70,000 wishlists from the idea and the mood. [[wn]]",
+    "DREADMOOR was announced in April 2025: a horror game about fishing in a flooded world, seen in first person. The team sums up the hook as ==DREDGE from another perspective==. When the publisher Digital Vortex joined in the fall, the page already had ==around 70,000 wishlists== from the idea and the mood. [[wn]]",
     "This account comes from the publisher's marketing director, Irina Borodina, who published the numbers for each step. [[wn]]"
    ]
   },
   {
    "title": "Proving it was real",
+   "at": "2026-01",
+   "gain": ["+4,000", "wishlists in a week"],
+   "clip": [257498485, 26],
    "text": [
-    "After the trailer, people began to say that the game was fake. In January 2026 a closed playtest settled that. It was meant for technical feedback and hardly advertised, and it still brought 4,000 wishlists in a week. [[wn]]"
+    "After the trailer, people began to say that ==the game was fake==. In January 2026 a closed playtest settled that. It was meant for technical feedback and hardly advertised, and it still brought ==4,000 wishlists in a week==. [[wn]]"
    ]
   },
   {
    "title": "Making one show count four times",
+   "at": "2026-02",
+   "gain": ["+44,000", "wishlists in a month"],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the gameplay trailer", "url": "https://www.youtube.com/watch?v=jylioADWJVM" }
+   ],
    "text": [
-    "IGN Fan Fest is an online show that is free if you are accepted. DREADMOOR got in with a gameplay trailer in February. There was little content to show yet, so the trailer sold the atmosphere. [[wn]]",
-    "The show alone would have been one evening. The team sent the same trailer to people who make vertical videos, put out a press release, kept posting, and bought a few ads. One reel had nearly 300,000 views. In a month the count went up by 44,000. [[wn]]"
+    "IGN Fan Fest is an online show that is ==free if you are accepted==. DREADMOOR got in with a gameplay trailer in February. There was little content to show yet, so the trailer sold the atmosphere. [[wn]]",
+    "The show alone would have been one evening. The team sent ==the same trailer to people who make vertical videos==, put out a press release, kept posting, and bought a few ads. One reel had nearly 300,000 views. In a month the count ==went up by 44,000==. [[wn]]"
    ]
   },
   {
    "title": "A viral week with no news in it",
+   "at": "2026-04",
+   "gain": ["1M", "views with no news behind them"],
+   "clip": [257498485, 38.5],
    "text": [
-    "In April several short videos took off on TikTok and Reels at the same time, about a million views together. There was no trailer, event or announcement behind them. Borodina's explanation is that the team had posted without a break for months, and at some point the platforms started to show their videos to more people. New ones did better from then on. [[wn]]",
+    "In April several short videos took off on TikTok and Reels at the same time, about a million views together. There was ==no trailer, event or announcement behind them==. Borodina's explanation is that the team had ==posted without a break for months==, and at some point the platforms started to show their videos to more people. New ones did better from then on. [[wn]]",
     "In the same week IGN wrote about the build shown at PAX East. Together that made 13,000. [[wn]]"
    ]
   },
   {
    "title": "Asking one person",
+   "at": "2026-04",
+   "gain": ["+10,000", "wishlists on the day"],
+   "watch": [
+    { "where": "TikTok", "what": "Indie Game Joe's post", "url": "https://www.tiktok.com/@indiegamejoe/video/7631285410160823574" },
+    { "where": "X", "what": "The same post", "url": "https://twitter.com/IndieGameJoe/status/2046648983259361752" }
+   ],
    "text": [
-    "Indie Game Joe posts about small games on every platform, and many developers follow him. The team wrote to him, showed the game, and he liked it and posted. It cost nothing. [[wn]]",
-    "The posts passed 2.5 million views on the first day. That day brought 10,000 wishlists and the week more than 25,000. [[wn]]"
+    "Indie Game Joe posts about small games on every platform, and many developers follow him. The team wrote to him, showed the game, and he liked it and posted. ==It cost nothing==. [[wn]]",
+    "The posts passed 2.5 million views on the first day. That day brought ==10,000 wishlists== and the week more than 25,000. [[wn]]"
    ]
   },
   {
    "title": "The old trailer comes back",
+   "at": "2026-05",
+   "gain": ["+17,000", "wishlists in a week"],
+   "watch": [
+    { "where": "YouTube", "what": "The old trailer on Indie Games Hub", "url": "https://www.youtube.com/watch?v=Fs4TTQA97Xs" }
+   ],
    "text": [
-    "In May the YouTube channel Indie Games Hub put up the announcement trailer, a year old by then and without being asked. It got 150,000 views, far more than usual for that channel, and 17,000 wishlists in a week. Enough people had seen the name by then to click on it. [[wn]]",
-    "After that it no longer dropped back. The page took in 1,500 to 2,000 wishlists on an ordinary day. [[wn]]"
+    "In May the YouTube channel Indie Games Hub put up the announcement trailer, ==a year old by then== and without being asked. It got 150,000 views, far more than usual for that channel, and 17,000 wishlists in a week. Enough people had seen the name by then to click on it. [[wn]]",
+    "After that it no longer dropped back. The page took in ==1,500 to 2,000 wishlists on an ordinary day==. [[wn]]"
+   ]
+  },
+  {
+   "title": "Launch",
+   "at": "2026-11-09",
+   "gain": ["750,000", "wishlists at launch"],
+   "clip": [257498485, 112],
+   "text": [
+    "DREADMOOR came out in Early Access on November 9, 2026, with ==more than 750,000 wishlists== and a place among the 50 games people on Steam were waiting for most. Over 5,000 people played at once in the first two days. [[kg]]",
+    "Ten days later the studio counted ==over 100,000 players==. [[news]]"
    ]
   }
  ],
@@ -90,14 +138,13 @@
   "Use a small playtest to answer the doubt people have about you.",
   "Post old material again. Most people never saw it."
  ],
- "posts": [
-  { "where": "YouTube", "what": "The gameplay trailer at IGN Fan Fest", "url": "https://www.youtube.com/watch?v=jylioADWJVM" },
-  { "where": "X", "what": "Indie Game Joe's post", "url": "https://twitter.com/IndieGameJoe/status/2046648983259361752" },
-  { "where": "TikTok", "what": "The same post on TikTok", "url": "https://www.tiktok.com/@indiegamejoe/video/7631285410160823574" },
-  { "where": "YouTube", "what": "The old trailer on Indie Games Hub", "url": "https://www.youtube.com/watch?v=Fs4TTQA97Xs" }
- ],
  "lessons": ["store-page-and-wishlists"],
  "sources": [
-  { "id": "wn", "kind": "article", "title": "Case Study: How DREADMOOR Reached 200,000 Wishlists", "by": "Irina Borodina, Digital Vortex Entertainment", "year": 2026, "url": "https://wnhub.io/news/stores-and-publishing/item-50914", "first": true, "why": "The publisher's own numbers for every spike." }
+  { "id": "wn", "kind": "article", "title": "Case Study: How DREADMOOR Reached 200,000 Wishlists", "by": "Irina Borodina, Digital Vortex Entertainment", "year": 2026, "url": "https://wnhub.io/news/stores-and-publishing/item-50914", "first": true, "why": "The publisher's own numbers for every spike." },
+  { "id": "eneba", "kind": "article", "title": "An Interview With DREADMOOR Devs, Dream Dock", "by": "Eneba", "year": 2025, "url": "https://www.eneba.com/hub/?p=48779", "why": "The studio on its team, the critics of the first trailer, and choosing a publisher." },
+  { "id": "cars", "kind": "article", "title": "\"We've already sold two cars\": the DREADMOOR developers on progress", "by": "App2Top, WN Hub", "year": 2025, "url": "https://wnhub.io/news/engines/item-47608", "why": "The founder on money, three days after the announcement." },
+  { "id": "kg", "kind": "article", "title": "Kyrgyzstan-based studio Dream Dock's game enters Steam's top 50", "by": "Economist.kg", "year": 2026, "url": "https://economist.kg/en/kyrgyzstan-studio-dream-dock-game-steam-top-50/", "why": "Wishlists at launch and players in the first two days." },
+  { "id": "news", "kind": "article", "title": "Early Access Update #8: 100k Anglers", "by": "Dream Dock", "year": 2026, "url": "https://store.steampowered.com/news/app/3629430/view/1849827110428917", "why": "The studio's own post, ten days after launch." },
+  { "id": "steam", "kind": "article", "title": "DREADMOOR on Steam", "by": "Dream Dock", "year": 2026, "url": "https://store.steampowered.com/app/3629430/", "why": "The price in the United States, read in December 2026." }
  ]
 }

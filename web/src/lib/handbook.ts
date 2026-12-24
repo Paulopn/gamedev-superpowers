@@ -242,12 +242,22 @@ export interface LaunchSource {
   first?: boolean;
 }
 
+/** One move of a campaign. `clip` is a moment of a trailer on Steam. */
+export interface LaunchStep {
+  title: string;
+  at: string;
+  when?: string;
+  gain?: [big: string, unit: string];
+  clip?: [trailer: number, second: number];
+  watch?: { where: string; what: string; url: string }[];
+  text: string[];
+}
+
 /** How a game found its players, from data/launches/. `[[id]]` in the story cites a source. */
 export interface Launch {
   slug: string;
   game: string;
   studio: string;
-  team: string;
   genre: string;
   steam: number;
   /** Empty when the game is not out. */
@@ -256,16 +266,15 @@ export interface Launch {
   strategy: string;
   takeaway: string;
   wishlists: { total: string; when: string; points: WishlistPoint[] };
-  facts: [label: string, value: string][];
-  story: { title: string; text: string[] }[];
+  /** Who made it and with what. A row without a value is not public. */
+  setup: [label: string, value: string | null, detail?: string, source?: string][];
+  tldr: { play: string; payoff: string; catch: string; steal: string };
+  story: LaunchStep[];
   channels: { name: string; did: string; brought: string; source: string }[];
   misses: { text: string; source: string }[];
   luck: string[];
   copy: string[];
   quotes?: { text: string; by: string; source: string }[];
-  /** A YouTube video of the creator telling it. */
-  video?: string;
-  posts?: { where: string; what: string; url: string }[];
   lessons: string[];
   sources: LaunchSource[];
   cartridge: { cover: string; shell: string };

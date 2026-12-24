@@ -22492,5 +22492,172 @@
   "final": "https://indiegames.wtf/interviews/thronefall/",
   "blocked": false,
   "page_title": "Thronefall | INDIEGAMES/WTF"
+ },
+ "https://www.tiktok.com/@anaopara": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.tiktok.com/@anaopara",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://gamedeveloper.com/business/balatro-sells-5-million-copies-after-end-of-year-spike": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/balatro-sells-5-million-copies-after-end-of-year-spike",
+  "blocked": false,
+  "page_title": "Balatro sells 5 million copies after end-of-year spike"
+ },
+ "https://newsletter.gamediscover.co/p/how-balatro-hit-1-million-sales-in": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/how-balatro-hit-1-million-sales-in",
+  "blocked": false,
+  "page_title": "How Balatro hit 1 million sales in less than a month!"
+ },
+ "https://store.steampowered.com/news/app/3629430/view/1849827110428917": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3629430/view/1849827110428917",
+  "blocked": false,
+  "page_title": "DREADMOOR - Steam News Hub"
+ },
+ "https://store.steampowered.com/app/3509230/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/3509230/",
+  "blocked": false,
+  "page_title": "Save 35% on Gambonanza on Steam"
+ },
+ "https://store.steampowered.com/app/2379780/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/2379780/",
+  "blocked": false,
+  "page_title": "Save 20% on Balatro on Steam"
+ },
+ "https://store.steampowered.com/app/3629430/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/3629430/",
+  "blocked": false,
+  "page_title": "Save 20% on DREADMOOR on Steam"
+ },
+ "https://store.steampowered.com/app/1766740/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/1766740/",
+  "blocked": false,
+  "page_title": "Save 90% on Choo-Choo Charles on Steam"
+ },
+ "https://economist.kg/en/kyrgyzstan-studio-dream-dock-game-steam-top-50/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://economist.kg/en/kyrgyzstan-studio-dream-dock-game-steam-top-50/",
+  "blocked": false,
+  "page_title": "Kyrgyzstan-based studio Dream Dock&#x27;s game enters Steam&#x27;s top 50 most anticipated releases"
+ },
+ "https://wccftech.com/mooneye-studios-discuss-lost-ember/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://wccftech.com/mooneye-studios-discuss-lost-ember/",
+  "blocked": false,
+  "page_title": "Mooneye Studios discuss Lost Ember&#039;s Delayed Development, Available Animals &amp; Longevity"
+ },
+ "https://www.gamersheroes.com/game-interviews/gambonanza-interview/": {
+  "ok": false,
+  "how": "http",
+  "status": 502,
+  "final": "https://www.gamersheroes.com/game-interviews/gambonanza-interview/",
+  "blocked": false
+ },
+ "https://store.steampowered.com/app/4459590/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/4459590/",
+  "blocked": false,
+  "page_title": "Save 10% on Slotbound on Steam"
+ },
+ "https://www.pocketgamer.biz/mythwright-acquires-minimalist-strategy-title-thronefall": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pocketgamer.biz/mythwright-acquires-minimalist-strategy-title-thronefall/",
+  "blocked": false,
+  "page_title": "Mythwright acquires minimalist strategy title Thronefall  | PocketGamer.biz"
+ },
+ "https://store.steampowered.com/app/563840/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/563840/",
+  "blocked": false,
+  "page_title": "Save 70% on LOST EMBER on Steam"
+ },
+ "https://store.steampowered.com/app/2239150/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/2239150/",
+  "blocked": false,
+  "page_title": "Save 50% on Thronefall on Steam"
+ },
+ "https://newsletter.pragmaticengineer.com/p/thronefall": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.pragmaticengineer.com/p/thronefall",
+  "blocked": false,
+  "page_title": "Building a best-selling game with a tiny team – with Jonas Tyroller"
+ },
+ "https://store.steampowered.com/app/1121640/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/1121640/",
+  "blocked": false,
+  "page_title": "Save 50% on The Wandering Village on Steam"
+ },
+ "https://80.lv/articles/the-wandering-village-creating-a-ghibli-inspired-game/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://80.lv/articles/the-wandering-village-creating-a-ghibli-inspired-game",
+  "blocked": false,
+  "page_title": "The Wandering Village: Creating a Ghibli-Inspired Game"
+ },
+ "https://www.eneba.com/hub/?p=48779": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.eneba.com/hub/news/we-took-the-early-feedback-seriously-an-interview-with-dreadmoor-devs-dream-dock/",
+  "blocked": false,
+  "page_title": "An Interview With Dreadmoor Devs, Dream Dock"
+ },
+ "https://www.pocketgamer.com/gambonanza/developer-interview": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pocketgamer.com/gambonanza/developer-interview/",
+  "blocked": false,
+  "page_title": "Gambonanza developer: \"I'm no chess expert. That realisation didn't discourage me, it inspired me!\" | Pocket Gamer"
+ },
+ "https://wnhub.io/news/engines/item-47608": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://wnhub.io/news/engines/item-47608",
+  "blocked": false,
+  "page_title": "&quot;We&#x27;ve already sold two cars,&quot; said the DreadMoor developers about the game&#x27;s development progress |"
  }
 }

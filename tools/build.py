@@ -240,7 +240,9 @@ launches = []
 for path in sorted((D / "launches").glob("*.json")):
     launch = {"slug": path.stem, **load(path)}
     where = f"data/launches/{path.name}"
-    cited = re.findall(r"\[\[(\w+)\]\]", " ".join(p for part in launch["story"] for p in part["text"]))
+    told = [p for part in launch["story"] for p in part["text"]] + [row[2] for row in launch.get("setup", []) if len(row) > 2]
+    cited = re.findall(r"\[\[(\w+)\]\]", " ".join(told))
+    cited += [row[3] for row in launch.get("setup", []) if len(row) > 2]
     cited += [row["source"] for key in ("channels", "misses", "quotes") for row in launch.get(key, [])]
     cited += [point[2] for point in launch["wishlists"]["points"]]
     known = [source["id"] for source in launch["sources"]]

@@ -1,13 +1,18 @@
 {
  "game": "Thronefall",
  "studio": "Grizzly Games",
- "team": "Jonas Tyroller and Paul Schnepf. Self-published",
  "genre": "Small strategy game",
  "steam": 2239150,
  "released": "2023-08-02",
  "title": "How Thronefall passed 200,000 wishlists two months after it was announced",
  "strategy": "Spend the effort on finding an idea with wide appeal, keep the game small, and time the demo for Next Fest right before release.",
  "takeaway": "Same developer, same YouTube channel, same way of promoting it as the game before. The difference was the game.",
+ "tldr": {
+  "play": "Threw prototypes away until one had wide appeal, ==kept the game small==, and put the demo in ==the last Next Fest before release==.",
+  "payoff": "125,000 wishlists a month after Next Fest, 200,000 at Early Access, ==over a million copies== sold.",
+  "catch": "Both had released successful games before. The YouTube channel gave it ==a start and nothing more==.",
+  "steal": "Compare your games with each other. The same effort with a different result ==tells you about the idea==."
+ },
  "wishlists": {
   "total": "200,000",
   "when": "at the Early Access launch",
@@ -17,54 +22,85 @@
    ["2024-10-07", 500000, "zukowski", "Before version 1.0", true]
   ]
  },
- "facts": [
-  ["The game before", "About 60,000 wishlists after four years of videos"],
-  ["Working days to Early Access", "180"],
-  ["At launch", "Four levels, three to four hours, $7"],
-  ["First two months", "315,000 copies, about $1.5 million gross"]
+ "setup": [
+  ["Team", "2 people", "Jonas Tyroller and Paul Schnepf, plus a community manager.", "wtf"],
+  ["Publisher", "None", "They released it themselves, and sold the game to the publisher Mythwright years later.", "pgbiz"],
+  ["Experience", "Several games", "They made Islanders together as students. Tyroller then made Will You Snail? alone.", "wtf"],
+  ["Funding", null],
+  ["Time to make", "180 working days", "to Early Access, spread over more than a year.", "wtf"],
+  ["Audience before", "200,000 subscribers", "on Tyroller's YouTube channel. It had about as many for the game before.", "zukowski"],
+  ["Ad spend", null],
+  ["Engine", "Unity", "With C# and Blender.", "engineer"],
+  ["Price", "$7", "in Early Access. It is $12.99 now. [[steam]]", "gdco"],
+  ["Sold", "1 million+", "The first two months brought 315,000. [[gdco]]", "int"]
  ],
  "story": [
   {
    "title": "The game before it",
+   "at": "2022-06",
+   "when": "Before 2023",
+   "gain": ["60,000", "wishlists after four years of videos"],
+   "clip": [257063854, 0],
    "text": [
-    "Jonas Tyroller made Will You Snail? alone, a platform game, and filmed the work for four years on YouTube. It launched with about 60,000 wishlists, most of them from the channel, and roughly paid for itself. [[zukowski]]",
+    "Jonas Tyroller made Will You Snail? alone, a platform game, and filmed the work for four years on YouTube. It launched with ==about 60,000 wishlists==, most of them from the channel, and roughly paid for itself. [[zukowski]]",
     "Paul Schnepf had also been working alone. The two had made Islanders together as students, and teamed up again. [[wtf]]"
    ]
   },
   {
    "title": "Throwing prototypes away",
+   "at": "2023-01",
+   "when": "2022 and 2023",
+   "watch": [
+    { "where": "YouTube", "what": "An early video on making the game", "url": "https://www.youtube.com/watch?v=C7FUVtnRR38" }
+   ],
    "text": [
-    "They build a prototype in two or three days and decide. One idea, a card game, was so convincing on paper that they fought with it for three months before giving up. Tyroller made a video about deleting it. [[int]]",
-    "What helped was to stop starting from rules. They wrote a sentence on the board, build and defend your castle, and looked for the game that feels like it. [[hook]]"
+    "They build a prototype in ==two or three days== and decide. One idea, a card game, was so convincing on paper that they fought with it for ==three months before giving up==. Tyroller made a video about deleting it. [[int]]",
+    "What helped was to stop starting from rules. They wrote a sentence on the board, ==build and defend your castle==, and looked for the game that feels like it. [[hook]]"
    ]
   },
   {
    "title": "A strategy game for people with no time",
+   "at": "2023-05",
+   "gain": ["4 levels", "at the start of Early Access"],
+   "clip": [257063854, 14.5],
    "text": [
-    "Schnepf says they were getting older and no longer had 100 hours for a complex game. So they took a big strategy game and removed what tires you: one hero to steer, fixed places to build, one kind of money, and everything repaired in the morning. [[gdco]] [[wtf]]",
-    "The rule Tyroller gives other developers is that you should feel almost ashamed of how small your game is. Early Access began with four levels. [[wtf]]"
+    "Schnepf says they were getting older and ==no longer had 100 hours== for a complex game. So they took a big strategy game and ==removed what tires you==: one hero to steer, fixed places to build, one kind of money, and everything repaired in the morning. [[gdco]] [[wtf]]",
+    "The rule Tyroller gives other developers is that you should feel ==almost ashamed of how small your game is==. Early Access began with four levels. [[wtf]]"
    ]
   },
   {
    "title": "The demo in June",
+   "at": "2023-06",
+   "gain": ["125,000", "wishlists a month later"],
+   "clip": [257501853, 18],
    "text": [
-    "The first wave of players came from a video on Tyroller's channel. The rocket was the demo in the June 2023 Next Fest, about seven weeks before release. YouTube channels picked it up, up to 860 people played at once, and it was among the festival's most played demos. [[gdco]] [[niche]]",
-    "It had been announced only a month before. In July the count was above 125,000, and three weeks later the game launched with about 200,000. [[niche]] [[zukowski]]"
+    "The first wave of players came from a video on Tyroller's channel. The rocket was ==the demo in the June 2023 Next Fest==, about seven weeks before release. YouTube channels picked it up, up to 860 people played at once, and it was among the festival's most played demos. [[gdco]] [[niche]]",
+    "It had been announced only a month before. In July the count was above 125,000, and three weeks later the game launched with ==about 200,000==. [[niche]] [[zukowski]]"
    ]
   },
   {
    "title": "Launch",
+   "at": "2023-08",
+   "gain": ["200,000", "wishlists at Early Access"],
+   "watch": [
+    { "where": "YouTube", "what": "Watch the Early Access trailer", "url": "https://www.youtube.com/watch?v=GNzAqtbvrlY" }
+   ],
    "text": [
-    "The agency Future Friends wrote to press and creators, and the Twitch streamer Sodapoppin played it. About 7,000 people were in the game at once. On the days Tyroller checked, more than half of the visitors to the store page came from Steam's Discovery Queue. [[gdco]] [[zukowski]]",
-    "China surprised them. They had done nothing there except translate the game, and not very well at first. [[gdco]]",
+    "The agency Future Friends ==wrote to press and creators==, and the Twitch streamer Sodapoppin played it. About 7,000 people were in the game at once. On the days Tyroller checked, more than half of the visitors to the store page came from Steam's ==Discovery Queue==. [[gdco]] [[zukowski]]",
+    "China surprised them. They had done nothing there ==except translate the game==, and not very well at first. [[gdco]]",
     "The full version followed in October 2024, and the game has sold over a million copies. [[int]]"
    ]
   },
   {
    "title": "What it says about YouTube",
+   "at": "2024-10",
+   "gain": ["10x", "the wishlists of the game before"],
+   "watch": [
+    { "where": "YouTube", "what": "Tyroller on what sells", "url": "https://www.youtube.com/watch?v=uiBDyZ-Pf2M" }
+   ],
    "text": [
-    "Tyroller's channel has around 200,000 subscribers, and was about the same size for both games. For the first it brought most of the wishlists. Thronefall got ten times as many, by Tyroller's count, and there the videos do not even show on the chart. [[wtf]] [[zukowski]]",
-    "Tyroller's advice is not to start a channel in order to sell a game. If you can choose between two years of videos and two more years on the game, take the game, unless you love making videos. [[wtf]]"
+    "Tyroller's channel has around 200,000 subscribers, and was about the same size for both games. For the first it brought most of the wishlists. Thronefall got ==ten times as many==, by Tyroller's count, and there the videos do not even show on the chart. [[wtf]] [[zukowski]]",
+    "Tyroller's advice is not to start a channel in order to sell a game. If you can choose between two years of videos and two more years on the game, ==take the game==, unless you love making videos. [[wtf]]"
    ]
   }
  ],
@@ -93,11 +129,6 @@
  "quotes": [
   { "text": "Algorithms are the new marketing.", "by": "Jonas Tyroller", "source": "zukowski" }
  ],
- "video": "uiBDyZ-Pf2M",
- "posts": [
-  { "where": "YouTube", "what": "An early video on making the game", "url": "https://www.youtube.com/watch?v=C7FUVtnRR38" },
-  { "where": "YouTube", "what": "The Early Access trailer", "url": "https://www.youtube.com/watch?v=GNzAqtbvrlY" }
- ],
  "lessons": ["store-page-and-wishlists", "early-access"],
  "sources": [
   { "id": "wtf", "kind": "article", "title": "Thronefall: a stress-free strategy game", "by": "Jonas Tyroller, interview by indiegames.wtf", "year": 2023, "url": "https://indiegames.wtf/interviews/thronefall/", "first": true, "why": "The creator on keeping it small, and on what a YouTube channel is worth." },
@@ -105,6 +136,9 @@
   { "id": "zukowski", "kind": "article", "title": "What Jonas Tyroller's games reveal about the Steam algorithm", "by": "Chris Zukowski, Jonas Tyroller", "year": 2024, "url": "https://howtomarketagame.com/2024/10/07/what-jonas-tyrollers-games-reveal-about-the-steam-algorithm/", "why": "Three games by the same developer side by side, with the numbers." },
   { "id": "int", "kind": "article", "title": "Interview with Paul Schnepf of Thronefall", "by": "INT Magazine", "year": 2025, "url": "https://int-magazine.com/interview/paul-schnepf-of-thronefall/", "why": "The other half of the studio, on prototypes and the one they could not let go." },
   { "id": "gdco", "kind": "article", "title": "Deep dive: how Thronefall went minimal", "by": "Simon Carless", "year": 2023, "url": "https://newsletter.gamediscover.co/p/deep-dive-how-thronefall-went-minimal", "why": "Sales and play time from the developers after two months." },
-  { "id": "niche", "kind": "article", "title": "Thronefall early access launch set for August", "by": "Niche Gamer", "year": 2023, "url": "https://nichegamer.com/thronefall-ea-launch-august", "why": "The wishlist count right after Next Fest." }
+  { "id": "niche", "kind": "article", "title": "Thronefall early access launch set for August", "by": "Niche Gamer", "year": 2023, "url": "https://nichegamer.com/thronefall-ea-launch-august", "why": "The wishlist count right after Next Fest." },
+  { "id": "pgbiz", "kind": "article", "title": "Mythwright acquires minimalist strategy title Thronefall", "by": "PocketGamer.biz", "year": 2025, "url": "https://www.pocketgamer.biz/mythwright-acquires-minimalist-strategy-title-thronefall", "why": "Who owns the game now." },
+  { "id": "engineer", "kind": "article", "title": "Building a best-selling game with a tiny team", "by": "Gergely Orosz, Jonas Tyroller", "year": 2025, "url": "https://newsletter.pragmaticengineer.com/p/thronefall", "why": "Tyroller shows the project and the tools." },
+  { "id": "steam", "kind": "article", "title": "Thronefall on Steam", "by": "Grizzly Games", "year": 2026, "url": "https://store.steampowered.com/app/2239150/", "why": "The price in the United States, read in December 2026." }
  ]
 }
