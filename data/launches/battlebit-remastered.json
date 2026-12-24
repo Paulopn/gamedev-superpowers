@@ -1,0 +1,160 @@
+{
+ "game": "BattleBit Remastered",
+ "studio": "SgtOkiDoki, Vilaskis and TheLiquidHorse",
+ "genre": "Shooter with up to 254 players",
+ "steam": 671860,
+ "released": "2023-06-15",
+ "title": "How BattleBit Remastered got 800,000 wishlists",
+ "strategy": "Open the servers for one weekend at a time, for years, and make the game better before the next one.",
+ "takeaway": "A shooter with nobody in it is dead. They never let people see it empty: a few hours, a countdown, everybody at once.",
+ "tldr": {
+  "play": "Three people who had made mods held ==weekend tests with a countdown clock==, from 2016 until launch in 2023.",
+  "payoff": "==Over 800,000 wishlists==, most of them from the last year and a half, and 1.8 million copies in two weeks.",
+  "catch": "It took ==four years until 100 people played== at the same time. The lead programmer tells others not to try it.",
+  "steal": "If your game needs a crowd, ==set a date and a time==, like a party."
+ },
+ "wishlists": {
+  "total": "800,000+",
+  "when": "before launch",
+  "points": [
+   ["2023-06-15", 800000, "htmag", "Launch"]
+  ]
+ },
+ "setup": [
+  ["Team", "3 people", "A programmer, a map designer and a 3D artist.", "htmag"],
+  ["Publisher", "Self-published", "SgtOkiDoki is named as the publisher.", "wiki"],
+  ["Experience", "Mods, no games", "One of them made over 50 mods for Unturned. [[htmag]]", "wiki"],
+  ["Funding", "Fans, on Patreon", "from 2020. It grew to $23,000 a month. They had started with zero budget. [[seven]]", "htmag"],
+  ["Time to make", "7 years", "with five new starts.", "seven"],
+  ["Audience before", "Players of their mods", "One map had over 166,000 visitors. The first testers came from there.", "htmag"],
+  ["Ad spend", null],
+  ["Engine", "Unity", "", "wiki"],
+  ["Price", "$14.99", "", "price"],
+  ["Sold", "1.8 million", "copies in the first two weeks.", "htmag"]
+ ],
+ "story": [
+  {
+   "title": "Twenty people on a weekend",
+   "at": "2016-12",
+   "when": "December 2016",
+   "clip": [256951968, 8],
+   "text": [
+    "Three modders announced a huge war shooter with blocky soldiers. They had ==20 to 30 testers==. The servers opened ==only on weekends==, with a countdown clock in the menu. [[htmag]]",
+    "The game was announced on ==Steam Greenlight==, where people voted for games back then. [[wiki]]",
+    "The testers were fans of their mods. All of them came at the same time, ==so the server felt full==. The game also recorded where players died and which weapons they used, and each weekend was a little better than the last. [[htmag]]"
+   ]
+  },
+  {
+   "title": "Soon, with a trademark",
+   "at": "2017-10-06",
+   "clip": [256951968, 28],
+   "watch": [
+    { "where": "Steam", "what": "Read the short answer", "url": "https://store.steampowered.com/news/app/671860/view/2145261379789163655" }
+   ],
+   "text": [
+    "Steam had been quiet for a while, and people asked if the game was dead. A short post said no. It gave no date, ==only \"soon\"==. A month later anybody could join. [[alive]] [[alpha]]",
+    "==The open alpha== started in November 2017. [[alive]] [[alpha]]",
+    "The game was hard to install at that time. A video that explained it had ==almost 80,000 views==, so people wanted it badly. [[htmag]]"
+   ]
+  },
+  {
+   "title": "It looks like one game and plays like another",
+   "at": "2018-06",
+   "when": "2018 and 2019",
+   "clip": [256951968, 44],
+   "text": [
+    "Jump from too high and you broke your legs, and then you needed morphine. But ==it looked like a toy==. New players expected fun and got a war exam. The team made it lighter. [[htmag]]",
+    "They noticed it in the questions of new people on Discord, who sounded ==more casual== than the old ones. [[htmag]]",
+    "SgtOkiDoki did not enjoy the decision, but calls it ==a good one==. [[htmag]]"
+   ]
+  },
+  {
+   "title": "100 at once",
+   "at": "2020-06",
+   "when": "2020",
+   "gain": ["100", "players at the same time"],
+   "clip": [256951968, 66],
+   "text": [
+    "After four years there were, for the first time, ==more than 100 people== on the server at the same moment. They made a video to celebrate. [[htmag]]",
+    "Patreon money began that year too, and ==Steam's playtest button== made joining much easier. The tests were still only on weekends, and the team still wrote to its Discord to fill the server. [[htmag]]"
+   ]
+  },
+  {
+   "title": "A whole week, then it catches",
+   "at": "2021-12-26",
+   "clip": [256951968, 72],
+   "watch": [
+    { "where": "Steam", "what": "Read the announcement", "url": "https://store.steampowered.com/news/app/671860/view/5320438099053213139" }
+   ],
+   "text": [
+    "Over the holidays the servers stayed open ==for a full week==. In January ==the famous Battlefield streamers== came, and they stayed for hours. [[week]] [[htmag]]",
+    "The first week went so well that ==they added a second==. [[week]] [[second]]",
+    "The curve of followers bends up in January 2022. There was no campaign behind it, only six years of ==people telling other people==. [[htmag]]",
+    "==Most of the 800,000== wishlists came after that month. [[wiki]]"
+   ]
+  },
+  {
+   "title": "The last test",
+   "at": "2023-06-09",
+   "clip": [256951968, 34],
+   "watch": [
+    { "where": "Steam", "what": "Read the announcement", "url": "https://store.steampowered.com/news/app/671860/view/5140340943312827449" }
+   ],
+   "text": [
+    "They named the month, and opened the servers for ==48 more hours== one week before launch. Everybody could check for themselves that it worked. [[seven]]",
+    "In the same post they look back at seven years, ==five new starts== and a beginning without money or fans. [[seven]]"
+   ]
+  },
+  {
+   "title": "Early Access",
+   "at": "2023-06-15",
+   "gain": ["1.8 million", "copies in two weeks"],
+   "clip": [256951968, 57],
+   "watch": [
+    { "where": "Steam", "what": "Read about the first two weeks", "url": "https://store.steampowered.com/news/app/671860/view/5124582150139385429" }
+   ],
+   "text": [
+    "It became the best-selling game on Steam, and ==87,323 people== played at the same time. Somebody attacked the servers for days, and they mostly held. [[htmag]] [[report]] [[wiki]]",
+    "Steam had promised them ==a large banner before launch day==, which usually comes only once a game has proved itself. [[htmag]]",
+    "The team had prepared for attacks. In the second week the attackers ==found a gap anyway==. [[report]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Weekend tests", "did": "Open for a short time, with a countdown and a message to everybody.", "brought": "Full servers from 20 players on, and a better game each week", "source": "htmag" },
+  { "name": "Streamers", "did": "They got into the closed tests from early on.", "brought": "The big Battlefield streamers came in January 2022", "source": "htmag" },
+  { "name": "Their mods", "did": "They had fans before the game existed.", "brought": "The first 20 to 30 testers", "source": "htmag" },
+  { "name": "Made by three people", "did": "They said it again and again.", "brought": "People expected little, and were surprised", "source": "htmag" }
+ ],
+ "misses": [
+  { "text": "For two years the game played much harder than it looked, and that sent the wrong people to it.", "source": "htmag" },
+  { "text": "Since early 2024 there were hardly any updates. By summer 2025 only about 1,000 people played at once.", "source": "wiki" }
+ ],
+ "luck": [
+  "Many fans of Battlefield were unhappy with the newest one and looked for something else.",
+  "Unturned had shown that millions of people like shooters with simple blocks.",
+  "Steam gave them a banner in advance."
+ ],
+ "copy": [
+  "Do not open a multiplayer game all the time while it is small. Open it for a few hours.",
+  "Put a countdown to the next test in the game.",
+  "Record where players die, and fix that before the next test.",
+  "Check that your screenshots promise the game people will get.",
+  "If this is your first game, think hard about making it single-player. They say so themselves."
+ ],
+ "quotes": [
+  { "text": "Our game played like Squad but looked like Roblox. That was a terrible move", "by": "SgtOkiDoki", "source": "htmag" }
+ ],
+ "lessons": ["store-page-and-wishlists", "running-a-playtest", "early-access", "feedback-loops"],
+ "sources": [
+  { "id": "htmag", "kind": "article", "title": "How to market a multiplayer, the Battlebit Remastered story", "by": "Chris Zukowski, How To Market A Game", "year": 2023, "url": "https://howtomarketagame.com/2023/07/03/how-to-market-a-multiplayer-the-battlebit-remastered-story/", "first": true, "why": "Year by year, with the programmer." },
+  { "id": "wiki", "kind": "article", "title": "BattleBit Remastered", "by": "Wikipedia", "year": 2026, "url": "https://en.wikipedia.org/wiki/BattleBit_Remastered", "why": "The start in 2016 and what came after launch." },
+  { "id": "alive", "kind": "article", "title": "What happened to BattleBit?", "by": "The BattleBit team", "year": 2017, "url": "https://store.steampowered.com/news/app/671860/view/2145261379789163655", "why": "The answer to people who thought it was dead." },
+  { "id": "alpha", "kind": "article", "title": "BattleBit is now in Open Alpha", "by": "The BattleBit team", "year": 2017, "url": "https://store.steampowered.com/news/app/671860/view/2140760316609668553", "why": "The day anybody could join." },
+  { "id": "week", "kind": "article", "title": "1 Week playtest event !", "by": "The BattleBit team", "year": 2021, "url": "https://store.steampowered.com/news/app/671860/view/5320438099053213139", "why": "The first full week." },
+  { "id": "second", "kind": "article", "title": "2ND WEEKLY PLAYTEST", "by": "The BattleBit team", "year": 2022, "url": "https://store.steampowered.com/news/app/671860/view/4224938027333059816", "why": "Why they did it again." },
+  { "id": "seven", "kind": "article", "title": "Early Access & Final Playtest Announcement", "by": "The BattleBit team", "year": 2023, "url": "https://store.steampowered.com/news/app/671860/view/5140340943312827449", "why": "The team looks back at seven years." },
+  { "id": "report", "kind": "article", "title": "Early Access Dev Report (June 15 - June 30)", "by": "The BattleBit team", "year": 2023, "url": "https://store.steampowered.com/news/app/671860/view/5124582150139385429", "why": "The first two weeks, attacks included." },
+  { "id": "price", "kind": "article", "title": "BattleBit Remastered", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/671860/", "why": "The price." }
+ ]
+}

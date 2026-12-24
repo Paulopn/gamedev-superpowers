@@ -1,0 +1,171 @@
+{
+ "game": "How Many Dudes?",
+ "studio": "Butterscotch Shenanigans",
+ "genre": "Roguelike where an army of dudes fights by itself",
+ "steam": 3934270,
+ "released": "2026-07-30",
+ "title": "How Many Dudes? went from 515 wishlists to 308,000",
+ "strategy": "Pick an idea people already argue about, and give the demo away over Christmas.",
+ "takeaway": "The first three months looked like a failure. The demo changed that, because now anybody could make a video without asking.",
+ "tldr": {
+  "play": "After a five-year game that sold less than they hoped, a studio made a joke for a game jam, ==tested it with short videos== and put out ==a huge demo in December==.",
+  "payoff": "From 7,624 wishlists before the demo to 150,292 six weeks later, and ==308,101 at launch==.",
+  "catch": "They had ==made games for 14 years==. They know how to build fast, and they had old games to put links in.",
+  "steal": "Send the demo out ==when Steam is on sale== and nobody else releases anything."
+ },
+ "wishlists": {
+  "total": "308,101",
+  "when": "on launch day",
+  "points": [
+   ["2025-08-31", 515, "time", "First month"],
+   ["2025-09-30", 1284, "time", "Two short videos"],
+   ["2025-10-31", 1633, "time", "End of October"],
+   ["2025-11-30", 6378, "time", "The vampire video"],
+   ["2025-12-31", 43324, "time", "Two weeks of demo"],
+   ["2026-01-31", 150292, "time", "Streamers, and new languages"],
+   ["2026-02-28", 182199, "time", "Next Fest"],
+   ["2026-06-30", 223047, "time", "A month before launch"],
+   ["2026-07-30", 308101, "time", "Launch"]
+  ]
+ },
+ "setup": [
+  ["Team", "7 people", "Three brothers started the studio. [[time]]", "htmag"],
+  ["Publisher", "Self-published", "Re-koup and Huqaio helped. They wrote to influencers and answered the ones who asked.", "time"],
+  ["Experience", "14 years of games", "Crashlands, Levelhead and Crashlands 2 among them.", "time"],
+  ["Funding", null],
+  ["Time to make", "One year to the day", "From a game jam on July 30, 2025.", "time"],
+  ["Audience before", "Players of their old games", "Under 15,000 people on YouTube. Links in Crashlands and Crashlands 2 brought a few.", "time"],
+  ["Ad spend", "About $500", "on YouTube ads, which brought no wishlists. They also paid thousands for one online show and a few hundred for another.", "time"],
+  ["Engine", null],
+  ["Price", "$14.99", "35 percent off at launch, to get under $10. [[time]]", "htmag"],
+  ["Sold", "242,000", "copies in the first 20 days.", "time"]
+ ],
+ "story": [
+  {
+   "title": "How many guys to beat a gorilla?",
+   "at": "2025-07-30",
+   "clip": [257361379, 1],
+   "text": [
+    "They had a list of things an idea needs, and three hours of bad ideas. Then one brother remembered ==an old internet fight about men and a gorilla==. Nobody could stop laughing. [[time]]",
+    "Crashlands 2 had taken them nearly five years and had only just kept the studio alive. So the next game had to be small, and ==it had to sell itself==. [[time]]",
+    "They made it for a game jam in five days. It opens with ==one dude against ten toddlers==. People who streamed it kept playing for half an hour. [[time]]"
+   ]
+  },
+  {
+   "title": "Bronze",
+   "at": "2025-08-08",
+   "gain": ["515", "wishlists by the end of August"],
+   "clip": [257361379, 37.3],
+   "text": [
+    "The store page went up with five days of game behind it, rough art and a short trailer. After a month ==515 people== wanted it. They called that disheartening. [[time]]",
+    "They set themselves a line. If there were not ==20,000 wishlists by the end of the year==, they would think about making something else. [[time]]"
+   ]
+  },
+  {
+   "title": "What makes a good video?",
+   "at": "2025-09-17",
+   "gain": ["769", "wishlists from two videos"],
+   "clip": [257361379, 7],
+   "text": [
+    "They tried short videos on YouTube, and turned the work around. First they asked ==what would be a fun video==, then they built that. So the game got horse-sized ducks. [[time]]",
+    "The first video got 40,000 views in a week. The one with the ducks got 113,000. The videos about their old games had views too, but ==nobody added those games==. That was the sign they were looking for. [[time]]",
+    "In October the next videos ==did badly==, and they were not sure anymore. [[time]]"
+   ]
+  },
+  {
+   "title": "The vampire that would not die",
+   "at": "2025-11-14",
+   "gain": ["2,000+", "wishlists from one video"],
+   "clip": [257361379, 18],
+   "text": [
+    "A bug made vampires ==immortal as long as they fart==. They filmed it, and ==941,000 people== watched it in a week. Then they sent the game to 30 streamers, and only one made a video. [[time]]",
+    "That one was a YouTuber from Brazil who ==had already covered the jam version==. [[time]]",
+    "The videos worked, but the person who made them was also the artist. So they needed something that ==lets other people make the videos==. That is a demo. [[time]]"
+   ]
+  },
+  {
+   "title": "The demo, right before Christmas",
+   "at": "2025-12-16",
+   "gain": ["10,877", "wishlists in about a week"],
+   "clip": [257361379, 21],
+   "watch": [
+    { "where": "Butterscotch", "what": "Read their full diary of the year", "url": "https://blog.bscotch.net/post/indie-game-dev-timeline-for-how-many-dudes/" }
+   ],
+   "text": [
+    "It was ready a day early, so they pushed the button. All they had was in it, ==12 hours and more==. The sale started, ==nobody else released games==, and they stayed on the front page. [[time]]",
+    "A streamer needs enough in a demo for ==three to five videos==. That was the reason to hold nothing back. [[time]]",
+    "They also wrote to about 2,000 creators. The list of popular free games on Steam's front page hardly moves over the holidays, and they stayed on it for ==at least 24 days==. [[time]] [[htmag]]"
+   ]
+  },
+  {
+   "title": "Everybody comes back for more",
+   "at": "2025-12-26",
+   "gain": ["106,968", "wishlists in January"],
+   "clip": [257361379, 43.2],
+   "text": [
+    "A video by DangerouslyFunny got ==600,000 views in two days==. They wrote to 1,500 more creators and told them what this had done for that channel. Lirik and MoistCr1TiKaL played. [[time]]",
+    "They had seen it early on: whoever makes a video about this game ==gets more views than usual==. That is the best argument you can put in an email to a creator. [[gdco]]",
+    "In late January the demo got more languages, Portuguese and Chinese among them, and ==creators in China== picked it up. [[time]]"
+   ]
+  },
+  {
+   "title": "A quiet Next Fest",
+   "at": "2026-02-23",
+   "clip": [257361379, 30],
+   "text": [
+    "They went in with 175,000 wishlists and ==nothing new to show==. It went fine. They think a fresh update the week before would have done more. [[time]]",
+    "By their own count the festival added ==about 6,000 more than a normal week== would have. The list of its best demos, which Steam showed afterwards, brought more each day than the festival did. [[time]]"
+   ]
+  },
+  {
+   "title": "Launch",
+   "at": "2026-07-30",
+   "gain": ["100,000", "copies in 50 hours"],
+   "clip": [257361379, 47],
+   "watch": [
+    { "where": "Steam", "what": "Read the happy post", "url": "https://store.steampowered.com/news/app/3934270/view/1839676055891536" }
+   ],
+   "text": [
+    "A year to the day after the joke, it came out. They sold 67,000 copies in a day and ==100,000 in 50 hours==. In five days it had ==paid for itself==. [[time]] [[fifty]]",
+    "Two weeks before, they had sent 2,000 keys and ==asked creators to wait== until July 23. That week brought 6,000 to 10,000 wishlists a day. [[time]] [[fifty]]",
+    "They made ==bundles with Balatro and Raccoin==, so people would see in what company the game belongs. [[time]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "The demo", "did": "Everything they had, with no time limit, out before the winter sale.", "brought": "Over 600,000 players before launch", "source": "time" },
+  { "name": "Front page at Christmas", "did": "The list of popular free games, while nobody else released anything.", "brought": "36,946 wishlists in December, together with the videos and the creators", "source": "htmag" },
+  { "name": "Short videos", "did": "One joke from the game per video.", "brought": "About one wishlist for every 1,000 views", "source": "time" },
+  { "name": "Creators", "did": "Keys in November, then the demo, then a second round of emails with proof.", "brought": "106,968 wishlists in January, with everything else that month", "source": "time" },
+  { "name": "Next Fest", "did": "No update, no plan.", "brought": "About 6,000 more wishlists than a normal week", "source": "time" }
+ ],
+ "misses": [
+  { "text": "They sent 30 keys to creators in November, and almost nobody answered.", "source": "time" },
+  { "text": "$500 of YouTube ads brought views and no wishlists.", "source": "time" },
+  { "text": "They paid thousands of dollars for a place in an online show. It brought about 1,000 wishlists.", "source": "time" },
+  { "text": "Two trailers did nothing on YouTube.", "source": "time" }
+ ],
+ "luck": [
+  "A bug turned out to be the best video of the year.",
+  "Steam added a new calendar in June 2026 that shows people the games they want, just in time for the launch.",
+  "Few other games came out over the holidays, so there was less to compete with."
+ ],
+ "copy": [
+  "Pick an idea people already know and like to argue about.",
+  "Test it with short videos, and count wishlists, not views.",
+  "Do not judge the game by its first month.",
+  "Put enough in the demo for a streamer to make several videos.",
+  "Look for weeks in which nobody releases anything.",
+  "When you write to creators, show them what the game did for other channels."
+ ],
+ "quotes": [
+  { "text": "Marketing HMD was like throwing gasoline on a campfire, whereas marketing all our previous games felt like blowing all the air out of our lungs", "by": "Butterscotch Shenanigans", "source": "time" }
+ ],
+ "lessons": ["store-page-and-wishlists", "combinatorial-ideation", "scope-and-cutting", "learning-from-postmortems"],
+ "sources": [
+  { "id": "time", "kind": "article", "title": "Indie Dev Timeline for How Many Dudes", "by": "Butterscotch Shenanigans", "year": 2026, "url": "https://blog.bscotch.net/post/indie-game-dev-timeline-for-how-many-dudes/", "first": true, "why": "The studio's own diary, month by month, with the wishlists at the end of each." },
+  { "id": "htmag", "kind": "article", "title": "Part 3: The Week Of The Golden Age: How Many Dudes?", "by": "Chris Zukowski, How To Market A Game", "year": 2026, "url": "https://howtomarketagame.com/2026/08/21/part-3-the-week-of-the-golden-age-how-many-dudes/", "why": "Why the holidays are a good time for a demo." },
+  { "id": "gdco", "kind": "article", "title": "Why 'How Many Dudes?' gets pre-release discovery right!", "by": "Simon Carless, GameDiscoverCo", "year": 2026, "url": "https://newsletter.gamediscover.co/p/why-how-many-dudes-gets-pre-release", "why": "The brothers in the middle of it, on streamers." },
+  { "id": "fifty", "kind": "article", "title": "100k DUDES in just 50 hours!", "by": "Butterscotch Shenanigans", "year": 2026, "url": "https://store.steampowered.com/news/app/3934270/view/1839676055891536", "why": "The first two days." }
+ ]
+}

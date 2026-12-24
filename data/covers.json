@@ -950,5 +950,61 @@
   "shells": [
    "#933f2f"
   ]
+ },
+ "BattleBit Remastered": {
+  "steam": 671860,
+  "slug": "battlebit-remastered",
+  "shells": [
+   "#bf7022"
+  ]
+ },
+ "Dead as Disco": {
+  "steam": 3404260,
+  "slug": "dead-as-disco",
+  "shells": [
+   "#612f93"
+  ]
+ },
+ "How Many Dudes?": {
+  "steam": 3934270,
+  "slug": "how-many-dudes",
+  "shells": [
+   "#612f93"
+  ]
+ },
+ "IRON NEST: Heavy Turret Simulator": {
+  "steam": 2950790,
+  "slug": "iron-nest-heavy-turret-simulator",
+  "shells": [
+   "#932f3f"
+  ]
+ },
+ "Sir, We Have an Orc Problem": {
+  "steam": 4594150,
+  "slug": "sir-we-have-an-orc-problem",
+  "shells": [
+   "#bfa522"
+  ]
+ },
+ "Paralives": {
+  "steam": 1118520,
+  "slug": "paralives",
+  "shells": [
+   "#2f8293"
+  ]
+ },
+ "Roadside Research": {
+  "steam": 3643170,
+  "slug": "roadside-research",
+  "shells": [
+   "#bfa522"
+  ]
+ },
+ "The Riftbreaker": {
+  "steam": 780310,
+  "slug": "the-riftbreaker",
+  "shells": [
+   "#bf7022"
+  ]
  }
 }

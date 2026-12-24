@@ -24134,5 +24134,634 @@
   "final": "https://store.steampowered.com/app/2681030/",
   "blocked": false,
   "page_title": "Save 30% on Outbound on Steam"
+ },
+ "https://en.wikipedia.org/wiki/BattleBit_Remastered": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/BattleBit_Remastered",
+  "blocked": false,
+  "page_title": "BattleBit Remastered - Wikipedia"
+ },
+ "https://www.transcend.fund/post/long-live-disco-from-pitch-deck-to-a-million-wishlists": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.transcend.fund/post/long-live-disco-from-pitch-deck-to-a-million-wishlists",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://recognizingpatterns.substack.com/p/i-told-investors-this-game-would": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://recognizingpatterns.substack.com/p/i-told-investors-this-game-would",
+  "blocked": false,
+  "page_title": "I Told Investors, Publishers and Pretty Much Everyone Else That This Game Would Print Money"
+ },
+ "https://store.steampowered.com/news/app/671860/view/5140340943312827449": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/671860/view/5140340943312827449",
+  "blocked": false,
+  "page_title": "BattleBit Remastered - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/671860/view/5320438099053213139": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/671860/view/5320438099053213139",
+  "blocked": false,
+  "page_title": "BattleBit Remastered - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/671860/view/4224938027333059816": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/671860/view/4224938027333059816",
+  "blocked": false,
+  "page_title": "BattleBit Remastered - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/671860/view/5124582150139385429": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/671860/view/5124582150139385429",
+  "blocked": false,
+  "page_title": "BattleBit Remastered - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/671860/view/2140760316609668553": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/671860/view/2140760316609668553",
+  "blocked": false,
+  "page_title": "BattleBit Remastered - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/671860/view/2145261379789163655": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/671860/view/2145261379789163655",
+  "blocked": false,
+  "page_title": "BattleBit Remastered - Steam News Hub"
+ },
+ "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&search_type=keyword_exact_phrase&q=%22Dead%20as%20Disco%22": {
+  "ok": false,
+  "how": "http",
+  "status": 403,
+  "final": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&search_type=keyword_exact_phrase&q=%22Dead%20as%20Disco%22",
+  "blocked": true
+ },
+ "https://blog.bscotch.net/post/indie-game-dev-timeline-for-how-many-dudes/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://blog.bscotch.net/post/indie-game-dev-timeline-for-how-many-dudes/",
+  "blocked": false,
+  "page_title": "Indie Dev Timeline for How Many Dudes"
+ },
+ "https://store.steampowered.com/news/app/3404260/view/1801617199530759": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3404260/view/1801617199530759",
+  "blocked": false,
+  "page_title": "Dead as Disco - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3404260/view/1797820624438739": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3404260/view/1797820624438739",
+  "blocked": false,
+  "page_title": "Dead as Disco - Steam News Hub"
+ },
+ "https://newsletter.gamediscover.co/p/how-dead-as-disco-surged-wishlists": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/how-dead-as-disco-surged-wishlists",
+  "blocked": false,
+  "page_title": "How Dead as Disco surged wishlists with a demo twist"
+ },
+ "https://store.steampowered.com/news/app/3404260/view/1799722702476779": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3404260/view/1799722702476779",
+  "blocked": false,
+  "page_title": "Dead as Disco - Steam News Hub"
+ },
+ "https://indieformer.com/notes/iron-nest-frontline/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://indieformer.com/notes/iron-nest-frontline/",
+  "blocked": false,
+  "page_title": "#75 | Too niche, said everyone — Indieformer"
+ },
+ "https://store.steampowered.com/news/app/3404260/view/1831432155572748": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3404260/view/1831432155572748",
+  "blocked": false,
+  "page_title": "Dead as Disco - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3404260/view/1832700592785177": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3404260/view/1832700592785177",
+  "blocked": false,
+  "page_title": "Dead as Disco - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3404260/view/1831432155569718": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3404260/view/1831432155569718",
+  "blocked": false,
+  "page_title": "Dead as Disco - Steam News Hub"
+ },
+ "https://newsletter.gamediscover.co/p/why-how-many-dudes-gets-pre-release": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/why-how-many-dudes-gets-pre-release",
+  "blocked": false,
+  "page_title": "Why &#x27;How Many Dudes?&#x27; gets pre-release discovery right!"
+ },
+ "https://store.steampowered.com/news/app/3404260/view/1832065502812856": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3404260/view/1832065502812856",
+  "blocked": false,
+  "page_title": "Dead as Disco - Steam News Hub"
+ },
+ "https://newsletter.gamediscover.co/p/how-iron-nest-sold-250k-copies-in": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/how-iron-nest-sold-250k-copies-in",
+  "blocked": false,
+  "page_title": "How Iron Nest sold &gt;250k copies in less than 3 days..."
+ },
+ "https://store.steampowered.com/news/app/3934270/view/1839676055891536": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3934270/view/1839676055891536",
+  "blocked": false,
+  "page_title": "How Many Dudes? - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/2950790/view/1810503566577775": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/2950790/view/1810503566577775",
+  "blocked": false,
+  "page_title": "IRON NEST: Heavy Turret Simulator - Steam News Hub"
+ },
+ "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&search_type=keyword_exact_phrase&q=%22Iron%20Nest%22": {
+  "ok": false,
+  "how": "http",
+  "status": 403,
+  "final": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&search_type=keyword_exact_phrase&q=%22Iron%20Nest%22",
+  "blocked": true
+ },
+ "https://store.steampowered.com/news/app/2950790/view/1815034433006519": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/2950790/view/1815034433006519",
+  "blocked": false,
+  "page_title": "IRON NEST: Heavy Turret Simulator - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/2950790/view/1828894815562094": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/2950790/view/1828894815562094",
+  "blocked": false,
+  "page_title": "IRON NEST: Heavy Turret Simulator - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/2950790/view/1831432155581130": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/2950790/view/1831432155581130",
+  "blocked": false,
+  "page_title": "IRON NEST: Heavy Turret Simulator - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/2950790/view/1840310314342153": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/2950790/view/1840310314342153",
+  "blocked": false,
+  "page_title": "IRON NEST: Heavy Turret Simulator - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/2950790/view/1836506165580327": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/2950790/view/1836506165580327",
+  "blocked": false,
+  "page_title": "IRON NEST: Heavy Turret Simulator - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/2950790/view/1825093633192347": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/2950790/view/1825093633192347",
+  "blocked": false,
+  "page_title": "IRON NEST: Heavy Turret Simulator - Steam News Hub"
+ },
+ "https://store.steampowered.com/app/2950790/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/2950790/",
+  "blocked": false,
+  "page_title": "Save 25% on IRON NEST: Heavy Turret Simulator on Steam"
+ },
+ "https://store.steampowered.com/app/671860/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/671860/",
+  "blocked": false,
+  "page_title": "BattleBit Remastered on Steam"
+ },
+ "https://store.steampowered.com/news/app/4594150/view/1831432155576924": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4594150/view/1831432155576924",
+  "blocked": false,
+  "page_title": "Sir, We Have an Orc Problem - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4594150/view/1833968530900062": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4594150/view/1833968530900062",
+  "blocked": false,
+  "page_title": "Sir, We Have an Orc Problem - Steam News Hub"
+ },
+ "https://howtomarketagame.com/2026/08/21/part-3-the-week-of-the-golden-age-how-many-dudes/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2026/08/21/part-3-the-week-of-the-golden-age-how-many-dudes/",
+  "blocked": false,
+  "page_title": "Part 3: The Week Of The Golden Age: How Many Dudes? &#8211; How To Market A Game"
+ },
+ "https://store.steampowered.com/news/app/4594150/view/1835236783571274": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4594150/view/1835236783571274",
+  "blocked": false,
+  "page_title": "Sir, We Have an Orc Problem - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4594150/view/1834602721190340": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4594150/view/1834602721190340",
+  "blocked": false,
+  "page_title": "Sir, We Have an Orc Problem - Steam News Hub"
+ },
+ "https://ignitionfacility.substack.com/p/tomorrows-surprise-hits-paralives": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://ignitionfacility.substack.com/p/tomorrows-surprise-hits-paralives",
+  "blocked": false,
+  "page_title": "Tomorrow’s Surprise Hits: Paralives - by Chris Heintz"
+ },
+ "https://store.steampowered.com/news/app/4594150/view/1836506165570648": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4594150/view/1836506165570648",
+  "blocked": false,
+  "page_title": "Sir, We Have an Orc Problem - Steam News Hub"
+ },
+ "https://simscommunity.info/2026/08/31/paralives-patreon-archives/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://simscommunity.info/2026/08/31/paralives-patreon-archives/",
+  "blocked": false,
+  "page_title": "Behind The Scenes: Exploring the Paralives Patreon Archive"
+ },
+ "https://thegameswiki.com/paralives/wiki/development-history": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://thegameswiki.com/paralives/wiki/development-history",
+  "blocked": false,
+  "page_title": "Development History - Paralives Wiki | The Games Wiki"
+ },
+ "https://howtomarketagame.com/2023/07/03/how-to-market-a-multiplayer-the-battlebit-remastered-story/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2023/07/03/how-to-market-a-multiplayer-the-battlebit-remastered-story/",
+  "blocked": false,
+  "page_title": "How to market a multiplayer, the Battlebit Remastered  story &#8211; How To Market A Game"
+ },
+ "https://en.wikipedia.org/wiki/Paralives": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Paralives",
+  "blocked": false,
+  "page_title": "Paralives - Wikipedia"
+ },
+ "https://store.steampowered.com/app/4594150/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/4594150/",
+  "blocked": false,
+  "page_title": "Save 15% on Sir, We Have an Orc Problem on Steam"
+ },
+ "https://www.gameinformer.com/2019/08/15/why-paralives-is-looking-to-be-the-sims-new-rival": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gameinformer.com/2019/08/15/why-paralives-is-looking-to-be-the-sims-new-rival",
+  "blocked": false,
+  "page_title": "Why Paralives Is Looking To Be The Sim’s New Rival - Game Informer"
+ },
+ "https://howtomarketagame.com/2026/08/18/the-week-of-the-golden-age/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2026/08/18/the-week-of-the-golden-age/",
+  "blocked": false,
+  "page_title": "The week of the golden age &#8211; How To Market A Game"
+ },
+ "https://store.steampowered.com/news/app/1118520/view/1811772772253411": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1118520/view/1811772772253411",
+  "blocked": false,
+  "page_title": "Paralives - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1118520/view/2587811707184550614": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1118520/view/2587811707184550614",
+  "blocked": false,
+  "page_title": "Paralives - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1118520/view/1801617199500757": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1118520/view/1801617199500757",
+  "blocked": false,
+  "page_title": "Paralives - Steam News Hub"
+ },
+ "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&search_type=keyword_exact_phrase&q=%22Paralives%22": {
+  "ok": false,
+  "how": "http",
+  "status": 403,
+  "final": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&search_type=keyword_exact_phrase&q=%22Paralives%22",
+  "blocked": true
+ },
+ "https://store.steampowered.com/news/app/1118520/view/1816307528949522": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1118520/view/1816307528949522",
+  "blocked": false,
+  "page_title": "Paralives - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1118520/view/1833334318577242": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1118520/view/1833334318577242",
+  "blocked": false,
+  "page_title": "Paralives - Steam News Hub"
+ },
+ "https://newsletter.gamediscover.co/p/the-rise-of-the-first-person-sim": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/the-rise-of-the-first-person-sim",
+  "blocked": false,
+  "page_title": "The rise of the first-person sim: how Roadside Research hit 250k wishlists, fast"
+ },
+ "https://store.steampowered.com/news/app/1118520/view/1833334318578148": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1118520/view/1833334318578148",
+  "blocked": false,
+  "page_title": "Paralives - Steam News Hub"
+ },
+ "https://gameminr.com/articles/309": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gameminr.com/articles/309",
+  "blocked": false,
+  "page_title": "Gameminr"
+ },
+ "https://store.steampowered.com/news/app/1118520/view/1836506165545998": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1118520/view/1836506165545998",
+  "blocked": false,
+  "page_title": "Paralives - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3643170/view/1802893906697227": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3643170/view/1802893906697227",
+  "blocked": false,
+  "page_title": "Roadside Research - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3643170/view/1808061939337728": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3643170/view/1808061939337728",
+  "blocked": false,
+  "page_title": "Roadside Research - Steam News Hub"
+ },
+ "https://press.piratepr.com/viral-rhythm-brawler-dead-as-disco-tops-the-charts-climbs-to-96-overwhelmingly-positive-sells-over-200k-copies-in-less-than-a-week": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://press.piratepr.com/viral-rhythm-brawler-dead-as-disco-tops-the-charts-climbs-to-96-overwhelmingly-positive-sells-over-200k-copies-in-less-than-a-week",
+  "blocked": false,
+  "page_title": "Viral Rhythm Brawler Dead as Disco Tops The Charts - Climbs to 96% Overwhelmingly Positive, Sells Over 200K Copies in Le"
+ },
+ "https://store.steampowered.com/news/app/3643170/view/1818752592132688": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3643170/view/1818752592132688",
+  "blocked": false,
+  "page_title": "Roadside Research - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3643170/view/1811138915521130": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3643170/view/1811138915521130",
+  "blocked": false,
+  "page_title": "Roadside Research - Steam News Hub"
+ },
+ "https://www.pcgamer.com/uk/how-paralives-is-using-patreon-to-compete-with-the-sims/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pcgamer.com/how-paralives-is-using-patreon-to-compete-with-the-sims/",
+  "blocked": false,
+  "page_title": "How Paralives is using Patreon to compete with The Sims | PC Gamer"
+ },
+ "https://newsletter.gamediscover.co/p/how-to-get-nearly-250k-steam-wishlists": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/how-to-get-nearly-250k-steam-wishlists",
+  "blocked": false,
+  "page_title": "How to get nearly 250k Steam wishlists, The Riftbreaker way"
+ },
+ "https://store.steampowered.com/news/app/3643170/view/1823825466494262": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3643170/view/1823825466494262",
+  "blocked": false,
+  "page_title": "Roadside Research - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3643170/view/1823825466505142": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3643170/view/1823825466505142",
+  "blocked": false,
+  "page_title": "Roadside Research - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3643170/view/1824644522845474": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3643170/view/1824644522845474",
+  "blocked": false,
+  "page_title": "Roadside Research - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3643170/view/1825727806708219": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3643170/view/1825727806708219",
+  "blocked": false,
+  "page_title": "Roadside Research - Steam News Hub"
+ },
+ "https://en.wikipedia.org/wiki/The_Riftbreaker": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/The_Riftbreaker",
+  "blocked": false,
+  "page_title": "The Riftbreaker - Wikipedia"
+ },
+ "https://store.steampowered.com/news/app/780310/view/3895010671353051525": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/780310/view/3895010671353051525",
+  "blocked": false,
+  "page_title": "The Riftbreaker - Steam News Hub"
+ },
+ "https://www.gamepressure.com/newsroom/the-riftbreaker-with-impressive-sales-results-and-roadmap/ze3b54": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamepressure.com/newsroom/the-riftbreaker-with-impressive-sales-results-and-roadmap/ze3b54",
+  "blocked": false,
+  "page_title": "The Riftbreaker With Impressive Sales Results and Roadmap - gamepressure.com"
+ },
+ "https://store.steampowered.com/app/3643170/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/3643170/",
+  "blocked": false,
+  "page_title": "Save 35% on Roadside Research on Steam"
+ },
+ "https://store.steampowered.com/news/app/780310/view/4020014731791184450": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/780310/view/4020014731791184450",
+  "blocked": false,
+  "page_title": "The Riftbreaker - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/780310/view/4103335143105977972": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/780310/view/4103335143105977972",
+  "blocked": false,
+  "page_title": "The Riftbreaker - Steam News Hub"
+ },
+ "https://www.invenglobal.com/articles/25130/paralives-from-a-four-day-gamble-to-rivaling-the-sims": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.invenglobal.com/articles/25130/paralives-from-a-four-day-gamble-to-rivaling-the-sims",
+  "blocked": false,
+  "page_title": "&#039;Paralives&#039;, From a Four-Day Gamble to Rivaling The Sims - Inven Global"
+ },
+ "https://www.savingcontent.com/2026/02/05/aliens-in-disguise-co-op-gas-station-sim-roadside-research-launches-into-early-access-on-february-12th/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.savingcontent.com/2026/02/05/aliens-in-disguise-co-op-gas-station-sim-roadside-research-launches-into-early-access-on-february-12th/",
+  "blocked": false,
+  "page_title": "Aliens in disguise co-op gas station sim Roadside Research launches into Early Access on February 12th - Saving Content"
+ },
+ "https://www.paralives.com/development": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.paralives.com/development",
+  "blocked": false,
+  "page_title": "Development &mdash; Paralives"
+ },
+ "https://wnhub.io/news/indie/item-51607": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://wnhub.io/news/indie/item-51607",
+  "blocked": false,
+  "page_title": "&quot;Sir, We Have an Orc Problem&quot; is the new indie hit. The game earned over 360 thousand dollars within 24 hours "
+ },
+ "https://gameworldobserver.com/2022/09/13/riftbreaker-metal-terror-dlc-sales-steam-wishlists": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gameworldobserver.com/2022/09/13/riftbreaker-metal-terror-dlc-sales-steam-wishlists",
+  "blocked": false,
+  "page_title": "Massive success of The Riftbreaker’s DLC proves importance of wishlists and post-launch support | Game World Observer"
  }
 }

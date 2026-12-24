@@ -49,11 +49,12 @@
    "title": "The clip is ahead of the game",
    "at": "2025-07",
    "gain": ["1.5 million", "views of the first TikTok"],
-   "clip": [257268066, 10],
+   "watch": [
+    { "where": "TikTok", "what": "The first video of the game", "url": "https://www.tiktok.com/@yapmancer/video/7525180853698235666" }
+   ],
    "text": [
     "The first video went on TikTok, and ==1.5 million people== saw it. There was one problem. ==Nobody had decided yet what you do in this game.== [[htmag]] [[gdco]]",
-    "One of the early videos had ==288,000 likes==. [[gdco]]",
-    "==The Steam page opened== around this time. [[htmag]]"
+    "It got ==288,000 likes==. The Steam page opened around the same time. [[gdco]] [[htmag]]"
    ]
   },
   {
